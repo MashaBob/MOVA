@@ -73,7 +73,8 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}
   </div>
   <aside class="nika-float" id="nika-float" aria-live="polite"><button class="nika-launch" id="nika-launch" aria-label="Abrir a Nika"><span>Н</span><b>Nika</b><small>tu traductora</small></button><div class="nika-panel" id="nika-panel"><div class="nika-head"><span>Н</span><div><b>Ника · Nika</b><small>Guía y traductora MOVA</small></div><button id="nika-close">×</button></div><div class="nika-messages" id="nika-messages"><p class="nika-bubble" id="nika-text">Привет! Soy Nika. Pregúntame: «¿Qué significa Привет?»</p></div><div class="nika-actions"><button id="nika-russian">🔊 Ruso</button><button id="nika-spanish">🔊 Español</button></div><form id="nika-form"><input id="nika-input" placeholder="Ej.: ¿Qué significa Привет?"><button>Enviar</button></form></div></aside>
   <!-- Логика платформы: меню, курсы, уроки и игры. -->
-  <script src="app-v41.js?v=dialog-pages-17"></script>
+  <script src="mova-tts.js?v=1"></script>
+<script src="app-v41.js?v=openai-tts-1"></script>
   <!-- Ника: картинка, чат, озвучка и микрофон. -->
   <script src="nika-voice-fix.js?v=restored-platform-2"></script>
 <style id="mova-modern-style">
@@ -114,7 +115,7 @@ logout.onclick=async()=>{if(!client)return;const {error}=await client.auth.signO
 </script>
 <script src="mova30-content.js?v=1"></script>
 
-<script src="mova-day1-expanded.js?v=lesson-audio-2"></script>
+<script src="mova-day1-expanded.js?v=openai-tts-1"></script>
 </body>
 </html>
 
