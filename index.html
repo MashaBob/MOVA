@@ -105,6 +105,7 @@ logout.onclick=async()=>{if(!client)return;const {error}=await client.auth.signO
 <script>
 (()=>{const sidebar=document.querySelector('.sidebar'),toggle=document.getElementById('mobile-menu');if(!sidebar||!toggle)return;const close=document.createElement('button');close.id='mova-menu-close';close.type='button';close.textContent='✕ Cerrar menú';sidebar.prepend(close);const backdrop=document.createElement('button');backdrop.id='mova-menu-backdrop';backdrop.type='button';backdrop.setAttribute('aria-label','Cerrar menú');backdrop.hidden=true;document.body.append(backdrop);const mobile=matchMedia('(max-width:900px)');sidebar.id=sidebar.id||'mova-sidebar';toggle.setAttribute('aria-controls',sidebar.id);toggle.setAttribute('aria-label','Abrir o cerrar menú');function sync(){const open=mobile.matches&&sidebar.classList.contains('open');backdrop.hidden=!open;toggle.setAttribute('aria-expanded',String(open));}function shut(){sidebar.classList.remove('open');sync();}close.addEventListener('click',shut);backdrop.addEventListener('click',shut);toggle.addEventListener('click',sync);sidebar.addEventListener('click',e=>{if(e.target.closest('.nav-link,a,[data-go]'))shut();});document.addEventListener('keydown',e=>{if(e.key==='Escape')shut();});mobile.addEventListener('change',shut);new MutationObserver(sync).observe(sidebar,{attributes:true,attributeFilter:['class']});sync();})();
 </script>
+<script src="mova30-content.js?v=1"></script><script src="mova30-engine.js?v=1"></script>
 </body>
 </html>
 
