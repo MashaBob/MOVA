@@ -108,6 +108,8 @@ function draftRead(d){try{return JSON.parse(localStorage.getItem(draftStore(d))|
 function draftWrite(d,a){localStorage.setItem(draftStore(d),JSON.stringify(a))}
 function draftKey(el,i){const section=el.closest('.lesson-block,section');if(!section)return 'field-'+i;const title=section.querySelector('h3,h2,h4')?.textContent||'';const fields=draftFields().filter(x=>x.closest('.lesson-block,section')===section);let hash=2166136261;for(const c of title){hash=Math.imul(hash^c.charCodeAt(0),16777619)}return 'field-v2-'+(hash>>>0).toString(36)+'-'+fields.indexOf(el)}
 function restoreDrafts(){const d=draftDay();if(!currentUser||!d)return;const a=draftRead(d);draftFields().forEach((el,i)=>{const row=a[draftKey(el,i)];if(row&&el.value!==row.value){el.value=row.value}})}
+window.movaVoiceAccount=()=>currentUser;
+window.movaVoiceStorage=async(action,day,key,blob,account)=>{if(!currentUser||currentUser!==account||!Number.isInteger(day)||day<1||day>30||!/^[a-z0-9-]+$/.test(key))throw Error('Sesión no válida');const bucket=client.storage.from('mova-voice'),path=account+'/'+day+'/'+key;const result=action==='save'?await bucket.upload(path,blob,{upsert:true,contentType:blob.type||'application/octet-stream'}):await bucket.download(path);if(result.error)throw result.error;return result.data};
 window.movaGameRead=(key)=>draftRead(draftDay())[key]?.value;window.movaGameSave=(key,value)=>{const d=draftDay();if(!currentUser||!d)return;const a=draftRead(d);a[key]={value:JSON.stringify(value),updated_at:new Date().toISOString(),pending:true};draftWrite(d,a);flushDrafts()};function acceptDraft(row){if(row.user_id!==currentUser)return;const d=row.day_number,a=draftRead(d),old=a[row.field_key];if(old?.pending)return;if(old&&old.updated_at>row.updated_at)return;a[row.field_key]={value:row.value,updated_at:row.updated_at,pending:false};draftWrite(d,a);if(d===draftDay()){restoreDrafts();window.dispatchEvent(new Event('mova-game-restore'))}}
 draftRoot.addEventListener('input',e=>{const d=draftDay(),i=draftFields().indexOf(e.target);if(!currentUser||!d||i<0)return;const a=draftRead(d);a[draftKey(e.target,i)]={value:e.target.value,updated_at:new Date().toISOString(),pending:true};draftWrite(d,a);flushDrafts()});
 new MutationObserver(restoreDrafts).observe(draftRoot,{childList:true,subtree:true});
@@ -197,6 +199,7 @@ logout.onclick=async()=>{if(!client)return;const {error}=await client.auth.signO
 <script src="mova-day28.js?v=engine3"></script>
 <script src="mova-day29.js?v=engine3"></script>
 <script src="mova-day30.js?v=engine3"></script>
+<script src="mova-voice-answers.js?v=1"></script>
 </body>
 </html>
 
