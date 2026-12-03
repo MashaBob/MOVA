@@ -297,9 +297,9 @@ document.querySelectorAll('.nav-link').forEach(b=>b.onclick=()=>show(b.dataset.v
   const renderBeforeDay3 = renderLesson;
   topics[2] = 'Алфавит I · буквы, похожие на español';
   topics[3] = 'Алфавит II · новые буквы';
-  topics[4] = 'Числа 1–10';
-  topics[5] = 'Числа 10–99';
-  topics[6] = 'Большие числа · 100–1000';
+  topics[4] = 'Существительные · Именительный падеж';
+  topics[5] = 'Числа 1–10 · Родительный падеж';
+  topics[6] = 'Числа 10–99';
   topics[7] = 'Ты и твоя страна';
 
   const letters = [
