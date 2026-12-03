@@ -3,7 +3,7 @@ const courses=[['Ruso desde cero','A0','Saludos, alfabeto y frases esenciales'],
 const topics=["Привет! Знакомство","Как дела?","Алфавит I","Алфавит II","Существительные · Именительный падеж","Числа 1–10 · Родительный падеж","Числа 10–99","Большие числа · 100–1000","Еда и напитки","В кафе","Где находится...?","Город и места","Транспорт","В магазине","MOVA Immersive · Практика","Цвета","Дни недели","Месяцы и времена года","Мой день","Погода","Погода II · Прогноз","В отеле и кафе","Здоровье","Телефон и общение","Друзья и характер","Свободное время","Большое повторение","Разговорный интенсив","MOVA World · Un día en Rusia","Финальный экзамен"];
 let activeCourse=0,activeDay=1;
 const saved={progress:0,streak:0};
-function show(name){document.querySelector('.sidebar')?.classList.remove('open');document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===name+'-view'));document.querySelectorAll('.nav-link').forEach(b=>b.classList.toggle('active',b.dataset.view===name));document.getElementById('crumb').textContent=name.toUpperCase();document.getElementById('page-title').textContent={home:window.movaGreeting||'Hola',courses:'Mis cursos',lesson:'Mi lección',games:'Juegos MOVA',chat:'Chat con Nika',teacher:'Cabinet pedagógico',admin:'Administración',builder:'MOVA para profesores'}[name]||'MOVA'}
+function show(name){if(name==='home')movaRefreshProgress();document.querySelector('.sidebar')?.classList.remove('open');document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===name+'-view'));document.querySelectorAll('.nav-link').forEach(b=>b.classList.toggle('active',b.dataset.view===name));document.getElementById('crumb').textContent=name.toUpperCase();document.getElementById('page-title').textContent={home:window.movaGreeting||'Hola',courses:'Mis cursos',lesson:'Mi lección',games:'Juegos MOVA',chat:'Chat con Nika',teacher:'Cabinet pedagógico',admin:'Administración',builder:'MOVA para profesores'}[name]||'MOVA'}
 function speak(text){window.movaTTS(text)}
 function save(){localStorage.setItem('mova-state',JSON.stringify(saved));document.getElementById('stat-progress').textContent=saved.progress+'%';document.getElementById('stat-streak').textContent=saved.streak||0;document.getElementById('home-progress').style.width=saved.progress+'%'}
 function renderCourses(){let grid=document.getElementById('course-grid');grid.innerHTML=courses.map((c,i)=>'<article class="course-card"><p>'+c[1]+' · '+((i===0||i>5)?'30 DÍAS':'6 MESES')+'</p><h3>'+c[0]+'</h3><span>'+c[2]+'</span><button data-course="'+i+'">Abrir curso →</button></article>').join('');grid.querySelectorAll('[data-course]').forEach(b=>b.onclick=()=>{activeCourse=Number(b.dataset.course);activeDay=activeCourse===0?(window.movaNextDay?.()||1):1;renderLesson();show('lesson')})}
@@ -200,6 +200,7 @@ document.querySelectorAll('.nav-link').forEach(b=>b.onclick=()=>show(b.dataset.v
   const saveBeforeProgress = save;
   save = function () {
     saveBeforeProgress();
+    movaRefreshProgress();
     updateContinueCard();
   };
 
@@ -439,3 +440,17 @@ const selector=practice.querySelector('#d1select');const bigMenu=selector.nextEl
 })();
 // Remember the last opened Russian lesson in the current account.
 document.addEventListener('click',event=>{const day=event.target.closest('[data-day]');if(day&&activeCourse===0){const n=Number(day.dataset.day);if(Number.isInteger(n)&&n>=1&&n<=30){localStorage.setItem('mova-last-day',String(n));window.movaRefreshContinue?.();}}},true);
+
+// Course progress: count persisted exercise blocks, not the highest opened day.
+function movaCourseProgress(read){
+  const totals=[17,17,17,17,25,30,28,28,26,30,30,30,30,30,30,30,30,30,68,30,30,38,34,34,34,34,56,20,16,5];
+  const keys=totals.map((_,i)=>{const d=i+1;return d===5?'mova-day5-nominative-v4':'mova-day'+d+'-done'+(d>=8?'-v6':d>=6?'-v3':'')});
+  const counts=keys.map((key,i)=>{try{const a=JSON.parse(read(key)||'[]');return Array.isArray(a)?new Set(a.filter(n=>Number.isInteger(n)&&n>=0&&n<totals[i])).size:0}catch{return 0}});
+  const total=totals.reduce((a,b)=>a+b,0), done=counts.reduce((a,b)=>a+b,0);
+  return {percent:Math.floor(100*done/total),counts,totals};
+}
+function movaRefreshProgress(){
+  const p=movaCourseProgress(k=>localStorage.getItem(k));
+  document.getElementById('stat-progress').textContent=p.percent+'%';
+  document.getElementById('home-progress').style.width=p.percent+'%';
+}
