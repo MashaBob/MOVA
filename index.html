@@ -93,9 +93,33 @@ body{background:#06192f!important;background-image:radial-gradient(circle at 78%
 <script type="module">
 const button=document.getElementById('mova-account-button'),dialog=document.getElementById('mova-account-dialog'),form=document.getElementById('mova-account-form'),status=document.getElementById('mova-account-status'),logout=document.getElementById('mova-account-logout');
 let client;
+let cloudBusy=false;
+const cloudTotals=[17,17,17,17,25,30,28,28,26,30,30,30,30,30,30,30,30,30,68,30,30,38,34,34,34,34,56,20,16,5];
+const cloudKey=d=>d===5?'mova-day5-nominative-v4':'mova-day'+d+'-done'+(d>=8?'-v6':d>=6?'-v3':'');
+function cloudRead(d){try{const a=JSON.parse(localStorage.getItem(cloudKey(d))||'[]');return Array.isArray(a)?a.filter(n=>Number.isInteger(n)&&n>=0&&n<cloudTotals[d-1]):[]}catch{return []}}
+async function syncMovaBlocks(){
+ const uid=currentUser;if(!uid||!client||cloudBusy)return;cloudBusy=true;
+ try{
+ const {data,error}=await client.from('mova_completed_blocks').select('day_number,block_number').eq('user_id',uid).limit(1000);
+ if(error)throw error;if(currentUser!==uid)return;
+ const remote=new Set(data.map(r=>r.day_number+':'+r.block_number)), pending=[];
+ for(let d=1;d<=30;d++){
+ const local=new Set(cloudRead(d));
+ for(const n of local)if(!remote.has(d+':'+n))pending.push({user_id:uid,day_number:d,block_number:n});
+ for(const r of data)if(r.day_number===d&&r.block_number>=0&&r.block_number<cloudTotals[d-1])local.add(r.block_number);
+ if(local.size)localStorage.setItem(cloudKey(d),JSON.stringify([...local]));
+ }
+ if(pending.length){const result=await client.from('mova_completed_blocks').upsert(pending,{onConflict:'user_id,day_number,block_number',ignoreDuplicates:true});if(result.error)throw result.error;}
+ if(currentUser===uid){window.movaRefreshContinue?.();if(typeof movaRefreshProgress==='function')movaRefreshProgress();}
+ }catch(e){console.warn('MOVA cloud sync:',e.message)}finally{cloudBusy=false}
+}
+setInterval(syncMovaBlocks,10000);
+window.addEventListener('online',syncMovaBlocks);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncMovaBlocks()});
+
 let currentUser=null;const nameLabel=document.getElementById('mova-name-label');function openAccount(mode){nameLabel.hidden=mode!=='signup';nameLabel.querySelector('input').required=mode==='signup'&&!currentUser;form.querySelector('[value=login]').hidden=mode==='signup';form.querySelector('[value=signup]').hidden=mode==='login';dialog.showModal()}button.onclick=()=>openAccount('login');const portal=document.getElementById('living-portal');window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==portal.contentWindow||e.data?.type!=='mova-portal')return;if(!currentUser&&['signup','login'].includes(e.data.mode))openAccount(e.data.mode)});dialog.addEventListener('close',()=>portal.contentWindow?.postMessage('mova-reset',location.origin));
 document.getElementById('mova-account-close').onclick=()=>dialog.close();
-function render(session){const user=session?.user;const email=user?.email;const id=user?.id||null;const changed=currentUser!==id;currentUser=id;window.movaSetUser(id);document.body.classList.toggle('mova-authenticated',!!id);button.textContent=email?'Mi cuenta · Sesión activa':'Iniciar sesión';form.hidden=!!email;logout.hidden=!email;status.textContent=email?'Sesión iniciada: '+email:'';const name=String(user?.user_metadata?.name||user?.user_metadata?.full_name||email?.split('@')[0]||'').trim();window.movaGreeting=name?'Hola, '+name:'Hola';const profile=document.querySelector('.profile b');if(profile)profile.textContent=name||'Estudiante';const avatar=document.querySelector('.profile .avatar');if(avatar)avatar.textContent=name.charAt(0).toUpperCase()||'M';if(changed){Object.assign(saved,{progress:0,streak:0});if(id){try{Object.assign(saved,JSON.parse(localStorage.getItem('mova-state')||'{}'))}catch{}save();}show('home');document.getElementById('lesson-content').innerHTML='';}if(id&&document.getElementById('home-view').classList.contains('active'))document.getElementById('page-title').textContent=window.movaGreeting;if(id&&dialog.open)dialog.close();if(!id){window.movaTTSStop?.();document.querySelector('.sidebar')?.classList.remove('open');document.getElementById('mova-menu-backdrop')?.setAttribute('hidden','');}}
+function render(session){const user=session?.user;const email=user?.email;const id=user?.id||null;const changed=currentUser!==id;currentUser=id;window.movaSetUser(id);if(id&&changed)setTimeout(syncMovaBlocks,0);document.body.classList.toggle('mova-authenticated',!!id);button.textContent=email?'Mi cuenta · Sesión activa':'Iniciar sesión';form.hidden=!!email;logout.hidden=!email;status.textContent=email?'Sesión iniciada: '+email:'';const name=String(user?.user_metadata?.name||user?.user_metadata?.full_name||email?.split('@')[0]||'').trim();window.movaGreeting=name?'Hola, '+name:'Hola';const profile=document.querySelector('.profile b');if(profile)profile.textContent=name||'Estudiante';const avatar=document.querySelector('.profile .avatar');if(avatar)avatar.textContent=name.charAt(0).toUpperCase()||'M';if(changed){Object.assign(saved,{progress:0,streak:0});if(id){try{Object.assign(saved,JSON.parse(localStorage.getItem('mova-state')||'{}'))}catch{}save();}show('home');document.getElementById('lesson-content').innerHTML='';}if(id&&document.getElementById('home-view').classList.contains('active'))document.getElementById('page-title').textContent=window.movaGreeting;if(id&&dialog.open)dialog.close();if(!id){window.movaTTSStop?.();document.querySelector('.sidebar')?.classList.remove('open');document.getElementById('mova-menu-backdrop')?.setAttribute('hidden','');}}
 try{
 const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/+esm');
 client=createClient('https://mtxkuijgvygclgubttgz.supabase.co','sb_publishable_JWY-g0DxnT2xf2mGp9dV3A_JmDtku2g');
