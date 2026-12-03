@@ -300,7 +300,7 @@ document.querySelectorAll('.nav-link').forEach(b=>b.onclick=()=>show(b.dataset.v
   topics[4] = 'Существительные · Именительный падеж';
   topics[5] = 'Числа 1–10 · Родительный падеж';
   topics[6] = 'Числа 10–99';
-  topics[7] = 'Ты и твоя страна';
+  topics[7] = 'Большие числа · 100–1000';
 
   const letters = [
     ['А а', 'A · como en español'], ['В в', 'V · no es B'],
