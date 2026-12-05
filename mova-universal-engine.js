@@ -34,5 +34,6 @@ function progress(rows,answers){
 }
 function canOpen(day,rows,answers,preview=false){return Number.isInteger(day)&&rows.some(r=>r.day===day)&&(preview||day<=progress(rows,answers).next)}
 function locale(language){return language==='es'?'es-MX':language==='ru'?'ru-RU':language}
-window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,progress,canOpen,locale});
+function summarize(raw){const p=validate(raw);return {lessons:p.lessons.length,exercises:p.lessons.reduce((n,l)=>n+l.exercises.length,0),words:p.lessons.reduce((n,l)=>n+(l.vocabulary?.length||0),0),dialogues:p.lessons.reduce((n,l)=>n+(l.dialogues?.length||0),0)}}
+window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,progress,canOpen,locale,summarize});
 })();
