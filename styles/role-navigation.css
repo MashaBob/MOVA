@@ -1,0 +1,2 @@
+/* MOVA: role-navigation */
+.nav-link[data-view="games"],.nav-link[data-view="teacher"],.nav-link[data-view="admin"],.nav-link[data-view="builder"]{display:none!important}body.mova-owner .nav-link[data-view="teacher"],body.mova-owner .nav-link[data-view="admin"],body.mova-owner .nav-link[data-view="builder"],body.mova-teacher .nav-link[data-view="teacher"]{display:flex!important}

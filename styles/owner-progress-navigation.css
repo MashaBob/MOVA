@@ -1,0 +1,2 @@
+/* MOVA: owner-progress-navigation */
+.nav-link[data-view="owner-progress"]{display:none!important}body.mova-owner .nav-link[data-view="owner-progress"]{display:flex!important}body.mova-owner .nav-link:is([data-view="courses"],[data-view="student-progress"],[data-view="student-classes"],[data-view="student-help"],[data-view="dictionary"],[data-view="dict"],[data-view="chat"]){display:none!important}

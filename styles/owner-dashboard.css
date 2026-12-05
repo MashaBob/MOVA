@@ -1,0 +1,2 @@
+/* MOVA: owner-dashboard */
+#owner-preview-nav,#owner-home-summary{display:none!important}body.mova-owner #owner-preview-nav{display:flex!important}body.mova-owner #owner-home-summary{display:block!important}body.mova-owner #home-view>.stats,body.mova-owner #home-view>.hero-card{display:none!important}

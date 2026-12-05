@@ -1,0 +1,2 @@
+/* MOVA: owner-progress */
+#owner-progress-view .op-card{border:1px solid #83cbd0;border-radius:18px;padding:16px;margin:12px 0;overflow-wrap:anywhere}#owner-progress-view progress{display:block;width:100%;accent-color:#159eac;margin:12px 0}#owner-progress-view button{background:#087f91;color:white;border:0;border-radius:12px;padding:12px;margin:4px 0}#owner-progress-view details{padding:12px 0;border-top:1px solid #83cbd0}#owner-progress-view summary{cursor:pointer}

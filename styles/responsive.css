@@ -1,0 +1,22 @@
+/* MOVA: responsive */
+@media(max-width:900px){
+html,body{width:100%;max-width:100%;overflow-x:hidden}
+.app-shell{display:block!important;width:100%;min-width:0}
+.main,.view,.lesson-layout,.lesson-content,.day-list{min-width:0!important;max-width:100%!important;box-sizing:border-box}
+.main{width:100%!important}.view{padding:18px 14px 110px!important}
+.lesson-layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
+.lesson-layout>.lesson-content,.lesson-layout>.day-list{grid-column:1!important;width:100%!important}
+.lesson-content{padding:16px!important;overflow-wrap:anywhere}
+.day-list{max-height:none!important;padding:12px!important}.day-list details[open] #day-list{max-height:230px;overflow:auto}.day-list summary{cursor:pointer;font-weight:700;padding:10px;min-height:44px;color:#087fa8}
+.lesson-hero{min-height:0!important;padding:22px!important}.lesson-hero h2,.lesson-content h3{font-size:clamp(24px,7vw,34px)!important;line-height:1.15}
+.lesson-block,.exercise-card,.exercise-stage,.dialogue-adventure{padding:13px!important;min-width:0}
+.vocab-grid,.course-grid,.game-layout,.chat-layout,.dashboard-grid,.builder-steps,.stats{grid-template-columns:minmax(0,1fr)!important}
+.lesson-content button{min-height:44px;font-weight:700;border-radius:12px}
+.lesson-content input,.lesson-content select{max-width:100%;min-width:0;font-size:16px}
+.lesson-content img,.lesson-content video,.lesson-content iframe{max-width:100%}
+.word-card .listen{width:44px!important;height:44px!important}
+.topbar{padding:12px!important;gap:8px;flex-wrap:wrap}.topbar h1{font-size:22px!important}.top-actions{flex-wrap:wrap}
+.nika-real-guide,.visual-card{flex-wrap:wrap}.nika-real-guide img{max-width:90px}
+.nika-float{bottom:calc(14px + env(safe-area-inset-bottom))!important;right:12px!important}.nika-panel{max-height:70dvh!important;overflow:auto}
+}
+@media(min-width:901px){.day-list summary{font-weight:700;cursor:pointer;margin-bottom:10px}}

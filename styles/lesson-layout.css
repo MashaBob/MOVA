@@ -1,0 +1,2 @@
+/* MOVA: lesson-layout */
+.lesson-layout{grid-template-columns:245px minmax(0,1fr)!important;gap:20px!important;align-items:start!important}.lesson-content{grid-column:2!important;width:auto!important;max-width:none!important}.day-list{grid-column:1!important;min-width:0!important}@media(max-width:900px){.lesson-content,.day-list{grid-column:auto!important}}

@@ -1,0 +1,2 @@
+/* MOVA: owner-profile */
+body.mova-owner #mova-profile-plan{display:none}body.mova-owner .profile #mova-profile-role::after{content:"Owner · Acceso completo";display:block;font-size:11px;font-weight:400;color:#159eac;margin-top:4px}

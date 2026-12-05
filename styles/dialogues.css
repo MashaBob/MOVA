@@ -1,0 +1,6 @@
+/* MOVA: dialogues */
+#d1dialogs > .lesson-block > div > div:has(> p):has(> button){border:1px solid #a7cfd8!important;border-radius:14px!important;padding:12px!important;margin:10px 0!important;background:rgba(100,180,190,.07)!important}
+#d1dialogs > .lesson-block > div > div:nth-child(even):has(> p):has(> button){background:rgba(35,185,174,.13)!important}
+#d1dialogs > .lesson-block > div > div > p{margin:5px 0!important}
+#d1dialogs > .lesson-block > div > div > p:nth-of-type(2){font-size:.85em!important;opacity:.8}
+#d1dialogs > .lesson-block > div > div > button{min-height:36px!important;padding:7px 12px!important;margin-top:6px!important}

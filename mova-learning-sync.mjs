@@ -25,7 +25,7 @@ function cloudRead(d){return window.MovaLessonCore.readCompleted(localStorage.ge
 async function syncMovaBlocks(){
  const uid=context.currentUser;if(!uid||!context.client||cloudBusy)return;cloudBusy=true;
  try{
- const data=[];for(let offset=0;;offset+=500){const page=await window.MovaLearningStore.create(context.client).select('blocks','day_number,block_number').eq('user_id',uid).order('day_number').order('block_number').range(offset,offset+499);if(page.error)throw page.error;if(context.currentUser!==uid)return;data.push(...page.data);if(page.data.length<500)break}
+ const page=await window.MovaLearningStore.create(context.client).readAll('blocks',{userId:uid,columns:'day_number,block_number',isCurrent:()=>context.currentUser===uid});if(page.error)throw page.error;const data=page.data;
  const cloudTotals=window.MovaLessonCore.russianTotals;
  const remote=new Set(data.map(r=>r.day_number+':'+r.block_number)), pending=[];
  for(let d=1;d<=30;d++){
