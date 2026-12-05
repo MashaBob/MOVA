@@ -17,7 +17,7 @@ window.movaOpenStudentPortal=async function(student,name){const language=await c
  const [blocks,drafts,source]=await Promise.all([read('mova_completed_blocks','day_number,block_number'),read('mova_exercise_drafts','day_number,field_key,value'),fetch(location.origin+'/index.html',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Portal no disponible');return r.text()})]);if(!valid())return;
  const snapshot={name,blocks,drafts};
  const doc=new DOMParser().parseFromString(source,'text/html');
- const allowed=/^(mova-tts|app-v41|mova30-content|mova-lesson-core|mova-day(?:[1-9]|[12][0-9]|30)(?:-expanded)?)\.js$/;
+ const allowed=/^(mova-backend|mova-tts|app-v41|mova30-content|mova-lesson-core|mova-day(?:[1-9]|[12][0-9]|30)(?:-expanded)?)\.js$/;
  for(const s of [...doc.querySelectorAll('script')]){const src=s.getAttribute('src')||'';if(!allowed.test(src.split('?')[0]))s.remove()}
  for(const n of doc.querySelectorAll('iframe, #mova-public, #mova-account-dialog, .nika-float, #nika-panel, #nika-launch'))n.remove();
  const base=doc.createElement('base');base.href=location.origin+'/';doc.head.prepend(base);

@@ -26,13 +26,10 @@ async function connect(){
  const run=epoch;
  const check=()=>{if(run!==epoch)throw Error('Sesión cerrada.')};
  connecting=(async()=>{
-  const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/+esm');
-  const base='https://mtxkuijgvygclgubttgz.supabase.co';
-  const key='sb_publishable_JWY-g0DxnT2xf2mGp9dV3A_JmDtku2g';
-  const client=createClient(base,key);
-  const {data}=await client.auth.getSession();check();
-  if(!data.session)throw Error('Inicia sesión en MOVA primero.');
-  const headers={Authorization:'Bearer '+data.session.access_token,apikey:key,'Content-Type':'application/json'};
+  const {base,key}=window.MovaBackend;
+  const session=await window.MovaBackend.getSession();check();
+  if(!session)throw Error('Inicia sesión en MOVA primero.');
+  const headers={Authorization:'Bearer '+session.access_token,apikey:key,'Content-Type':'application/json'};
   const res=await fetch(base+'/functions/v1/Nika-realtime-',{method:'POST',headers,body:'{}'});
   if(!res.ok)throw Error('Servidor NIKA: '+res.status);
   const secret=await res.json();check();

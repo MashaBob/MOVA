@@ -1,9 +1,9 @@
 /** Точка входа приложения: авторизация и подключение модулей. */
 import {installAdmin} from './mova-admin.mjs?v=1';
 import {installBilling} from './mova-billing.mjs?v=1';
-import {installStudentPortal} from './mova-student-portal.mjs?v=1';
+import {installStudentPortal} from './mova-student-portal.mjs?v=2';
 import {installLearningSync} from './mova-learning-sync.mjs?v=1';
-import {installSpanishCourse} from './mova-spanish-course.mjs?v=1';
+import {installSpanishCourse} from './mova-spanish-course.mjs?v=2';
 import {installUniversalCourses} from './mova-universal-courses.mjs?v=1';
 
 const button=document.getElementById('mova-account-button'),dialog=document.getElementById('mova-account-dialog'),form=document.getElementById('mova-account-form'),status=document.getElementById('mova-account-status'),logout=document.getElementById('mova-account-logout');
@@ -22,8 +22,7 @@ const {openUniversalCourse,importUniversalCourse}=installUniversalCourses({get c
 async function loadCourseAccess(uid){if(!uid||uid!==currentUser)return;const [a,b]=await Promise.all([client.from('mova_course_access').select('language').eq('user_id',uid).maybeSingle(),client.from('mova_staff').select('role').eq('user_id',uid).maybeSingle()]);if(uid!==currentUser)return;window.movaCourseLanguage=a.error?null:a.data?.language||null;window.movaCourseOwner=b.data?.role==='owner';window.dispatchEvent(new Event('mova-course-access'));const lang=document.getElementById('student-language');if(lang){lang.value=window.movaCourseLanguage||'';lang.disabled=true;}const save=document.getElementById('student-language-save');if(save)save.hidden=true;}
 function render(session){const user=session?.user;const email=user?.email;const id=user?.id||null;const changed=currentUser!==id;currentUser=id;if(changed){window.movaCourseLanguage=null;window.movaCourseOwner=false;window.dispatchEvent(new Event('mova-course-access'));if(id)setTimeout(()=>loadCourseAccess(id),0);}document.getElementById('student-profile-email').textContent=email||'';document.getElementById('student-language').value=user?.user_metadata?.learning_language||'';document.getElementById('student-profile-status').textContent='';window.movaSetUser(id);if(changed)window.dispatchEvent(new Event('mova-nika-account-change'));if(id&&changed)setTimeout(syncMovaBlocks,0);if(changed)setTimeout(connectDrafts,0);document.body.classList.toggle('mova-authenticated',!!id);button.textContent=email?'Mi cuenta · Sesión activa':'Iniciar sesión';form.hidden=!!email;logout.hidden=!email;status.textContent=email?'Sesión iniciada: '+email:'';const name=String(user?.user_metadata?.name||user?.user_metadata?.full_name||email?.split('@')[0]||'').trim();window.movaGreeting=name?'Hola, '+name:'Hola';const profile=document.querySelector('.profile b');if(profile)profile.textContent=name||'Estudiante';const avatar=document.querySelector('.profile .avatar');if(avatar)avatar.textContent=name.charAt(0).toUpperCase()||'M';if(changed){Object.assign(saved,{progress:0,streak:0});if(id){try{Object.assign(saved,JSON.parse(localStorage.getItem('mova-state')||'{}'))}catch{}save();}show('home');document.getElementById('lesson-content').innerHTML='';}if(id&&document.getElementById('home-view').classList.contains('active'))document.getElementById('page-title').textContent=window.movaGreeting;if(id&&dialog.open)dialog.close();if(!id){window.movaTTSStop?.();document.querySelector('.sidebar')?.classList.remove('open');document.getElementById('mova-menu-backdrop')?.setAttribute('hidden','');}}
 try{
-const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/+esm');
-client=createClient('https://mtxkuijgvygclgubttgz.supabase.co','sb_publishable_JWY-g0DxnT2xf2mGp9dV3A_JmDtku2g');
+client=await window.MovaBackend.getClient();
 client.auth.onAuthStateChange((_event,session)=>render(session));
 const {data,error}=await client.auth.getSession();if(error)throw error;render(data.session);
 }catch(e){status.textContent='No se pudo conectar. Intenta recargar la página.';document.getElementById('portal-status').textContent=status.textContent;}

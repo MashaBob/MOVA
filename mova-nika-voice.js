@@ -1,8 +1,8 @@
 (()=>{
 'use strict';
-const base='https://mtxkuijgvygclgubttgz.supabase.co', key='sb_publishable_JWY-g0DxnT2xf2mGp9dV3A_JmDtku2g', endpoint=base+'/functions/v1/nika-managed-call';
+const {base,key}=window.MovaBackend,endpoint=base+'/functions/v1/nika-managed-call';
 let active=null;
-async function defaultSession(){const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/+esm');return (await createClient(base,key).auth.getSession()).data.session}
+const defaultSession=()=>window.MovaBackend.getSession();
 function mount({parent,root=parent,player,status,transcript,button,element,instructions,firstPrompt,minimumTurns=0,onComplete=()=>{},isCurrent=()=>true,readOnly=false,language='es',getSession=defaultSession}){
  const ru=language==='ru',t=(es,r)=>ru?r:es;
  let generation=0,pc,dc,stream,timer,connectTimer,end,busy=false,turns=0,completed=false,bubble=null;
