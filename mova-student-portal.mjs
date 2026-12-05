@@ -17,7 +17,7 @@ window.movaOpenStudentPortal=async function(student,name){const language=await c
  const [blocks,drafts,source]=await Promise.all([read('mova_completed_blocks','day_number,block_number'),read('mova_exercise_drafts','day_number,field_key,value'),fetch(location.origin+'/index.html',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Portal no disponible');return r.text()})]);if(!valid())return;
  const snapshot={name,blocks,drafts};
  const doc=new DOMParser().parseFromString(source,'text/html');
- const allowed=/^(mova-backend|mova-tts|app-v41|mova30-content|mova-lesson-core|mova-day(?:[1-9]|[12][0-9]|30)(?:-expanded)?)\.js$/;
+ const allowed=/^(?:(?:mova-backend|mova-tts|app-v41|mova30-content|mova-lesson-core|mova-lesson-ui|mova-russian-editor|mova-day(?:[1-9]|[12][0-9]|30)(?:-expanded)?)|content\/ru\/day(?:[1-9]|[12][0-9]|30))\.js$/;
  for(const s of [...doc.querySelectorAll('script')]){const src=s.getAttribute('src')||'';if(!allowed.test(src.split('?')[0]))s.remove()}
  for(const n of doc.querySelectorAll('iframe, #mova-public, #mova-account-dialog, .nika-float, #nika-panel, #nika-launch'))n.remove();
  const base=doc.createElement('base');base.href=location.origin+'/';doc.head.prepend(base);
@@ -27,7 +27,7 @@ window.movaOpenStudentPortal=async function(student,name){const language=await c
  const memory={getItem:k=>data.has(k)?data.get(k):null,setItem:(k,v)=>data.set(k,String(v)),removeItem:k=>data.delete(k),clear:()=>data.clear(),key:i=>[...data.keys()][i]||null,get length(){return data.size}};
  Object.defineProperty(window,'localStorage',{value:memory});Object.defineProperty(window,'sessionStorage',{value:memory});
  window.movaGameRead=k=>s.drafts.find(x=>x.day_number===activeDay&&x.field_key===k)?.value;
- window.movaGameSave=()=>{};window.movaCourseLanguage='ru';window.movaGreeting='Hola, '+s.name;
+ window.movaGameSave=()=>{};window.movaReviewMode=true;window.movaCourseLanguage='ru';window.movaGreeting='Hola, '+s.name;
  window.addEventListener('DOMContentLoaded',()=>{document.body.classList.add('mova-authenticated');const role=document.getElementById('mova-profile-role');if(role)role.textContent=s.name;const plan=document.getElementById('mova-profile-plan');if(plan)plan.textContent='Vista del alumno · Solo lectura';
  const allowedViews=['home','courses','student-progress'];for(const n of document.querySelectorAll('.nav-link'))if(!allowedViews.includes(n.dataset.view))n.remove();for(const n of document.querySelectorAll('.top-actions,#mova-menu-backdrop,#mova-plan-open,#mova-plans'))n.remove();
  const nav=document.getElementById('main-nav');const toggle=document.getElementById('mobile-menu');if(toggle)toggle.onclick=()=>document.querySelector('.sidebar')?.classList.toggle('open');
