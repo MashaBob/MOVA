@@ -13,3 +13,36 @@ test('concurrent submission is ignored',async()=>{let release;const submit=core.
 test('review cannot write',async()=>{const submit=core.createAnswerSubmission({readOnly:true,write:()=>assert.fail('read-only write')});assert.equal((await submit('a','a')).status,'ignored')});
 test('stale session cannot report success',async()=>{let current=true;const submit=core.createAnswerSubmission({isCurrent:()=>current,write:()=>{current=false}});assert.equal((await submit('a','a')).status,'stale')});
 test('inline browser scripts parse',()=>{const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){if(/\bsrc\s*=/.test(m[1])||/type\s*=\s*["']application\//.test(m[1]))continue;if(/\btype\s*=\s*["']module["']/i.test(m[1])){const result=spawnSync(process.execPath,['--input-type=module','--check'],{input:m[2],encoding:'utf8'});assert.equal(result.status,0,result.stderr||String(result.error||''));}else new Script(m[2]);}});
+
+test('Russian course preserves every legacy key and denominator',()=>{
+ const totals=[17,17,17,17,25,30,28,28,26,30,30,30,30,30,30,30,30,30,68,30,30,38,34,34,34,34,56,20,16,5];
+ const keys=totals.map((_,i)=>{const d=i+1;return d===5?'mova-day5-nominative-v4':'mova-day'+d+'-done'+(d>=8?'-v6':d>=6?'-v3':'')});
+ assert.equal(JSON.stringify(core.russianTotals),JSON.stringify(totals));
+ for(let i=0;i<30;i++)assert.equal(core.russianProgressKey(i+1),keys[i]);
+ for(let seed=0;seed<=100;seed++){
+ const values=totals.map((n,i)=>Array.from({length:Math.floor(n*seed/100)},(_,j)=>j));
+ const data=new Map(keys.map((k,i)=>[k,JSON.stringify(values[i])]));
+ const expected=Math.floor(100*values.reduce((a,b)=>a+b.length,0)/totals.reduce((a,b)=>a+b,0));
+ assert.equal(core.russianCourseProgress(k=>data.get(k)).percent,expected);
+ }
+});
+test('stale open lesson never overwrites newer completed blocks',()=>{
+ const key=core.russianProgressKey(8),data=new Map([[key,'[0,1,2,3]']]);
+ const storage={getItem:k=>data.get(k),setItem:(k,v)=>data.set(k,v)};
+ const done=new Set([0,4]);
+ core.persistCompleted({done,count:28,storageKey:key,storage});
+ assert.deepEqual([...JSON.parse(data.get(key))].sort((a,b)=>a-b),[0,1,2,3,4]);
+ assert.equal(done.size,5);
+});
+test('invalid or duplicated legacy completion records are ignored',()=>{
+ assert.equal(JSON.stringify(core.mergeCompleted(4,'[0,0,1,99,-1,"2"]',[2,3],'broken')),'[0,1,2,3]');
+});
+test('all Russian days retain shared answer and completion adapters',()=>{
+ for(let d=1;d<=30;d++){
+ const name=d===1?'mova-day1-expanded.js':'mova-day'+d+'.js';
+ const source=readFileSync(new URL('../'+name,import.meta.url),'utf8');
+ assert.ok(source.includes('MovaLessonCore.createAnswerChecker'),name);
+ assert.ok(source.includes(d===1?'MovaLessonCore.persistCompleted':'MovaLessonCore.createLessonState'),name);
+ assert.ok(source.includes(core.russianProgressKey(d)),name);
+ }
+});
