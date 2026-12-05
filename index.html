@@ -256,6 +256,67 @@ async function openSpanish(student=null,name=''){
 }
 const originalCourseRender=renderCourses;
 renderCourses=function(){originalCourseRender();if(!window.movaCourseOwner&&window.movaCourseLanguage!=='es')return;const grid=document.getElementById('course-grid');if(!window.movaCourseOwner)grid.replaceChildren();const card=document.createElement('article');card.className='course-card';const title=document.createElement('h3');title.textContent='Español en 30 días';const p=document.createElement('p');p.textContent='A1 · 30 lecciones · Русский → Español';const b=document.createElement('button');b.type='button';b.textContent='Abrir curso →';b.onclick=()=>openSpanish();card.append(title,p,b);grid.append(card);};
+
+/* MOVA data-defined course catalog, importer and renderer. */
+const legacyCourseIds=new Set([ES_COURSE,'f2ed520b-e3e5-4401-b695-0e5ac4495eb8']);
+let catalogEpoch=0,universalEpoch=0;
+function validateCoursePackage(raw){
+ const str=(v,max=10000)=>typeof v==='string'&&v.trim()&&v.length<=max;
+ if(!raw||!str(raw.title,160)||!str(raw.language,12)||!Array.isArray(raw.lessons)||raw.lessons.length<1||raw.lessons.length>120)throw Error('Título, idioma y 1–120 lecciones requeridos');
+ for(const [i,l] of raw.lessons.entries()){
+  if(!l||!str(l.title,160)||!Array.isArray(l.exercises)||!l.exercises.length||l.exercises.length>200)throw Error('Lección '+(i+1)+': título y ejercicios requeridos');
+  if(l.vocabulary!==undefined&&(!Array.isArray(l.vocabulary)||l.vocabulary.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1]))))throw Error('Vocabulario inválido');
+  if(l.dialogues!==undefined&&(!Array.isArray(l.dialogues)||l.dialogues.some(d=>!Array.isArray(d)||d.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1])))))throw Error('Diálogos inválidos');
+  for(const x of l.exercises){if(!x||!['write','choice','order'].includes(x.kind)||!str(x.prompt)||!str(x.answer))throw Error('Ejercicio inválido en lección '+(i+1));if(x.kind==='choice'&&(!Array.isArray(x.options)||x.options.some(v=>!str(v))||!x.options.includes(x.answer)))throw Error('Opciones inválidas');if(x.kind==='order'&&(!Array.isArray(x.words)||x.words.some(v=>!str(v))||x.words.join(' ')!==x.answer))throw Error('Orden de palabras inválido');}
+ }
+ return raw;
+}
+async function importUniversalCourse(raw){
+ if(!window.movaCourseOwner||!currentUser)throw Error('Solo organizadora');
+ const p=validateCoursePackage(raw),uid=currentUser,id=crypto.randomUUID();
+ const course={id,title:p.title,description:String(p.description||''),language:p.language,level:String(p.level||'A1'),total_days:p.lessons.length,published:false};
+ const created=await client.from('courses').insert(course);if(created.error)throw created.error;
+ if(uid!==currentUser)throw Error('Sesión cerrada');
+ const rows=p.lessons.map((content,i)=>({course_id:id,day:i+1,content:{...content,format:'mova-universal-v1'}}));
+ const result=await client.from('mova_language_lessons').insert(rows);if(result.error)throw Error('Curso creado como borrador; lecciones no guardadas: '+result.error.message);
+ if(uid!==currentUser)throw Error('Sesión cerrada');
+ const verify=await client.from('mova_language_lessons').select('day').eq('course_id',id);
+ if(verify.error||verify.data.length!==rows.length)throw Error('No se pudo verificar la importación; el curso sigue como borrador');
+ return id;
+}
+function courseImportUI(grid){
+ const card=document.createElement('article');card.className='course-card';grid.append(card);
+ const {e,b}=window.MovaLessonCore;e('h3','Importar nuevo curso',card);e('p','Archivo JSON · se importa como borrador',card);
+ const file=e('input','',card);file.type='file';file.accept='.json,application/json';const status=e('p','',card);
+ const example={title:'Mi curso',language:'es',level:'A1',description:'',lessons:[{title:'Saludos',grammar:'Hola es un saludo.',vocabulary:[['Hola','Привет']],dialogues:[[['Hola','Привет'],['Buenos días','Доброе утро']]],exercises:[{kind:'choice',prompt:'Elige la traducción de Hola',answer:'Привет',options:['Привет','Пока']},{kind:'write',prompt:'Escribe Hola',answer:'Hola'}]}]};
+ b(card,'Descargar plantilla',()=>{const url=URL.createObjectURL(new Blob([JSON.stringify(example,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='mova-course.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
+ const submit=b(card,'Importar JSON',async()=>{if(!file.files[0]){status.textContent='Selecciona un archivo';return}submit.disabled=true;try{if(file.files[0].size>2000000)throw Error('Máximo 2 MB');const id=await importUniversalCourse(JSON.parse(await file.files[0].text()));status.textContent='Curso importado: '+id;renderCourses()}catch(err){status.textContent=err.message||'Error de importación'}finally{submit.disabled=false}});
+}
+async function openUniversalCourse(course,student=null){
+ const uid=currentUser,owner=window.movaCourseOwner,review=!!student,run=++universalEpoch;
+ if(!uid||(!owner&&(!course.published||course.language!==window.movaCourseLanguage))||(review&&!owner))return;
+ const core=window.MovaLessonCore,{e,b}=core,valid=()=>uid===currentUser&&run===universalEpoch&&panel.isConnected&&panel.classList.contains('active');
+ document.getElementById('mova-universal-panel')?.remove();
+ const panel=e('section','',document.getElementById('lesson-view').parentElement);panel.id='mova-universal-panel';panel.className='view active';document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v===panel));
+ const close=()=>{universalEpoch++;window.movaTTSStop?.();watch.disconnect();panel.remove();window.removeEventListener('mova-nika-account-change',close)};
+ const watch=new MutationObserver(()=>{if(!panel.classList.contains('active'))close()});watch.observe(panel,{attributes:true,attributeFilter:['class']});window.addEventListener('mova-nika-account-change',close);
+ b(panel,'← Cursos',()=>{close();show('courses')});e('h2',course.title,panel);const status=e('p','Cargando…',panel),body=e('div','',panel);body.className='lesson-content';
+ try{
+ const l=await client.from('mova_language_lessons').select('day,content').eq('course_id',course.id).order('day');if(l.error)throw l.error;if(!valid())return;
+ if(!l.data.length||l.data.some(x=>x.content.format!=='mova-universal-v1'))throw Error('Curso sin contenido universal');
+ validateCoursePackage({title:course.title,language:course.language,lessons:l.data.map(x=>x.content)});
+ const answers=new Map();if(!owner||review){for(let offset=0;;offset+=500){const q=await client.from('mova_language_answers').select('day,task,answer,correct').eq('course_id',course.id).eq('user_id',student||uid).order('day').order('task').range(offset,offset+499);if(q.error)throw q.error;if(!valid())return;q.data.forEach(x=>answers.set(x.day+':'+x.task,x));if(q.data.length<500)break}}
+ const select=e('select','',panel);panel.insertBefore(select,body);const complete=x=>core.createProgressState({count:x.content.exercises.length,isComplete:i=>answers.get(x.day+':'+i)?.correct===true}).finished();
+ function refresh(){const total=l.data.reduce((n,x)=>n+x.content.exercises.length,0);const done=l.data.reduce((n,x)=>n+x.content.exercises.filter((_,i)=>answers.get(x.day+':'+i)?.correct===true).length,0);status.textContent=done+'/'+total+' · '+Math.round(done*100/total)+'%';const next=l.data.find(x=>!complete(x))?.day||l.data.at(-1).day;[...select.options].forEach(o=>o.disabled=!owner&&Number(o.value)>next)}
+ l.data.forEach(x=>{const o=e('option',x.day+' · '+x.content.title,select);o.value=x.day});
+ function draw(day){window.movaTTSStop?.();body.replaceChildren();const row=l.data.find(x=>x.day===day),lesson=row.content;select.value=day;e('h3',lesson.title,body);if(lesson.grammar)e('p',lesson.grammar,body);const speak=t=>window.movaTTS?.(t,{lang:course.language==='es'?'es-MX':course.language==='ru'?'ru-RU':course.language});for(const v of lesson.vocabulary||[]){const p=e('p',v[0]+' — '+v[1],body);b(p,'🔊',()=>speak(v[0]))}for(const dialog of lesson.dialogues||[]){const p=core.section(body,'Diálogo');for(const v of dialog){const line=e('p',v[0]+' — '+v[1],p);b(line,'🔊',()=>speak(v[0]))}}
+ lesson.exercises.forEach((x,i)=>{const block=core.section(body,(i+1)+' · '+x.prompt),key=day+':'+i;const feedback=e('p','',block);const previous=answers.get(key);if(previous)feedback.textContent=(previous.correct?'✓ ':'✗ ')+previous.answer;let busy=false;core.renderPracticeInput({parent:block,kind:x.kind,options:x.options||[],words:x.words||[],previous,readOnly:review,shuffle:core.shuffleItems,onAnswer:async v=>{if(busy||!valid()||review)return;busy=true;try{const a=core.assessAnswer(v,x.answer),record={user_id:uid,course_id:course.id,day,task:i,answer:a.value,correct:a.correct,updated_at:new Date().toISOString()};if(!owner){const q=await client.from('mova_language_answers').upsert(record,{onConflict:'user_id,course_id,day,task'});if(q.error)throw q.error}if(!valid())return;answers.set(key,record);feedback.textContent=a.correct?'✓ Correcto':'Intenta otra vez';refresh()}catch(err){feedback.textContent='No se pudo guardar. Intenta de nuevo.'}finally{busy=false}}})});}
+ select.onchange=()=>draw(Number(select.value));refresh();draw(l.data.find(x=>!complete(x))?.day||l.data[0].day);
+ }catch(err){if(valid())status.textContent=err.message||'Error al cargar curso'}
+}
+const legacyCatalogRender=renderCourses;
+renderCourses=function(){legacyCatalogRender();const uid=currentUser,run=++catalogEpoch,grid=document.getElementById('course-grid');if(!uid||!grid)return;if(window.movaCourseOwner)courseImportUI(grid);(async()=>{const q=await client.from('courses').select('id,title,description,language,level,total_days,published').order('created_at');if(q.error||uid!==currentUser||run!==catalogEpoch)return;for(const course of q.data){if(legacyCourseIds.has(course.id))continue;if(!window.movaCourseOwner&&!course.published)continue;const {e,b}=window.MovaLessonCore,card=e('article','',grid);card.className='course-card';e('h3',course.title,card);e('p',course.level+' · '+course.total_days+' lecciones'+(course.published?'':' · Borrador'),card);b(card,'Abrir curso →',()=>openUniversalCourse(course));if(window.movaCourseOwner&&!course.published)b(card,'Publicar',async()=>{const l=await client.from('mova_language_lessons').select('day,content').eq('course_id',course.id);if(l.error||l.data.length!==course.total_days||l.data.some(x=>x.content.format!=='mova-universal-v1')){e('p','Importa todas las lecciones antes de publicar.',card);return}const result=await client.from('courses').update({published:true}).eq('id',course.id);if(result.error)e('p',result.error.message,card);else renderCourses()})}})().catch(err=>console.warn('MOVA catalog',err.message))};
+
 async function loadCourseAccess(uid){if(!uid||uid!==currentUser)return;const [a,b]=await Promise.all([client.from('mova_course_access').select('language').eq('user_id',uid).maybeSingle(),client.from('mova_staff').select('role').eq('user_id',uid).maybeSingle()]);if(uid!==currentUser)return;window.movaCourseLanguage=a.error?null:a.data?.language||null;window.movaCourseOwner=b.data?.role==='owner';window.dispatchEvent(new Event('mova-course-access'));const lang=document.getElementById('student-language');if(lang){lang.value=window.movaCourseLanguage||'';lang.disabled=true;}const save=document.getElementById('student-language-save');if(save)save.hidden=true;}
 function render(session){const user=session?.user;const email=user?.email;const id=user?.id||null;const changed=currentUser!==id;currentUser=id;if(changed){window.movaCourseLanguage=null;window.movaCourseOwner=false;window.dispatchEvent(new Event('mova-course-access'));if(id)setTimeout(()=>loadCourseAccess(id),0);}document.getElementById('student-profile-email').textContent=email||'';document.getElementById('student-language').value=user?.user_metadata?.learning_language||'';document.getElementById('student-profile-status').textContent='';window.movaSetUser(id);if(changed)window.dispatchEvent(new Event('mova-nika-account-change'));if(id&&changed)setTimeout(syncMovaBlocks,0);if(changed)setTimeout(connectDrafts,0);document.body.classList.toggle('mova-authenticated',!!id);button.textContent=email?'Mi cuenta · Sesión activa':'Iniciar sesión';form.hidden=!!email;logout.hidden=!email;status.textContent=email?'Sesión iniciada: '+email:'';const name=String(user?.user_metadata?.name||user?.user_metadata?.full_name||email?.split('@')[0]||'').trim();window.movaGreeting=name?'Hola, '+name:'Hola';const profile=document.querySelector('.profile b');if(profile)profile.textContent=name||'Estudiante';const avatar=document.querySelector('.profile .avatar');if(avatar)avatar.textContent=name.charAt(0).toUpperCase()||'M';if(changed){Object.assign(saved,{progress:0,streak:0});if(id){try{Object.assign(saved,JSON.parse(localStorage.getItem('mova-state')||'{}'))}catch{}save();}show('home');document.getElementById('lesson-content').innerHTML='';}if(id&&document.getElementById('home-view').classList.contains('active'))document.getElementById('page-title').textContent=window.movaGreeting;if(id&&dialog.open)dialog.close();if(!id){window.movaTTSStop?.();document.querySelector('.sidebar')?.classList.remove('open');document.getElementById('mova-menu-backdrop')?.setAttribute('hidden','');}}
 try{
