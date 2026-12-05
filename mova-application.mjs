@@ -1,7 +1,7 @@
 /** Точка входа приложения: авторизация и подключение модулей. */
 import {installAdmin} from './mova-admin.mjs?v=1';
 import {installBilling} from './mova-billing.mjs?v=2';
-import {installStudentPortal} from './mova-student-portal.mjs?v=3';
+import {installStudentPortal} from './mova-student-portal.mjs?v=4';
 import {installLearningSync} from './mova-learning-sync.mjs?v=4';
 import {installSpanishCourse} from './mova-spanish-course.mjs?v=6';
 import {installUniversalCourses} from './mova-universal-courses.mjs?v=2';
