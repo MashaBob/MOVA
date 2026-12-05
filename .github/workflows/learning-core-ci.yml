@@ -12,6 +12,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Check JavaScript syntax
-        run: for file in *.js; do node --check "$file" || exit 1; done
+        run: for file in *.js *.mjs; do node --check "$file" || exit 1; done
       - name: Run learning core tests
         run: node --test tests/learning-core.test.mjs
