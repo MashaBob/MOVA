@@ -1,0 +1,14 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {runInNewContext,Script} from 'node:vm';
+const window={};runInNewContext(readFileSync(new URL('../mova-lesson-core.js',import.meta.url),'utf8'),{window});
+const core=window.MovaLessonCore;
+test('answer normalization preserves accents and ignores punctuation',()=>{assert.equal(core.evaluateAnswer('  Hola! ','hola'),true);assert.equal(core.evaluateAnswer('si','sí'),false);assert.equal(core.evaluateAnswer('Привет!','привет'),true)});
+test('progress tracks completed blocks',()=>{const done=new Set([0]);const p=core.createProgressState({count:3,isComplete:i=>done.has(i)});assert.equal(p.percent(),33);done.add(1);done.add(2);assert.equal(p.finished(),true)});
+test('rounds require every correct answer',()=>{const answers=new Map([['0:0',{correct:true}]]);const p=core.roundState({count:1,rounds:2,key:(i,j)=>i+':'+j,read:k=>answers.get(k)});assert.equal(p.finished(),false);answers.set('0:1',{correct:true});assert.equal(p.finished(),true)});
+test('submission retries after storage error',async()=>{let calls=0;const submit=core.createAnswerSubmission({write:async()=>{if(++calls===1)throw Error('network')}});assert.equal((await submit('hola','hola')).status,'error');assert.equal((await submit('hola','hola')).status,'saved')});
+test('concurrent submission is ignored',async()=>{let release;const submit=core.createAnswerSubmission({write:()=>new Promise(r=>release=r)});const first=submit('a','a');assert.equal((await submit('a','a')).status,'ignored');release();assert.equal((await first).status,'saved')});
+test('review cannot write',async()=>{const submit=core.createAnswerSubmission({readOnly:true,write:()=>assert.fail('read-only write')});assert.equal((await submit('a','a')).status,'ignored')});
+test('stale session cannot report success',async()=>{let current=true;const submit=core.createAnswerSubmission({isCurrent:()=>current,write:()=>{current=false}});assert.equal((await submit('a','a')).status,'stale')});
+test('inline browser scripts parse',()=>{const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){if(/\bsrc\s*=/.test(m[1])||/type\s*=\s*["']application\//.test(m[1]))continue;new Script(m[2]);}});
