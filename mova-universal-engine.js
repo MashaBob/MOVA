@@ -16,6 +16,7 @@ function validate(raw){
   if(l.vocabulary!==undefined&&(!Array.isArray(l.vocabulary)||l.vocabulary.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1]))))fail('Vocabulario inválido');
   if(l.dialogues!==undefined&&(!Array.isArray(l.dialogues)||l.dialogues.some(d=>!Array.isArray(d)||!d.length||d.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1])))))fail('Diálogos inválidos');
   if(l.nika!==undefined&&(!l.nika||!str(l.nika.instructions)||!str(l.nika.firstPrompt)))fail('Instrucciones NIKA inválidas');
+  if(l.layout!==undefined){const expected=[...(l.grammar?['grammar:0']:[]),...(l.vocabulary?.length?['vocabulary:0']:[]),...(l.dialogues||[]).map((_,i)=>'dialogues:'+i),...(l.media||[]).map((_,i)=>'media:'+i),...l.exercises.map((_,i)=>'exercises:'+i),...(l.nika?['nika:0']:[])];if(!Array.isArray(l.layout)||l.layout.length!==expected.length||new Set(l.layout).size!==expected.length||l.layout.some(k=>!expected.includes(k)))fail('Orden de bloques inválido');}
   for(const x of l.exercises){
    if(!x||!['write','choice','order','memory','matching','flashcards'].includes(x.kind)||!str(x.prompt)||!str(x.answer))fail('Ejercicio inválido en lección '+(i+1));
    if(x.stimulus!==undefined&&(!x.stimulus||!['tts','text','audio','image'].includes(x.stimulus.kind)||!str(x.stimulus.value)||(['audio','image'].includes(x.stimulus.kind)&&(!/^https:\/\//i.test(x.stimulus.value)||x.stimulus.value.length>2048))))fail('Material del ejercicio inválido');
