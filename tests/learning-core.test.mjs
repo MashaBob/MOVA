@@ -46,3 +46,24 @@ test('all Russian days retain shared answer and completion adapters',()=>{
  assert.ok(source.includes(core.russianProgressKey(d)),name);
  }
 });
+
+const storeWindow={};
+runInNewContext(readFileSync(new URL('../mova-learning-store.js',import.meta.url),'utf8'),{window:storeWindow});
+const storeFactory=storeWindow.MovaLearningStore;
+test('learning store retains append-only Russian progress and course-specific answer keys',async()=>{
+ const calls=[];const store=storeFactory.create({from:table=>({upsert:(rows,options)=>{calls.push({table,rows,options});return {error:null}}})});
+ await store.save('blocks',[{user_id:'student',day_number:1,block_number:0}]);
+ await store.save('answers',{user_id:'student',course_id:'course',day:1,task:0,answer:'hola',correct:true});
+ assert.equal(calls[0].table,'mova_completed_blocks');assert.equal(calls[0].options.ignoreDuplicates,true);
+ assert.equal(calls[1].options.onConflict,'user_id,course_id,day,task');
+ await assert.rejects(store.save('answers',{user_id:'student',day:1,task:0}),/identity/);
+});
+test('learning store paginates records with explicit account and course filters',async()=>{
+ const calls=[];const store=storeFactory.create({from:table=>{const filters=[];const q={select:()=>q,eq:(k,v)=>{filters.push([k,v]);return q},order:()=>q,range:(a,b)=>{calls.push({table,filters,a,b});return {data:Array.from({length:a===0?500:3},(_,i)=>i+a),error:null}}};return q}});
+ const result=await store.readAll('answers',{userId:'student',courseId:'course'});
+ assert.equal(result.data.length,503);assert.equal(calls.length,2);assert.equal(JSON.stringify(calls[0].filters),JSON.stringify([['user_id','student'],['course_id','course']]));
+ await assert.rejects(store.readAll('answers',{userId:'student'}),/scope/);
+});
+test('all 30 Russian lessons use the managed NIKA controller',()=>{
+ for(let d=1;d<=30;d++){const name=d===1?'mova-day1-expanded.js':'mova-day'+d+'.js';const source=readFileSync(new URL('../'+name,import.meta.url),'utf8');assert.ok(source.includes('MovaNikaVoice.mount'),name);assert.ok(!source.includes('new RTCPeerConnection'),name);}
+});
