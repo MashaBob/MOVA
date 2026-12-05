@@ -1,0 +1,38 @@
+/* Stable versioned contract for imported courses. Existing lesson/task indexes are immutable. */
+(()=>{
+'use strict';
+const FORMAT='mova-universal-v1';
+const str=(v,max=10000)=>typeof v==='string'&&!!v.trim()&&v.length<=max;
+const fail=(msg)=>{throw Error(msg)};
+function validate(raw){
+ if(!raw||!str(raw.title,160)||!str(raw.language,12)||!Array.isArray(raw.lessons)||raw.lessons.length<1||raw.lessons.length>120)fail('Título, idioma y 1–120 lecciones requeridos');
+ if(raw.format!==undefined&&raw.format!==FORMAT)fail('Formato de curso no compatible');
+ for(const [i,l] of raw.lessons.entries()){
+  if(!l||!str(l.title,160)||!Array.isArray(l.exercises)||!l.exercises.length||l.exercises.length>200)fail('Lección '+(i+1)+': título y ejercicios requeridos');
+  if(l.format!==undefined&&l.format!==FORMAT)fail('Formato de lección no compatible');
+  if(l.grammar!==undefined&&!str(l.grammar))fail('Gramática inválida');
+  if(l.vocabulary!==undefined&&(!Array.isArray(l.vocabulary)||l.vocabulary.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1]))))fail('Vocabulario inválido');
+  if(l.dialogues!==undefined&&(!Array.isArray(l.dialogues)||l.dialogues.some(d=>!Array.isArray(d)||!d.length||d.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1])))))fail('Diálogos inválidos');
+  if(l.nika!==undefined&&(!l.nika||!str(l.nika.instructions)||!str(l.nika.firstPrompt)))fail('Instrucciones NIKA inválidas');
+  for(const x of l.exercises){
+   if(!x||!['write','choice','order'].includes(x.kind)||!str(x.prompt)||!str(x.answer))fail('Ejercicio inválido en lección '+(i+1));
+   if(x.kind==='choice'&&(!Array.isArray(x.options)||x.options.some(v=>!str(v))||new Set(x.options).size<2||!x.options.includes(x.answer)))fail('Opciones inválidas');
+   if(x.kind==='order'&&(!Array.isArray(x.words)||x.words.some(v=>!str(v))||x.words.join(' ')!==x.answer))fail('Orden de palabras inválido');
+  }
+ }
+ return raw;
+}
+function validateRows(course,rows){
+ if(!Array.isArray(rows)||rows.length!==course.total_days||rows.some((r,i)=>r.day!==i+1||r.content?.format!==FORMAT))fail('Curso incompleto o numeración de lecciones inválida');
+ validate({title:course.title,language:course.language,lessons:rows.map(x=>x.content)});
+ return rows;
+}
+function progress(rows,answers){
+ let done=0,total=0,next=null;
+ for(const row of rows){let count=0;const size=row.content.exercises.length;for(let i=0;i<size;i++)if(answers.get(row.day+':'+i)?.correct===true)count++;done+=count;total+=size;if(count<size&&next===null)next=row.day}
+ return {done,total,percent:total?Math.round(done*100/total):0,next:next??rows.at(-1)?.day??1,finished:total>0&&done===total};
+}
+function canOpen(day,rows,answers,preview=false){return Number.isInteger(day)&&rows.some(r=>r.day===day)&&(preview||day<=progress(rows,answers).next)}
+function locale(language){return language==='es'?'es-MX':language==='ru'?'ru-RU':language}
+window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,progress,canOpen,locale});
+})();
