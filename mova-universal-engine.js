@@ -17,8 +17,8 @@ function validate(raw){
   if(l.dialogues!==undefined&&(!Array.isArray(l.dialogues)||l.dialogues.some(d=>!Array.isArray(d)||!d.length||d.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1])))))fail('Diálogos inválidos');
   if(l.nika!==undefined&&(!l.nika||!str(l.nika.instructions)||!str(l.nika.firstPrompt)))fail('Instrucciones NIKA inválidas');
   for(const x of l.exercises){
-   if(!x||!['write','choice','order','memory'].includes(x.kind)||!str(x.prompt)||!str(x.answer))fail('Ejercicio inválido en lección '+(i+1));
-   if(x.kind==='memory'&&(x.answer!=='completed'||!Array.isArray(x.pairs)||x.pairs.length<2||x.pairs.length>30||x.pairs.some(p=>!Array.isArray(p)||p.length!==2||p.some(v=>!str(v,500)))||new Set(x.pairs.flat()).size!==x.pairs.length*2))fail('Memory requiere 2–30 pares con tarjetas únicas');
+   if(!x||!['write','choice','order','memory','matching','flashcards'].includes(x.kind)||!str(x.prompt)||!str(x.answer))fail('Ejercicio inválido en lección '+(i+1));
+   if(['memory','matching','flashcards'].includes(x.kind)&&(x.answer!=='completed'||!Array.isArray(x.pairs)||x.pairs.length<2||x.pairs.length>30||x.pairs.some(p=>!Array.isArray(p)||p.length!==2||p.some(v=>!str(v,500)))||(x.kind==='memory'?new Set(x.pairs.flat()).size!==x.pairs.length*2:x.kind==='matching'&&(new Set(x.pairs.map(p=>p[0])).size!==x.pairs.length||new Set(x.pairs.map(p=>p[1])).size!==x.pairs.length))))fail('La actividad requiere 2–30 pares válidos; evita duplicados en juegos de pares');
    if(x.kind==='choice'&&(!Array.isArray(x.options)||x.options.some(v=>!str(v))||new Set(x.options).size<2||!x.options.includes(x.answer)))fail('Opciones inválidas');
    if(x.kind==='order'&&(!Array.isArray(x.words)||x.words.some(v=>!str(v))||x.words.join(' ')!==x.answer))fail('Orden de palabras inválido');
   }
