@@ -8,3 +8,5 @@
 body:not(.mova-edit-mode) .mova-inline-edit,body:not(.mova-edit-mode) .mova-editor-history,body:not(.mova-edit-mode) [data-russian-editor]{display:none!important}
 @media(prefers-color-scheme:dark){.mova-lesson-toolbar{background:var(--mova-practice-card,#eaf7fa)}}
 @media(max-width:900px){.mova-lesson-toolbar{margin:10px -4px 14px;padding:8px;top:0}.mova-mode-toggle{font-size:11px!important}.mova-lesson-tabs>button{min-height:38px!important}}
+
+.mova-dialogue-exit{display:flex;justify-content:flex-end;border-top:1px solid #9acbd155;margin-top:18px;padding-top:14px}.mova-dialogue-exit>button{font-size:13px!important;min-height:42px!important;background:transparent!important;color:inherit!important;border:1px solid #9acbd1!important}
