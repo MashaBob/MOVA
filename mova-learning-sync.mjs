@@ -1,0 +1,47 @@
+/** Синхронизация черновиков, прогресса русского курса и голосовых файлов. */
+export function installLearningSync(context){
+let draftChannel=null,draftEpoch=0,draftSending=false;
+const draftRoot=document.getElementById('lesson-content');
+const draftDay=()=>typeof activeCourse!=='undefined'&&activeCourse===0&&Number.isInteger(activeDay)&&activeDay>=1&&activeDay<=30?activeDay:0;
+const draftFields=()=>Array.from(draftRoot.querySelectorAll('textarea,input:not([type]),input[type="text"],input[type="number"],input[type="search"]'));
+const draftStore=d=>'mova-live-drafts-'+d;
+function draftRead(d){try{return JSON.parse(localStorage.getItem(draftStore(d))||'{}')||{}}catch{return {}}}
+function draftWrite(d,a){localStorage.setItem(draftStore(d),JSON.stringify(a))}
+function draftKey(el,i){const section=el.closest('.lesson-block,section');if(!section)return 'field-'+i;const title=section.querySelector('h3,h2,h4')?.textContent||'';const fields=draftFields().filter(x=>x.closest('.lesson-block,section')===section);let hash=2166136261;for(const c of title){hash=Math.imul(hash^c.charCodeAt(0),16777619)}return 'field-v2-'+(hash>>>0).toString(36)+'-'+fields.indexOf(el)}
+function restoreDrafts(){const d=draftDay();if(!context.currentUser||!d)return;const a=draftRead(d);draftFields().forEach((el,i)=>{const row=a[draftKey(el,i)];if(row&&el.value!==row.value){el.value=row.value}})}
+window.movaVoiceAccount=()=>context.currentUser;
+window.movaVoiceStorage=async(action,day,key,blob,account)=>{if(!context.currentUser||context.currentUser!==account||!Number.isInteger(day)||day<1||day>30||!/^[a-z0-9-]+$/.test(key))throw Error('Sesión no válida');const bucket=context.client.storage.from('mova-voice'),path=account+'/'+day+'/'+key;const result=action==='save'?await bucket.upload(path,blob,{upsert:true,contentType:blob.type||'application/octet-stream'}):await bucket.download(path);if(result.error)throw result.error;return result.data};
+window.movaGameRead=(key)=>draftRead(draftDay())[key]?.value;window.movaGameSave=(key,value)=>{const d=draftDay();if(!context.currentUser||!d)return;const a=draftRead(d);a[key]={value:JSON.stringify(value),updated_at:new Date().toISOString(),pending:true};draftWrite(d,a);flushDrafts()};function acceptDraft(row){if(row.user_id!==context.currentUser)return;const d=row.day_number,a=draftRead(d),old=a[row.field_key];if(old?.pending)return;if(old&&old.updated_at>row.updated_at)return;a[row.field_key]={value:row.value,updated_at:row.updated_at,pending:false};draftWrite(d,a);if(d===draftDay()){restoreDrafts();window.dispatchEvent(new Event('mova-game-restore'))}}
+draftRoot.addEventListener('input',e=>{const d=draftDay(),i=draftFields().indexOf(e.target);if(!context.currentUser||!d||i<0)return;const a=draftRead(d);const key=draftKey(e.target,i),stamp=new Date().toISOString();a[key]={value:e.target.value,updated_at:stamp,pending:true};const section=e.target.closest('.lesson-block,section');const label=e.target.closest('label');const previous=e.target.previousElementSibling;const context={title:section?.querySelector('h3,h2,h4')?.textContent||'',prompt:(label?.textContent||previous?.textContent||e.target.getAttribute('aria-label')||e.target.placeholder||'').trim().slice(0,1000)};a['context-'+key]={value:JSON.stringify(context),updated_at:stamp,pending:true};draftWrite(d,a);flushDrafts()});
+new MutationObserver(restoreDrafts).observe(draftRoot,{childList:true,subtree:true});
+async function flushDrafts(){if(!context.currentUser||!context.client||draftSending)return;const uid=context.currentUser,epoch=draftEpoch;draftSending=true;try{for(let d=1;d<=30;d++){if(epoch!==draftEpoch)return;const a=draftRead(d);for(const [key,row] of Object.entries(a)){if(!row.pending)continue;if(epoch!==draftEpoch)return;const result=await window.MovaLearningStore.create(context.client).save('drafts',{user_id:uid,day_number:d,field_key:key,value:row.value,updated_at:row.updated_at});if(result.error)throw result.error;if(epoch!==draftEpoch)return;const latest=draftRead(d);if(latest[key]?.updated_at===row.updated_at&&latest[key]?.value===row.value){latest[key].pending=false;draftWrite(d,latest)}}}}catch(e){console.warn('MOVA draft sync:',e.message)}finally{draftSending=false}}
+async function connectDrafts(){const epoch=++draftEpoch,uid=context.currentUser;if(draftChannel){context.client.removeChannel(draftChannel);draftChannel=null}if(!uid)return;draftChannel=context.client.channel('mova-drafts-'+uid).on('postgres_changes',{event:'*',schema:'public',table:'mova_exercise_drafts',filter:'user_id=eq.'+uid},event=>{if(epoch===draftEpoch&&event.new?.field_key)acceptDraft(event.new)}).subscribe();try{for(let d=1;d<=30;d++){const {data,error}=await window.MovaLearningStore.create(context.client).select('drafts','*').eq('user_id',uid).eq('day_number',d);if(epoch!==draftEpoch)return;if(error)throw error;data.forEach(acceptDraft)}restoreDrafts();flushDrafts()}catch(e){console.warn('MOVA draft restore:',e.message)}}
+setInterval(flushDrafts,1000);
+window.addEventListener('online',()=>{if(context.currentUser)connectDrafts()});
+
+let cloudBusy=false;
+const cloudKey=d=>window.MovaLessonCore.russianProgressKey(d);
+function cloudRead(d){return window.MovaLessonCore.readCompleted(localStorage.getItem(cloudKey(d)),window.MovaLessonCore.russianTotals[d-1])}
+async function syncMovaBlocks(){
+ const uid=context.currentUser;if(!uid||!context.client||cloudBusy)return;cloudBusy=true;
+ try{
+ const data=[];for(let offset=0;;offset+=500){const page=await window.MovaLearningStore.create(context.client).select('blocks','day_number,block_number').eq('user_id',uid).order('day_number').order('block_number').range(offset,offset+499);if(page.error)throw page.error;if(context.currentUser!==uid)return;data.push(...page.data);if(page.data.length<500)break}
+ const cloudTotals=window.MovaLessonCore.russianTotals;
+ const remote=new Set(data.map(r=>r.day_number+':'+r.block_number)), pending=[];
+ for(let d=1;d<=30;d++){
+ const local=new Set(cloudRead(d));
+ for(const n of local)if(!remote.has(d+':'+n))pending.push({user_id:uid,day_number:d,block_number:n});
+ for(const r of data)if(r.day_number===d&&r.block_number>=0&&r.block_number<cloudTotals[d-1])local.add(r.block_number);
+ if(local.size)window.MovaLessonCore.persistCompleted({done:local,count:cloudTotals[d-1],storageKey:cloudKey(d)});
+ }
+ if(pending.length){const result=await window.MovaLearningStore.create(context.client).save('blocks',pending);if(result.error)throw result.error;}
+ if(context.currentUser===uid){window.movaRefreshContinue?.();if(typeof movaRefreshProgress==='function')movaRefreshProgress();}
+ }catch(e){console.warn('MOVA cloud sync:',e.message)}finally{cloudBusy=false}
+}
+setInterval(syncMovaBlocks,10000);
+window.addEventListener('online',syncMovaBlocks);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)syncMovaBlocks()});
+
+
+return {syncMovaBlocks,connectDrafts};
+}
