@@ -195,20 +195,19 @@ setInterval(flushDrafts,1000);
 window.addEventListener('online',()=>{if(currentUser)connectDrafts()});
 
 let cloudBusy=false;
-const cloudTotals=[17,17,17,17,25,30,28,28,26,30,30,30,30,30,30,30,30,30,68,30,30,38,34,34,34,34,56,20,16,5];
-const cloudKey=d=>d===5?'mova-day5-nominative-v4':'mova-day'+d+'-done'+(d>=8?'-v6':d>=6?'-v3':'');
-function cloudRead(d){try{const a=JSON.parse(localStorage.getItem(cloudKey(d))||'[]');return Array.isArray(a)?a.filter(n=>Number.isInteger(n)&&n>=0&&n<cloudTotals[d-1]):[]}catch{return []}}
+const cloudKey=d=>window.MovaLessonCore.russianProgressKey(d);
+function cloudRead(d){return window.MovaLessonCore.readCompleted(localStorage.getItem(cloudKey(d)),window.MovaLessonCore.russianTotals[d-1])}
 async function syncMovaBlocks(){
  const uid=currentUser;if(!uid||!client||cloudBusy)return;cloudBusy=true;
  try{
- const {data,error}=await client.from('mova_completed_blocks').select('day_number,block_number').eq('user_id',uid).limit(1000);
- if(error)throw error;if(currentUser!==uid)return;
+ const data=[];for(let offset=0;;offset+=500){const page=await client.from('mova_completed_blocks').select('day_number,block_number').eq('user_id',uid).order('day_number').order('block_number').range(offset,offset+499);if(page.error)throw page.error;if(currentUser!==uid)return;data.push(...page.data);if(page.data.length<500)break}
+ const cloudTotals=window.MovaLessonCore.russianTotals;
  const remote=new Set(data.map(r=>r.day_number+':'+r.block_number)), pending=[];
  for(let d=1;d<=30;d++){
  const local=new Set(cloudRead(d));
  for(const n of local)if(!remote.has(d+':'+n))pending.push({user_id:uid,day_number:d,block_number:n});
  for(const r of data)if(r.day_number===d&&r.block_number>=0&&r.block_number<cloudTotals[d-1])local.add(r.block_number);
- if(local.size)localStorage.setItem(cloudKey(d),JSON.stringify([...local]));
+ if(local.size)window.MovaLessonCore.persistCompleted({done:local,count:cloudTotals[d-1],storageKey:cloudKey(d)});
  }
  if(pending.length){const result=await client.from('mova_completed_blocks').upsert(pending,{onConflict:'user_id,day_number,block_number',ignoreDuplicates:true});if(result.error)throw result.error;}
  if(currentUser===uid){window.movaRefreshContinue?.();if(typeof movaRefreshProgress==='function')movaRefreshProgress();}
@@ -341,8 +340,8 @@ logout.onclick=async()=>{if(!client)return;const {error}=await client.auth.signO
 </script>
 <script src="mova30-content.js?v=1"></script>
 
-<script src="mova-lesson-core.js?v=engine9"></script>
-<script src="mova-day1-expanded.js?v=engine4"></script>
+<script src="mova-lesson-core.js?v=engine10"></script>
+<script src="mova-day1-expanded.js?v=engine5"></script>
 <script src="mova-day2.js?v=engine3"></script>
 <script src="mova-day3.js?v=engine3"></script>
 <script src="mova-day4.js?v=engine3"></script>
