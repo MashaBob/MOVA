@@ -11,6 +11,7 @@ function validate(raw){
   if(!l||!str(l.title,160)||!Array.isArray(l.exercises)||!l.exercises.length||l.exercises.length>200)fail('Lección '+(i+1)+': título y ejercicios requeridos');
   if(l.format!==undefined&&l.format!==FORMAT)fail('Formato de lección no compatible');
   if(l.section!==undefined&&!str(l.section,160))fail('Nombre de sección inválido');
+  if(l.media!==undefined&&(!Array.isArray(l.media)||l.media.length>100||l.media.some(m=>!m||!['image','video','audio','pdf'].includes(m.kind)||!str(m.url,2048)||!/^https:\/\//i.test(m.url)||typeof m.caption!=='string'||m.caption.length>1000)))fail('Material multimedia inválido: usa URL HTTPS');
   if(l.grammar!==undefined&&!str(l.grammar))fail('Gramática inválida');
   if(l.vocabulary!==undefined&&(!Array.isArray(l.vocabulary)||l.vocabulary.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1]))))fail('Vocabulario inválido');
   if(l.dialogues!==undefined&&(!Array.isArray(l.dialogues)||l.dialogues.some(d=>!Array.isArray(d)||!d.length||d.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1])))))fail('Diálogos inválidos');
