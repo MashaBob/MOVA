@@ -1,0 +1,29 @@
+# MOVA learning engine
+
+## Reference implementation
+Russian A1 is the tested reference. Preserve its day scripts, existing local storage keys, cloud draft keys and completion records. Spanish A1 uses database-backed content and the shared core. The current architecture is transitional, not yet a single end-to-end renderer.
+
+## Shared runtime
+`mova-lesson-core.js` exports `window.MovaLessonCore`.
+- `evaluateAnswer(value, expected, normalize)`: exact normalized equality; language-specific normalization belongs in the adapter.
+- `createAnswerChecker`: legacy Russian validation and draft restoration.
+- `createLessonState`: legacy Russian block progress and navigation.
+- `roundState({count, rounds, key, read})`: completion of all rounds, independent of storage.
+- `createGuidedCursor({count, rounds, onChange, onFinish})`: bounded navigation between blocks and rounds.
+- `renderPracticeInput`: choice, written response and word ordering controls; delegates saving and validation to the caller.
+- `bindPageNavigation`, `renderRoundHeader`: shared presentation helpers.
+
+## Storage contracts
+Russian: retain existing mova_completed_blocks and mova_exercise_drafts keys and local-storage adapters. Spanish: mova_language_lessons (course_id, day, content); mova_language_answers (user_id, course_id, day, task); mova_language_artifacts and mova_language_reviews. Keep stable task identifiers when editing content. Never reuse a task ID for a different exercise without defining a progress migration policy.
+Owner content edits are protected by database RLS. mova_lesson_revisions archives prior database lesson content automatically. Russian static content is versioned in GitHub, not yet exposed through this revision interface.
+
+## Safe development
+New courses should use course_id and language, data-defined exercises, a shared renderer and explicit storage adapters. Avoid language-specific forks of validation, navigation, voice and progress logic. Do not replace existing Russian lessons with generated approximations. Migrate one exercise type at a time with regression checks for both languages. Do not conflate a successful Vercel build with authenticated browser testing.
+
+## Release checklist
+- Verify existing Russian student completion and drafts remain unchanged.
+- Test Spanish choice, writing, ordering, backward navigation and reload.
+- Test owner edit, revision export and restore; student cannot edit.
+- Verify cross-account isolation, mobile audio, recording, NIKA quota, certificate and game progress.
+- Check production alias, rollback commit and deployment readiness.
+- Remaining work: unify legacy Russian renderers with shared exercise input components, migrate editable Russian content without changing IDs, unify course-scoped persistence and audio/voice/game adapters. Full parity has not been established.
