@@ -3,7 +3,7 @@ export function installLearningSync(context){
 let draftChannel=null,draftEpoch=0,draftSending=false;
 const draftRoot=document.getElementById('lesson-content');
 const draftDay=()=>typeof activeCourse!=='undefined'&&activeCourse===0&&Number.isInteger(activeDay)&&activeDay>=1&&activeDay<=30?activeDay:0;
-const draftFields=()=>Array.from(draftRoot.querySelectorAll('textarea,input:not([type]),input[type="text"],input[type="number"],input[type="search"]'));
+const draftFields=()=>Array.from(draftRoot.querySelectorAll('textarea,input:not([type]),input[type="text"],input[type="number"],input[type="search"]')).filter(el=>!el.closest('[data-russian-editor]'));
 const draftStore=d=>'mova-live-drafts-'+d;
 function draftRead(d){try{return JSON.parse(localStorage.getItem(draftStore(d))||'{}')||{}}catch{return {}}}
 function draftWrite(d,a){localStorage.setItem(draftStore(d),JSON.stringify(a))}
