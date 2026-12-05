@@ -21,5 +21,15 @@ function attach(nav,day,{review=false,language='ru'}={}){
 }
 function markEditor(box,label){box.classList.add('mova-inline-edit');box.dataset.russianEditor='1';const summary=box.querySelector(':scope > summary');if(summary){summary.setAttribute('aria-label',label);summary.title=label;summary.textContent='✎';const hidden=document.createElement('span');hidden.className='mova-edit-label';hidden.textContent=' '+label;summary.append(hidden)}}
 window.addEventListener('mova-course-access',refresh);window.addEventListener('mova-nika-account-change',()=>{editing=true;refresh()});
-window.MovaLessonUI=Object.freeze({attach,markEditor,refresh});
+function dialoguePager(parent,{count,getIndex,setIndex,redraw,onExercises,language='ru'}){
+ const es=language==='es',make=(tag,cls)=>{const el=document.createElement(tag);if(cls)el.className=cls;return el};
+ const area=make('div','mova-dialogue-pager'),status=make('p','mova-dialogue-status');status.setAttribute('aria-live','polite');area.append(status);
+ const controls=make('div','mova-dialogue-controls');area.append(controls);
+ function button(label,parent,action){const b=make('button');b.type='button';b.textContent=label;b.onclick=action;parent.append(b);return b}
+ const prev=button(es?'← Предыдущий':'← Anterior',controls,()=>move(-1)),next=button(es?'Следующий диалог →':'Siguiente diálogo →',controls,()=>move(1));
+ function update(){const i=getIndex();status.textContent=es?'Диалог '+(i+1)+' из '+count:'Página '+(i+1)+' de '+count+' · Diálogo';prev.disabled=i<=0;next.disabled=i>=count-1}
+ function move(delta){const i=getIndex()+delta;if(i<0||i>=count)return;setIndex(i);redraw();update()}
+ const exit=make('div','mova-dialogue-exit');button(es?'Перейти к упражнениям →':'Ir a ejercicios →',exit,onExercises);area.append(exit);parent.append(area);update();return {update};
+}
+window.MovaLessonUI=Object.freeze({attach,markEditor,refresh,dialoguePager});
 })();

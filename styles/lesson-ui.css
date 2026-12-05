@@ -10,3 +10,5 @@ body:not(.mova-edit-mode) .mova-inline-edit,body:not(.mova-edit-mode) .mova-edit
 @media(max-width:900px){.mova-lesson-toolbar{margin:10px -4px 14px;padding:8px;top:0}.mova-mode-toggle{font-size:11px!important}.mova-lesson-tabs>button{min-height:38px!important}}
 
 .mova-dialogue-exit{display:flex;justify-content:flex-end;border-top:1px solid #9acbd155;margin-top:18px;padding-top:14px}.mova-dialogue-exit>button{font-size:13px!important;min-height:42px!important;background:transparent!important;color:inherit!important;border:1px solid #9acbd1!important}
+
+.mova-dialogue-pager{margin-top:16px}.mova-dialogue-status{font-size:14px;font-weight:600;margin:0 0 8px}.mova-dialogue-controls{display:flex;flex-wrap:wrap;gap:8px}.mova-dialogue-controls>button{margin:0!important}.mova-dialogue-controls>button:disabled{opacity:.45;cursor:default}.mova-dialogue-exit{margin-top:20px;padding-top:14px}
