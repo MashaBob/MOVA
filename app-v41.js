@@ -442,13 +442,7 @@ const selector=practice.querySelector('#d1select');const bigMenu=selector.nextEl
 document.addEventListener('click',event=>{const day=event.target.closest('[data-day]');if(day&&activeCourse===0){const n=Number(day.dataset.day);if(Number.isInteger(n)&&n>=1&&n<=30){localStorage.setItem('mova-last-day',String(n));window.movaRefreshContinue?.();}}},true);
 
 // Course progress: count persisted exercise blocks, not the highest opened day.
-function movaCourseProgress(read){
-  const totals=[17,17,17,17,25,30,28,28,26,30,30,30,30,30,30,30,30,30,68,30,30,38,34,34,34,34,56,20,16,5];
-  const keys=totals.map((_,i)=>{const d=i+1;return d===5?'mova-day5-nominative-v4':'mova-day'+d+'-done'+(d>=8?'-v6':d>=6?'-v3':'')});
-  const counts=keys.map((key,i)=>{try{const a=JSON.parse(read(key)||'[]');return Array.isArray(a)?new Set(a.filter(n=>Number.isInteger(n)&&n>=0&&n<totals[i])).size:0}catch{return 0}});
-  const total=totals.reduce((a,b)=>a+b,0), done=counts.reduce((a,b)=>a+b,0);
-  return {percent:Math.floor(100*done/total),counts,totals};
-}
+function movaCourseProgress(read){return window.MovaLessonCore.russianCourseProgress(read)}
 function movaRefreshProgress(){
   const p=movaCourseProgress(k=>localStorage.getItem(k));
   document.getElementById('stat-progress').textContent=p.percent+'%';
