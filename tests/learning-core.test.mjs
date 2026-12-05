@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {runInNewContext,Script} from 'node:vm';
+import {spawnSync} from 'node:child_process';
 const window={};runInNewContext(readFileSync(new URL('../mova-lesson-core.js',import.meta.url),'utf8'),{window});
 const core=window.MovaLessonCore;
 test('answer normalization preserves accents and ignores punctuation',()=>{assert.equal(core.evaluateAnswer('  Hola! ','hola'),true);assert.equal(core.evaluateAnswer('si','sí'),false);assert.equal(core.evaluateAnswer('Привет!','привет'),true)});
@@ -11,4 +12,4 @@ test('submission retries after storage error',async()=>{let calls=0;const submit
 test('concurrent submission is ignored',async()=>{let release;const submit=core.createAnswerSubmission({write:()=>new Promise(r=>release=r)});const first=submit('a','a');assert.equal((await submit('a','a')).status,'ignored');release();assert.equal((await first).status,'saved')});
 test('review cannot write',async()=>{const submit=core.createAnswerSubmission({readOnly:true,write:()=>assert.fail('read-only write')});assert.equal((await submit('a','a')).status,'ignored')});
 test('stale session cannot report success',async()=>{let current=true;const submit=core.createAnswerSubmission({isCurrent:()=>current,write:()=>{current=false}});assert.equal((await submit('a','a')).status,'stale')});
-test('inline browser scripts parse',()=>{const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){if(/\bsrc\s*=/.test(m[1])||/type\s*=\s*["']application\//.test(m[1]))continue;new Script(m[2]);}});
+test('inline browser scripts parse',()=>{const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');for(const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){if(/\bsrc\s*=/.test(m[1])||/type\s*=\s*["']application\//.test(m[1]))continue;if(/\btype\s*=\s*["']module["']/i.test(m[1])){const result=spawnSync(process.execPath,['--input-type=module','--check'],{input:m[2],encoding:'utf8'});assert.equal(result.status,0,result.stderr||String(result.error||''));}else new Script(m[2]);}});
