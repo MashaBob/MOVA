@@ -90,7 +90,7 @@ function add(kind,text){const p=document.createElement('p');p.className='nika-bu
 let managedEnd=null;function close(){const finish=managedEnd;managedEnd=null;if(finish)finish().catch(console.error);epoch++;clearTimeout(timer);dc?.close();pc?.close();stream?.getTracks().forEach(t=>t.stop());stream=null;player.srcObject=null;voice=false;dc=pc=connecting=null;busy=false;sendButton.disabled=false}
 async function connect(){if(dc?.readyState==='open')return;if(connecting)return connecting;const run=epoch;connecting=(async()=>{const {createClient}=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.89.0/+esm');const base='https://mtxkuijgvygclgubttgz.supabase.co',key='sb_publishable_JWY-g0DxnT2xf2mGp9dV3A_JmDtku2g';const client=createClient(base,key);const {data}=await client.auth.getSession();if(!data.session)throw Error('Inicia sesión en MOVA primero.');account=data.session.user.id;const managed=voice;const headers={Authorization:'Bearer '+data.session.access_token,apikey:key,'Content-Type':'application/json'};const endpoint=base+'/functions/v1/nika-managed-call';let secret={};if(!managed){const res=await fetch(base+'/functions/v1/Nika-realtime-',{method:'POST',headers,body:'{}'});if(!res.ok)throw Error('Servidor NIKA: '+res.status);secret=await res.json();}if(run!==epoch||(!managed&&!secret.value))throw Error('No se pudo iniciar la sesión.');pc=new RTCPeerConnection();if(voice){stream=await navigator.mediaDevices.getUserMedia({audio:true});if(run!==epoch){stream.getTracks().forEach(t=>t.stop());throw Error('Sesión cerrada.')}stream.getTracks().forEach(t=>pc.addTrack(t,stream));pc.ontrack=e=>{player.srcObject=e.streams[0]||new MediaStream([e.track]);player.play().catch(()=>{})}}else pc.addTransceiver('audio',{direction:'recvonly'});dc=pc.createDataChannel('oai-events');let answerBubble=null;dc.onmessage=ev=>{if(run!==epoch)return;try{const m=JSON.parse(ev.data);if(m.type==='response.output_text.delta'||m.type==='response.output_audio_transcript.delta'){if(!answerBubble)answerBubble=add('nika','');answerBubble.textContent+=m.delta||'';messages.scrollTop=messages.scrollHeight}if(m.type==='response.done'){if(answerBubble)last=answerBubble.textContent;else add('nika','No recibí una respuesta. Intenta de nuevo.');answerBubble=null;busy=false;sendButton.disabled=false}if(m.type==='error'){add('nika',m.error?.message||'Error de conexión.');busy=false;sendButton.disabled=false}}catch{}};const ready=new Promise((resolve,reject)=>{const timeout=setTimeout(()=>reject(Error('Tiempo de conexión agotado.')),20000);dc.onopen=()=>{clearTimeout(timeout);resolve()};dc.onerror=()=>{clearTimeout(timeout);reject(Error('Error de conexión.'))}});ready.catch(()=>{});const offer=await pc.createOffer();await pc.setLocalDescription(offer);let response;if(managed){const result=await fetch(endpoint,{method:'POST',headers,body:JSON.stringify({sdp:offer.sdp})});secret=await result.json();if(!result.ok)throw Error(secret.error||'Error NIKA');const finish=()=>fetch(endpoint,{method:'POST',headers,body:JSON.stringify({action:'end',session_id:secret.session_id}),keepalive:true});if(run!==epoch){await finish();return;}managedEnd=finish;response=new Response(secret.sdp);}else{response=await fetch('https://api.openai.com/v1/realtime/calls',{method:'POST',headers:{Authorization:'Bearer '+secret.value,'Content-Type':'application/sdp'},body:offer.sdp});}if(!response.ok)throw Error('Conexión NIKA: '+response.status);if(run!==epoch)throw Error('Sesión cerrada.');await pc.setRemoteDescription({type:'answer',sdp:await response.text()});await ready;timer=setTimeout(close,voice?Math.max(0,Number(secret.remaining_seconds)||0)*1000:300000)})();return connecting}
 async function reply(q){q=q.trim();if(!q||busy)return;busy=true;sendButton.disabled=true;add('user',q);try{await connect();dc.send(JSON.stringify({type:'conversation.item.create',item:{type:'message',role:'user',content:[{type:'input_text',text:q}]}}));dc.send(JSON.stringify({type:'response.create',response:{output_modalities:['text'],instructions:'Eres NIKA, profesora de ruso y traductora de MOVA. Responde a la pregunta real, traduce ruso y español en ambas direcciones, explica gramática con ejemplos breves y conserva el contexto. Responde en español salvo que el alumno pida otro idioma. Día actual: '+(typeof activeDay==='number'?activeDay:1)}}))}catch(e){add('nika',e.message||'No se pudo conectar.');close()}}
-launch.addEventListener('click',()=>panel.classList.add('nika-open'));document.getElementById('nika-close')?.addEventListener('click',()=>{panel.classList.remove('nika-open');close();mic.textContent='🎙 Hablar con Nika'});form.addEventListener('submit',e=>{e.preventDefault();if(busy)return;const q=input.value;input.value='';reply(q)});const mic=document.createElement('button');mic.type='button';mic.className='nika-mic';mic.textContent='🎙 Hablar con Nika';form.after(mic);mic.onclick=async()=>{if(voice){close();mic.textContent='🎙 Hablar con Nika';return}close();voice=true;mic.textContent='Conectando…';try{await connect();mic.textContent='Terminar conversación';dc.send(JSON.stringify({type:'response.create',response:{instructions:'Saluda brevemente y pregunta cómo puedes ayudar. Eres NIKA, profesora y traductora de ruso y español. Responde a preguntas libres.'}}))}catch(e){close();mic.textContent='🎙 Hablar con Nika';add('nika',e.message||'No se pudo conectar el micrófono.')}};for(const [id,lang] of [['nika-russian','ru-RU'],['nika-spanish','es-MX']]){const old=document.getElementById(id);if(!old)continue;const b=old.cloneNode(true);old.replaceWith(b);b.onclick=()=>{if(!last||!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(last);u.lang=lang;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}}window.addEventListener('pagehide',close);window.addEventListener('mova-nika-account-change',()=>{close();last='';messages.replaceChildren();add('nika','¡Hola! Soy Nika. ¿En qué te ayudo?')});})();
+launch.addEventListener('click',()=>panel.classList.add('nika-open'));document.getElementById('nika-close')?.addEventListener('click',()=>{panel.classList.remove('nika-open');panel.querySelector('[data-nika-voice]')?.remove();close();mic.textContent='🎙 Hablar con Nika'});form.addEventListener('submit',e=>{e.preventDefault();if(busy)return;const q=input.value;input.value='';reply(q)});const mic=document.createElement('button');mic.type='button';mic.className='nika-mic';mic.textContent='🎙 Hablar con Nika';form.after(mic);mic.onclick=()=>{close();if(panel.querySelector('[data-nika-voice]')){panel.querySelector('[data-nika-voice]').remove();return}const area=document.createElement('div');area.dataset.nikaVoice='1';mic.after(area);const element=(tag,text,parent)=>{const x=document.createElement(tag);x.textContent=text;parent.append(x);return x};const status=element('p','NIKA',area),transcript=element('div','',area),audio=element('audio','',area);audio.autoplay=true;audio.setAttribute('playsinline','');const button=(p,t,f)=>{const x=element('button',t,p);x.type='button';x.onclick=f;return x};window.MovaNikaVoice.mount({parent:area,player:audio,status,transcript,button,element,isCurrent:()=>panel.classList.contains('nika-open'),instructions:'Eres NIKA, profesora y traductora de ruso y español. Responde a preguntas libres en el idioma del alumno.',firstPrompt:'Saluda brevemente y pregunta cómo puedes ayudar.'});area.querySelector('button')?.click()};for(const [id,lang] of [['nika-russian','ru-RU'],['nika-spanish','es-MX']]){const old=document.getElementById(id);if(!old)continue;const b=old.cloneNode(true);old.replaceWith(b);b.onclick=()=>{if(!last||!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(last);u.lang=lang;window.speechSynthesis.cancel();window.speechSynthesis.speak(u)}}window.addEventListener('pagehide',close);window.addEventListener('mova-nika-account-change',()=>{panel.querySelector('[data-nika-voice]')?.remove();close();last='';messages.replaceChildren();add('nika','¡Hola! Soy Nika. ¿En qué te ayudo?')});})();
 </script>
 <script>if(matchMedia("(max-width:900px)").matches){const p=document.getElementById("mova-program");p.open=false;p.addEventListener("click",e=>{if(e.target.closest(".day-item"))p.open=false})}</script><style>
 #mova-account-dialog{border:0;border-radius:24px;padding:24px;width:min(420px,90vw);box-sizing:border-box;color:#12394b;background:#fff;box-shadow:0 20px 80px #12394b44}#mova-account-dialog::backdrop{background:#12394b88}#mova-account-dialog input,#mova-account-dialog button{box-sizing:border-box;width:100%;min-height:44px;margin:6px 0;border-radius:12px;padding:10px;font:inherit}#mova-account-dialog input{border:1px solid #b7d9dc}#mova-account-dialog button{border:0;background:#e4f5f5;color:#12394b}#mova-account-dialog button[type=submit]{background:#087f85;color:white}#mova-account-status{overflow-wrap:anywhere;font-size:14px}#mova-account-button{min-height:44px}
@@ -342,37 +342,37 @@ logout.onclick=async()=>{if(!client)return;const {error}=await client.auth.signO
 
 <script src="mova-lesson-core.js?v=engine10"></script>
 <script src="mova-nika-voice.js?v=1"></script>
-<script src="mova-day1-expanded.js?v=engine5"></script>
-<script src="mova-day2.js?v=engine3"></script>
-<script src="mova-day3.js?v=engine3"></script>
-<script src="mova-day4.js?v=engine3"></script>
-<script src="mova-day5.js?v=engine3"></script>
-<script src="mova-day6.js?v=engine3"></script>
-<script src="mova-day7.js?v=engine3"></script>
-<script src="mova-day8.js?v=engine3"></script>
-<script src="mova-day9.js?v=engine3"></script>
-<script src="mova-day10.js?v=engine3"></script>
-<script src="mova-day11.js?v=engine3"></script>
-<script src="mova-day12.js?v=engine3"></script>
-<script src="mova-day13.js?v=engine3"></script>
-<script src="mova-day14.js?v=engine3"></script>
-<script src="mova-day15.js?v=engine3"></script>
-<script src="mova-day16.js?v=engine3"></script>
-<script src="mova-day17.js?v=engine3"></script>
-<script src="mova-day18.js?v=engine3"></script>
-<script src="mova-day19.js?v=engine3"></script>
+<script src="mova-day1-expanded.js?v=nika1"></script>
+<script src="mova-day2.js?v=nika1"></script>
+<script src="mova-day3.js?v=nika1"></script>
+<script src="mova-day4.js?v=nika1"></script>
+<script src="mova-day5.js?v=nika1"></script>
+<script src="mova-day6.js?v=nika1"></script>
+<script src="mova-day7.js?v=nika1"></script>
+<script src="mova-day8.js?v=nika1"></script>
+<script src="mova-day9.js?v=nika1"></script>
+<script src="mova-day10.js?v=nika1"></script>
+<script src="mova-day11.js?v=nika1"></script>
+<script src="mova-day12.js?v=nika1"></script>
+<script src="mova-day13.js?v=nika1"></script>
+<script src="mova-day14.js?v=nika1"></script>
+<script src="mova-day15.js?v=nika1"></script>
+<script src="mova-day16.js?v=nika1"></script>
+<script src="mova-day17.js?v=nika1"></script>
+<script src="mova-day18.js?v=nika1"></script>
+<script src="mova-day19.js?v=nika1"></script>
 
-<script src="mova-day20.js?v=engine3"></script>
-<script src="mova-day21.js?v=engine3"></script>
-<script src="mova-day22.js?v=engine3"></script>
-<script src="mova-day23.js?v=engine3"></script>
-<script src="mova-day24.js?v=engine3"></script>
-<script src="mova-day25.js?v=engine3"></script>
-<script src="mova-day26.js?v=engine3"></script>
-<script src="mova-day27.js?v=engine3"></script>
-<script src="mova-day28.js?v=engine3"></script>
-<script src="mova-day29.js?v=engine3"></script>
-<script src="mova-day30.js?v=engine3"></script>
+<script src="mova-day20.js?v=nika1"></script>
+<script src="mova-day21.js?v=nika1"></script>
+<script src="mova-day22.js?v=nika1"></script>
+<script src="mova-day23.js?v=nika1"></script>
+<script src="mova-day24.js?v=nika1"></script>
+<script src="mova-day25.js?v=nika1"></script>
+<script src="mova-day26.js?v=nika1"></script>
+<script src="mova-day27.js?v=nika1"></script>
+<script src="mova-day28.js?v=nika1"></script>
+<script src="mova-day29.js?v=nika1"></script>
+<script src="mova-day30.js?v=nika1"></script>
 <script src="mova-crm.js?v=3"></script><script src="mova-voice-answers.js?v=1"></script>
 </body>
 </html>
