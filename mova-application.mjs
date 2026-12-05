@@ -1,3 +1,4 @@
+import {installAssessment} from './mova-assessment.mjs?v=1';
 /** Точка входа приложения: авторизация и подключение модулей. */
 import {installAdmin} from './mova-admin.mjs?v=1';
 import {installBilling} from './mova-billing.mjs?v=2';
@@ -18,6 +19,7 @@ const certificatesPanel=document.getElementById('student-certificates-view');if(
 const {refreshAdmin}=installAdmin(context);
 const {refreshWallet}=installBilling(context);
 const {refreshStaffRole,ownerProgress,studentProgress}=installStudentPortal(context);
+installAssessment(context);
 // Course language is assigned by the server; students cannot change it here.
 document.getElementById('student-language-save').onclick=()=>{};
 const nameLabel=document.getElementById('mova-name-label');function openAccount(mode){nameLabel.hidden=mode!=='signup';const lang=document.getElementById('mova-language-label');lang.hidden=mode!=='signup';lang.querySelector('select').required=mode==='signup';nameLabel.querySelector('input').required=mode==='signup'&&!currentUser;form.querySelector('[value=login]').hidden=mode==='signup';form.querySelector('[value=signup]').hidden=mode==='login';dialog.showModal()}button.onclick=()=>openAccount('login');const portal=document.getElementById('living-portal');window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==portal.contentWindow||e.data?.type!=='mova-portal')return;if(!currentUser&&['signup','login'].includes(e.data.mode))openAccount(e.data.mode)});dialog.addEventListener('close',()=>portal.contentWindow?.postMessage('mova-reset',location.origin));
