@@ -1,0 +1,8 @@
+/* Keep the entire floating assistant accessible on mobile, including long voice conversations. */
+#nika-panel.nika-open{display:flex!important;flex-direction:column!important;box-sizing:border-box;max-height:min(620px,72vh)!important;max-height:min(620px,72dvh)!important;overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+#nika-panel>*{flex-shrink:0;min-width:0}
+#nika-panel .nika-head{position:sticky;top:-14px;z-index:3;background:#073b60!important;padding-top:8px}
+#nika-panel [data-nika-voice]{display:flex;flex-direction:column;gap:8px;min-width:0}
+#nika-panel .nika-voice-transcript{max-height:220px;max-height:28dvh;min-height:60px;overflow-y:auto!important;overscroll-behavior:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overflow-wrap:anywhere;padding:8px;border-radius:12px;background:rgba(255,255,255,.07)}
+#nika-panel .nika-voice-transcript p{margin:8px 0}
+#nika-panel [data-nika-voice] audio{display:none}
