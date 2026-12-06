@@ -5,10 +5,12 @@ let active=null;
 const defaultSession=()=>window.MovaBackend.getSession();
 function mount({parent,root=parent,player,status,transcript,button,element,instructions,firstPrompt,minimumTurns=0,onComplete=()=>{},isCurrent=()=>true,readOnly=false,language='es',getSession=defaultSession}){
  const ru=language==='ru',t=(es,r)=>ru?r:es;
- let generation=0,pc,dc,stream,timer,connectTimer,end,busy=false,turns=0,completed=false,bubble=null;
+ let generation=0,pc,dc,stream,timer,connectTimer,end,busy=false,turns=0,completed=false,bubble=null,resumeTimer;
+ const fullInstructions=instructions+"\nCONVERSATION PRIORITY: Be a natural, attentive conversation partner, not a scripted lesson menu. Answer the meaning of the student's latest utterance first, then optionally ask one relevant follow-up. For greetings respond naturally: “Привет! Как дела?” → “Привет! Хорошо, спасибо. А у тебя как дела?”; “Hola, ¿cómo estás?” → “¡Hola! Muy bien, gracias. ¿Y tú?”. Never immediately redirect a greeting to a lesson plan. Keep the current topic and remember details from earlier turns in this call. Never repeat the greeting, the task or your previous response unless explicitly asked. Do not treat background noises, echoes, music, breathing, silence or unclear fragments as questions; if uncertain, wait or briefly ask what was said, without inventing words. Do not correct every phrase; respond naturally first, explain only meaningful errors briefly. Use the target language and explanation language specified above. One short question at a time. For explicit lesson missions, continue the scene organically.";
+ const micEnabled=enabled=>stream?.getAudioTracks().forEach(track=>{track.enabled=enabled});
  const valid=run=>run===generation&&isCurrent()&&parent.isConnected&&!parent.hidden;
  function close(message=t('Conversación finalizada.','Разговор завершён')){
-  generation++;clearTimeout(timer);clearTimeout(connectTimer);const finish=end;end=null;if(finish)finish().catch(()=>{});dc?.close();pc?.close();stream?.getTracks().forEach(x=>x.stop());pc=dc=stream=null;player.srcObject=null;busy=false;start.disabled=readOnly;stop.disabled=true;status.textContent=message;if(active===close)active=null;
+  generation++;clearTimeout(resumeTimer);clearTimeout(timer);clearTimeout(connectTimer);const finish=end;end=null;if(finish)finish().catch(()=>{});dc?.close();pc?.close();stream?.getTracks().forEach(x=>x.stop());pc=dc=stream=null;player.srcObject=null;busy=false;start.disabled=readOnly;stop.disabled=true;status.textContent=message;if(active===close)active=null;
  }
  function send(data){dc.send(JSON.stringify(data))}
  const start=button(parent,t('🎙 Hablar con NIKA','🎙 Поговорить с NIKA'),async()=>{
@@ -17,18 +19,38 @@ function mount({parent,root=parent,player,status,transcript,button,element,instr
   try{
    const session=await getSession();if(!valid(run))return;if(!session)throw Error(t('Inicia sesión en MOVA primero.','Войдите в MOVA'));
    const headers={Authorization:'Bearer '+session.access_token,apikey:key,'Content-Type':'application/json'};
-   const mic=await navigator.mediaDevices.getUserMedia({audio:true});if(!valid(run)){mic.getTracks().forEach(x=>x.stop());return}stream=mic;
+   const mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:{ideal:1}}});if(!valid(run)){mic.getTracks().forEach(x=>x.stop());return}stream=mic;micEnabled(false);
    pc=new RTCPeerConnection();const peer=pc;mic.getTracks().forEach(x=>peer.addTrack(x,mic));peer.ontrack=ev=>{if(!valid(run))return;player.srcObject=ev.streams[0]||new MediaStream([ev.track]);player.play().catch(()=>{})};
    dc=peer.createDataChannel('oai-events');
    const ready=new Promise((resolve,reject)=>{dc.onopen=resolve;dc.onerror=()=>reject(Error(t('Error de conexión','Ошибка соединения')))});ready.catch(()=>{});
-   dc.onmessage=ev=>{if(!valid(run))return;try{const m=JSON.parse(ev.data);if(m.type==='session.updated'&&!completed&&firstPending){firstPending=false;send({type:'response.create',response:{instructions:firstPrompt||instructions}})}if(m.type==='input_audio_buffer.committed')turns++;if(m.type==='input_audio_buffer.speech_started')status.textContent=t('NIKA está escuchando…','Ника слушает…');if(m.type==='response.output_audio.delta')status.textContent=t('NIKA está hablando…','Ника говорит…');if(m.type==='response.output_audio_transcript.delta'){if(!bubble)bubble=element('p','NIKA: ',transcript);bubble.textContent+=m.delta||'';transcript.scrollTop=transcript.scrollHeight}if(m.type==='response.output_audio_transcript.done'&&!bubble&&m.transcript)element('p','NIKA: '+m.transcript,transcript);if(m.type==='response.done'){bubble=null;status.textContent=t('Tu turno · habla en ruso','Твоя очередь — говори по-испански');if(!completed&&turns>=minimumTurns&&m.response?.status!=='failed'&&m.response?.status!=='cancelled'){completed=true;onComplete()}}if(m.type==='error')status.textContent=m.error?.message||t('Error de voz','Ошибка голосовой связи')}catch{}};
+   let responding=false,playing=false,acceptedTurn=false,speechStart=null;
+   const acceptedIds=new Set();
+   function listenAgain(){if(responding||playing||!valid(run))return;clearTimeout(resumeTimer);resumeTimer=setTimeout(()=>{if(!valid(run)||responding||playing)return;micEnabled(true);status.textContent=t('Tu turno · habla','Твоя очередь — говори')},250)}
+   dc.onmessage=ev=>{if(!valid(run))return;try{
+    const m=JSON.parse(ev.data);
+    if(m.type==='session.updated'&&firstPending){firstPending=false;responding=true;micEnabled(false);send({type:'response.create',response:{instructions:fullInstructions+'\nOpening only: '+(firstPrompt||'Greet briefly and wait for the student.')}})}
+    if(m.type==='input_audio_buffer.speech_started'&&!responding&&!playing){speechStart=Number(m.audio_start_ms);status.textContent=t('NIKA está escuchando…','Ника слушает…')}
+    if(m.type==='input_audio_buffer.speech_stopped'){if(speechStart!==null&&!responding&&!playing&&Number(m.audio_end_ms)-speechStart>=450)acceptedIds.add(m.item_id);speechStart=null}
+    if(m.type==='input_audio_buffer.committed'){
+     if(!acceptedIds.delete(m.item_id)||responding||playing){if(m.item_id)send({type:'conversation.item.delete',item_id:m.item_id});return}
+     acceptedTurn=true;responding=true;micEnabled(false);status.textContent=t('NIKA está pensando…','Ника думает…');send({type:'response.create'});
+    }
+    if(m.type==='response.created'){responding=true;micEnabled(false)}
+    if(m.type==='output_audio_buffer.started'){playing=true;micEnabled(false)}
+    if(m.type==='response.output_audio.delta')status.textContent=t('NIKA está hablando…','Ника говорит…');
+    if(m.type==='response.output_audio_transcript.delta'){if(!bubble)bubble=element('p','NIKA: ',transcript);bubble.textContent+=m.delta||'';transcript.scrollTop=transcript.scrollHeight}
+    if(m.type==='response.output_audio_transcript.done'&&!bubble&&m.transcript)element('p','NIKA: '+m.transcript,transcript);
+    if(m.type==='response.done'){bubble=null;responding=false;const success=m.response?.status==='completed';if(acceptedTurn&&success)turns++;acceptedTurn=false;if(!completed&&minimumTurns>0&&turns>=minimumTurns&&success){completed=true;onComplete()}listenAgain()}
+    if(m.type==='output_audio_buffer.stopped'||m.type==='output_audio_buffer.cleared'){playing=false;listenAgain()}
+    if(m.type==='error'){status.textContent=m.error?.message||t('Error de voz','Ошибка голосовой связи');if(firstPending){close(status.textContent)}else if(!playing){responding=false;acceptedTurn=false;listenAgain()}}
+   }catch{}};
    let firstPending=true;
    const offer=await peer.createOffer();if(!valid(run))return;await peer.setLocalDescription(offer);if(!valid(run))return;
    const result=await fetch(endpoint,{method:'POST',headers,body:JSON.stringify({sdp:offer.sdp})});const secret=await result.json();if(!result.ok)throw Error(secret.error||'Error NIKA');
    const finish=()=>fetch(endpoint,{method:'POST',headers,body:JSON.stringify({action:'end',session_id:secret.session_id}),keepalive:true});
    if(!valid(run)){await finish();return}end=finish;const seconds=Number(secret.remaining_seconds)||0;if(seconds<=0)throw Error(t('Tiempo NIKA agotado.','Лимит разговора исчерпан'));
    timer=setTimeout(()=>close(t('Tiempo NIKA agotado.','Лимит разговора исчерпан')),seconds*1000);
-   await peer.setRemoteDescription({type:'answer',sdp:secret.sdp});await ready;if(!valid(run))return;clearTimeout(connectTimer);status.textContent=t('NIKA está lista','Ника подключена');send({type:'session.update',session:{type:'realtime',instructions}});
+   await peer.setRemoteDescription({type:'answer',sdp:secret.sdp});await ready;if(!valid(run))return;clearTimeout(connectTimer);status.textContent=t('NIKA está lista','Ника подключена');send({type:'session.update',session:{type:'realtime',instructions:fullInstructions,audio:{input:{noise_reduction:{type:'near_field'},turn_detection:{type:'server_vad',threshold:0.72,prefix_padding_ms:350,silence_duration_ms:1050,create_response:false,interrupt_response:false}}}}});
   }catch(err){if(run===generation)close(err.message||'Error NIKA')}
  });
  const stop=button(parent,t('Terminar conversación','Завершить разговор'),()=>close());stop.disabled=true;start.disabled=readOnly;
