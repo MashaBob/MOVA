@@ -19,6 +19,8 @@ function mount({parent,root=parent,player,status,transcript,button,element,instr
   try{
    const session=await getSession();if(!valid(run))return;if(!session)throw Error(t('Inicia sesión en MOVA primero.','Войдите в MOVA'));
    const headers={Authorization:'Bearer '+session.access_token,apikey:key,'Content-Type':'application/json'};
+   const tutorContext=await Promise.race([Promise.resolve().then(()=>window.movaNikaTutorContext?.(session.user?.id)).catch(()=>''),new Promise(resolve=>setTimeout(()=>resolve(''),3500))]);if(!valid(run))return;
+   const personalizedInstructions=fullInstructions+'\n'+(tutorContext||'Be proactive when the learner asks for guidance. Choose a concrete exercise instead of asking them to choose. Do not invent progress.');
    const mic=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true,channelCount:{ideal:1}}});if(!valid(run)){mic.getTracks().forEach(x=>x.stop());return}stream=mic;micEnabled(false);
    pc=new RTCPeerConnection();const peer=pc;mic.getTracks().forEach(x=>peer.addTrack(x,mic));peer.ontrack=ev=>{if(!valid(run))return;player.srcObject=ev.streams[0]||new MediaStream([ev.track]);player.play().catch(()=>{})};
    dc=peer.createDataChannel('oai-events');
@@ -31,7 +33,7 @@ function mount({parent,root=parent,player,status,transcript,button,element,instr
    function listenAgain(){if(responding||playing||!valid(run))return;clearTimeout(resumeTimer);resumeTimer=setTimeout(()=>{if(!valid(run)||responding||playing)return;micEnabled(true);status.textContent=t('Tu turno · habla','Твоя очередь — говори')},250)}
    dc.onmessage=ev=>{if(!valid(run))return;try{
     const m=JSON.parse(ev.data);
-    if(m.type==='session.updated'&&firstPending){firstPending=false;responding=true;micEnabled(false);send({type:'response.create',response:{instructions:fullInstructions+'\nOpening only: '+(firstPrompt||'Greet briefly and wait for the student.')}})}
+    if(m.type==='session.updated'&&firstPending){firstPending=false;responding=true;micEnabled(false);send({type:'response.create',response:{instructions:personalizedInstructions+'\nOpening only: '+(firstPrompt||'Greet briefly and wait for the student.')}})}
     if(m.type==='input_audio_buffer.speech_started'&&!responding&&!playing){speechStart=Number(m.audio_start_ms);status.textContent=t('NIKA está escuchando…','Ника слушает…')}
     if(m.type==='input_audio_buffer.speech_stopped'){if(speechStart!==null&&!responding&&!playing&&Number(m.audio_end_ms)-speechStart>=450)acceptedIds.add(m.item_id);speechStart=null}
     if(m.type==='input_audio_buffer.committed'){
@@ -63,7 +65,7 @@ function mount({parent,root=parent,player,status,transcript,button,element,instr
    const finish=()=>fetch(endpoint,{method:'POST',headers,body:JSON.stringify({action:'end',session_id:secret.session_id}),keepalive:true});
    if(!valid(run)){await finish();return}end=finish;const seconds=Number(secret.remaining_seconds)||0;if(seconds<=0)throw Error(t('Tiempo NIKA agotado.','Лимит разговора исчерпан'));
    timer=setTimeout(()=>close(t('Tiempo NIKA agotado.','Лимит разговора исчерпан')),seconds*1000);
-   await peer.setRemoteDescription({type:'answer',sdp:secret.sdp});await ready;if(!valid(run))return;clearTimeout(connectTimer);status.textContent=t('NIKA está lista','Ника подключена');send({type:'session.update',session:{type:'realtime',instructions:fullInstructions,audio:{input:{noise_reduction:{type:'near_field'},transcription:{model:'gpt-4o-mini-transcribe',prompt:'Transcribe only actual Russian or Spanish speech. Do not invent words for coughs, breathing or ambient noise.'},turn_detection:{type:'server_vad',threshold:0.72,prefix_padding_ms:350,silence_duration_ms:1050,create_response:false,interrupt_response:false}}}}});
+   await peer.setRemoteDescription({type:'answer',sdp:secret.sdp});await ready;if(!valid(run))return;clearTimeout(connectTimer);status.textContent=t('NIKA está lista','Ника подключена');send({type:'session.update',session:{type:'realtime',instructions:personalizedInstructions,audio:{input:{noise_reduction:{type:'near_field'},transcription:{model:'gpt-4o-mini-transcribe',prompt:'Transcribe only actual Russian or Spanish speech. Do not invent words for coughs, breathing or ambient noise.'},turn_detection:{type:'server_vad',threshold:0.72,prefix_padding_ms:350,silence_duration_ms:1050,create_response:false,interrupt_response:false}}}}});
   }catch(err){if(run===generation)close(err.message||'Error NIKA')}
  });
  const stop=button(parent,t('Terminar conversación','Завершить разговор'),()=>close());stop.disabled=true;start.disabled=readOnly;
