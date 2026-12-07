@@ -1,4 +1,4 @@
-import {mountQuest3D} from './mova-quest-3d.mjs?v=1';
+import {mountQuest3D} from './mova-quest-3d.mjs?v=2';
 import {stories} from './mova-quest-stories.mjs?v=1';
 const positions={tree:[22,57],clock:[47,20],gift:[29,80],door:[83,52],cups:[25,60],cookies:[49,60],note:[62,43],safe:[59,78],book:[25,43],snowman:[24,59],tracks:[46,84],bench:[62,67],red:[25,68],green:[46,68]};
 const norm=s=>s.toLowerCase().trim().replace(/[¡!¿?.,]/g,'').replace(/\s+/g,' ');
