@@ -40,15 +40,39 @@ const {openUniversalCourse,importUniversalCourse}=installUniversalCourses(Object
 
 async function loadCourseAccess(uid){if(!uid||uid!==currentUser)return;const [a,b]=await Promise.all([client.from('mova_course_access').select('language').eq('user_id',uid).maybeSingle(),client.from('mova_staff').select('role').eq('user_id',uid).maybeSingle()]);if(uid!==currentUser)return;window.movaCourseLanguage=a.error?null:a.data?.language||null;window.movaCourseOwner=b.data?.role==='owner';window.dispatchEvent(new Event('mova-course-access'));const lang=document.getElementById('student-language');if(lang){lang.value=window.movaCourseLanguage||'';lang.disabled=false;}const save=document.getElementById('student-language-save');if(save)save.hidden=false;}
 function render(session){const user=session?.user;const email=user?.email;const id=user?.id||null;const changed=currentUser!==id;currentUser=id;if(changed){window.movaCourseLanguage=null;window.movaCourseOwner=false;window.dispatchEvent(new Event('mova-course-access'));if(id)setTimeout(()=>loadCourseAccess(id),0);}document.getElementById('student-profile-email').textContent=email||'';document.getElementById('student-language').value=window.movaCourseLanguage||user?.user_metadata?.learning_language||'';document.getElementById('student-profile-status').textContent='';window.movaSetUser(id);interfaceLocale.session(session);if(changed)window.dispatchEvent(new Event('mova-nika-account-change'));if(id&&changed)setTimeout(syncMovaBlocks,0);if(changed)setTimeout(connectDrafts,0);document.body.classList.toggle('mova-authenticated',!!id);button.textContent=email?'Mi cuenta · Sesión activa':'Iniciar sesión';form.hidden=!!email;logout.hidden=!email;status.textContent=email?'Sesión iniciada: '+email:'';const name=String(user?.user_metadata?.name||user?.user_metadata?.full_name||email?.split('@')[0]||'').trim();window.movaCertificateIdentity=id?{id,name:String(user?.user_metadata?.full_name||user?.user_metadata?.name||'').trim()}:null;window.movaGreeting=name?'Hola, '+name:'Hola';const profile=document.querySelector('.profile b');if(profile)profile.textContent=name||'Estudiante';const avatar=document.querySelector('.profile .avatar');if(avatar)avatar.textContent=name.charAt(0).toUpperCase()||'M';if(changed){Object.assign(saved,{progress:0,streak:0});if(id){try{Object.assign(saved,JSON.parse(localStorage.getItem('mova-state')||'{}'))}catch{}save();}show('home');document.getElementById('lesson-content').innerHTML='';}if(id&&document.getElementById('home-view').classList.contains('active'))document.getElementById('page-title').textContent=window.movaGreeting;if(id&&dialog.open)dialog.close();if(!id){window.movaTTSStop?.();document.querySelector('.sidebar')?.classList.remove('open');document.getElementById('mova-menu-backdrop')?.setAttribute('hidden','');}}
-try{
-client=await window.MovaBackend.getClient();
-// Refreshing a token or refocusing a tab must not rebuild the learning UI.
-client.auth.onAuthStateChange((event,session)=>{
- const id=session?.user?.id||null;
- if(id===currentUser&&(event==='TOKEN_REFRESHED'||event==='SIGNED_IN'||event==='INITIAL_SESSION'))return;
- render(session);
-});
-const {data,error}=await client.auth.getSession();if(error)throw error;render(data.session);
-}catch(e){status.textContent='No se pudo conectar. Intenta recargar la página.';document.getElementById('portal-status').textContent=status.textContent;}
-form.addEventListener('submit',async e=>{e.preventDefault();if(!client){status.textContent='Conexión no disponible.';return;}const mode=e.submitter?.value;const fields=new FormData(form);const email=String(fields.get('email')).trim(),password=String(fields.get('password'));const buttons=form.querySelectorAll('button');buttons.forEach(b=>b.disabled=true);status.textContent='Conectando…';try{const result=mode==='signup'?await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname,data:{name:String(fields.get('name')||'').trim(),learning_language:String(fields.get('learning_language')||'')}}}):await client.auth.signInWithPassword({email,password});if(result.error)throw result.error;if(result.data.session){render(result.data.session);form.reset();}else{status.textContent='Revisa tu correo para confirmar tu cuenta.';form.reset();}}catch(err){status.textContent=err.message||'No se pudo completar la solicitud.';}finally{buttons.forEach(b=>b.disabled=false);}});
-logout.onclick=async()=>{if(!client)return;const {error}=await client.auth.signOut();if(error)status.textContent=error.message;else {render(null);dialog.close();location.reload();}};
+let authSubscriptionInstalled=false, authConnectPending;
+function authMessage(error){
+ const code=error?.code;
+ if(code==='invalid_credentials')return 'Correo o contraseña incorrectos.';
+ if(code==='refresh_token_not_found'||code==='refresh_token_already_used')return 'Tu sesión ha caducado. Inicia sesión de nuevo.';
+ if(error?.status===429)return 'Demasiados intentos. Espera un momento.';
+ if(error?.status>=500||error?.name==='AuthRetryableFetchError'||error instanceof TypeError)return 'Conexión temporalmente no disponible. Intenta de nuevo.';
+ return 'No se pudo completar la solicitud. Intenta de nuevo.';
+}
+function connectAuth(){
+ if(authConnectPending)return authConnectPending;
+ authConnectPending=(async()=>{
+  client=await window.MovaBackend.getClient();
+  if(!authSubscriptionInstalled){
+   client.auth.onAuthStateChange((event,session)=>{
+    const id=session?.user?.id||null;
+    if(id===currentUser&&['TOKEN_REFRESHED','SIGNED_IN','INITIAL_SESSION'].includes(event))return;
+    render(session);
+   });
+   authSubscriptionInstalled=true;
+  }
+  const {data,error}=await client.auth.getSession();
+  if(error)throw error;
+  render(data.session);
+ })().finally(()=>{authConnectPending=null});
+ return authConnectPending;
+}
+function showAuthFailure(error){
+ status.textContent=authMessage(error);
+ const portalStatus=document.getElementById('portal-status');
+ if(portalStatus)portalStatus.textContent=status.textContent;
+}
+connectAuth().catch(showAuthFailure);
+window.addEventListener('online',()=>{connectAuth().catch(showAuthFailure)});
+form.addEventListener('submit',async e=>{e.preventDefault();if(!client){try{await connectAuth()}catch(err){showAuthFailure(err);return;}}const mode=e.submitter?.value;const fields=new FormData(form);const email=String(fields.get('email')).trim(),password=String(fields.get('password'));const buttons=form.querySelectorAll('button');buttons.forEach(b=>b.disabled=true);status.textContent='Conectando…';try{const result=mode==='signup'?await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname,data:{name:String(fields.get('name')||'').trim(),learning_language:String(fields.get('learning_language')||'')}}}):await client.auth.signInWithPassword({email,password});if(result.error)throw result.error;if(result.data.session){render(result.data.session);form.reset();}else{status.textContent='Revisa tu correo para confirmar tu cuenta.';form.reset();}}catch(err){status.textContent=authMessage(err);}finally{buttons.forEach(b=>b.disabled=false);}});
+logout.onclick=async()=>{if(!client)return;logout.disabled=true;try{const {error}=await client.auth.signOut();if(error)throw error;render(null);dialog.close();location.reload();}catch(err){status.textContent=authMessage(err)}finally{logout.disabled=false}};
