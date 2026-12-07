@@ -19,7 +19,7 @@ async function connectDrafts(){const epoch=++draftEpoch,uid=context.currentUser;
 setInterval(flushDrafts,1000);
 window.addEventListener('online',()=>{if(context.currentUser)connectDrafts()});
 
-let cloudBusy=false;
+let cloudBusy=false,cloudSnapshot=null,cloudAccount=null;
 const cloudKey=d=>window.MovaLessonCore.russianProgressKey(d);
 function cloudRead(d){return window.MovaLessonCore.readCompleted(localStorage.getItem(cloudKey(d)),window.MovaLessonCore.russianTotals[d-1])}
 async function syncMovaBlocks(){
@@ -35,7 +35,7 @@ async function syncMovaBlocks(){
  if(local.size)window.MovaLessonCore.persistCompleted({done:local,count:cloudTotals[d-1],storageKey:cloudKey(d)});
  }
  if(pending.length){const result=await window.MovaLearningStore.create(context.client).save('blocks',pending);if(result.error)throw result.error;}
- if(context.currentUser===uid){window.movaRefreshContinue?.();window.dispatchEvent(new Event('mova-progress-synced'));if(typeof movaRefreshProgress==='function')movaRefreshProgress();}
+ if(context.currentUser===uid){const snapshot=JSON.stringify(Array.from({length:30},(_,i)=>cloudRead(i+1).slice().sort((a,b)=>a-b)));if(cloudAccount!==uid||cloudSnapshot!==snapshot){cloudAccount=uid;cloudSnapshot=snapshot;window.movaRefreshContinue?.();window.dispatchEvent(new Event('mova-progress-synced'));if(typeof movaRefreshProgress==='function')movaRefreshProgress();}}
  }catch(e){console.warn('MOVA cloud sync:',e.message)}finally{cloudBusy=false}
 }
 setInterval(syncMovaBlocks,10000);
