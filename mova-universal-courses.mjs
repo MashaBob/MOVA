@@ -40,7 +40,7 @@ function courseImportUI(grid){
 }
 async function openUniversalCourse(course,student=null){
  const uid=context.currentUser,owner=window.movaCourseOwner,review=!!student,run=++universalEpoch;
- if(!uid||(!owner&&(!course.published||course.language!==window.movaCourseLanguage))||(review&&!owner))return;
+ if(!uid||(!owner&&!course.published)||(review&&!owner))return;
  const core=window.MovaLessonCore,{e,b}=core,valid=()=>uid===context.currentUser&&run===universalEpoch&&panel.isConnected&&panel.classList.contains('active');
  document.getElementById('mova-universal-panel')?.remove();
  const panel=e('section','',document.getElementById('lesson-view').parentElement);panel.id='mova-universal-panel';panel.className='view active';document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v===panel));
@@ -144,12 +144,12 @@ window.movaRememberCourse=remember;
 async function refreshHome(){const uid=context.currentUser,run=++homeRun,lang=window.movaCourseLanguage,owner=window.movaCourseOwner||window.movaStaffRole==='owner';const current=()=>run===homeRun&&uid===context.currentUser&&lang===window.movaCourseLanguage&&!window.movaCourseOwner&&window.movaStaffRole!=='owner';
 if(legacyHead)legacyHead.style.setProperty('display','none','important');if(legacyCard)legacyCard.style.setProperty('display','none','important');continuation.replaceChildren();continuation.hidden=true;if(!uid||owner||!lang)return;
 const {e,b}=window.MovaLessonCore,store=window.MovaLearningStore.create(context.client),marks=opened();
-const q=await context.client.from('courses').select('id,title,language,level,total_days,published').eq('published',true).eq('language',lang);if(!current())return;
+const q=await context.client.from('courses').select('id,title,language,level,total_days,published').eq('published',true);if(!current())return;
 if(q.error){continuation.hidden=false;e('p','No se pudieron cargar tus cursos.',continuation);return}
 const items=[];
 for(const course of q.data||[]){if(!current())return;try{
 let percent=0,next=1,label='',started=!!marks[course.id],open;
-if(course.id===ruId){const p=window.MovaLessonCore.russianCourseProgress(k=>localStorage.getItem(k));percent=p.percent;next=window.movaNextDay?.()||1;started=started||p.counts.some(Boolean)||!!localStorage.getItem('mova-last-day');open=()=>{remember(ruId);activeCourse=0;activeDay=window.movaNextDay?.()||1;renderLesson();show('lesson')}}
+if(course.id===ruId){const p=window.MovaLessonCore.russianCourseProgress(k=>localStorage.getItem(k));percent=p.percent;next=window.movaNextDay?.()||1;started=started||p.counts.some(Boolean)||!!localStorage.getItem('mova-last-day');open=async()=>{if(window.movaCourseLanguage!=='ru')await window.movaChooseLanguage('ru');remember(ruId);activeCourse=0;activeDay=window.movaNextDay?.()||1;renderLesson();show('lesson')}}
 else{const result=await store.readAll('answers',{userId:uid,courseId:course.id,columns:'day,task,correct',isCurrent:current});if(!current())return;if(result.error)continue;started=started||result.data.length>0;if(!started)continue;
 const lessons=await context.client.from('mova_language_lessons').select('day,content').eq('course_id',course.id).order('day');if(!current())return;if(lessons.error)continue;
 const answers=new Map(result.data.map(x=>[x.day+':'+x.task,x]));
