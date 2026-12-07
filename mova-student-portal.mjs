@@ -52,7 +52,7 @@ if(!valid())return;root.replaceChildren();if(a.error){root.textContent='No se pu
 const el=(tag,t,p)=>{const x=document.createElement(tag);x.textContent=t||'';p.append(x);return x};
 const search=el('input','',root);search.hidden=!!student;search.placeholder='Buscar alumno';search.style.cssText='width:100%;padding:12px;margin:12px 0;border-radius:12px';
 const list=el('div','',root);
-for(const u of a.data.filter(x=>x.user_id!==uid&&(!student||x.user_id===student))){
+for(const u of a.data.filter(x=>![uid,'ca96ec25-cec1-46a8-81c0-079b16bfe5a4','4005b095-3761-4ad4-bbea-257d69dd23d1'].includes(x.user_id)&&(!student||x.user_id===student))){
 const name=profiles.data?.find(p=>p.id===u.user_id)?.full_name||u.email;
 const card=el('article','',list);card.className='op-card';card.dataset.search=(name+' '+u.email).toLowerCase();
 if(!student){el('h3',name,card);el('p',u.email,card);}
