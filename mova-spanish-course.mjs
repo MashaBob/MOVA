@@ -77,8 +77,8 @@ function play(s){
  }
 }
 function voice(s){
- if(!alive())return;gameBody.replaceChildren();button(gameBody,'← Все локации',home);room(s);
- const parent=e('section','',gameBody);e('p','Разыграй ситуацию: '+s.ru+'. Ответь на вопросы NIKA по-испански.',parent);
+ if(!alive())return;gameBody.replaceChildren();button(gameBody,'← Все локации',home);const scene=e('div','',gameBody);const parent=e('section','',gameBody);
+ if(d===29&&window.MovaLessonWorld?.mountVoice){parent.hidden=true;window.MovaLessonWorld.mountVoice(scene,{lang:'es',kind:s.id,isCurrent:()=>alive()&&scene.isConnected,onTalk:()=>{parent.hidden=false;parent.scrollIntoView({block:'nearest',behavior:'smooth'})}})}else{scene.remove();room(s);gameBody.append(parent)}e('p','Разыграй ситуацию: '+s.ru+'. Ответь на вопросы NIKA по-испански.',parent);
  const status=e('p','Готова к разговору',parent),transcript=e('div','',parent),player=e('audio','',parent);
  player.autoplay=true;player.setAttribute('playsinline','');
  window.MovaNikaVoice.mount({parent,root:modal,player,status,transcript,button,element:e,readOnly:review,isCurrent:()=>alive()&&parent.isConnected&&!game.hidden,language:'ru',getSession:async()=>(await context.client.auth.getSession()).data.session,instructions:'Ты NIKA, преподаватель испанского A1 для русскоязычного ученика. Играй роль '+s.role+' в локации '+s.title+'. Общайся на мексиканском испанском. Задавай по одному вопросу, исправляй ошибки по-русски. Не выдавай медицинских рекомендаций. Тренируй бытовые ситуации.',firstPrompt:'Кратко объясни по-русски ситуацию '+s.ru+' и задай первый вопрос на испанском.',minimumTurns:3,onComplete:async()=>{
