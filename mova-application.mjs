@@ -1,4 +1,4 @@
-import {installLocale} from './mova-interface-locale.mjs?v=preview4';
+import {installLocale} from './mova-interface-locale.mjs?v=studio2';
 import './mova-lesson-world.mjs?v=20';
 import {installQuests} from './mova-quests.mjs?v=31';
 import {installNikaTutor} from './mova-nika-tutor.mjs?v=1';
@@ -6,10 +6,10 @@ import {installAssessment} from './mova-assessment.mjs?v=1';
 /** Точка входа приложения: авторизация и подключение модулей. */
 import {installAdmin} from './mova-admin.mjs?v=2';
 import {installBilling} from './mova-billing.mjs?v=3';
-import {installStudentPortal} from './mova-student-portal.mjs?v=6';
+import {installStudentPortal} from './mova-student-portal.mjs?v=7';
 import {installLearningSync} from './mova-learning-sync.mjs?v=6';
 import {installSpanishCourse} from './mova-spanish-course.mjs?v=18';
-import {installUniversalCourses} from './mova-universal-courses.mjs?v=22';
+import {installUniversalCourses} from './mova-universal-courses.mjs?v=23';
 
 const button=document.getElementById('mova-account-button'),dialog=document.getElementById('mova-account-dialog'),form=document.getElementById('mova-account-form'),status=document.getElementById('mova-account-status'),logout=document.getElementById('mova-account-logout');
 const guardianAttempt=()=>globalThis.crypto?.randomUUID?.()||Math.random().toString(36).slice(2);function guardian(event,attempt,code='none'){try{const ua=navigator.userAgent;const platform=/iPhone|iPad|iPod/.test(ua)?'ios':/Android/.test(ua)?'android':/Windows|Macintosh|Linux/.test(ua)?'desktop':'other';const browser=/Edg/.test(ua)?'edge':/Chrome|CriOS/.test(ua)?'chrome':/Firefox|FxiOS/.test(ua)?'firefox':/Safari/.test(ua)?'safari':'other';fetch('/api/guardian-event',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({event,attempt,code,platform,browser}),keepalive:true}).catch(()=>{})}catch{}}let client,currentUser=null,accountMode='login',authSubmitting=false;
