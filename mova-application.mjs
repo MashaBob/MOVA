@@ -1,5 +1,5 @@
-import './mova-lesson-world.mjs?v=12';
-import {installQuests} from './mova-quests.mjs?v=23';
+import './mova-lesson-world.mjs?v=13';
+import {installQuests} from './mova-quests.mjs?v=24';
 import {installNikaTutor} from './mova-nika-tutor.mjs?v=1';
 import {installAssessment} from './mova-assessment.mjs?v=1';
 /** Точка входа приложения: авторизация и подключение модулей. */
