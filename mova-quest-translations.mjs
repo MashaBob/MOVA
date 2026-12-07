@@ -1,7 +1,7 @@
 /* Reviewed human-authored bilingual quest text; no answer keys or external translation service. */
 export const translations={
   "es": {
-    "31 de diciembre. Una antigua casa familiar en San Luis Potosí. A las once, desaparece la estrella de plata. Una grabación de la abuela advierte: «No confíes en las apariencias. Sigue mis pistas antes de medianoche».": "31 декабря. Старый семейный дом в Сан-Луис-Потоси. В одиннадцать исчезает серебряная звезда. Запись бабушки предупреждает: «Не доверяй внешнему виду. Следуй моим подсказкам до полуночи».",
+    "31 de diciembre. Una antigua casa familiar en Ciudad de México. A las once, desaparece la estrella de plata. Una grabación de la abuela advierte: «No confíes en las apariencias. Sigue mis pistas antes de medianoche».": "31 декабря. Старый семейный дом в Мехико. В одиннадцать исчезает серебряная звезда. Запись бабушки предупреждает: «Не доверяй внешнему виду. Следуй моим подсказкам до полуночи».",
     "La estrella nunca fue robada: la abuela preparó un recorrido para que nadie olvidara las historias de la familia. En el último cofre también hay cartas de todos los que celebraron aquí. Devuelve la estrella al árbol y decide cómo compartir el recuerdo.": "Звезду никто не украл: бабушка подготовила маршрут, чтобы никто не забыл семейные истории. В последнем сундуке также лежат письма всех, кто праздновал здесь. Верни звезду на ёлку и реши, как поделиться воспоминаниями.",
     "Leer las cartas a toda la familia": "Прочитать письма всей семье",
     "Guardar las cartas para la próxima generación": "Сохранить письма для следующего поколения",
