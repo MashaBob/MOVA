@@ -54,3 +54,10 @@
 #quests-view .quest3d-objects{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 #quests-view .quest3d-objects button{font:inherit;font-size:13px;padding:8px;border-radius:8px;border:1px solid #89aeb1;background:transparent;color:inherit}
 #quests-view .quest3d-frame.door-opening{animation:questFade .85s ease-in reverse}
+
+#quests-view .quest-levels,#quests-view .quest-case{margin:16px 0;padding:18px;border:1px solid #8cc6cb;border-radius:16px}
+#quests-view .quest-levels button{margin:4px;background:transparent;color:inherit}
+#quests-view .quest-levels .quest-level-active{background:#087c85;color:#fff}
+#quests-view .quest-evidence{padding:12px 0;border-top:1px solid #9acbd160;overflow-wrap:anywhere}
+#quests-view .quest-evidence form{display:flex;flex-wrap:wrap;gap:8px}
+#quests-view .quest-evidence input{min-width:0;flex:1 1 140px;padding:12px;border-radius:10px;border:1px solid #8cc6cb;font:inherit}
