@@ -74,7 +74,7 @@ export async function mountQuest3D(host,{room,lang,objects,kind,onInspect,isCurr
  for(const x of [-4.25,-1.35]){for(let i=0;i<5;i++)box(.11,1.95,.13,ru?0x713c3d:0x845f3c,x+i*.075,1.95,-5.55)}
 
  }else{
- const outdoor=kind==='street'||kind==='market'||kind==='square';scene.background=new T.Color(ru?0x142d4d:0x28304a);scene.fog=new T.Fog(scene.background,22,43);camera.far=65;camera.updateProjectionMatrix();
+ const life=kind.startsWith('life-')?kind.slice(5):null;const outdoor=kind==='street'||kind==='market'||kind==='square'||life==='city';scene.background=new T.Color(ru?0x142d4d:0x28304a);scene.fog=new T.Fog(scene.background,22,43);camera.far=65;camera.updateProjectionMatrix();
  scene.add(new T.HemisphereLight(0x9ebfef,0x6b5848,2.0));const ambient=new T.DirectionalLight(0xa8c5f5,1.4);ambient.position.set(-4,12,6);scene.add(ambient);
  box(30,.2,30,ru&&outdoor?0xb1c1ca:0x777265,0,-.12,0);
  const pavement=kind==='street'?0x353b43:0x8f8072;
@@ -96,12 +96,18 @@ export async function mountQuest3D(host,{room,lang,objects,kind,onInspect,isCurr
  if(!outdoor){box(15,4.5,.25,0xc8b69d,0,2.25,-7);box(.25,4.5,16,0xb8a38b,-7.5,2.25,0);box(.25,4.5,16,0xb8a38b,7.5,2.25,0);box(15,.18,16,0x706553,0,4.5,0);for(let i=0;i<5;i++){const z=-6+i*2.7;for(const x of [-5.8,5.8]){cyl(.29,.38,4.3,0xe2d4b9,x,2.15,z);box(.8,.2,.8,0xe5d4ad,x,4.2,z)}light(0,3.9,z,12)}
  if(kind==='metro'){box(13,.15,2.8,0x293238,0,-.01,-5.2);for(const z of [-5.8,-4.6])box(14,.05,.08,0xb5b7b3,0,.1,z);const train=group(-9,0,-5.2);for(let i=0;i<3;i++){box(4.1,2.2,2.25,0x527a98,i*4.2,1.25,0,train);for(let j=0;j<3;j++)box(.85,.7,.025,0xd3e1e3,i*4.2-1.35+j*1.3,1.58,1.14,train)}hit(train,'ride');cars.push(train)}
  else if(kind==='arcade'){stall(-4,2,'СУВЕНИРЫ',0x795939);stall(4,2,'ЧАЙ',0x3b6d79);stall(-4,-3,'ГУМ',0x8d3747);stall(4,-3,'ПОДАРКИ',0x386d58);fir(0,-5)}
+ else if(life){
+ const signNames={hotel:ru?'ГОСТИНИЦА':'HOTEL',airport:ru?'РЕГИСТРАЦИЯ':'DOCUMENTACIÓN',station:ru?'КАССА':'TAQUILLA',shop:ru?'МАГАЗИН':'TIENDA',pharmacy:ru?'АПТЕКА':'FARMACIA',cinema:ru?'КИНО':'CINE',friends:ru?'КАФЕ':'CAFÉ',cafe:ru?'КАФЕ':'CAFÉ',restaurant:ru?'РЕСТОРАН':'RESTAURANTE'};
+ label(signNames[life]||'MOVA',0,3.45,-6.8,4,.8);
+ if(['hotel','airport','station','cinema','pharmacy','shop'].includes(life)){const counter=group(0,0,-3.4);box(5,1.05,.9,0x3b6c73,0,.525,0,counter);box(5.1,.1,1.05,0xd7ccaf,0,1.1,0,counter);for(const x of [-1.6,1.6]){box(.45,.32,.08,0x30424e,x,1.45,-.1,counter);box(.07,.25,.08,0x45515a,x,1.24,-.1,counter)}obstacle(0,-3.4,5,1);if(life==='airport'||life==='station'){label(ru?'ВЫЛЕТЫ · 12:40 · 15:20':'SALIDAS · 12:40 · 15:20',0,2.6,-6.7,4.7,.65);for(let i=0;i<5;i++){const g=group(-5.5,0,-4+i*1.6);box(.65,.68,.36,0x465a67,0,.35,0,g);box(.22,.18,.055,0x8b9da1,0,.8,0,g);for(const a of [-1,1])sphere(.08,0x252a30,a*.2,.09,.14,g)}}else if(life==='shop'||life==='pharmacy'){for(const x of [-4.8,4.8]){const g=cabinet(x,-4.7,2.3,2.5);for(let j=0;j<9;j++)box(.18,.26,.12,[0xe5d9c8,0x79aaa3,0xa78663][j%3],-.9+j*.22,1.6,.3,g)}}else if(life==='hotel'){for(const x of [-4.5,4.5]){box(1.8,.46,.9,0x947863,x,.33,1.4);box(1.8,.62,.2,0x947863,x,.7,.99)}}}
+ else{for(const x of [-3.7,3.7])for(const z of [-2,1.5]){const g=table(x,z,1.35,1.25,.82);cyl(.15,.13,.045,0xf4e6c7,0,.91,0,g);cyl(.09,.08,.19,0xe6d4b8,.3,.99,0,g);for(const a of [-1,1]){box(.48,.1,.5,0x8b6344,x+a*.95,.46,z);box(.12,.6,.5,0x8b6344,x+a*1.15,.78,z)}}}
+ }
  else{for(const x of [-3.5,3.5]){const t=table(x,-1,1.4,1.4,.82);cyl(.13,.1,.2,0xf5e3c6,x,.99,-1);cyl(.19,.17,.035,0xf5e3c6,x,.88,-1);obstacle(x,-1,1.4,1.4)}}
  }
- const witness=person(-1.9,-2.3,ru?0x314b67:0x9c5544,'npc');people.push({...witness,stationary:true});label(objects.find(o=>o[0]==='npc')?.[1]||'',-1.9,2.15,-2.3,2,.43);
+ const witness=person(life?0:-1.9,life?-2.55:-2.3,ru?0x314b67:0x9c5544,'npc');people.push({...witness,stationary:true});label(objects.find(o=>o[0]==='npc')?.[1]||'',life?0:-1.9,2.15,life?-2.55:-2.3,2,.43);
  for(let i=0;i<(kind==='market'||kind==='arcade'?9:5);i++)people.push(person(-5+(i%5)*2.5,-4.5+i%2+Math.floor(i/5)*3.4,[0x486c7d,0x7a5149,0x526d58,0x98764c][i%4]));
  const board=group(2.9,0,-2.7);box(.12,2.1,.12,0x584b3b,0,1.05,0,board);label(objects.find(o=>o[0]==='sign')?.[2]||'',0,2.05,.05,2.8,.7,board);hit(board,'sign');
- const t=table(3.1,1.8,1.7,.85,.85);hit(note(0,.94,0,t),'note');if(kind!=='street')safe(3.1,0,2.8);
+ if(!life){const t=table(3.1,1.8,1.7,.85,.85);hit(note(0,.94,0,t),'note');if(kind!=='street')safe(3.1,0,2.8)}
  const exit=group(0,0,-6.5);box(2.4,.14,.18,0x9a8267,0,2.7,0,exit);for(const a of [-1,1])box(.14,2.7,.18,0x9a8267,a*1.1,1.35,0,exit);label(ru?'ДАЛЬШЕ →':'SIGUIENTE →',0,2.25,.13,2.2,.5,exit);hit(exit,'door');
  }
  host.replaceChildren();host.classList.add('quest3d');const frame=document.createElement('div');frame.className='quest3d-frame';host.append(frame);frame.append(renderer.domElement);renderer.domElement.setAttribute('aria-label',ru?'Трёхмерная комната':'Habitación tridimensional');renderer.domElement.tabIndex=0;
