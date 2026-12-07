@@ -20,5 +20,5 @@ test('Spanish answers are upserted with user, course, day and task identity',()=
 test('Spanish day switching preserves the same answer map and allows every day',()=>{
  assert.match(course,/function chooseDay\(day\)\{if\(!valid\(\)\|\|!dayButtons\.has\(day\)\)return;/);
  assert.match(course,/item\.button\.disabled=false/);
- assert.match(course,/answers\.set\(d\+': '\+k,record\)/);
+ assert.match(course,/answers\.set\(d\+':'\+k,record\)/);
 });
