@@ -4,7 +4,7 @@ let draftChannel=null,draftEpoch=0,draftSending=false;
 const draftRoot=document.getElementById('lesson-content');
 const draftDay=()=>typeof activeCourse!=='undefined'&&activeCourse===0&&Number.isInteger(activeDay)&&activeDay>=1&&activeDay<=30?activeDay:0;
 const draftFields=()=>Array.from(draftRoot.querySelectorAll('textarea,input:not([type]),input[type="text"],input[type="number"],input[type="search"]')).filter(el=>!el.closest('[data-russian-editor]'));
-const draftStore=d=>'mova-live-drafts-'+d;
+const draftStore=d=>'mova-live-drafts-'+(context.currentUser||'signed-out')+'-'+d;
 function draftRead(d){try{return JSON.parse(localStorage.getItem(draftStore(d))||'{}')||{}}catch{return {}}}
 function draftWrite(d,a){localStorage.setItem(draftStore(d),JSON.stringify(a))}
 function draftKey(el,i){const section=el.closest('.lesson-block,section');if(!section)return 'field-'+i;const title=section.dataset.movaOriginalTitle||section.querySelector('h3,h2,h4')?.textContent||'';const fields=draftFields().filter(x=>x.closest('.lesson-block,section')===section);let hash=2166136261;for(const c of title){hash=Math.imul(hash^c.charCodeAt(0),16777619)}return 'field-v2-'+(hash>>>0).toString(36)+'-'+fields.indexOf(el)}
@@ -35,7 +35,7 @@ async function syncMovaBlocks(){
  if(local.size)window.MovaLessonCore.persistCompleted({done:local,count:cloudTotals[d-1],storageKey:cloudKey(d)});
  }
  if(pending.length){const result=await window.MovaLearningStore.create(context.client).save('blocks',pending);if(result.error)throw result.error;}
- if(context.currentUser===uid){const snapshot=JSON.stringify(Array.from({length:30},(_,i)=>cloudRead(i+1).slice().sort((a,b)=>a-b)));if(cloudAccount!==uid||cloudSnapshot!==snapshot){cloudAccount=uid;cloudSnapshot=snapshot;window.movaRefreshContinue?.();window.dispatchEvent(new Event('mova-progress-synced'));if(typeof movaRefreshProgress==='function')movaRefreshProgress();}}
+ if(context.currentUser===uid){const snapshot=JSON.stringify(Array.from({length:30},(_,i)=>cloudRead(i+1).slice().sort((a,b)=>a-b)));if(cloudAccount!==uid||cloudSnapshot!==snapshot){cloudAccount=uid;cloudSnapshot=snapshot;window.movaRefreshContinue?.();window.dispatchEvent(new Event('mova-progress-synced'));if(draftDay()&&document.getElementById('lesson-view')?.classList.contains('active')){const done=new Set(cloudRead(draftDay()));draftRoot.querySelectorAll('[data-block]').forEach(el=>{const n=Number(el.dataset.block);if(done.has(n))el.classList.add('completed');});restoreDrafts();}if(typeof movaRefreshProgress==='function')movaRefreshProgress();}}
  }catch(e){console.warn('MOVA cloud sync:',e.message)}finally{cloudBusy=false}
 }
 setInterval(syncMovaBlocks,10000);
