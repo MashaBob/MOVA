@@ -2,7 +2,7 @@ const rows=[["Inicio","Главная","Головна","Home","Home"],["Mis cur
 const langs=['es','ru','uk','en','it'];
 const names=['Español','Русский','Українська','English','Italiano'];
 const labels=['Idioma de interfaz','Язык интерфейса','Мова інтерфейсу','Interface language','Lingua dell’interfaccia'];
-rows.push(["Tu escuela de idiomas,","Твоя языковая школа,","Твоя мовна школа,","Your language school,","La tua scuola di lingue,"],["en un solo lugar.","всё в одном месте.","усе в одному місці.","all in one place.","tutto in un unico posto."],["Hola","Привет","Привіт","Hello","Ciao"]);const dictionary=new Map(rows.map(row=>[row[0],row]));
+rows.push(["Tu escuela de idiomas,","Твоя языковая школа,","Твоя мовна школа,","Your language school,","La tua scuola di lingue,"],["en un solo lugar.","всё в одном месте.","усе в одному місці.","all in one place.","tutto in un unico posto."],["Hola","Привет","Привіт","Hello","Ciao"]);rows.push(["MOVA · APRENDE A TU RITMO","MOVA · УЧИСЬ В СВОЁМ ТЕМПЕ","MOVA · НАВЧАЙСЯ У СВОЄМУ ТЕМПІ","MOVA · LEARN AT YOUR OWN PACE","MOVA · IMPARA AL TUO RITMO"],["Continuar aprendiendo →","Продолжить обучение →","Продовжити навчання →","Continue learning →","Continua a studiare →"]);const dictionary=new Map(rows.map(row=>[row[0],row]));
 export function installLocale(context){
  let locale='es',uid=null,select,caption;
  const translate=(key)=>dictionary.get(key)?.[langs.indexOf(locale)]||key;
