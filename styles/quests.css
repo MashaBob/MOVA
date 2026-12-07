@@ -14,3 +14,15 @@
 #quests-view .quest-note{font-size:.9em;opacity:.8}
 #quests-view progress{width:100%;accent-color:#6de1d7}
 @media(max-width:600px){#quests-view .quest-map{grid-template-columns:repeat(2,minmax(0,1fr))}#quests-view .quest-scene{padding:16px}}
+
+#quests-view .escape-scene{position:relative;aspect-ratio:1000/620;overflow:hidden;border:1px solid #bd9867;border-radius:17px;background:#182b35;box-shadow:0 14px 30px #07192340}
+#quests-view .escape-scene svg{display:block;width:100%;height:100%}
+#quests-view .escape-hotspot{position:absolute;transform:translate(-50%,-50%);width:36px;height:36px;border:2px solid #ffe5ad;border-radius:50%;background:#182b35d9;color:#fff7db;box-shadow:0 0 17px #ffd47caa;font-size:24px;line-height:1;padding:0;cursor:pointer;touch-action:manipulation}
+#quests-view .escape-hotspot:focus-visible{outline:3px solid #fff}
+#quests-view .escape-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#quests-view .escape-bar p{margin:0;font-weight:600}
+#quests-view .escape-inspect{margin-top:14px;padding:18px;border:1px solid #8cc6cb;border-radius:15px}
+#quests-view .escape-label{font-weight:700}
+#quests-view .escape-inspect form{display:flex;flex-wrap:wrap;gap:8px}
+#quests-view .escape-inspect input{min-width:0;flex:1;border:1px solid #8cc6cb;border-radius:10px;padding:12px;font:inherit}
+@media(max-width:600px){#quests-view .escape-hotspot{width:30px;height:30px;font-size:20px}#quests-view .escape-inspect{padding:13px}}
