@@ -88,3 +88,25 @@
 .mova-life-world .quest3d-objects button{font:inherit;font-size:13px;padding:8px;border-radius:8px;border:1px solid #89aeb1;background:transparent;color:inherit}
 .mova-life-world .quest3d-frame.door-opening{animation:questFade .85s ease-in reverse}
 .mova-life-world{min-width:0;max-width:100%;margin:12px 0}.mova-life-dialog{padding:14px;border:1px solid #8cc6cb;border-radius:15px;margin:12px 0}.mova-life-dialog summary{cursor:pointer;font-weight:700;padding:10px;border:1px solid #62b9bf;border-radius:9px}.mova-life-dialog form{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.mova-life-dialog input{min-width:0;flex:1 1 180px;padding:12px;border-radius:10px;border:1px solid #8cc6cb;font:inherit}.quest-train-cabin{padding:12px;border:1px solid #8cc6cb;border-radius:12px}
+
+/* In-game HUD, accessible overlay and touch movement */
+#quests-view .quest-game-shell{position:relative;isolation:isolate;min-width:0;background:#142b35;border-radius:18px;overflow:hidden}
+#quests-view .quest-game-stage{position:relative;min-width:0}
+#quests-view .quest-game-menu{position:absolute;z-index:5;top:9px;left:9px;right:9px;display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end;pointer-events:none}
+#quests-view .quest-game-menu button,#quests-view .quest-overlay-head button{pointer-events:auto;background:#142b35ed;color:#fff;border:1px solid #8cc6cb;padding:8px 10px;margin:0;font-size:13px;min-height:38px}
+#quests-view .quest-game-overlay{position:absolute;z-index:7;inset:0;background:rgba(15,34,42,.96);color:#fff;display:flex;flex-direction:column;padding:12px;border-radius:16px;overflow:hidden}
+#quests-view .quest-game-overlay[hidden],#quests-view .quest-overlay-body>[hidden]{display:none!important}
+#quests-view .quest-overlay-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:none}
+#quests-view .quest-overlay-head h3{color:inherit;margin:0}
+#quests-view .quest-overlay-body{overflow:auto;overscroll-behavior:contain;flex:1;min-height:0;padding:4px}
+#quests-view .quest-overlay-body .quest-room{min-height:65px;padding:10px}
+#quests-view .quest-overlay-body .quest-case,#quests-view .quest-overlay-body .escape-inspect{margin:0;color:inherit}
+#quests-view .quest-overlay-body input{background:#f5fafb;color:#142b35}
+#quests-content.quest-expanded .quest-game-shell{position:fixed;inset:0;z-index:2147483000;border-radius:0;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#quests-content.quest-expanded .quest-game-stage{flex:1;min-height:0;overflow:auto}
+#quests-content.quest-expanded .quest3d-frame{height:calc(100dvh - 110px);max-height:none;border-radius:0;border:0}
+body.quest-playing-expanded{overflow:hidden}
+.quest-joystick{display:none;position:absolute;left:18px;bottom:42px;width:108px;height:108px;border-radius:50%;background:#1026308c;border:2px solid #e4f3ef80;touch-action:none;user-select:none;z-index:3;place-items:center}
+.quest-joystick-thumb{display:block;width:44px;height:44px;border-radius:50%;background:#c4e6e1bd;border:2px solid #fff9;pointer-events:none}
+@media(pointer:coarse){#quests-view .quest3d-controls,.mova-life-world .quest3d-controls{display:none}.quest-joystick{display:grid}#quests-view .quest3d-hud,.mova-life-world .quest3d-hud{left:140px;font-size:10px;bottom:10px}#quests-view .quest-game-menu button{font-size:12px;padding:7px}#quests-content.quest-expanded .quest3d-frame{height:calc(100dvh - 60px)}}
+@media(max-width:600px){#quests-view .quest-game-overlay{padding:8px}#quests-view .quest-game-menu{gap:4px;top:6px;right:6px;left:6px}}
