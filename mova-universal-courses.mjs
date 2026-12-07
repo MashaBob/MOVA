@@ -28,6 +28,7 @@ const template=()=>({format:window.MovaUniversalEngine.FORMAT,title:'Mi curso',l
 function downloadPackage(p,name='mova-course'){const url=URL.createObjectURL(new Blob([JSON.stringify(p,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name.replace(/[^a-zA-Z0-9_-]/g,'-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 async function readPackage(course){const q=await context.client.from('mova_language_lessons').select('day,content').eq('course_id',course.id).order('day');if(q.error)throw q.error;window.MovaUniversalEngine.validateRows(course,q.data);return {format:window.MovaUniversalEngine.FORMAT,title:course.title,language:course.language,level:course.level,description:course.description||'',lessons:q.data.map(r=>r.content)}}
 function courseImportUI(grid){
+ const {e,b}=window.MovaLessonCore;
  const card=e('article','',grid);card.className='course-card';e('h3','Crear / importar curso',card);e('p','Crea un borrador desde un archivo JSON o pega el contenido. La comprobación no modifica la base de datos.',card);
  const file=e('input','',card);file.type='file';file.accept='.json,application/json';
  const editor=e('textarea','',card);editor.placeholder='Pega aquí el paquete JSON del curso';editor.rows=10;editor.style.cssText='width:100%;box-sizing:border-box;font-family:monospace';const status=e('p','',card);status.setAttribute('role','status');const preview=e('div','',card);let epoch=0;
