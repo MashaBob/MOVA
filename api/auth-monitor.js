@@ -10,6 +10,13 @@ module.exports = async function(req,res){
  // Do not activate until trusted client-IP forwarding and rate limiting are verified.
  if(process.env.MOVA_AUTH_MONITOR_ENABLED!=='true')return res.status(503).json({error:'monitor_not_enabled'});
  try{
+ const ip=req.headers['x-vercel-forwarded-for'];
+ const secret=process.env.MOVA_AUTH_RATE_SECRET;
+ if(typeof ip!=='string'||!require('node:net').isIP(ip.trim())||!secret||secret.length<32)return res.status(503).json({error:'rate_limit_unavailable'});
+ const hash=require('node:crypto').createHmac('sha256',secret).update(ip.trim()).digest('hex');
+ const limit=await fetch(url+'/rest/v1/rpc/mova_auth_rate_check',{method:'POST',headers:{apikey:service,Authorization:'Bearer '+service,'Content-Type':'application/json'},body:JSON.stringify({p_source_hash:hash}),signal:AbortSignal.timeout(3000)});
+ if(!limit.ok)return res.status(503).json({error:'rate_limit_unavailable'});
+ if(await limit.json()!==true){res.setHeader('Retry-After','60');return res.status(429).json({error:'rate_limit_exceeded'});}
  const response=await fetch(url+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:JSON.stringify({email,password}),signal:AbortSignal.timeout(10000)});
  const data=await response.json();
  const successful=response.ok&&!!data.access_token;
