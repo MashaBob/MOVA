@@ -1,7 +1,7 @@
 import {extendCity} from './mova-quest-city-data.mjs?v=3';
 import {translations} from './mova-quest-translations.mjs?v=2';
 import {puzzlesFor,investigations} from './mova-quest-investigation.mjs?v=2';
-import {mountQuest3D} from './mova-quest-3d.mjs?v=20';
+import {mountQuest3D} from './mova-quest-3d.mjs?v=21';
 import {stories} from './mova-quest-stories.mjs?v=4';
 extendCity(stories,investigations,translations);
 Object.assign(translations.ru,{'За стеклом идёт снег, а в тёплой комнате цветут растения. На столике лежит красная лента.':'Nieva detrás del cristal y las plantas florecen en la habitación cálida. Hay una cinta roja en la mesita.','Осмотри цветы, ленту и подставку с горшками.':'Examina las flores, la cinta y el soporte de macetas.','Цветущие растения':'Plantas con flores','На растениях красные цветы.':'Las plantas tienen flores rojas.','Красная лента':'Cinta roja','На столике лежит красная лента.':'Hay una cinta roja en la mesita.','Подставка для цветов':'Soporte de macetas','Под горшком ключ и красная лента.':'Debajo de la maceta hay una llave y una cinta roja.','Земля сухая. Растение нужно полить.':'La tierra está seca. Hay que regar la planta.','Какого цвета цветы?':'¿De qué color son las flores?','Что лежит на столике?':'¿Qué hay en la mesita?','Что лежит под горшком кроме ключа?':'¿Qué hay debajo de la maceta además de la llave?','Посмотри на растения.':'Mira las plantas.','Осмотри столик.':'Examina la mesita.'});
