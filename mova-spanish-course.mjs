@@ -56,14 +56,14 @@ function room(s){
  const desk=e('div','NIKA · '+s.role,banner);desk.style.cssText='position:absolute;bottom:20px;left:12%;width:76%;padding:20px 0;background:#267c83;color:white;border-radius:8px';
 }
 function play(s){
- if(!alive())return;gameBody.replaceChildren();button(gameBody,'← Все локации',home);room(s);
+ if(!alive())return;gameBody.replaceChildren();button(gameBody,'← Все локации',home);if(d!==29||!window.MovaLessonWorld)room(s);
  const step=stepOf(s);
  if(step>=s.questions.length){
  e('h3','✓ Миссия выполнена',gameBody);button(gameBody,'🎙 Поговорить с NIKA',()=>voice(s));
  button(gameBody,'Повторить миссию',async()=>{try{await saveArtifact(d,'game',key(s),{...read(s),step:0,score:0,total:s.questions.length});if(alive())play(s)}catch{e('p','Ошибка сохранения',gameBody)}});
  return;
  }
- const q=s.questions[step];e('p','Вопрос '+(step+1)+' / '+s.questions.length,gameBody);e('h3',q.question,gameBody);
+ const q=s.questions[step];e('p','Вопрос '+(step+1)+' / '+s.questions.length,gameBody);if(d===29&&window.MovaLessonWorld){window.MovaLessonWorld.mount(gameBody,{lang:'es',kind:s.id,question:q.question,translation:q.translation,options:q.options,correct:q.correct,isCurrent:()=>alive()&&!game.hidden,onCorrect:async()=>{await saveArtifact(d,'game',key(s),{...read(s),step:step+1,score:step+1,total:s.questions.length});if(alive())play(s)}});return;}e('h3',q.question,gameBody);
  button(gameBody,'🔊 Прослушать',()=>audio(q.question));button(gameBody,'Показать перевод',()=>e('p',q.translation,gameBody));
  const feedback=e('p','Выбери подходящий ответ',gameBody),opts=e('div','',gameBody);let busy=false;
  for(const i of shuffle([0,1,2])){
