@@ -1,7 +1,7 @@
 import {extendCity} from './mova-quest-city-data.mjs?v=3';
 import {translations} from './mova-quest-translations.mjs?v=2';
 import {puzzlesFor,investigations} from './mova-quest-investigation.mjs?v=1';
-import {mountQuest3D} from './mova-quest-3d.mjs?v=11';
+import {mountQuest3D} from './mova-quest-3d.mjs?v=12';
 import {stories} from './mova-quest-stories.mjs?v=3';
 extendCity(stories,investigations,translations);
 const familyData={
