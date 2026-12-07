@@ -6,7 +6,7 @@ import {installAssessment} from './mova-assessment.mjs?v=1';
 import {installAdmin} from './mova-admin.mjs?v=1';
 import {installBilling} from './mova-billing.mjs?v=3';
 import {installStudentPortal} from './mova-student-portal.mjs?v=5';
-import {installLearningSync} from './mova-learning-sync.mjs?v=5';
+import {installLearningSync} from './mova-learning-sync.mjs?v=6';
 import {installSpanishCourse} from './mova-spanish-course.mjs?v=15';
 import {installUniversalCourses} from './mova-universal-courses.mjs?v=21';
 
