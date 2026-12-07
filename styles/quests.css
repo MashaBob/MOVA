@@ -43,3 +43,14 @@
 #quests-view .quest-voice audio{max-width:100%}
 #quests-view .quest-hero .quest-button{margin:5px}
 @media(prefers-reduced-motion:reduce){#quests-view .escape-player{transition:none}#quests-view .door-opening svg,#quests-view .door-opening:after{animation:none}}
+
+#quests-view .quest3d-host{width:100%;min-width:0}
+#quests-view .quest3d-frame{position:relative;overflow:hidden;width:100%;height:clamp(260px,56dvh,580px);border:1px solid #ad8b59;border-radius:18px;background:#152631}
+#quests-view .quest3d-frame canvas{display:block;width:100%;height:100%;outline:none}
+#quests-view .quest3d-hud{position:absolute;bottom:8px;left:8px;right:8px;padding:8px 12px;border-radius:9px;background:#08131bc9;color:#fff;font-size:12px;pointer-events:none;text-align:center}
+#quests-view .quest3d-controls{display:grid;grid-template-columns:repeat(3,54px);grid-template-rows:repeat(2,44px);gap:6px;justify-content:center;margin:12px 0;touch-action:none}
+#quests-view .quest3d-controls button{border-radius:10px;background:#173c46;color:#fff;border:1px solid #729a9c;font-size:22px;touch-action:none;user-select:none}
+#quests-view .quest3d-controls button:first-child{grid-column:2}#quests-view .quest3d-controls button:nth-child(2){grid-column:1;grid-row:2}#quests-view .quest3d-controls button:nth-child(3){grid-column:2;grid-row:2}#quests-view .quest3d-controls button:nth-child(4){grid-column:3;grid-row:2}
+#quests-view .quest3d-objects{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+#quests-view .quest3d-objects button{font:inherit;font-size:13px;padding:8px;border-radius:8px;border:1px solid #89aeb1;background:transparent;color:inherit}
+#quests-view .quest3d-frame.door-opening{animation:questFade .85s ease-in reverse}
