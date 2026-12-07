@@ -26,3 +26,20 @@
 #quests-view .escape-inspect form{display:flex;flex-wrap:wrap;gap:8px}
 #quests-view .escape-inspect input{min-width:0;flex:1;border:1px solid #8cc6cb;border-radius:10px;padding:12px;font:inherit}
 @media(max-width:600px){#quests-view .escape-hotspot{width:30px;height:30px;font-size:20px}#quests-view .escape-inspect{padding:13px}}
+
+/* The scene is the interface, not a set of overlaid plus buttons. */
+#quests-view .escape-scene{max-width:100%;isolation:isolate;perspective:1000px}
+#quests-view .escape-hotspot{width:13%;height:22%;background:transparent;border:0;border-radius:25%;box-shadow:none;opacity:1}
+#quests-view .escape-hotspot:hover,#quests-view .escape-hotspot:focus-visible{box-shadow:inset 0 0 22px #f5cb7140,0 0 12px #efb96b70;outline:1px solid #f5ce8650}
+#quests-view .escape-hotspot:active{background:#fff3bb20}
+#quests-view .escape-player{position:absolute;left:48%;top:87%;width:3.6%;height:12%;transform:translate(-50%,-100%);transition:left .45s ease,top .45s ease;pointer-events:none;z-index:2;filter:drop-shadow(4px 5px 4px #0008);background:linear-gradient(90deg,#25323d,#6e8390,#27333e);border-radius:35% 35% 20% 20%;border-bottom:6px solid #17212a}
+#quests-view .escape-player:before{content:'';position:absolute;width:65%;aspect-ratio:1;top:-23%;left:17%;background:#b89c7c;border-radius:50%;border-top:4px solid #303035}
+#quests-view .escape-scene:after{content:'';position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 75px 15px #080b13a0;z-index:3}
+#quests-view .door-opening svg{animation:questDoorZoom .85s ease-in forwards;transform-origin:83% 52%}
+#quests-view .door-opening:after{animation:questFade .85s ease-in forwards;background:#080c13;opacity:0}
+@keyframes questDoorZoom{to{transform:scale(2.4)}}@keyframes questFade{0%,30%{opacity:0}100%{opacity:1}}
+#quests-view .quest-voice{margin-top:12px;max-width:100%;overflow-wrap:anywhere}
+#quests-view .quest-voice>div{max-height:180px;overflow:auto}
+#quests-view .quest-voice audio{max-width:100%}
+#quests-view .quest-hero .quest-button{margin:5px}
+@media(prefers-reduced-motion:reduce){#quests-view .escape-player{transition:none}#quests-view .door-opening svg,#quests-view .door-opening:after{animation:none}}
