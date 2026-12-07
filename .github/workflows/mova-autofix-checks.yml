@@ -1,0 +1,32 @@
+name: MOVA AutoFix checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quality-gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@1a4442cacd436585916779262731d5b162bc6ec7
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: |
+          find . -type f \( -name '*.js' -o -name '*.mjs' \) -not -path './.git/*' -print0 | while IFS= read -r -d '' file; do
+            node --check "$file" || exit 1
+          done
+      - name: Run regression tests
+        run: node --test tests/*.test.mjs
+      - name: Verify Guardian assets are wired into the owner dashboard
+        run: |
+          test -s mova-guardian-panel.js
+          test -s styles/guardian.css
+          grep -q 'mova-guardian-panel.js?v=2' index.html
+          grep -q 'styles/guardian.css?v=2' index.html
