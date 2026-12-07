@@ -4,6 +4,37 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>MOVA</title>
+  <script>
+  window.sentryOnLoad = function () {
+    Sentry.init({
+      sendDefaultPii: false,
+      maxBreadcrumbs: 0,
+      tracesSampleRate: 0,
+      replaysSessionSampleRate: 0,
+      replaysOnErrorSampleRate: 0,
+      environment: location.hostname === 'heymova.com' ? 'production' : 'preview',
+      beforeSend: function (event) {
+        const values = (event.exception?.values || []).map(v => ({
+          type: ['TypeError','ReferenceError','SyntaxError','RangeError','Error'].includes(v.type) ? v.type : 'Error',
+          value: 'MOVA browser exception',
+          stacktrace: { frames: (v.stacktrace?.frames || []).flatMap(f => {
+            try {
+              const u = new URL(f.filename, location.origin);
+              if (u.origin !== location.origin || !/\.(m?js|html)$/.test(u.pathname)) return [];
+              return [{filename: u.origin + u.pathname, lineno: f.lineno, colno: f.colno, in_app: true}];
+            } catch (_) { return []; }
+          }) }
+        }));
+        if (!values.length) return null;
+        return {event_id: event.event_id, timestamp: event.timestamp, platform: 'javascript',
+          environment: location.hostname === 'heymova.com' ? 'production' : 'preview',
+          level: 'error', exception: {values}};
+      }
+    });
+  };
+  </script>
+  <script async src="https://js.sentry-cdn.com/67375d57353957ae9dfeb67d27de70ab.min.js" crossorigin="anonymous"></script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
