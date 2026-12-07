@@ -67,6 +67,28 @@ function connectAuth(){
  })().finally(()=>{authConnectPending=null});
  return authConnectPending;
 }
+async function recordMovaAuthAttempt({email,successful,error,session}) {
+ try {
+  const response=await fetch(window.MovaBackend.base+'/functions/v1/mova-auth-monitor',{
+   method:'POST',
+   headers:{
+    'Content-Type':'application/json',
+    apikey:window.MovaBackend.key,
+    ...(successful&&session?.access_token?{Authorization:'Bearer '+session.access_token}:{})
+   },
+   body:JSON.stringify({
+    email,
+    successful,
+    error_code:successful?null:(error?.code||error?.name||'AUTH_FAILED'),
+    failure_reason:successful?null:(error?.message||'Authentication failed')
+   }),
+   keepalive:true
+  });
+  if(!response.ok) console.warn('MOVA auth event was not recorded:',response.status);
+ } catch(logError) {
+  console.warn('MOVA auth monitor is temporarily unavailable',logError);
+ }
+}
 function showAuthFailure(error){
  status.textContent=authMessage(error);
  const portalStatus=document.getElementById('portal-status');
@@ -74,5 +96,5 @@ function showAuthFailure(error){
 }
 connectAuth().catch(showAuthFailure);
 window.addEventListener('online',()=>{connectAuth().catch(showAuthFailure)});
-form.addEventListener('submit',async e=>{e.preventDefault();if(!client){try{await connectAuth()}catch(err){showAuthFailure(err);return;}}const mode=e.submitter?.value;const fields=new FormData(form);const email=String(fields.get('email')).trim(),password=String(fields.get('password'));const buttons=form.querySelectorAll('button');buttons.forEach(b=>b.disabled=true);status.textContent='Conectando…';try{const result=mode==='signup'?await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname,data:{name:String(fields.get('name')||'').trim(),learning_language:String(fields.get('learning_language')||'')}}}):await client.auth.signInWithPassword({email,password});if(result.error)throw result.error;if(result.data.session){render(result.data.session);form.reset();}else{status.textContent='Revisa tu correo para confirmar tu cuenta.';form.reset();}}catch(err){status.textContent=authMessage(err);}finally{buttons.forEach(b=>b.disabled=false);}});
+form.addEventListener('submit',async e=>{e.preventDefault();if(!client){try{await connectAuth()}catch(err){showAuthFailure(err);return;}}const mode=e.submitter?.value;const fields=new FormData(form);const email=String(fields.get('email')).trim(),password=String(fields.get('password'));const buttons=form.querySelectorAll('button');buttons.forEach(b=>b.disabled=true);status.textContent='Conectando…';try{const result=mode==='signup'?await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname,data:{name:String(fields.get('name')||'').trim(),learning_language:String(fields.get('learning_language')||'')}}}):await client.auth.signInWithPassword({email,password});if(result.error)throw result.error;if(mode==='login')await recordMovaAuthAttempt({email,successful:true,session:result.data.session});if(result.data.session){render(result.data.session);form.reset();}else{status.textContent='Revisa tu correo para confirmar tu cuenta.';form.reset();}}catch(err){if(mode==='login')await recordMovaAuthAttempt({email,successful:false,error:err});status.textContent=authMessage(err);}finally{buttons.forEach(b=>b.disabled=false);}});
 logout.onclick=async()=>{if(!client)return;logout.disabled=true;try{const {error}=await client.auth.signOut();if(error)throw error;render(null);dialog.close();location.reload();}catch(err){status.textContent=authMessage(err)}finally{logout.disabled=false}};
