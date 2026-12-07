@@ -1,4 +1,4 @@
-import {installLocale} from './mova-interface-locale.mjs?v=preview1';
+import {installLocale} from './mova-interface-locale.mjs?v=preview2';
 import './mova-lesson-world.mjs?v=20';
 import {installQuests} from './mova-quests.mjs?v=31';
 import {installNikaTutor} from './mova-nika-tutor.mjs?v=1';
