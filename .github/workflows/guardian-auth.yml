@@ -3,6 +3,8 @@ on:
   push:
     branches: [preview-safe-locale]
     paths: ['mova-application.mjs', 'index.html', 'api/guardian-event.js', 'tests/guardian-auth.spec.cjs', '.github/workflows/guardian-auth.yml']
+  repository_dispatch:
+    types: [mova-auth-incident]
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,7 +18,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-save --package-lock=false @playwright/test@1.51.1
-      - run: npx playwright install --with-deps chromium webkit
+      - run: npx playwright install --with-deps chromium webkit firefox
       - name: Serve isolated checkout
         run: |
           python3 -m http.server 8765 > /tmp/mova-http.log 2>&1 &
