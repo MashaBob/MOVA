@@ -1,4 +1,4 @@
-import {spanishWorldScenes,spanishWorldDays} from './content/es/world-missions.mjs?v=1';
+import {spanishWorldScenes,spanishWorldDays} from './content/es/world-missions.mjs?v=2';
 /** Испанский курс: уроки, задания, диалоги, игры и оценивание. */
 export function installSpanishCourse(context){
 const ES_COURSE='cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb';
