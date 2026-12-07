@@ -7,7 +7,7 @@ import {installAdmin} from './mova-admin.mjs?v=1';
 import {installBilling} from './mova-billing.mjs?v=3';
 import {installStudentPortal} from './mova-student-portal.mjs?v=5';
 import {installLearningSync} from './mova-learning-sync.mjs?v=6';
-import {installSpanishCourse} from './mova-spanish-course.mjs?v=15';
+import {installSpanishCourse} from './mova-spanish-course.mjs?v=16';
 import {installUniversalCourses} from './mova-universal-courses.mjs?v=22';
 
 const button=document.getElementById('mova-account-button'),dialog=document.getElementById('mova-account-dialog'),form=document.getElementById('mova-account-form'),status=document.getElementById('mova-account-status'),logout=document.getElementById('mova-account-logout');
