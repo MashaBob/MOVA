@@ -53,6 +53,19 @@ export async function mountQuest3D(host,{room,lang,objects,kind,celebration=fals
  if(room!==2&&room!==4){const cabinetProp=chest(room===1?3.2:4.6,room===1?2.6:3.8);hit(cabinetProp,'drawer')}
  if(objects.some(o=>o[0]==='photo'))hit(framedPhoto(-.6,2.13,-5.76),'photo');
  if(room===0){armchair(-4.5,1.7,.3);plant(4.8,-3.5)}
+ if(room===0&&ru){
+ // Russian living room: cozy furnishing around the perimeter, preserving the central investigation route.
+ const lounge=group(3.95,0,.8);for(const x of [-.73,0,.73]){box(.69,.14,.87,0x9a7060,x,.63,.02,lounge);const cushion=box(.43,.43,.17,x===0?0xe4cba2:0x8e333c,x,.91,-.32,lounge);cushion.rotation.z=x*.16;}
+ const coffee=table(3.65,2.05,1.35,.62,.43);box(1.42,.045,.69,0xa77b54,0,.51,0,coffee);
+ box(.12,.045,.25,0x252c32,.42,.56,.06,coffee);for(let i=0;i<5;i++)box(.065,.009,.018,0xc4c7c6,.42,.587,-.025+i*.035,coffee);
+ box(.32,.065,.43,0x7a3840,-.36,.57,.03,coffee);box(.29,.045,.38,0xe6d5b5,-.36,.59,.03,coffee);
+ const shelf=group(-5.47,0,-.15);box(.55,2.25,1.8,0x78563e,0,1.125,0,shelf);for(let i=0;i<4;i++){box(.61,.065,1.72,0xa47a52,.08,.28+i*.52,0,shelf);for(let j=0;j<6;j++)box(.19,.29+(j%3)*.055,.19,[0x36536a,0x803941,0xb69a62,0x547461][j%4],.32,.48+i*.52,-.69+j*.26,shelf)}obstacle(-5.47,-.15,.65,1.8);
+ const lamp=group(-5.1,0,3.05);cyl(.26,.29,.075,0x89694b,0,.04,0,lamp);cyl(.035,.035,1.48,0x9f8459,0,.78,0,lamp);cyl(.23,.38,.36,0xe6c79b,0,1.59,0,lamp);sphere(.09,0xffdf9d,0,1.46,0,lamp);
+ for(const x of [-4.28,-1.32]){for(let i=0;i<8;i++)box(.085,2.25,.12,i%2?0x81464a:0xa05d59,x+(x< -3?-1:1)*i*.075,1.72,-5.48);}
+ box(3.05,.085,.31,0xdac2a0,-2.8,1.06,-5.63);
+ for(let i=0;i<22;i++){const x=-4.3+i*.14;const b=sphere(.035,0xffd98c,x,2.95-Math.sin(i/21*Math.PI)*.17,-5.47);bulbs.push(b);}
+ for(let i=0;i<4;i++)parcel(-3.85+i*.49,0,-2.05,[0x883a43,0xc5a052,0x3f6e61,0x8d5464][i],scene,.34);
+ }
  else if(room===1){for(const x of [-3.3,.3]){const chair=group(x,0,.2);box(.58,.1,.58,wood,0,.46,0,chair);box(.6,.58,.12,wood,0,.8,.27,chair);for(const a of [-1,1])for(const b of [-1,1])box(.075,.46,.075,wood,a*.23,.23,b*.23,chair);obstacle(x,.2,.65,.65)}const shelf=group(-4.4,1.8,-5.6);box(2.4,.12,.46,wood,0,0,0,shelf);for(let i=0;i<4;i++){cyl(.13,.12,.32,[0x987b4a,0xd1b995,0x696c55,0xb28353][i],-.8+i*.49,.23,0,shelf)}}
  else if(room===2){armchair(3.8,1.2,-.3);plant(-4,-.1)}
  else if(room===3){hit(plant(-4.2,1.4),'plant');plant(4.2,-.5);for(let i=0;i<5;i++)box(.09,2.5,.09,wood,-5+i*2.5,1.25,-5.55)}
