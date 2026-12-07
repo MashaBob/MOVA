@@ -7,7 +7,7 @@ const store=readFileSync(new URL('../mova-learning-store.js',import.meta.url),'u
 
 test('Spanish course reloads saved answers from the current learner and course',()=>{
  assert.match(course,/readAll\('answers',\{userId:student\|\|uid,courseId:ES_COURSE,columns:'day,task,answer,correct',isCurrent:valid\}\)/);
- assert.match(course,/new Map\(a\.data\.map\(x=>\[x\.day\+': '\+x\.task,x\]\)\)/);
+ assert.match(course,/new Map\(a\.data\.map\(x=>\[x\.day\+':'\+x\.task,x\]\)\)/);
 });
 
 test('Spanish answers are upserted with user, course, day and task identity',()=>{
