@@ -5,7 +5,7 @@ const ES_COURSE='cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb';
 let esRun=0;
 async function openSpanish(student=null,name=''){
  const uid=context.currentUser,owner=window.movaCourseOwner,review=!!student,run=++esRun;
- if(!uid||(!owner&&window.movaCourseLanguage!=='es')||(review&&!owner))return;
+ if(!uid||(review&&!owner))return;
  const valid=()=>uid===context.currentUser&&run===esRun&&(!review||window.movaCourseOwner);
  document.getElementById('mova-es-panel')?.remove();
  const modal=document.createElement('section');modal.id='mova-es-panel';modal.className='view active';const previousView=document.querySelector('.view.active');const host=document.getElementById('lesson-view').parentElement;host.append(modal);document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v===modal));document.querySelector('.sidebar')?.classList.remove('open');
@@ -96,7 +96,7 @@ function immersiveGame(restart=false){if(spanishWorldDays[d])return themedWorld(
  }catch(err){if(valid())status.textContent=err.message||'Error al cargar el curso';}
 }
 const originalCourseRender=renderCourses;
-renderCourses=function(){originalCourseRender();if(!window.movaCourseOwner&&window.movaCourseLanguage!=='es')return;const grid=document.getElementById('course-grid');if(!window.movaCourseOwner)grid.replaceChildren();const card=document.createElement('article');card.className='course-card';const title=document.createElement('h3');title.textContent='Español en 30 días';const p=document.createElement('p');p.textContent='A1 · 30 lecciones · Русский → Español';const b=document.createElement('button');b.type='button';b.textContent='Abrir curso →';b.onclick=()=>openSpanish();card.append(title,p,b);grid.append(card);};
+renderCourses=function(){originalCourseRender();if(!window.movaCourseOwner&&!window.movaCourseLanguage)return;const grid=document.getElementById('course-grid');const card=document.createElement('article');card.className='course-card';const title=document.createElement('h3');title.textContent='Español en 30 días';const p=document.createElement('p');p.textContent='A1 · 30 lecciones · Русский → Español';const b=document.createElement('button');b.type='button';b.textContent='Abrir curso →';b.onclick=()=>openSpanish();card.append(title,p,b);grid.append(card);};
 
 
 return {openSpanish,ES_COURSE};
