@@ -1,4 +1,4 @@
-import './mova-lesson-world.mjs?v=1';
+import './mova-lesson-world.mjs?v=2';
 import {installQuests} from './mova-quests.mjs?v=13';
 import {installNikaTutor} from './mova-nika-tutor.mjs?v=1';
 import {installAssessment} from './mova-assessment.mjs?v=1';
@@ -7,7 +7,7 @@ import {installAdmin} from './mova-admin.mjs?v=1';
 import {installBilling} from './mova-billing.mjs?v=3';
 import {installStudentPortal} from './mova-student-portal.mjs?v=5';
 import {installLearningSync} from './mova-learning-sync.mjs?v=5';
-import {installSpanishCourse} from './mova-spanish-course.mjs?v=14';
+import {installSpanishCourse} from './mova-spanish-course.mjs?v=15';
 import {installUniversalCourses} from './mova-universal-courses.mjs?v=21';
 
 const button=document.getElementById('mova-account-button'),dialog=document.getElementById('mova-account-dialog'),form=document.getElementById('mova-account-form'),status=document.getElementById('mova-account-status'),logout=document.getElementById('mova-account-logout');
