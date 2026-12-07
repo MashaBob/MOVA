@@ -61,3 +61,8 @@
 #quests-view .quest-evidence{padding:12px 0;border-top:1px solid #9acbd160;overflow-wrap:anywhere}
 #quests-view .quest-evidence form{display:flex;flex-wrap:wrap;gap:8px}
 #quests-view .quest-evidence input{min-width:0;flex:1 1 140px;padding:12px;border-radius:10px;border:1px solid #8cc6cb;font:inherit}
+
+#quests-view .quest-translation{margin:5px 0 12px;border:0;padding:0;color:inherit}
+#quests-view .quest-translation summary{display:list-item;cursor:pointer;font-size:13px;opacity:.8;width:fit-content;max-width:100%;padding:6px 0}
+#quests-view .quest-translation[open]>p,#quests-view .quest-dictionary[open]>div{padding:10px 12px;border-left:2px solid #58bfc1;background:rgba(88,191,193,.09);border-radius:0 8px 8px 0;line-height:1.6;margin:5px 0}
+#quests-view .quest-dictionary input{width:100%;box-sizing:border-box;border:1px solid #8cc6cb;border-radius:10px;padding:10px;font:inherit}
