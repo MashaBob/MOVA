@@ -6,6 +6,9 @@ on:
   repository_dispatch:
     types: [mova-auth-incident]
   workflow_dispatch:
+concurrency:
+  group: mova-guardian-auth
+  cancel-in-progress: false
 permissions:
   contents: read
 jobs:
@@ -14,6 +17,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: preview-safe-locale
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
