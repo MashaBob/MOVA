@@ -25,7 +25,7 @@ function cloudRead(d){return window.MovaLessonCore.readCompleted(localStorage.ge
 async function syncMovaBlocks(){
  const uid=context.currentUser;if(!uid||!context.client||cloudBusy)return;cloudBusy=true;
  try{
- const page=await window.MovaLearningStore.create(context.client).readAll('blocks',{userId:uid,columns:'day_number,block_number',isCurrent:()=>context.currentUser===uid});if(page.error)throw page.error;const data=page.data;
+ const page=await window.MovaLearningStore.create(context.client).readAll('blocks',{userId:uid,columns:'day_number,block_number',isCurrent:()=>context.currentUser===uid});if(page.error)throw page.error;if(context.currentUser!==uid)return;const data=page.data;
  const cloudTotals=window.MovaLessonCore.russianTotals;
  const remote=new Set(data.map(r=>r.day_number+':'+r.block_number)), pending=[];
  for(let d=1;d<=30;d++){
@@ -35,7 +35,7 @@ async function syncMovaBlocks(){
  if(local.size)window.MovaLessonCore.persistCompleted({done:local,count:cloudTotals[d-1],storageKey:cloudKey(d)});
  }
  if(pending.length){const result=await window.MovaLearningStore.create(context.client).save('blocks',pending);if(result.error)throw result.error;}
- if(context.currentUser===uid){window.movaRefreshContinue?.();if(typeof movaRefreshProgress==='function')movaRefreshProgress();}
+ if(context.currentUser===uid){window.movaRefreshContinue?.();window.dispatchEvent(new Event('mova-progress-synced'));if(typeof movaRefreshProgress==='function')movaRefreshProgress();}
  }catch(e){console.warn('MOVA cloud sync:',e.message)}finally{cloudBusy=false}
 }
 setInterval(syncMovaBlocks,10000);
