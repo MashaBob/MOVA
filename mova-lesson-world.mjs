@@ -19,4 +19,15 @@ export function mountLessonWorld(parent,{lang,kind,question,translation,options,
  b(panel,ru?'Hablar con '+title:'Поговорить: '+title,talk);
  return {dispose:()=>{observer.disconnect();dispose?.();root.remove()}};
 }
-window.MovaLessonWorld={mount:mountLessonWorld};
+
+export function mountVoiceWorld(parent,{lang,kind,isCurrent=()=>parent.isConnected,onTalk=()=>{}}){
+ const ru=lang==='ru',make=(tag,t,p)=>{const n=document.createElement(tag);n.textContent=t||'';p.append(n);return n};
+ const root=make('section','',parent);root.className='mova-life-world';const host=make('div','',root);host.className='quest3d-host';const role=labels[lang]?.[kind]||labels[lang].city;const hint=make('p',ru?'Acércate al personaje y toca para conversar.':'Подойди к персонажу и нажми на него, чтобы начать разговор.',root);const talk=make('button',ru?'🎙 Conversar: '+role:'🎙 Поговорить: '+role,root);talk.type='button';const soundBtn=make('button',ru?'🔊 Ambiente':'🔊 Атмосфера',root);soundBtn.type='button';let sound=true,dispose=null,closed=false;const current=()=>!closed&&root.isConnected&&isCurrent();
+ function activate(){if(!current())return; sound=false;soundBtn.textContent=ru?'🔇 Ambiente':'🔇 Атмосфера';hint.textContent=ru?'Usa el micrófono para responder al personaje.':'Используй микрофон, чтобы ответить персонажу.';onTalk()}
+ talk.onclick=activate;soundBtn.onclick=()=>{sound=!sound;soundBtn.textContent=(sound?'🔊 ':'🔇 ')+(ru?'Ambiente':'Атмосфера')};
+ const objects=[['npc',role,'','npc']];const obs=new MutationObserver(()=>{if(!current())cleanup()});obs.observe(document.body,{childList:true,subtree:true});
+ function cleanup(){if(closed)return;closed=true;obs.disconnect();dispose?.()}
+ mountQuest3D(host,{room:0,lang,kind:'life-'+kind,objects,onInspect:activate,isCurrent:current,sound:()=>sound}).then(fn=>{dispose=fn;if(!current())fn()}).catch(()=>{if(current()){host.replaceChildren();make('p',ru?'Vista 3D no disponible; puedes conversar.':'3D недоступно; разговор можно продолжить.',host)}});
+ return {dispose:cleanup};
+}
+window.MovaLessonWorld={mount:mountLessonWorld,mountVoice:mountVoiceWorld};
