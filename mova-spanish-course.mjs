@@ -4,6 +4,7 @@ export function installSpanishCourse(context){
 const ES_COURSE='cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb';
 let esRun=0;
 async function openSpanish(student=null,name=''){
+ if(!student&&!window.movaCourseOwner&&window.movaCourseLanguage!=='es'){try{await window.movaChooseLanguage('es')}catch(e){alert(e.message||'No se pudo cambiar el idioma');return}}
  const uid=context.currentUser,owner=window.movaCourseOwner,review=!!student,run=++esRun;
  if(!uid||(review&&!owner))return;
  const valid=()=>uid===context.currentUser&&run===esRun&&(!review||window.movaCourseOwner);
