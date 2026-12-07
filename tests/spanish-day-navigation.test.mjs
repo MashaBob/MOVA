@@ -1,0 +1,13 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+const source=readFileSync(new URL('../mova-spanish-course.mjs',import.meta.url),'utf8');
+test('Spanish students can open any loaded lesson day without completion gating',()=>{
+ assert.match(source,/function chooseDay\(day\)\{if\(!valid\(\)\|\|!dayButtons\.has\(day\)\)return;/);
+ assert.doesNotMatch(source,/!readOnly&&day>nextDay\(\)/);
+ assert.match(source,/item\.button\.disabled=false/);
+});
+test('Spanish lesson content still loads from the published course lesson rows',()=>{
+ assert.match(source,/from\('mova_language_lessons'\)\.select\('day,content'\)/);
+ assert.match(source,/function draw\(d\)/);
+});
