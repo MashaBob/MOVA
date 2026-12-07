@@ -1,4 +1,4 @@
-import {mountQuest3D} from './mova-quest-3d.mjs?v=16';
+import {mountQuest3D} from './mova-quest-3d.mjs?v=17';
 /* Shared first-person lesson simulation. Existing lesson checkpoint remains authoritative. */
 const labels={ru:{hotel:'Администратор',cafe:'Официант',airport:'Сотрудник аэропорта',station:'Кассир',city:'Прохожий',shop:'Продавец',pharmacy:'Фармацевт',friends:'Друг',cinema:'Кассир',restaurant:'Официант'},es:{hotel:'Recepcionista',cafe:'Mesero',airport:'Agente de aeropuerto',station:'Taquillero',city:'Transeúnte',shop:'Vendedor',pharmacy:'Farmacéutico',friends:'Amigo',cinema:'Taquillero',restaurant:'Mesero'}};
 export function mountLessonWorld(parent,{lang,kind,question,translation,options,correct,onCorrect,isCurrent=()=>parent.isConnected}){
