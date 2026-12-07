@@ -76,3 +76,15 @@
 #quests-view .quest-hero .quest-translation>summary{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.5)}
 #quests-view .quest-witness-transcript{overflow-wrap:anywhere}
 #quests-view .quest-translation>summary:focus-visible{outline:2px solid #37a9af;outline-offset:3px}
+
+.mova-life-world .quest3d-host{width:100%;min-width:0}
+.mova-life-world .quest3d-frame{position:relative;overflow:hidden;width:100%;height:clamp(260px,56dvh,580px);border:1px solid #ad8b59;border-radius:18px;background:#152631}
+.mova-life-world .quest3d-frame canvas{display:block;width:100%;height:100%;outline:none}
+.mova-life-world .quest3d-hud{position:absolute;bottom:8px;left:8px;right:8px;padding:8px 12px;border-radius:9px;background:#08131bc9;color:#fff;font-size:12px;pointer-events:none;text-align:center}
+.mova-life-world .quest3d-controls{display:grid;grid-template-columns:repeat(3,54px);grid-template-rows:repeat(2,44px);gap:6px;justify-content:center;margin:12px 0;touch-action:none}
+.mova-life-world .quest3d-controls button{border-radius:10px;background:#173c46;color:#fff;border:1px solid #729a9c;font-size:22px;touch-action:none;user-select:none}
+.mova-life-world .quest3d-controls button:first-child{grid-column:2}.mova-life-world .quest3d-controls button:nth-child(2){grid-column:1;grid-row:2}.mova-life-world .quest3d-controls button:nth-child(3){grid-column:2;grid-row:2}.mova-life-world .quest3d-controls button:nth-child(4){grid-column:3;grid-row:2}
+.mova-life-world .quest3d-objects{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.mova-life-world .quest3d-objects button{font:inherit;font-size:13px;padding:8px;border-radius:8px;border:1px solid #89aeb1;background:transparent;color:inherit}
+.mova-life-world .quest3d-frame.door-opening{animation:questFade .85s ease-in reverse}
+.mova-life-world{min-width:0;max-width:100%;margin:12px 0}.mova-life-dialog{padding:14px;border:1px solid #8cc6cb;border-radius:15px;margin:12px 0}.mova-life-dialog summary{cursor:pointer;font-weight:700;padding:10px;border:1px solid #62b9bf;border-radius:9px}.mova-life-dialog form{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.mova-life-dialog input{min-width:0;flex:1 1 180px;padding:12px;border-radius:10px;border:1px solid #8cc6cb;font:inherit}.quest-train-cabin{padding:12px;border:1px solid #8cc6cb;border-radius:12px}
