@@ -3,7 +3,7 @@ import {installNikaTutor} from './mova-nika-tutor.mjs?v=1';
 import {installAssessment} from './mova-assessment.mjs?v=1';
 /** Точка входа приложения: авторизация и подключение модулей. */
 import {installAdmin} from './mova-admin.mjs?v=1';
-import {installBilling} from './mova-billing.mjs?v=2';
+import {installBilling} from './mova-billing.mjs?v=3';
 import {installStudentPortal} from './mova-student-portal.mjs?v=5';
 import {installLearningSync} from './mova-learning-sync.mjs?v=4';
 import {installSpanishCourse} from './mova-spanish-course.mjs?v=13';
