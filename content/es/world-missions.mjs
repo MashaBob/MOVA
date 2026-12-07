@@ -1171,4 +1171,4 @@ export const spanishWorldScenes=[
     ]
   }
 ];
-export const spanishWorldDays={"9":["restaurant"],"10":["cafe"],"12":["city"],"13":["station"],"14":["shop"],"15":["airport"],"22":["hotel","cafe"],"23":["pharmacy"],"29":["hotel","cafe","station","city","shop","pharmacy","friends","cinema"]};
+export const spanishWorldDays={"9":["restaurant"],"10":["cafe"],"12":["city"],"13":["station"],"14":["shop"],"15":["airport"],"22":["hotel","cafe"],"23":["pharmacy"],"29":["hotel","cafe","station","city","shop","pharmacy","friends","cinema","airport"]};
