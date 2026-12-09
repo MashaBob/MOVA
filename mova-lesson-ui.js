@@ -15,7 +15,7 @@ function attach(nav,day,{review=false,language='ru'}={}){
  const label=document.createElement('strong');label.textContent=(language==='es'?'Урок ':'Día ')+day+' / 30';top.append(label);
  const section=document.createElement('span');section.className='mova-current-section';section.setAttribute('aria-live','polite');top.append(section);
  if(!review&&window.movaCourseOwner){const toggle=document.createElement('button');toggle.type='button';toggle.className='mova-mode-toggle';toggle.onclick=()=>{editing=!editing;refresh()};top.append(toggle)}
- nav.before(bar);bar.append(top,nav);nav.classList.add('mova-lesson-tabs');bars.add(bar);
+ nav.before(bar);bar.append(top,nav);nav.classList.add('mova-lesson-tabs');for(const b of nav.querySelectorAll(':scope > button')){b.style.minHeight='48px';b.style.padding='12px 18px';b.style.fontSize='15px';b.style.borderRadius='12px';b.style.border='1px solid #72c9cf'}bars.add(bar);
  function read(){const buttons=[...nav.querySelectorAll(':scope > button')];const active=buttons.find(b=>b.getAttribute('aria-current')==='step'||b.style.background==='rgb(8, 127, 174)'||b.style.background==='rgb(8, 127, 156)');section.textContent=active?.textContent.replace(/^\s*\d+\s*·\s*/,'')||'';if(active){const left=active.offsetLeft-nav.offsetLeft;if(left<nav.scrollLeft||left+active.offsetWidth>nav.scrollLeft+nav.clientWidth)nav.scrollLeft=Math.max(0,left-12)}}
  const observer=new MutationObserver(()=>{if(!bar.isConnected){observer.disconnect();bars.delete(bar);return}read()});observer.observe(nav,{subtree:true,childList:true,attributes:true,attributeFilter:['style','aria-current']});read();refresh();
 }
