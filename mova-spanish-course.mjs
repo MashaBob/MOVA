@@ -454,6 +454,7 @@ export function installSpanishCourse(context) {
           pos = (pos + 1) % lesson.v.length;
           drawCard();
         });
+        button(vocab, "Перейти к диалогам →", () => page(2));
         drawCard();
         const gram = block("01 · Грамматика");
         const detailedGrammar = [
@@ -718,10 +719,11 @@ export function installSpanishCourse(context) {
         if (d !== 30) {
           const grammarDrill = e("div", "", gram);
           e("h4", "Проверь себя", grammarDrill);
-          button(grammarDrill, "6 грамматических заданий →", () => {
-            page(3);
-            startPractice();
-          });
+          button(grammarDrill, "Перейти к словам →", () => page(1)).dataset.movaNextWords = "1";
+        }
+        if (!gram.querySelector("button[data-mova-next-words]")) {
+          const nextWords = button(gram, "Далее · Слова →", () => page(1));
+          nextWords.dataset.movaNextWords = "1";
         }
         const dia = block("03 · Диалоги");
         let dialogIndex = keepDialog;
