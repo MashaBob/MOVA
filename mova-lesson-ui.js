@@ -28,7 +28,7 @@ function dialoguePager(parent,{count,getIndex,setIndex,redraw,onExercises,langua
  function button(label,parent,action){const b=make('button');b.type='button';b.textContent=label;b.onclick=action;parent.append(b);return b}
  const prev=button(es?'← Предыдущий':'← Anterior',controls,()=>move(-1)),next=button(es?'Следующий диалог →':'Siguiente diálogo →',controls,()=>move(1));
  function update(){const i=getIndex();status.textContent=es?'Диалог '+(i+1)+' из '+count:'Página '+(i+1)+' de '+count+' · Diálogo';prev.disabled=i<=0;next.disabled=i>=count-1}
- function move(delta){const i=getIndex()+delta;if(i<0||i>=count)return;setIndex(i);redraw();update()}
+ function move(delta){const i=getIndex()+delta;if(i<0||i>=count)return;setIndex(i);redraw();update();requestAnimationFrame(()=>{if(parent.isConnected){parent.style.scrollMarginTop='100px';parent.scrollIntoView({block:'start',behavior:'auto'})}})}
  const exit=make('div','mova-dialogue-exit');button(es?'Перейти к упражнениям →':'Ir a ejercicios →',exit,onExercises);area.append(exit);parent.append(area);update();return {update};
 }
 window.MovaLessonUI=Object.freeze({attach,markEditor,refresh,dialoguePager});
