@@ -9,7 +9,7 @@
   const fill=document.createElement('i');fill.style.cssText='display:block;height:100%;width:0;background:linear-gradient(90deg,#087fae,#27c5ce);border-radius:20px;transition:width .25s';track.append(fill);
   const tabs=document.createElement('div');tabs.style.cssText='display:flex;flex-wrap:wrap;gap:7px;margin-top:10px';
   bar.append(label,track,tabs);root.prepend(bar);
-  let viewed=new Set();let clientPromise=null;let uid=null;
+  let viewed=new Set();let clientPromise=null;let client=null;let uid=null;
   function draw(){label.textContent='Progreso de secciones · '+viewed.size+'/'+blocks.length+' vistas';fill.style.width=(blocks.length?viewed.size/blocks.length*100:0)+'%';[...tabs.children].forEach((btn,i)=>{btn.textContent=(viewed.has(i)?'✓ ':'○ ')+names[i];btn.style.background=viewed.has(i)?'#e2f8f2':'#fff';btn.style.borderColor=viewed.has(i)?'#73cdb1':'#c9e8ef';});}
   async function sync(i){if(window.movaCourseOwner)return;if(!clientPromise)clientPromise=(async()=>{const c=await window.MovaBackend?.getClient?.();if(!c)return null;const q=await c.auth.getSession();if(q.error||!q.data.session?.user?.id)return null;uid=q.data.session.user.id;client=c;return c})();const c=await clientPromise;if(!c||!uid)return;try{localStorage.setItem(uidKey+':'+uid,JSON.stringify([...viewed]))}catch{}const result=await c.from('mova_section_progress').upsert({user_id:uid,course_id:'f2ed520b-e3e5-4401-b695-0e5ac4495eb8',day:1,section_key:String(i),viewed_at:new Date().toISOString()},{onConflict:'user_id,course_id,day,section_key'});if(result.error)console.warn('MOVA day 1 progress save',result.error.message);}
   function mark(i){if(viewed.has(i))return;viewed.add(i);draw();sync(i)}
