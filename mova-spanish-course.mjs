@@ -1811,6 +1811,7 @@ export function installSpanishCourse(context) {
               check: "Проверить",
               reset: "Сбросить",
               space: "Пробел ␣",
+              letterMode: kind === "order" && tokenize(expected).length === 1,
             },
             button,
             element: e,
