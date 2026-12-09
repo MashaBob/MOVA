@@ -1311,42 +1311,50 @@ export function installSpanishCourse(context) {
               : []),
           ].filter((t) => typeof t === "string" && t.trim());
         }
-        const audioBlock = block("06 · Аудиотека");
-        for (const t of audioPhrases()) {
-          const row = e("p", t, audioBlock);
-          button(row, "🔊", () => audio(t));
-          if (editAllowed) {
-            const dl = button(row, "↓ MP3", () => downloadEs(t, dl));
-          }
-        }
+        const audioBlock = block("06 · Comprensión auditiva");
         const listening = e("section", "", audioBlock);
-        listening.style.cssText = "margin-top:18px;padding:16px;border:1px solid #b9e7ee;border-radius:16px;background:rgba(8,127,174,.04)";
-        e("h3", "Comprensión auditiva · Escucha activa", listening);
-        e("p", "Escucha el diálogo del día, identifica las frases y escribe lo que oyes.", listening);
+        listening.style.cssText = "margin:8px 0 18px;padding:16px;border:1px solid #b9e7ee;border-radius:16px;background:rgba(8,127,174,.04)";
+        e("h3", "Escucha activa · Audio del día " + d, listening);
+        e("p", "Primero escucha sin leer. Después comprueba cuánto has entendido y escribe una frase del diálogo.", listening);
         const audioLines = dialogs.flat().map(t => Array.isArray(t) ? t[0] : t).filter(t => typeof t === "string" && t.trim());
         if (audioLines.length) {
           const chosen = audioLines[Math.min(1, audioLines.length - 1)];
           button(listening, "▶ Escuchar diálogo completo", () => audio(audioLines.join(". ")));
-          e("h4", "1. ¿Qué frase escuchaste?", listening);
+          e("h4", "1. Reconoce lo que escuchaste", listening);
+          button(listening, "🔊 Escuchar fragmento", () => audio(chosen));
           const quiz = e("div", "", listening);
           const distractors = [...new Set(audioLines.filter(t => t !== chosen))].slice(0, 3);
           const options = [chosen, ...distractors].sort(() => Math.random() - 0.5);
           for (const option of options) button(quiz, option, () => {
             quiz.querySelectorAll("button").forEach(x => x.disabled = true);
-            e("p", option === chosen ? "✓ ¡Correcto!" : "Inténtalo otra vez. Vuelve a escuchar.", quiz);
+            e("p", option === chosen ? "✓ ¡Correcto!" : "No es esa frase. Escucha otra vez.", quiz);
           });
           e("h4", "2. Dictado · Escribe lo que oyes", listening);
           button(listening, "🔊 Escuchar frase", () => audio(chosen));
           const answer = e("input", "", listening);
           answer.type = "text";
           answer.placeholder = "Escribe la frase en español";
-          button(listening, "Comprobar", () => {
+          button(listening, "Comprobar dictado", () => {
             const normAudio = value => value.toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[.,!?¿¡]/g, "").trim();
             const result = normAudio(answer.value) === normAudio(chosen);
-            e("p", result ? "✓ Muy bien" : "Escucha otra vez e inténtalo de nuevo.", listening);
+            e("p", result ? "✓ Muy bien, frase correcta." : "No coincide todavía. Escucha de nuevo y vuelve a intentarlo.", listening);
           });
-          e("h4", "3. Repite con entonación", listening);
-          button(listening, "🎙 Repetir diálogo por partes", () => audio(audioLines.join(". ")));
+          e("h4", "3. Repite por partes", listening);
+          audioLines.forEach((line, index) => {
+            const row = e("p", "Frase " + (index + 1) + ": " + line, listening);
+            button(row, "🔊 Repetir", () => audio(line));
+          });
+        } else {
+          e("p", "Este día todavía no tiene diálogo disponible para la práctica auditiva.", listening);
+        }
+        const library = e("details", "", audioBlock);
+        e("summary", "Audio de palabras y frases · Biblioteca opcional", library);
+        for (const t of audioPhrases()) {
+          const row = e("p", t, library);
+          button(row, "🔊", () => audio(t));
+          if (editAllowed) {
+            const dl = button(row, "↓ MP3", () => downloadEs(t, dl));
+          }
         }
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
