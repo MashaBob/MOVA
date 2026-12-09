@@ -1,4 +1,4 @@
-export function createSpanishNavigation({pages,menu,button,day,review,getSelectedPage,setSelectedPage,isPracticeReady,startPractice,onPage=()=>{},userId="student"}) {
+export function createSpanishNavigation({pages,menu,button,day,review,getSelectedPage,setSelectedPage,isPracticeReady,startPractice,onPage=()=>{},userId="student",client=null,studentId=userId,canWrite=true,courseId="cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb"}) {
  const key="mova-section-progress:"+userId+":es:"+day;
  let viewed={};try{viewed=JSON.parse(localStorage.getItem(key)||"{}")||{}}catch{}
  const wrap=document.createElement("div");wrap.style.cssText="width:100%;padding:12px 14px;margin:8px 0 12px;border:1px solid #b9e7ee;border-radius:14px;background:#f5fcfd";
@@ -13,10 +13,12 @@ export function createSpanishNavigation({pages,menu,button,day,review,getSelecte
   window.MovaLessonCore.bindPageNavigation(pages,menu.querySelectorAll("button"),n);
   if(n === 3 && isPracticeReady()) startPractice();
   update();onPage();
+  if(canWrite&&client){client.from("mova_section_progress").upsert({user_id:studentId,course_id:courseId,day,section_key:String(n),viewed_at:new Date().toISOString()},{onConflict:"user_id,course_id,day,section_key"}).then(({error})=>{if(error)label.textContent="No se pudo sincronizar; el progreso local sigue guardado.";});}
  }
  titles.forEach((t,i)=>button(menu,(viewed[i]?"✓ ":"○ ")+t,()=>page(i)));
  page(day === 30 && getSelectedPage() === 0 ? 3 : Math.min(getSelectedPage(),pages.length-1));
  update();
+ if(client){client.from("mova_section_progress").select("section_key").eq("user_id",studentId).eq("course_id",courseId).eq("day",day).then(({data,error})=>{if(error)return;for(const row of data||[])viewed[Number(row.section_key)]=true;update();});}
  window.MovaLessonUI?.attach(menu,day,{review,language:"es"});
  return page;
 }
