@@ -12,6 +12,6 @@ jobs:
         with:
           persist-credentials: false
       - name: Check JavaScript syntax
-        run: for file in *.js *.mjs; do node --check "$file" || exit 1; done
+        run: find . -type f \( -name '*.js' -o -name '*.mjs' \) -not -path './.git/*' -not -path './node_modules/*' -print0 | xargs -0 -r -n 1 node --check
       - name: Run learning core tests
         run: node --test tests/*.test.mjs
