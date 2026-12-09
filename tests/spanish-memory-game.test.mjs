@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { startSpanishMemoryGame } from '../mova-spanish-memory-game.mjs';
+test('memory preserves cards, audio, scoring and live epoch guard', () => {
+  let epoch=1, opts, restart;
+  const gameBody={isConnected:true}, sounds=[], scores=[];
+  startSpanishMemoryGame({gameStart:()=>epoch,shuffle:a=>a,lesson:{v:[['hola','привет']]},e:(tag,text)=>({textContent:text}),gameBody,memory:(p,o)=>{assert.equal(p,gameBody);opts=o},getGameEpoch:()=>epoch,audio:t=>sounds.push(t),recordGame:(...a)=>scores.push(a),button:(p,t,f)=>{restart=f},memoryGame:()=>{}});
+  assert.deepEqual(opts.cards,[{id:0,text:'hola',lang:'es'},{id:0,text:'привет',lang:'ru'}]);
+  assert.equal(opts.delay,900);
+  assert.equal(opts.columns,3);
+  assert.equal(opts.isCurrent(),true);
+  opts.onReveal(opts.cards[0],{style:{}});
+  opts.onReveal(opts.cards[1],{style:{}});
+  assert.deepEqual(sounds,['hola']);
+  opts.onFinish(1,1);
+  assert.deepEqual(scores,[['memory',1,1]]);
+  epoch++;
+  assert.equal(opts.isCurrent(),false);
+  assert.equal(typeof restart,'function');
+});
