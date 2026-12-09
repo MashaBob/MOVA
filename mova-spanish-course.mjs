@@ -1310,9 +1310,39 @@ export function installSpanishCourse(context) {
               : []),
           ].filter((t) => typeof t === "string" && t.trim());
         }
-        const audioBlock = block("06 · Аудиотека");
+        const audioBlock = block("06 · Аудирование");
+        const listeningDialogs = dialogs.map(lines => lines.map(t => Array.isArray(t) ? t[0] : t).filter(t => typeof t === "string" && t.trim())).filter(lines => lines.length);
+        const listeningLines = [...new Set(listeningDialogs.flat())];
+        const normalizeListening = t => String(t).normalize("NFC").toLowerCase().replace(/[¿?¡!.,;:]/g, "").replace(/\s+/g, " ").trim();
+        for (const [index, lines] of listeningDialogs.entries()) {
+          const panel = e("section", "", audioBlock);
+          panel.className = "lesson-block";
+          e("h4", "Диалог " + (index + 1), panel);
+          button(panel, "▶ Прослушать диалог", () => audio(lines.join(". ")));
+          const transcript = e("details", "", panel);
+          e("summary", "Показать текст", transcript);
+          lines.forEach(t => e("p", t, transcript));
+          const target = lines[Math.min(1, lines.length - 1)];
+          e("h4", "Какая фраза прозвучала?", panel);
+          button(panel, "🔊 Прослушать фразу", () => audio(target));
+          const feedback = e("p", "", panel);
+          const options = [target, ...listeningLines.filter(t => t !== target).slice(0, 2)];
+          if (options.length > 1) options.push(options.shift());
+          options.forEach(t => button(panel, t, () => { feedback.textContent = t === target ? "✓ ¡Muy bien!" : "Попробуй ещё раз."; }));
+          e("h4", "Диктант", panel);
+          const dictated = lines[lines.length - 1];
+          button(panel, "🔊 Слушать", () => audio(dictated));
+          const field = e("input", "", panel);
+          field.placeholder = "Напиши услышанное";
+          const result = e("p", "", panel);
+          button(panel, "Проверить", () => { result.textContent = normalizeListening(field.value) === normalizeListening(dictated) ? "✓ ¡Excelente!" : "Послушай ещё раз."; });
+          e("h4", "Слушай и повторяй", panel);
+          lines.forEach(t => { const row = e("p", t, panel); button(row, "🔊", () => audio(t)); });
+        }
+        const library = e("details", "", audioBlock);
+        e("summary", "Библиотека аудио", library);
         for (const t of audioPhrases()) {
-          const row = e("p", t, audioBlock);
+          const row = e("p", t, library);
           button(row, "🔊", () => audio(t));
           if (editAllowed) {
             const dl = button(row, "↓ MP3", () => downloadEs(t, dl));
