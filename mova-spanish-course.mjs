@@ -1,3 +1,4 @@
+import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.mjs";
 import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
 import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
 import { createSpanishNavigation } from "./mova-spanish-navigation.mjs";
@@ -1631,13 +1632,7 @@ export function installSpanishCourse(context) {
         function updatePractice() {
           const n = guidedState.completedCount();
           practiceProgress.value = n;
-          practiceLabel.textContent =
-            n +
-            " / " +
-            count(d) +
-            " · " +
-            Math.round((n / count(d)) * 100) +
-            "%";
+          practiceLabel.textContent = formatSpanishPracticeProgress(n, count(d));
         }
         const { practicePositionKey, savedPracticePosition, firstPendingPosition } = createSpanishPracticePosition({ day: d, count, rounds, taskKey, current, artifacts });
         const cursor = window.MovaLessonCore.createGuidedCursor({
