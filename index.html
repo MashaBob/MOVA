@@ -64,7 +64,7 @@ function open(mode){const name=document.getElementById('mova-name-label'),lang=d
 window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==frame.contentWindow||e.data?.type!=='mova-portal'||!['login','signup'].includes(e.data.mode))return;try{if(typeof window.movaOpenAccount==='function')window.movaOpenAccount(e.data.mode);else open(e.data.mode);frame.contentWindow.postMessage({type:'mova-portal-ack',mode:e.data.mode},location.origin)}catch(err){const status=document.getElementById('portal-status');if(status)status.textContent='No se pudo abrir el acceso. Recarga la página e inténtalo de nuevo.';console.error('MOVA account handoff failed',err)}});
 })();
 </script>
-<script type="module" src="mova-application.mjs?v=110"></script>
+<script type="module" src="mova-application.mjs?v=111"></script>
 <script src="mova-guardian-panel.js?v=2"></script>
 <script src="mova-health-panel.js?v=1"></script>
 <link rel="stylesheet" href="styles/health-panel.css?v=1">
