@@ -1,3 +1,6 @@
+import { startSpanishListenGame } from "./mova-spanish-listen-game.mjs";
+import { startSpanishLettersGame } from "./mova-spanish-letters-game.mjs";
+import { startSpanishWordSearch } from "./mova-spanish-word-search.mjs";
 import { startSpanishMemoryGame } from "./mova-spanish-memory-game.mjs";
 import { startSpanishTranslationGame } from "./mova-spanish-translation-game.mjs";
 import { createSpanishGameGrid } from "./mova-spanish-game-grid.mjs";
@@ -813,196 +816,13 @@ export function installSpanishCourse(context) {
           startSpanishMemoryGame({gameStart, shuffle, lesson, e, gameBody, memory: (...args) => window.MovaSpecialExercises.memory(...args), getGameEpoch: () => gameEpoch, audio, recordGame, button, memoryGame});
         }
         function soupGame() {
-          gameStart("Sopa de letras · суп из букв");
-          const clean = (t) =>
-            t
-              .toUpperCase()
-              .normalize("NFD")
-              .replace(/[\u0300-\u036f]/g, "")
-              .replace(/[^A-Z]/g, "");
-          const candidates = shuffle([
-            ...new Set(
-              lesson.v
-                .flatMap((w) => w[0].split(/\s+/).map(clean))
-                .filter((w) => w.length >= 3 && w.length <= 9),
-            ),
-          ]).slice(0, 6);
-          const N = 10,
-            board = Array(N * N).fill(""),
-            placed = [];
-          for (const word of candidates) {
-            for (let tries = 0; tries < 150; tries++) {
-              const dir = shuffle([
-                  [0, 1],
-                  [1, 0],
-                  [1, 1],
-                  [0, -1],
-                  [-1, 0],
-                ])[0],
-                r = Math.floor(Math.random() * N),
-                col = Math.floor(Math.random() * N),
-                cells = [];
-              for (let k = 0; k < word.length; k++) {
-                const y = r + dir[0] * k,
-                  x = col + dir[1] * k;
-                if (y < 0 || y >= N || x < 0 || x >= N) break;
-                cells.push(y * N + x);
-              }
-              if (
-                cells.length !== word.length ||
-                cells.some((v, k) => board[v] && board[v] !== word[k])
-              )
-                continue;
-              cells.forEach((v, k) => (board[v] = word[k]));
-              placed.push({ word, cells });
-              break;
-            }
-          }
-          if (!placed.length) {
-            e("p", "Для этой темы нет подходящих слов.", gameBody);
-            return;
-          }
-          const alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-          board.forEach((v, i) => {
-            if (!v)
-              board[i] = alphabet[Math.floor(Math.random() * alphabet.length)];
-          });
-          e(
-            "p",
-            "Нажми первую и последнюю буквы слова. В сетке акценты не используются.",
-            gameBody,
-          );
-          const list = e("div", "", gameBody);
-          const labels = placed.map((p) => e("span", p.word + "  ", list));
-          const msg = e("p", "", gameBody),
-            grid = gameGrid(gameBody, N);
-          grid.style.gap = "2px";
-          let start = null;
-          const found = new Set(),
-            cellsFound = new Set();
-          const buttons = board.map((letter, i) => {
-            const btn = button(grid, letter, () => {
-              if (start === null) {
-                start = i;
-                btn.style.background = "#b8e9ee";
-                msg.textContent = "Выбери последнюю букву";
-                return;
-              }
-              const p = placed.find(
-                (x) =>
-                  !found.has(x.word) &&
-                  ((x.cells[0] === start && x.cells.at(-1) === i) ||
-                    (x.cells.at(-1) === start && x.cells[0] === i)),
-              );
-              if (p) {
-                found.add(p.word);
-                p.cells.forEach((x) => cellsFound.add(x));
-                labels[placed.indexOf(p)].style.textDecoration = "line-through";
-                msg.textContent = "✓ " + found.size + " / " + placed.length;
-                if (found.size === placed.length) {
-                  msg.textContent += " · Все слова найдены!";
-                  recordGame("soup", found.size, placed.length);
-                }
-              } else msg.textContent = "Попробуй ещё раз";
-              start = null;
-              buttons.forEach(
-                (b, k) =>
-                  (b.style.background = cellsFound.has(k)
-                    ? "#bcebd4"
-                    : "transparent"),
-              );
-            });
-            btn.style.cssText =
-              "padding:0!important;min-width:0!important;width:100%;min-height:28px!important;aspect-ratio:1;border:1px solid #9acbd1;border-radius:5px!important;font-size:12px;background:transparent";
-            return btn;
-          });
-          button(gameBody, "Новая сетка", soupGame);
+          startSpanishWordSearch({gameStart, shuffle, lesson, e, gameBody, gameGrid, button, recordGame, soupGame});
         }
         function lettersGame() {
-          gameStart("Собери слово");
-          const pool = shuffle(
-            lesson.v.filter((w) => Array.from(w[0]).length <= 35),
-          ).slice(0, 10);
-          let idx = 0;
-          function round() {
-            gameBody.replaceChildren();
-            if (idx >= pool.length) {
-              e("h3", "✓ Все слова собраны!", gameBody);
-              recordGame("letters", idx, pool.length);
-              button(gameBody, "Играть снова", lettersGame);
-              return;
-            }
-            const w = pool[idx];
-            e("p", "Раунд " + (idx + 1) + " / " + pool.length, gameBody);
-            e("h2", w[1], gameBody);
-            const output = e("p", "", gameBody);
-            const tileBox = e("div", "", gameBody);
-            const chars = shuffle(Array.from(w[0]));
-            let value = "";
-            function reset() {
-              value = "";
-              output.textContent = "";
-              tileBox
-                .querySelectorAll("button")
-                .forEach((b) => (b.disabled = false));
-            }
-            chars.forEach((ch) =>
-              button(tileBox, ch === " " ? "Пробел ␣" : ch, () => {
-                value += ch;
-                output.textContent = value;
-                eventTile(ch);
-              }),
-            );
-            function eventTile(ch) {
-              const tile = [...tileBox.querySelectorAll("button")].find(
-                (b) =>
-                  !b.disabled &&
-                  b.textContent === (ch === " " ? "Пробел ␣" : ch),
-              );
-              if (tile) tile.disabled = true;
-            }
-            const msg = e("p", "", gameBody);
-            button(gameBody, "Сбросить", reset);
-            button(gameBody, "Проверить", () => {
-              if (norm(value) === norm(w[0])) {
-                audio(w[0]);
-                idx++;
-                round();
-              } else msg.textContent = "Попробуй ещё раз";
-            });
-          }
-          round();
+          startSpanishLettersGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, lettersGame, norm, audio});
         }
         function listenGame() {
-          gameStart("Услышь и выбери");
-          const pool = shuffle(lesson.v).slice(0, 10);
-          let idx = 0;
-          function round() {
-            gameBody.replaceChildren();
-            if (idx >= pool.length) {
-              e("h3", "✓ " + idx + " / " + pool.length, gameBody);
-              recordGame("listen", idx, pool.length);
-              button(gameBody, "Играть снова", listenGame);
-              return;
-            }
-            const w = pool[idx];
-            e("p", "Раунд " + (idx + 1) + " / " + pool.length, gameBody);
-            button(gameBody, "🔊 Прослушать", () => audio(w[0]));
-            const msg = e("p", "", gameBody);
-            for (const v of shuffle([
-              w[1],
-              ...shuffle(lesson.v.filter((x) => x[1] !== w[1]))
-                .slice(0, 3)
-                .map((x) => x[1]),
-            ]))
-              button(gameBody, v, () => {
-                if (v === w[1]) {
-                  idx++;
-                  round();
-                } else msg.textContent = "Попробуй ещё раз";
-              });
-          }
-          round();
+          startSpanishListenGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio});
         }
         function themedWorld() {
           const run = gameStart("MOVA World · " + lesson.title);
