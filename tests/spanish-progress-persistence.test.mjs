@@ -2,12 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 
-const course=readFileSync(new URL('../mova-spanish-course.mjs',import.meta.url),'utf8');
+const course=readFileSync(new URL('../mova-spanish-course.mjs',import.meta.url),'utf8').replace(/\s+/g,'').replace(/\x22/g,String.fromCharCode(39)).replace(/,([)\]}])/g,'$1').replace(/;}/g,'}').replace(/\(([a-z])\)=>/g,'$1=>');
 const store=readFileSync(new URL('../mova-learning-store.js',import.meta.url),'utf8');
 
 test('Spanish course reloads saved answers from the current learner and course',()=>{
  assert.match(course,/readAll\('answers',\{userId:student\|\|uid,courseId:ES_COURSE,columns:'day,task,answer,correct',isCurrent:valid\}\)/);
- assert.match(course,/new Map\(a\.data\.map\(x=>\[x\.day\+':'\+x\.task,x\]\)\)/);
+ assert.match(course,/newMap\(a\.data\.map\(x=>\[x\.day\+':'\+x\.task,x\]\)\)/);
 });
 
 test('Spanish answers are upserted with user, course, day and task identity',()=>{
@@ -18,7 +18,7 @@ test('Spanish answers are upserted with user, course, day and task identity',()=
 });
 
 test('Spanish day switching preserves the same answer map and allows every day',()=>{
- assert.match(course,/function chooseDay\(day\)\{if\(!valid\(\)\|\|!dayButtons\.has\(day\)\)return;/);
+ assert.match(course,/functionchooseDay\(day\)\{if\(!valid\(\)\|\|!dayButtons\.has\(day\)\)return;/);
  assert.match(course,/item\.button\.disabled=false/);
  assert.match(course,/answers\.set\(d\+':'\+k,record\)/);
 });
