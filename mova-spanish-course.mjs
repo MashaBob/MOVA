@@ -1561,7 +1561,7 @@ export function installSpanishCourse(context) {
                                   clozePair[1]
                                 : "Переведи на испанский: " + w[1]
                               : mode === 8
-                                ? "Собери предложение из слов"
+                                ? (words.length <= 1 ? "Собери слово из букв" : "Собери предложение из слов")
                                 : mode === 9
                                   ? "Продолжи диалог: " + question
                                   : "Запиши по-испански: " + w[1]);
@@ -1576,7 +1576,7 @@ export function installSpanishCourse(context) {
             ].find((t) => Array.isArray(t) && norm(t[0]) === norm(source));
             const translation =
               mode === 7 && words.length >= 3 ? clozePair[1] : pair?.[1];
-            if (translation) {
+            if (translation && ![1, 3, 4, 10].includes(mode)) {
               const hint = e("p", "Перевод: " + translation, stage);
               hint.hidden = mode !== 8 && mode !== 9 && mode !== 7;
               hint.style.cssText =
@@ -1802,7 +1802,7 @@ export function installSpanishCourse(context) {
             parent: stage,
             kind,
             options,
-            words,
+            words: kind === "order" ? (tokenize(expected).length === 1 ? Array.from(tokenize(expected)[0]) : tokenize(expected)) : words,
             previous: review ? previous : null,
             readOnly: review,
             onAnswer: save,
@@ -1811,6 +1811,7 @@ export function installSpanishCourse(context) {
               check: "Проверить",
               reset: "Сбросить",
               space: "Пробел ␣",
+              letterMode: kind === "order" && tokenize(expected).length === 1,
             },
             button,
             element: e,
