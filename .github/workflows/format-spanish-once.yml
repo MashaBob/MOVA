@@ -12,7 +12,8 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - name: Format original module and verify
         run: |
-          git show origin/main:mova-spanish-course.mjs > mova-spanish-course.mjs
+          git fetch --depth=1 origin main
+          git show FETCH_HEAD:mova-spanish-course.mjs > mova-spanish-course.mjs
           npx --yes prettier@3.6.2 --write mova-spanish-course.mjs
           node --check mova-spanish-course.mjs
           node --test tests/*.test.mjs
