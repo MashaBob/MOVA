@@ -245,7 +245,8 @@ export function installSpanishCourse(context) {
         const viewedKey="mova:es:viewed:"+uid+":"+ES_COURSE+":"+d;
         let viewed={};if(!review){try{viewed=JSON.parse(localStorage.getItem(viewedKey)||"{}")||{};}catch{}}
         const seenCards=new Set(Array.isArray(viewed.cards)?viewed.cards:[]),seenDialogs=new Set(Array.isArray(viewed.dialogs)?viewed.dialogs:[]);
-        function rememberViewed(){if(review||!valid())return;try{localStorage.setItem(viewedKey,JSON.stringify({cards:[...seenCards],dialogs:[...seenDialogs]}));}catch{}}
+        const heard=new Set(Array.isArray(viewed.audio)?viewed.audio:[]);let theoryDone=viewed.theory===true;
+        function rememberViewed(){if(review||!valid())return;try{localStorage.setItem(viewedKey,JSON.stringify({cards:[...seenCards],dialogs:[...seenDialogs],audio:[...heard],theory:theoryDone}));}catch{}}
         
         async function persistLesson(next) {
           if (!editAllowed || !valid()) return false;
@@ -783,7 +784,7 @@ export function installSpanishCourse(context) {
           setIndex: (i) => {
             dialogIndex = i;
           },
-          redraw: drawDialog,
+          redraw: ()=>{drawDialog();refreshSectionBadges();},
           onExercises: () => page(3),
           language: "es",
         });
@@ -803,7 +804,7 @@ export function installSpanishCourse(context) {
           let correct=0;
           for(let i=0;i<count(d);i++)for(let j=0;j<rounds(d);j++)if(answers.get(d+":"+taskKey(d,i,j))?.correct===true)correct++;
           const games=[...gameButtons.keys()].filter(id=>{const r=artifacts.get(d+":game:"+id);return r?.total>0&&r.score>=r.total;}).length;
-          window.MovaLessonUI?.setSectionProgress(menu,[undefined,100*seenCards.size/Math.max(1,lesson.v.length),100*seenDialogs.size/Math.max(1,dialogs.length),100*correct/Math.max(1,total),100*games/6,undefined]);
+          window.MovaLessonUI?.setSectionProgress(menu,[theoryDone?100:0,100*seenCards.size/Math.max(1,lesson.v.length),100*seenDialogs.size/Math.max(1,dialogs.length),100*correct/Math.max(1,total),100*games/6,100*audioItems.filter(t=>heard.has(t)).length/Math.max(1,audioItems.length)]);
         }
         function refreshGameBadges() {
           refreshSpanishGameBadges(gameButtons, artifacts, d);
@@ -1305,13 +1306,15 @@ export function installSpanishCourse(context) {
           ].filter((t) => typeof t === "string" && t.trim());
         }
         const audioBlock = block("06 · Аудиотека");
-        for (const t of audioPhrases()) {
+        const audioItems=[...new Set(audioPhrases())];
+        for (const t of audioItems) {
           const row = e("p", t, audioBlock);
-          button(row, "🔊", () => audio(t));
+          button(row, "🔊", () => window.movaTTS(t,{lang:"es-MX",voice:"nova",after:()=>{if(valid()&&audioBlock.isConnected){heard.add(t);rememberViewed();refreshSectionBadges();}}}));
           if (editAllowed) {
             const dl = button(row, "↓ MP3", () => downloadEs(t, dl));
           }
         }
+        button(gram,"Теория изучена ✓",()=>{theoryDone=true;rememberViewed();refreshSectionBadges();page(1);});
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
         const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:()=>{if(selectedPage===1)seenCards.add(pos);if(selectedPage===2)seenDialogs.add(dialogIndex);rememberViewed();refreshSectionBadges();}});
