@@ -1,3 +1,4 @@
+import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
 import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
 import {
@@ -143,28 +144,7 @@ export function installSpanishCourse(context) {
         ]),
       );
       const reviews = new Map(reviewResult.data.map((x) => [x.day, x]));
-      async function saveArtifact(day, kind, item, payload) {
-        if (!valid() || review) return false;
-        if (preview) {
-          artifacts.set(day + ":" + kind + ":" + item, payload);
-          return true;
-        }
-        const q = await window.MovaLearningStore.create(context.client).save(
-          "artifacts",
-          {
-            user_id: uid,
-            course_id: ES_COURSE,
-            day,
-            kind,
-            item,
-            payload,
-            updated_at: new Date().toISOString(),
-          },
-        );
-        if (q.error) throw q.error;
-        artifacts.set(day + ":" + kind + ":" + item, payload);
-        return true;
-      }
+      const saveArtifact = createSpanishArtifactSaver({ valid, review, preview, artifacts, context, uid, ES_COURSE });
       const lessonState = (d) =>
         window.MovaLessonCore.roundState({
           count: count(d),
