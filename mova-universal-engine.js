@@ -19,6 +19,7 @@ function validate(raw){
   if(l.layout!==undefined){const expected=[...(l.grammar?['grammar:0']:[]),...(l.vocabulary?.length?['vocabulary:0']:[]),...(l.dialogues||[]).map((_,i)=>'dialogues:'+i),...(l.media||[]).map((_,i)=>'media:'+i),...l.exercises.map((_,i)=>'exercises:'+i),...(l.nika?['nika:0']:[])];if(!Array.isArray(l.layout)||l.layout.length!==expected.length||new Set(l.layout).size!==expected.length||l.layout.some(k=>!expected.includes(k)))fail('Orden de bloques inválido');}
   for(const x of l.exercises){
    if(!x||!['write','choice','order','memory','matching','flashcards','speech'].includes(x.kind)||!str(x.prompt)||!str(x.answer))fail('Ejercicio inválido en lección '+(i+1));
+   if(x.explanation!==undefined&&!str(x.explanation,4000))fail('Explicación inválida');
    if(x.stimulus!==undefined&&(!x.stimulus||!['tts','text','audio','image'].includes(x.stimulus.kind)||!str(x.stimulus.value)||(['audio','image'].includes(x.stimulus.kind)&&(!/^https:\/\//i.test(x.stimulus.value)||x.stimulus.value.length>2048))))fail('Material del ejercicio inválido');
    if(['memory','matching','flashcards'].includes(x.kind)&&(x.answer!=='completed'||!Array.isArray(x.pairs)||x.pairs.length<2||x.pairs.length>30||x.pairs.some(p=>!Array.isArray(p)||p.length!==2||p.some(v=>!str(v,500)))||(x.kind==='memory'?new Set(x.pairs.flat()).size!==x.pairs.length*2:x.kind==='matching'&&(new Set(x.pairs.map(p=>p[0])).size!==x.pairs.length||new Set(x.pairs.map(p=>p[1])).size!==x.pairs.length))))fail('La actividad requiere 2–30 pares válidos; evita duplicados en juegos de pares');
    if(x.kind==='choice'&&(!Array.isArray(x.options)||x.options.some(v=>!str(v))||new Set(x.options).size<2||!x.options.includes(x.answer)))fail('Opciones inválidas');
@@ -32,13 +33,18 @@ function validateRows(course,rows){
  validate({title:course.title,language:course.language,lessons:rows.map(x=>x.content)});
  return rows;
 }
+// Keep the original numeric index for existing imported courses.
+function taskIdentity(day,index){
+ if(!Number.isInteger(day)||day<1||!Number.isSafeInteger(index)||index<0)fail('Identidad de ejercicio inválida');
+ return day+':'+index;
+}
 function progress(rows,answers){
  let done=0,total=0,next=null;
- for(const row of rows){let count=0;const size=row.content.exercises.length;for(let i=0;i<size;i++)if(answers.get(row.day+':'+i)?.correct===true)count++;done+=count;total+=size;if(count<size&&next===null)next=row.day}
+ for(const row of rows){let count=0;const size=row.content.exercises.length;for(let i=0;i<size;i++)if(answers.get(taskIdentity(row.day,i))?.correct===true)count++;done+=count;total+=size;if(count<size&&next===null)next=row.day}
  return {done,total,percent:total?Math.round(done*100/total):0,next:next??rows.at(-1)?.day??1,finished:total>0&&done===total};
 }
 function canOpen(day,rows,answers,preview=false){return Number.isInteger(day)&&rows.some(r=>r.day===day)&&(preview||day<=progress(rows,answers).next)}
 function locale(language){return language==='es'?'es-MX':language==='ru'?'ru-RU':language}
 function summarize(raw){const p=validate(raw);return {lessons:p.lessons.length,exercises:p.lessons.reduce((n,l)=>n+l.exercises.length,0),words:p.lessons.reduce((n,l)=>n+(l.vocabulary?.length||0),0),dialogues:p.lessons.reduce((n,l)=>n+(l.dialogues?.length||0),0)}}
-window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,progress,canOpen,locale,summarize});
+window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize});
 })();
