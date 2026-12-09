@@ -1319,6 +1319,35 @@ export function installSpanishCourse(context) {
             const dl = button(row, "↓ MP3", () => downloadEs(t, dl));
           }
         }
+        const listening = e("section", "", audioBlock);
+        listening.style.cssText = "margin-top:18px;padding:16px;border:1px solid #b9e7ee;border-radius:16px;background:rgba(8,127,174,.04)";
+        e("h3", "Comprensión auditiva · Escucha activa", listening);
+        e("p", "Escucha el diálogo del día, identifica las frases y escribe lo que oyes.", listening);
+        const audioLines = dialogs.flat().map(t => Array.isArray(t) ? t[0] : t).filter(t => typeof t === "string" && t.trim());
+        if (audioLines.length) {
+          const chosen = audioLines[Math.min(1, audioLines.length - 1)];
+          button(listening, "▶ Escuchar diálogo completo", () => audio(audioLines.join(". ")));
+          e("h4", "1. ¿Qué frase escuchaste?", listening);
+          const quiz = e("div", "", listening);
+          const distractors = [...new Set(audioLines.filter(t => t !== chosen))].slice(0, 3);
+          const options = [chosen, ...distractors].sort(() => Math.random() - 0.5);
+          for (const option of options) button(quiz, option, () => {
+            quiz.querySelectorAll("button").forEach(x => x.disabled = true);
+            e("p", option === chosen ? "✓ ¡Correcto!" : "Inténtalo otra vez. Vuelve a escuchar.", quiz);
+          });
+          e("h4", "2. Dictado · Escribe lo que oyes", listening);
+          button(listening, "🔊 Escuchar frase", () => audio(chosen));
+          const answer = e("input", "", listening);
+          answer.type = "text";
+          answer.placeholder = "Escribe la frase en español";
+          button(listening, "Comprobar", () => {
+            const normAudio = value => value.toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[.,!?¿¡]/g, "").trim();
+            const result = normAudio(answer.value) === normAudio(chosen);
+            e("p", result ? "✓ Muy bien" : "Escucha otra vez e inténtalo de nuevo.", listening);
+          });
+          e("h4", "3. Repite con entonación", listening);
+          button(listening, "🎙 Repetir diálogo por partes", () => audio(audioLines.join(". ")));
+        }
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
         const page = createSpanishNavigation({pages,menu,button,day:d,review,userId:uid,client:context.client,studentId:student||uid,canWrite:!review&&!preview,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
