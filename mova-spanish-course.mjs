@@ -317,6 +317,7 @@ export function installSpanishCourse(context) {
               try {
                 done = await window.movaPrepareAudio({
                   values: phrases,
+                  lang: "es-MX",
                   isCurrent: () => valid() && audioTools.isConnected,
                   onProgress: (count, total) => {
                     done = count;
