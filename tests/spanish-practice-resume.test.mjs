@@ -1,20 +1,24 @@
+import {createSpanishPracticePosition} from '../mova-spanish-practice-position.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createSpanishNavigation} from '../mova-spanish-navigation.mjs';
 import {readFileSync} from 'node:fs';
 const course=readFileSync(new URL('../mova-spanish-course.mjs',import.meta.url),'utf8').replace(/\s+/g,'').replace(/\x22/g,String.fromCharCode(39)).replace(/,([)\]}])/g,'$1').replace(/;}/g,'}').replace(/\(([a-z])\)=>/g,'$1=>');
 test('Spanish practice restores the exact saved task and round for this learner and day',()=>{
- assert.match(course,/constpracticePositionKey=d\+':practice:cursor'/);
- assert.match(course,/constp=artifacts\.get\(practicePositionKey\)/);
- assert.match(course,/Number\.isInteger\(p\.block\).*Number\.isInteger\(p\.round\)/);
- assert.match(course,/return\[p\.block,p\.round\]/);
+ const artifacts=new Map([['2:practice:cursor',{block:1,round:2}]]);
+ const p=createSpanishPracticePosition({day:2,count:()=>3,rounds:()=>6,taskKey:(d,i,j)=>i*6+j,current:k=>({correct:k<7}),artifacts});
+ assert.equal(p.practicePositionKey,'2:practice:cursor');
+ assert.deepEqual(p.savedPracticePosition(),[1,2]);
+ artifacts.set(p.practicePositionKey,{block:99,round:0});
+ assert.deepEqual(p.savedPracticePosition(),[1,1]);
+ artifacts.clear();assert.deepEqual(p.savedPracticePosition(),[1,1]);
  assert.match(course,/functionstartPractice\(\)\{const\[i,j\]=savedPracticePosition\(\);go\(i,j\)\}/);
 });
 test('Spanish practice position is saved on every task or round navigation',()=>{
  assert.match(course,/constposition=\{block:i,round:j,saved_at:newDate\(\)\.toISOString\(\)\}/);
  assert.match(course,/artifacts\.set\(practicePositionKey,position\)/);
  assert.match(course,/positionWrite=positionWrite\.catch\(\(\)=>\{\}\)\.then\(\(\)=>saveArtifact\(d,'practice','cursor',position\)\)/);
- assert.match(course,/functionfirstPendingPosition\(\)/);
+ assert.match(course,/createSpanishPracticePosition\(\{day:d,count,rounds,taskKey,current,artifacts\}\)/);
  assert.match(course,/isPracticeReady:\(\)=>practiceReady,startPractice:\(\)=>startPractice\(\)/);
 });
 test('Spanish practice does not use a fixed jump to exercise ten',()=>{

@@ -1,3 +1,4 @@
+import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
 import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
 import { createSpanishNavigation } from "./mova-spanish-navigation.mjs";
 import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs";
@@ -1638,30 +1639,7 @@ export function installSpanishCourse(context) {
             Math.round((n / count(d)) * 100) +
             "%";
         }
-        function firstPendingPosition() {
-          for (let i = 0; i < count(d); i++) {
-            for (let j = 0; j < rounds(d); j++) {
-              const saved = current(taskKey(d, i, j));
-              if (!saved?.correct) return [i, j];
-            }
-          }
-          return [0, 0];
-        }
-        const practicePositionKey = d + ":practice:cursor";
-        function savedPracticePosition() {
-          const p = artifacts.get(practicePositionKey);
-          if (
-            p &&
-            Number.isInteger(p.block) &&
-            Number.isInteger(p.round) &&
-            p.block >= 0 &&
-            p.block < count(d) &&
-            p.round >= 0 &&
-            p.round < rounds(d)
-          )
-            return [p.block, p.round];
-          return firstPendingPosition();
-        }
+        const { practicePositionKey, savedPracticePosition, firstPendingPosition } = createSpanishPracticePosition({ day: d, count, rounds, taskKey, current, artifacts });
         const cursor = window.MovaLessonCore.createGuidedCursor({
           count: count(d),
           rounds: rounds(d),
