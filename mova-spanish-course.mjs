@@ -1,3 +1,4 @@
+import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
 import { createSpanishNavigation } from "./mova-spanish-navigation.mjs";
 import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
@@ -1983,24 +1984,7 @@ export function installSpanishCourse(context) {
           }
           if (review && previous) reveal();
           const submit = window.MovaLessonCore.createAnswerSubmission({
-            normalize: personal
-              ? (value) => {
-                  const raw = String(value).trim();
-                  if (raw === "__MOVA_PERSONAL__") return "";
-                  const prefix = personal[0].toLowerCase();
-                  const cleaned = norm(raw);
-                  const tail = cleaned.startsWith(prefix + " ")
-                    ? cleaned.slice(prefix.length).trim()
-                    : cleaned;
-                  return /^[\p{L}][\p{L}\p{M}\s'’-]*$/u.test(tail) &&
-                    cleaned !== prefix &&
-                    !/^(soy|me llamo|soy de|vivo en)$/i.test(tail)
-                    ? ""
-                    : raw
-                      ? "invalid"
-                      : "empty";
-                }
-              : norm,
+            normalize: spanishAnswerNormalizer(personal),
             readOnly: review,
             isCurrent: valid,
             write: async ({ value, correct }) => {
