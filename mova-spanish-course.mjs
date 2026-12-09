@@ -1310,14 +1310,36 @@ export function installSpanishCourse(context) {
               : []),
           ].filter((t) => typeof t === "string" && t.trim());
         }
-        const audioBlock = block("06 · Аудиотека");
-        for (const t of audioPhrases()) {
-          const row = e("p", t, audioBlock);
-          button(row, "🔊", () => audio(t));
-          if (editAllowed) {
-            const dl = button(row, "↓ MP3", () => downloadEs(t, dl));
-          }
-        }
+        const audioBlock = block("06 · Comprensión auditiva");
+        const listening = e("section", "", audioBlock);
+        listening.style.cssText = "margin:8px 0 18px;padding:16px;border:1px solid #b9e7ee;border-radius:16px;background:rgba(8,127,174,.04)";
+        e("h3", "Escucha activa · Día " + d, listening);
+        e("p", "Escucha primero sin leer. Después comprueba tu comprensión y escribe lo que oyes.", listening);
+        const audioLines = dialogs.flat().map(t => Array.isArray(t) ? t[0] : t).filter(t => typeof t === "string" && t.trim());
+        if (audioLines.length) {
+          const chosen = audioLines[Math.min(1, audioLines.length - 1)];
+          button(listening, "▶ Escuchar diálogo completo", () => audio(audioLines.join(". ")));
+          e("h4", "1. Comprensión · Elige la frase escuchada", listening);
+          button(listening, "🔊 Escuchar fragmento", () => audio(chosen));
+          const quiz = e("div", "", listening);
+          const options = [chosen, ...[...new Set(audioLines.filter(t => t !== chosen))].slice(0, 3)].sort(() => Math.random() - 0.5);
+          for (const option of options) button(quiz, option, () => {
+            quiz.querySelectorAll("button").forEach(x => x.disabled = true);
+            e("p", option === chosen ? "✓ ¡Correcto!" : "No es esa frase. Vuelve a escuchar.", quiz);
+          });
+          e("h4", "2. Dictado · Escribe lo que escuchas", listening);
+          button(listening, "🔊 Escuchar frase", () => audio(chosen));
+          const answer = e("input", "", listening); answer.type = "text"; answer.placeholder = "Escribe la frase en español";
+          button(listening, "Comprobar", () => {
+            const norm = value => value.toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[.,!?¿¡]/g, "").trim();
+            e("p", norm(answer.value) === norm(chosen) ? "✓ Muy bien" : "Escucha otra vez e inténtalo de nuevo.", listening);
+          });
+          e("h4", "3. Repite las frases del diálogo", listening);
+          audioLines.forEach((line, index) => { const row=e("p","Frase "+(index+1),listening);button(row,"🔊 Repetir",()=>audio(line));e("span",line,row); });
+        } else e("p", "Este día todavía no tiene diálogo para la práctica auditiva.", listening);
+        const library = e("details", "", audioBlock);
+        e("summary", "Biblioteca opcional · palabras y frases", library);
+        for (const t of audioPhrases()) { const row=e("p",t,library);button(row,"🔊",()=>audio(t));if(editAllowed){const dl=button(row,"↓ MP3",()=>downloadEs(t,dl));} }
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
         const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
