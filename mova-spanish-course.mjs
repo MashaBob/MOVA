@@ -1,3 +1,4 @@
+import { createSpanishGameGrid } from "./mova-spanish-game-grid.mjs";
 import { refreshSpanishGameBadges } from "./mova-spanish-game-badges.mjs";
 import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.mjs";
 import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
@@ -801,12 +802,7 @@ export function installSpanishCourse(context) {
           return gameEpoch;
         }
         function gameGrid(p, n) {
-          const grid = e("div", "", p);
-          grid.style.cssText =
-            "display:grid;grid-template-columns:repeat(" +
-            n +
-            ",minmax(0,1fr));gap:6px;margin:12px 0";
-          return grid;
+          return createSpanishGameGrid(e, p, n);
         }
         function matchGame() {
           gameStart("Найди перевод");
