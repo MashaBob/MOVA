@@ -1,19 +1,52 @@
 /* Course-aware persistence gateway. Legacy Russian records retain their original keys. */
-(()=>{
+(() => {
 'use strict';
 const RUSSIAN_COURSE='f2ed520b-e3e5-4401-b695-0e5ac4495eb8';
-const schema=Object.freeze({
- blocks:{table:'mova_completed_blocks',conflict:'user_id,day_number,block_number',appendOnly:true,order:['day_number','block_number']},
- drafts:{table:'mova_exercise_drafts',conflict:'user_id,day_number,field_key',order:['day_number','field_key']},
- answers:{table:'mova_language_answers',conflict:'user_id,course_id,day,task',course:true,order:['day','task']},
- artifacts:{table:'mova_language_artifacts',conflict:'user_id,course_id,day,kind,item',course:true,order:['day','kind','item']},
- reviews:{table:'mova_language_reviews',conflict:'user_id,course_id,day',course:true,order:['day']},
- legacyReviews:{table:'mova_lesson_reviews',conflict:'user_id,day_number',order:['day_number']}
+const schema = Object.freeze({
+ blocks: {
+    table: 'mova_completed_blocks',
+    conflict: 'user_id,day_number,block_number',
+    appendOnly: true,
+    order: ['day_number','block_number']
+  },
+ drafts: {
+    table: 'mova_exercise_drafts',
+    conflict: 'user_id,day_number,field_key',
+    order: ['day_number','field_key']
+  },
+ answers: {
+    table: 'mova_language_answers',
+    conflict: 'user_id,course_id,day,task',
+    course: true,
+    order: ['day','task']
+  },
+ artifacts: {
+    table: 'mova_language_artifacts',
+    conflict: 'user_id,course_id,day,kind,item',
+    course: true,
+    order: ['day','kind','item']
+  },
+ reviews: {
+    table: 'mova_language_reviews',
+    conflict: 'user_id,course_id,day',
+    course: true,
+    order: ['day']
+  },
+ legacyReviews: {
+    table: 'mova_lesson_reviews',
+    conflict: 'user_id,day_number',
+    order: ['day_number']
+  }
 });
 function create(client){
  if(!client||typeof client.from!=='function')throw new Error('Missing learning database');
- function spec(kind){if(!Object.hasOwn(schema,kind))throw Error('Unknown learning record type');return schema[kind]}
- function select(kind,columns='*'){return client.from(spec(kind).table).select(columns)}
+ function spec(kind) {
+  if (!Object.hasOwn(schema, kind)) throw Error('Unknown learning record type');
+  return schema[kind];
+ }
+ function select(kind, columns = '*') {
+  return client.from(spec(kind).table).select(columns);
+ }
  async function save(kind,records){
   const s=spec(kind), rows=Array.isArray(records)?records:[records];
   if(!rows.length)return {data:[],error:null};
