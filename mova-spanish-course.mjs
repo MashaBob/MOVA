@@ -454,6 +454,7 @@ export function installSpanishCourse(context) {
           pos = (pos + 1) % lesson.v.length;
           drawCard();
         });
+        button(vocab, "Перейти к диалогам →", () => page(2));
         drawCard();
         const gram = block("01 · Грамматика");
         const detailedGrammar = [
@@ -718,10 +719,11 @@ export function installSpanishCourse(context) {
         if (d !== 30) {
           const grammarDrill = e("div", "", gram);
           e("h4", "Проверь себя", grammarDrill);
-          button(grammarDrill, "6 грамматических заданий →", () => {
-            page(3);
-            startPractice();
-          });
+          button(grammarDrill, "Перейти к словам →", () => page(1)).dataset.movaNextWords = "1";
+        }
+        if (!gram.querySelector("button[data-mova-next-words]")) {
+          const nextWords = button(gram, "Далее · Слова →", () => page(1));
+          nextWords.dataset.movaNextWords = "1";
         }
         const dia = block("03 · Диалоги");
         let dialogIndex = keepDialog;
@@ -788,8 +790,30 @@ export function installSpanishCourse(context) {
         const shuffle = window.MovaLessonCore.shuffleItems;
         let gameEpoch = 0;
         const gameButtons = new Map();
+        function refreshSectionBadges() {
+          const buttons = menu.querySelectorAll("button");
+          const practiceDone = Array.from({length: count(d)}, (_, i) =>
+            Array.from({length: rounds(d)}, (_, j) => answers.get(d + ":" + taskKey(d, i, j))?.correct === true).every(Boolean)
+          ).every(Boolean);
+          const gamesDone = gameButtons.size === 6 && [...gameButtons.keys()].every(id => {
+            const result = artifacts.get(d + ":game:" + id);
+            return result?.total > 0 && result.score >= result.total;
+          });
+          for (const [index, label, done] of [[3, "04 · Практика", practiceDone], [4, "05 · Игры", gamesDone]]) {
+            const btn = buttons[index];
+            if (!btn) continue;
+            btn.textContent = (done ? "✓ " : "") + label;
+            btn.style.borderColor = done ? "#239b70" : "";
+            if (btn.getAttribute("aria-current") !== "step") {
+              btn.style.background = done ? "#d5f5df" : "";
+              btn.style.color = done ? "#125c32" : "";
+            }
+            btn.setAttribute("aria-label", label + (done ? " — пройдено" : ""));
+          }
+        }
         function refreshGameBadges() {
           refreshSpanishGameBadges(gameButtons, artifacts, d);
+          refreshSectionBadges();
         }
         async function recordGame(name, score, total) {
           try {
@@ -1296,7 +1320,7 @@ export function installSpanishCourse(context) {
         }
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
-        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice()});
+        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
         const examPool = l.data
           .filter((x) => x.day < 30)
           .flatMap((x) => x.content.v);
@@ -1378,6 +1402,7 @@ export function installSpanishCourse(context) {
           const n = guidedState.completedCount();
           practiceProgress.value = n;
           practiceLabel.textContent = formatSpanishPracticeProgress(n, count(d));
+          refreshSectionBadges();
         }
         const { practicePositionKey, savedPracticePosition, firstPendingPosition } = createSpanishPracticePosition({ day: d, count, rounds, taskKey, current, artifacts });
         const cursor = window.MovaLessonCore.createGuidedCursor({
