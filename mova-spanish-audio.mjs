@@ -1,7 +1,7 @@
 export async function downloadSpanishAudio(t, btn, valid) {
   btn.disabled = true;
   try {
-    const blob = await window.movaFetchAudio(t, { voice: "nova" });
+    const blob = await window.movaFetchAudio(t, { voice: "nova", lang: "es-MX" });
     if (!valid()) return;
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
