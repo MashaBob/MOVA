@@ -27,7 +27,7 @@ function setSectionProgress(nav,values){
   let line=b.querySelector('.mova-section-progress');
   if(!line){line=document.createElement('span');line.className='mova-section-progress';line.setAttribute('aria-hidden','true');line.style.cssText='position:absolute;top:5px;left:10px;right:10px;height:4px;border-radius:8px;pointer-events:none';b.append(line);}
   line.style.background='linear-gradient(to right,'+(p===100?'#22a66b':'#20b9b5')+' '+p+'%, #dce5e8 '+p+'%)';
-  b.title=p+'%';
+  b.title=p+'%';const label=b.textContent.replace(/^✓ /,'');if(p===100&&!b.textContent.startsWith('✓ '))b.prepend(document.createTextNode('✓ '));else if(p!==100&&b.textContent.startsWith('✓ ')&&b.firstChild?.nodeType===3)b.firstChild.textContent=b.firstChild.textContent.replace(/^✓ /,'');b.setAttribute('aria-label',label+' · '+p+'%');
  });
 }
 function markEditor(box,label){box.classList.add('mova-inline-edit');box.dataset.russianEditor='1';const summary=box.querySelector(':scope > summary');if(summary){summary.setAttribute('aria-label',label);summary.title=label;summary.textContent='✎';const hidden=document.createElement('span');hidden.className='mova-edit-label';hidden.textContent=' '+label;summary.append(hidden)}}
