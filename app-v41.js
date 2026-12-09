@@ -432,7 +432,7 @@ const words=root.querySelector('#d1words'), dialogs=root.querySelector('#d1dialo
 const welcome=root.querySelector('.lesson-block'), audioBox=root.querySelector('#d1audio').closest('.lesson-block'), reportBox=root.querySelector('#d1report').closest('.lesson-block');
 const nav=document.createElement('div');nav.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:16px 0';welcome.before(nav);
 const pages=[welcome,words,dialogs,practice,reportBox];const labels=['01 · Inicio','02 · Palabras','03 · Diálogos','04 · Práctica','05 · Resultados'];const navButtons=[];
-const sectionProgressKey='mova-section-progress:'+String(window.movaCurrentUserId||'student')+':ru:'+activeDay;
+const sectionProgressKey='mova-section-progress:'+String(window.movaCertificateIdentity?.id||'student')+':ru:'+activeDay;
 let viewedSections={};try{viewedSections=JSON.parse(localStorage.getItem(sectionProgressKey)||'{}')||{}}catch{}
 const progressWrap=document.createElement('div');progressWrap.className='mova-section-progress';progressWrap.style.cssText='width:100%;padding:12px 14px;border:1px solid #b9e7ee;border-radius:14px;background:#f5fcfd';nav.after(progressWrap);
 const progressLabel=document.createElement('p');progressLabel.style.cssText='font-size:13px;font-weight:700;margin:0 0 8px;color:#087fae';progressWrap.append(progressLabel);
