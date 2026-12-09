@@ -1,3 +1,4 @@
+import { createSpanishNavigation } from "./mova-spanish-navigation.mjs";
 import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
 import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
@@ -1547,29 +1548,7 @@ export function installSpanishCourse(context) {
         }
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
-        function page(n) {
-          selectedPage = n;
-          window.MovaLessonCore.bindPageNavigation(
-            pages,
-            menu.querySelectorAll("button"),
-            n,
-          );
-          if (n === 3 && practiceReady) startPractice();
-        }
-        [
-          "01 · Начало",
-          "02 · Слова",
-          "03 · Диалоги",
-          "04 · Практика",
-          "05 · Игры",
-          "Аудио",
-        ].forEach((t, i) => button(menu, t, () => page(i)));
-        page(
-          d === 30 && selectedPage === 0
-            ? 3
-            : Math.min(selectedPage, pages.length - 1),
-        );
-        window.MovaLessonUI?.attach(menu, d, { review, language: "es" });
+        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice()});
         const examPool = l.data
           .filter((x) => x.day < 30)
           .flatMap((x) => x.content.v);
