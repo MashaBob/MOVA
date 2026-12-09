@@ -170,16 +170,24 @@ export function installSpanishCourse(context) {
       dayList.className = "mova-spanish-day-list";
       const body = e("div", "", content);
       const dayButtons = new Map();
-      let selectedDay = review || preview ? 1 : nextDay();
-      let selectedPage = 0;
-      let keepPos = 0,
-        keepDialog = 0;
+      const resumeKey = "mova:es:resume:" + uid + ":" + ES_COURSE;
+      let resume = {};
+      if (!review) { try { resume = JSON.parse(localStorage.getItem(resumeKey) || "{}") || {}; } catch {} }
+      const savedInt = (value, max) => Number.isInteger(value) && value >= 0 && value <= max ? value : 0;
+      let selectedDay = !review && l.data.some(x => x.day === resume.day) ? resume.day : review || preview ? 1 : nextDay();
+      let selectedPage = savedInt(resume.page, 5);
+      let keepPos = savedInt(resume.card, 10000), keepDialog = savedInt(resume.dialog, 10000);
+      function saveResume() {
+        if (review || !valid()) return;
+        try { localStorage.setItem(resumeKey, JSON.stringify({day:selectedDay,page:selectedPage,card:keepPos,dialog:keepDialog})); } catch {}
+      }
       function chooseDay(day) {
         if (!valid() || !dayButtons.has(day)) return;
         keepPos = 0;
         keepDialog = 0;
         selectedPage = day === 30 ? 3 : 0;
         selectedDay = day;
+        saveResume();
         draw(day);
         if (matchMedia("(max-width:900px)").matches) program.open = false;
       }
@@ -402,6 +410,7 @@ export function installSpanishCourse(context) {
         };
         function drawCard() {
           keepPos = pos;
+          saveResume();
           vc.textContent = "Карточка " + (pos + 1) + " / " + lesson.v.length;
           card.replaceChildren();
           const [es, ru] = lesson.v[pos];
@@ -727,11 +736,12 @@ export function installSpanishCourse(context) {
           nextWords.dataset.movaNextWords = "1";
         }
         const dia = block("03 · Диалоги");
-        let dialogIndex = keepDialog;
         const dialogs = lesson.dialogs || [lesson.dialog];
+        let dialogIndex = Math.min(keepDialog, Math.max(0, dialogs.length - 1));
         const dialogBody = e("div", "", dia);
         function drawDialog() {
           keepDialog = dialogIndex;
+          saveResume();
           dialogBody.replaceChildren();
           e(
             "h4",
@@ -1321,7 +1331,7 @@ export function installSpanishCourse(context) {
         }
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
-        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
+        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;saveResume();},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
         const examPool = l.data
           .filter((x) => x.day < 30)
           .flatMap((x) => x.content.v);
