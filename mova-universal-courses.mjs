@@ -70,7 +70,7 @@ async function openUniversalCourse(course,student=null){
  const russian=course.language==='es';
  const labels=russian?{flashcards:'Карточки',memory:'Мемори',vocabulary:'Слова',matching:'Найди пары',dialogues:'Диалоги',grammar:'Грамматика',exercises:'Практика',nika:'NIKA',media:'Материалы'}:{flashcards:'Tarjetas',memory:'Memoria',vocabulary:'Vocabulario',matching:'Relacionar',dialogues:'Diálogos',grammar:'Gramática',exercises:'Práctica',nika:'NIKA',media:'Materiales'};
  const groups=new Map();for(const key of lesson.layout||orderedNodes.keys()){const node=orderedNodes.get(key);if(!node||node.hidden)continue;const [type,index]=key.split(':');const kind=type==='exercises'?lesson.exercises[Number(index)]?.kind:type;const group=['flashcards','memory','matching'].includes(kind)?kind:type;if(!groups.has(group))groups.set(group,node);}
- let navIndex=0;for(const [group,node] of groups){const btn=b(nav,String(++navIndex).padStart(2,'0')+' · '+(labels[group]||group),()=>{node.scrollIntoView({behavior:'smooth',block:'start'});});btn.style.cssText='font-size:13px;min-height:38px;padding:8px 12px;border-radius:12px;white-space:normal';node.style.scrollMarginTop='90px';}
+ let navIndex=0;for(const [group,node] of groups){const btn=b(nav,String(++navIndex).padStart(2,'0')+' · '+(labels[group]||group),()=>core.scrollToExercise(node));btn.style.cssText='font-size:13px;min-height:38px;padding:8px 12px;border-radius:12px;white-space:normal';node.style.scrollMarginTop='90px';}
 
  b(body,'Siguiente lección →',()=>{if(day<course.total_days&&engine.canOpen(day+1,l.data,answers,owner))draw(day+1);else refresh()});
  }
