@@ -10,7 +10,9 @@ test('Spanish practice restores the exact saved task and round for this learner 
  assert.match(course,/function startPractice\(\)\{const \[i,j\]=savedPracticePosition\(\);go\(i,j\)\}/);
 });
 test('Spanish practice position is saved on every task or round navigation',()=>{
- assert.match(course,/saveArtifact\(d,'practice','cursor',\{block:i,round:j,saved_at:new Date\(\)\.toISOString\(\)\}\)/);
+ assert.match(course,/const position=\{block:i,round:j,saved_at:new Date\(\)\.toISOString\(\)\}/);
+ assert.match(course,/artifacts\.set\(practicePositionKey,position\)/);
+ assert.match(course,/positionWrite=positionWrite\.catch\(\(\)=>\{\}\)\.then\(\(\)=>saveArtifact\(d,'practice','cursor',position\)\)/);
  assert.match(course,/function firstPendingPosition\(\)/);
  assert.match(course,/if\(n===3&&practiceReady\)startPractice\(\)/);
 });
