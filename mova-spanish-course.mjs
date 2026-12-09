@@ -8,7 +8,7 @@ import { refreshSpanishGameBadges } from "./mova-spanish-game-badges.mjs";
 import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.mjs";
 import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
 import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
-import { createSpanishNavigation } from "./mova-spanish-navigation.mjs";
+import { createSpanishNavigation } from "./mova-spanish-navigation.mjs?v=2";
 import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
 import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
@@ -1321,7 +1321,7 @@ export function installSpanishCourse(context) {
         }
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
-        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
+        const page = createSpanishNavigation({pages,menu,button,day:d,review,userId:uid,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
         const examPool = l.data
           .filter((x) => x.day < 30)
           .flatMap((x) => x.content.v);
