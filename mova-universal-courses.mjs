@@ -76,11 +76,12 @@ async function openUniversalCourse(course,student=null){
  const serverProgress=await context.client.from('mova_section_progress').select('section_key').eq('user_id',progressUser).eq('course_id',course.id).eq('day',day);
  if(!valid())return;
  if(!serverProgress.error)for(const row of serverProgress.data||[])viewed[row.section_key]=true;
- const progressWrap=e('div','',body);progressWrap.style.cssText='margin:8px 0 14px;padding:12px 14px;border:1px solid #b9e7ee;border-radius:14px;background:#f5fcfd';
+ const progressWrap=e('div','',body);progressWrap.style.cssText='margin:8px 0 14px;padding:12px 14px;border:1px solid #b9e7ee;border-radius:14px;background:#f5fcfd;order:-1';
+ nav.after(progressWrap);
  const progressLabel=e('p','',progressWrap);progressLabel.style.cssText='font-size:13px;font-weight:700;margin:0 0 8px;color:#087fae';
  const progressTrack=e('div','',progressWrap);progressTrack.style.cssText='height:8px;border-radius:20px;background:#d9eff2;overflow:hidden';
  const progressFill=e('i','',progressTrack);progressFill.style.cssText='display:block;height:100%;width:0;background:linear-gradient(90deg,#087fae,#27c5ce);border-radius:20px;transition:width .25s';
- const updateSectionProgress=()=>{const count=[...groups.keys()].filter(k=>viewed[k]).length,total=groups.size;progressLabel.textContent='Progreso de secciones · '+count+'/'+total+' vistas';progressFill.style.width=(total?count/total*100:0)+'%';};
+ const updateSectionProgress=()=>{const count=[...groups.keys()].filter(k=>viewed[k]).length,total=groups.size;progressLabel.textContent=(course.language==='ru'?'Прогресс разделов · ':'Progreso de secciones · ')+count+'/'+total+(course.language==='ru'?' просмотрено':' vistas');progressFill.style.width=(total?count/total*100:0)+'%';};
  let navIndex=0;for(const [group,node] of groups){const number=String(++navIndex).padStart(2,'0');const btn=b(nav,(viewed[group]?'✓ ':'○ ')+number+' · '+(labels[group]||group),async()=>{viewed[group]=true;try{localStorage.setItem(progressKey,JSON.stringify(viewed))}catch{}btn.textContent='✓ '+number+' · '+(labels[group]||group);btn.style.background='#e2f8f2';btn.style.borderColor='#73cdb1';updateSectionProgress();core.scrollToExercise(node);if(!review){const saved=await context.client.from('mova_section_progress').upsert({user_id:progressUser,course_id:course.id,day,section_key:group,viewed_at:new Date().toISOString()},{onConflict:'user_id,course_id,day,section_key'});if(saved.error&&valid())status.textContent='No se pudo sincronizar el progreso. Se conservará localmente hasta reintentar.'}});btn.style.cssText='font-size:13px;min-height:42px;padding:8px 12px;border-radius:12px;white-space:normal;border:1px solid #c9e8ef;background:#fff';if(viewed[group]){btn.style.background='#e2f8f2';btn.style.borderColor='#73cdb1'}node.style.scrollMarginTop='90px';}
  updateSectionProgress();
 
