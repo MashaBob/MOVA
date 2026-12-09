@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {createSpanishNavigation} from '../mova-spanish-navigation.mjs';
 import {readFileSync} from 'node:fs';
 const course=readFileSync(new URL('../mova-spanish-course.mjs',import.meta.url),'utf8').replace(/\s+/g,'').replace(/\x22/g,String.fromCharCode(39)).replace(/,([)\]}])/g,'$1').replace(/;}/g,'}').replace(/\(([a-z])\)=>/g,'$1=>');
 test('Spanish practice restores the exact saved task and round for this learner and day',()=>{
@@ -14,8 +15,17 @@ test('Spanish practice position is saved on every task or round navigation',()=>
  assert.match(course,/artifacts\.set\(practicePositionKey,position\)/);
  assert.match(course,/positionWrite=positionWrite\.catch\(\(\)=>\{\}\)\.then\(\(\)=>saveArtifact\(d,'practice','cursor',position\)\)/);
  assert.match(course,/functionfirstPendingPosition\(\)/);
- assert.match(course,/if\(n===3&&practiceReady\)startPractice\(\)/);
+ assert.match(course,/isPracticeReady:\(\)=>practiceReady,startPractice:\(\)=>startPractice\(\)/);
 });
 test('Spanish practice does not use a fixed jump to exercise ten',()=>{
  assert.doesNotMatch(course,/go\(9,0\)/);
+});
+
+test('navigation resumes practice only when ready and on practice page',()=>{
+ const previous=globalThis.window;
+ let selected=0,ready=false,starts=0;const buttons=[];const pages=Array(6).fill(null);
+ globalThis.window={MovaLessonCore:{bindPageNavigation(p,b,n){assert.equal(n,selected);}}};
+ try {const page=createSpanishNavigation({pages,menu:{querySelectorAll:()=>buttons},button:(m,t,click)=>buttons.push({t,click}),day:1,review:false,getSelectedPage:()=>selected,setSelectedPage:n=>{selected=n},isPracticeReady:()=>ready,startPractice:()=>{starts++}});
+ assert.equal(buttons.length,6);page(3);assert.equal(starts,0);ready=true;page(2);assert.equal(starts,0);buttons[3].click();assert.equal(starts,1);assert.equal(selected,3);
+ } finally {globalThis.window=previous;}
 });
