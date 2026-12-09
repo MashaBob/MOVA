@@ -1,3 +1,4 @@
+import { refreshSpanishGameBadges } from "./mova-spanish-game-badges.mjs";
 import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.mjs";
 import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
 import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
@@ -782,20 +783,7 @@ export function installSpanishCourse(context) {
         let gameEpoch = 0;
         const gameButtons = new Map();
         function refreshGameBadges() {
-          for (const [id, { btn, label }] of gameButtons) {
-            const result = artifacts.get(d + ":game:" + id);
-            const complete =
-              !!result && result.total > 0 && result.score >= result.total;
-            btn.textContent = (complete ? "✓ " : "") + label;
-            btn.style.borderColor = complete ? "#239b70" : "";
-            btn.style.color = complete ? "#125c32" : "";
-            btn.style.background = complete ? "#d5f5df" : "";
-            btn.style.fontWeight = complete ? "700" : "";
-            btn.setAttribute(
-              "aria-label",
-              label + (complete ? " — пройдено" : ""),
-            );
-          }
+          refreshSpanishGameBadges(gameButtons, artifacts, d);
         }
         async function recordGame(name, score, total) {
           try {
