@@ -1,5 +1,5 @@
 export function createSpanishNavigation({pages,menu,button,day,review,getSelectedPage,setSelectedPage,isPracticeReady,startPractice,onPage=()=>{},userId="student",client=null,studentId=userId,canWrite=true,courseId="cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb"}) {
- const key="mova-section-progress:"+userId+":es:"+day;
+ const key="mova-section-progress:"+studentId+":es:"+day;
  let viewed={};try{viewed=JSON.parse(localStorage.getItem(key)||"{}")||{}}catch{}
  const wrap=document.createElement("div");wrap.style.cssText="width:100%;padding:12px 14px;margin:8px 0 12px;border:1px solid #b9e7ee;border-radius:14px;background:#f5fcfd";
  const label=document.createElement("p");label.style.cssText="font-size:13px;font-weight:700;margin:0 0 8px;color:#087fae";wrap.append(label);
