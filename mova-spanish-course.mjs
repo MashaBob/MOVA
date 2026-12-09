@@ -1,3 +1,4 @@
+import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
 import {
   spanishWorldScenes,
   spanishWorldDays,
@@ -163,19 +164,6 @@ export function installSpanishCourse(context) {
         artifacts.set(day + ":" + kind + ":" + item, payload);
         return true;
       }
-      const norm = (s) =>
-        String(s)
-          .trim()
-          .toLocaleLowerCase("es")
-          .replace(/[¿?¡!.,]/g, "")
-          .replace(/\s+/g, " ");
-      const counts = [
-        17, 17, 17, 17, 25, 30, 28, 28, 26, 30, 30, 30, 30, 30, 30, 30, 30, 30,
-        68, 30, 30, 38, 34, 34, 34, 34, 56, 20, 16, 38,
-      ];
-      const count = (d) => counts[d - 1];
-      const rounds = (d) => (d === 30 ? 1 : 6);
-      const taskKey = (d, i, j) => (j === 0 ? i : 1000 + i * 6 + j);
       const lessonState = (d) =>
         window.MovaLessonCore.roundState({
           count: count(d),
