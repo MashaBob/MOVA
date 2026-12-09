@@ -242,6 +242,12 @@ export function installSpanishCourse(context) {
         const lesson = l.data.find((x) => x.day === d)?.content;
         if (!lesson) return;
         const editAllowed = owner && !review;
+        const viewedKey="mova:es:viewed:"+uid+":"+ES_COURSE+":"+d;
+        let viewed={};if(!review){try{viewed=JSON.parse(localStorage.getItem(viewedKey)||"{}")||{};}catch{}}
+        const seenCards=new Set(Array.isArray(viewed.cards)?viewed.cards:[]),seenDialogs=new Set(Array.isArray(viewed.dialogs)?viewed.dialogs:[]);
+        const heard=new Set(Array.isArray(viewed.audio)?viewed.audio:[]);let theoryDone=viewed.theory===true;
+        function rememberViewed(){if(review||!valid())return;try{localStorage.setItem(viewedKey,JSON.stringify({cards:[...seenCards],dialogs:[...seenDialogs],audio:[...heard],theory:theoryDone}));}catch{}}
+        
         async function persistLesson(next) {
           if (!editAllowed || !valid()) return false;
           await window.MovaLessonEditor.update(
@@ -402,6 +408,7 @@ export function installSpanishCourse(context) {
         };
         function drawCard() {
           keepPos = pos;
+          if(selectedPage===1){seenCards.add(pos);rememberViewed();}
           vc.textContent = "Карточка " + (pos + 1) + " / " + lesson.v.length;
           card.replaceChildren();
           const [es, ru] = lesson.v[pos];
@@ -449,11 +456,11 @@ export function installSpanishCourse(context) {
         }
         button(vocab, "← Назад", () => {
           pos = (pos + lesson.v.length - 1) % lesson.v.length;
-          drawCard();
+          drawCard();refreshSectionBadges();
         });
         button(vocab, "Далее →", () => {
           pos = (pos + 1) % lesson.v.length;
-          drawCard();
+          drawCard();refreshSectionBadges();
         });
         button(vocab, "Перейти к диалогам →", () => page(2));
         drawCard();
@@ -732,6 +739,7 @@ export function installSpanishCourse(context) {
         const dialogBody = e("div", "", dia);
         function drawDialog() {
           keepDialog = dialogIndex;
+          if(selectedPage===2){seenDialogs.add(dialogIndex);rememberViewed();}
           dialogBody.replaceChildren();
           e(
             "h4",
@@ -776,7 +784,7 @@ export function installSpanishCourse(context) {
           setIndex: (i) => {
             dialogIndex = i;
           },
-          redraw: drawDialog,
+          redraw: ()=>{drawDialog();refreshSectionBadges();},
           onExercises: () => page(3),
           language: "es",
         });
@@ -792,25 +800,11 @@ export function installSpanishCourse(context) {
         let gameEpoch = 0;
         const gameButtons = new Map();
         function refreshSectionBadges() {
-          const buttons = menu.querySelectorAll("button");
-          const practiceDone = Array.from({length: count(d)}, (_, i) =>
-            Array.from({length: rounds(d)}, (_, j) => answers.get(d + ":" + taskKey(d, i, j))?.correct === true).every(Boolean)
-          ).every(Boolean);
-          const gamesDone = gameButtons.size === 6 && [...gameButtons.keys()].every(id => {
-            const result = artifacts.get(d + ":game:" + id);
-            return result?.total > 0 && result.score >= result.total;
-          });
-          for (const [index, label, done] of [[3, "04 · Практика", practiceDone], [4, "05 · Игры", gamesDone]]) {
-            const btn = buttons[index];
-            if (!btn) continue;
-            btn.textContent = (done ? "✓ " : "") + label;
-            btn.style.borderColor = done ? "#239b70" : "";
-            if (btn.getAttribute("aria-current") !== "step") {
-              btn.style.background = done ? "#d5f5df" : "";
-              btn.style.color = done ? "#125c32" : "";
-            }
-            btn.setAttribute("aria-label", label + (done ? " — пройдено" : ""));
-          }
+          const total = count(d)*rounds(d);
+          let correct=0;
+          for(let i=0;i<count(d);i++)for(let j=0;j<rounds(d);j++)if(answers.get(d+":"+taskKey(d,i,j))?.correct===true)correct++;
+          const games=[...gameButtons.keys()].filter(id=>{const r=artifacts.get(d+":game:"+id);return r?.total>0&&r.score>=r.total;}).length;
+          window.MovaLessonUI?.setSectionProgress(menu,[theoryDone?100:0,100*seenCards.size/Math.max(1,lesson.v.length),100*seenDialogs.size/Math.max(1,dialogs.length),100*correct/Math.max(1,total),100*games/6,100*audioItems.filter(t=>heard.has(t)).length/Math.max(1,audioItems.length)]);
         }
         function refreshGameBadges() {
           refreshSpanishGameBadges(gameButtons, artifacts, d);
@@ -1312,16 +1306,18 @@ export function installSpanishCourse(context) {
           ].filter((t) => typeof t === "string" && t.trim());
         }
         const audioBlock = block("06 · Аудиотека");
-        for (const t of audioPhrases()) {
+        const audioItems=[...new Set(audioPhrases())];
+        for (const t of audioItems) {
           const row = e("p", t, audioBlock);
-          button(row, "🔊", () => audio(t));
+          button(row, "🔊", () => window.movaTTS(t,{lang:"es-MX",voice:"nova",after:()=>{if(valid()&&audioBlock.isConnected){heard.add(t);rememberViewed();refreshSectionBadges();}}}));
           if (editAllowed) {
             const dl = button(row, "↓ MP3", () => downloadEs(t, dl));
           }
         }
+        button(gram,"Теория изучена ✓",()=>{theoryDone=true;rememberViewed();refreshSectionBadges();page(1);});
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
-        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
+        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:()=>{if(selectedPage===1)seenCards.add(pos);if(selectedPage===2)seenDialogs.add(dialogIndex);rememberViewed();refreshSectionBadges();}});
         const examPool = l.data
           .filter((x) => x.day < 30)
           .flatMap((x) => x.content.v);
