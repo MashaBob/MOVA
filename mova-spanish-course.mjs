@@ -1,3 +1,4 @@
+import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
 import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
 import {
   spanishWorldScenes,
@@ -235,28 +236,7 @@ export function installSpanishCourse(context) {
         }
       });
       audioWatch.observe(host, { childList: true });
-      async function downloadEs(t, btn) {
-        btn.disabled = true;
-        try {
-          const blob = await window.movaFetchAudio(t, { voice: "nova" });
-          if (!valid()) return;
-          const url = URL.createObjectURL(blob);
-          const link = document.createElement("a");
-          link.href = url;
-          link.download =
-            "MOVA-ES-" +
-            String(t)
-              .slice(0, 40)
-              .replace(/[^\p{L}\p{N}]+/gu, "-") +
-            ".mp3";
-          link.click();
-          setTimeout(() => URL.revokeObjectURL(url), 2000);
-        } catch (err) {
-          btn.textContent = "Ошибка · повторить";
-        } finally {
-          btn.disabled = false;
-        }
-      }
+      const downloadEs = (t, btn) => downloadSpanishAudio(t, btn, valid);
       const block = (t) => {
         const b = e("section", "", body);
         b.className = "lesson-block";
