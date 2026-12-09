@@ -21,7 +21,7 @@ jobs:
           for p in Path('tests').glob('spanish-*.test.mjs'):
               s = p.read_text()
               import re
-              s = re.sub(r"(readFileSync\(new URL\('\.\./mova-spanish-course\.mjs',import\.meta\.url\),'utf8'\))", lambda m: m.group(1) + r".replace(/\s+/g,'').replace(/\x22/g,\"'\").replace(/,([)\]}])/g,'$1').replace(/;}/g,'}').replace(/\(([a-z])\)=>/g,'$1=>')", s)
+              s = re.sub(r"(readFileSync\(new URL\('\.\./mova-spanish-course\.mjs',import\.meta\.url\),'utf8'\))", lambda m: m.group(1) + r".replace(/\s+/g,'').replace(/\x22/g,"'").replace(/,([)\]}])/g,'$1').replace(/;}/g,'}').replace(/\(([a-z])\)=>/g,'$1=>')", s)
               s = s.replace(r'function chooseDay\(day\)\{if',r'functionchooseDay\(day\)\{if').replace(r'function draw',r'functiondraw').replace(r'function startPractice',r'functionstartPractice').replace(r'function firstPendingPosition',r'functionfirstPendingPosition').replace('const practicePositionKey','constpracticePositionKey').replace('const p=','constp=').replace('return \\[','return\\[').replace('const position','constposition').replace('const \\[','const\\[').replace('new Map','newMap').replace('new Date','newDate')
               p.write_text(s)
           PY
