@@ -788,8 +788,30 @@ export function installSpanishCourse(context) {
         const shuffle = window.MovaLessonCore.shuffleItems;
         let gameEpoch = 0;
         const gameButtons = new Map();
+        function refreshSectionBadges() {
+          const buttons = menu.querySelectorAll("button");
+          const practiceDone = Array.from({length: count(d)}, (_, i) =>
+            Array.from({length: rounds(d)}, (_, j) => answers.get(d + ":" + taskKey(d, i, j))?.correct === true).every(Boolean)
+          ).every(Boolean);
+          const gamesDone = gameButtons.size === 6 && [...gameButtons.keys()].every(id => {
+            const result = artifacts.get(d + ":game:" + id);
+            return result?.total > 0 && result.score >= result.total;
+          });
+          for (const [index, label, done] of [[3, "04 · Практика", practiceDone], [4, "05 · Игры", gamesDone]]) {
+            const btn = buttons[index];
+            if (!btn) continue;
+            btn.textContent = (done ? "✓ " : "") + label;
+            btn.style.borderColor = done ? "#239b70" : "";
+            if (btn.getAttribute("aria-current") !== "step") {
+              btn.style.background = done ? "#d5f5df" : "";
+              btn.style.color = done ? "#125c32" : "";
+            }
+            btn.setAttribute("aria-label", label + (done ? " — пройдено" : ""));
+          }
+        }
         function refreshGameBadges() {
           refreshSpanishGameBadges(gameButtons, artifacts, d);
+          refreshSectionBadges();
         }
         async function recordGame(name, score, total) {
           try {
@@ -1296,7 +1318,7 @@ export function installSpanishCourse(context) {
         }
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
-        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice()});
+        const page = createSpanishNavigation({pages,menu,button,day:d,review,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
         const examPool = l.data
           .filter((x) => x.day < 30)
           .flatMap((x) => x.content.v);
@@ -1378,6 +1400,7 @@ export function installSpanishCourse(context) {
           const n = guidedState.completedCount();
           practiceProgress.value = n;
           practiceLabel.textContent = formatSpanishPracticeProgress(n, count(d));
+          refreshSectionBadges();
         }
         const { practicePositionKey, savedPracticePosition, firstPendingPosition } = createSpanishPracticePosition({ day: d, count, rounds, taskKey, current, artifacts });
         const cursor = window.MovaLessonCore.createGuidedCursor({
