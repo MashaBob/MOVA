@@ -1,0 +1,12 @@
+/** Course import form and validation preview. */
+export function renderCourseImportUI(grid,{context,validateCoursePackage,importUniversalCourse,template,downloadPackage,renderCourses,e,b}){
+ const card=e('article','',grid);card.className='course-card';e('h3','Crear / importar curso',card);e('p','Crea un borrador desde un archivo JSON o pega el contenido. La comprobación no modifica la base de datos.',card);
+ const file=e('input','',card);file.type='file';file.accept='.json,application/json';
+ const editor=e('textarea','',card);editor.placeholder='Pega aquí el paquete JSON del curso';editor.rows=10;editor.style.cssText='width:100%;box-sizing:border-box;font-family:monospace';const status=e('p','',card);status.setAttribute('role','status');const preview=e('div','',card);let epoch=0;
+ function reset(){epoch++;preview.replaceChildren();status.textContent='';submit.disabled=true}
+ function parse(){if(new TextEncoder().encode(editor.value).length>2000000)throw Error('Máximo 2 MB');return validateCoursePackage(JSON.parse(editor.value))}
+ function check(){reset();try{const p=parse();const summary=window.MovaUniversalEngine.summarize(p);e('h4',p.title+' · '+p.language+' · '+(p.level||'A1'),preview);e('p',summary.lessons+' lecciones · '+summary.exercises+' ejercicios · '+summary.words+' palabras · '+summary.dialogues+' diálogos',preview);const list=e('ol','',preview);p.lessons.forEach(l=>e('li',l.title+' · '+l.exercises.length+' ejercicios',list));status.textContent='Validado. Puedes importar como borrador.';submit.disabled=false}catch(err){status.textContent=err.message||'Paquete inválido'}}
+ editor.oninput=reset;file.onchange=async()=>{reset();const run=epoch,selected=file.files[0];if(!selected)return;try{if(selected.size>2000000)throw Error('Máximo 2 MB');const raw=await selected.text();if(run!==epoch||!card.isConnected)return;editor.value=raw;check()}catch(err){status.textContent=err.message}};
+ b(card,'Descargar plantilla',()=>downloadPackage(template()));b(card,'Crear desde plantilla',()=>{editor.value=JSON.stringify(template(),null,2);check()});b(card,'Comprobar contenido',check);
+ const submit=b(card,'Importar como borrador',async()=>{submit.disabled=true;const uid=context.currentUser;try{const p=parse();const id=await importUniversalCourse(p);if(uid!==context.currentUser)return;status.textContent='Borrador guardado: '+id;renderCourses()}catch(err){status.textContent=err.message||'Error de importación';submit.disabled=false}});submit.disabled=true;
+}
