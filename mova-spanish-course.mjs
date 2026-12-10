@@ -1,3 +1,4 @@
+import { createSpanishAnswerStorage } from "./mova-spanish-answer-storage.mjs";
 import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs";
 import { practiceHint } from "./mova-practice-hints.mjs";
 import { createSpanishPracticeContent } from "./mova-spanish-practice-content.mjs";
@@ -1366,36 +1367,7 @@ export function installSpanishCourse(context) {
               explain();
           }
           if (review && previous) reveal();
-          const submit = window.MovaLessonCore.createAnswerSubmission({
-            normalize: spanishAnswerNormalizer(personal),
-            readOnly: review,
-            isCurrent: valid,
-            write: async ({ value, correct }) => {
-              if (!correct && current(k)?.correct) return;
-              const record = {
-                user_id: uid,
-                course_id: ES_COURSE,
-                day: d,
-                task: k,
-                answer: value,
-                correct,
-                updated_at: new Date().toISOString(),
-              };
-              if (preview) {
-                temp.set(k, record);
-                return;
-              }
-              f.textContent = "Сохранение…";
-              const result = await window.MovaLearningStore.create(
-                context.client,
-              ).save("answers", record);
-              if (result.error) throw result.error;
-              if (valid()) {
-                answers.set(d + ":" + k, record);
-                refresh();
-              }
-            },
-          });
+          const submit = createSpanishAnswerStorage({ spanishAnswerNormalizer, personal, review, valid, current, k, uid, ES_COURSE, d, preview, temp, f, context, answers, refresh });
           async function save(v) {
             const result = await submit(v, expected);
             if (!valid() || bi !== i || ri !== j) return;
