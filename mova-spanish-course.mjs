@@ -608,6 +608,9 @@ export function installSpanishCourse(context) {
         const gameButtons = new Map();
         function refreshSectionBadges() {
           const buttons = menu.querySelectorAll("button");
+          const practiceTotal = count(d)*rounds(d);
+          const practiceCorrect = Array.from({length:count(d)},(_,i)=>Array.from({length:rounds(d)},(_,j)=>answers.get(d+":"+taskKey(d,i,j))?.correct===true)).flat().filter(Boolean).length;
+          const practicePercent = practiceTotal ? Math.floor(100*practiceCorrect/practiceTotal) : 0;
           const practiceDone = Array.from({length: count(d)}, (_, i) =>
             Array.from({length: rounds(d)}, (_, j) => answers.get(d + ":" + taskKey(d, i, j))?.correct === true).every(Boolean)
           ).every(Boolean);
@@ -618,13 +621,23 @@ export function installSpanishCourse(context) {
           for (const [index, label, done] of [[3, "04 · Практика", practiceDone], [4, "05 · Игры", gamesDone]]) {
             const btn = buttons[index];
             if (!btn) continue;
-            btn.textContent = (done ? "✓ " : "") + label;
+            const percent = index===3 ? practicePercent : Math.floor(100*[...gameButtons.keys()].filter(id=>{const result=artifacts.get(d+":game:"+id);return result?.total>0&&result.score>=result.total;}).length/6);
+            btn.textContent = (done ? "✓ " : "") + label + " · " + percent + "%";
+            btn.style.boxShadow = "inset 0 -3px 0 #d9eff2";
+            btn.style.backgroundImage = "linear-gradient(to right,#49bdbf "+percent+"%,transparent "+percent+"%)";
+            btn.style.backgroundSize = "100% 3px";
+            btn.style.backgroundPosition = "bottom";
+            btn.style.backgroundRepeat = "no-repeat";
             btn.style.borderColor = done ? "#239b70" : "";
             if (btn.getAttribute("aria-current") !== "step") {
               btn.style.background = done ? "#d5f5df" : "";
               btn.style.color = done ? "#125c32" : "";
             }
-            btn.setAttribute("aria-label", label + (done ? " — пройдено" : ""));
+            btn.style.backgroundImage = "linear-gradient(to right,#49bdbf "+percent+"%,transparent "+percent+"%)";
+            btn.style.backgroundSize = "100% 3px";
+            btn.style.backgroundPosition = "bottom";
+            btn.style.backgroundRepeat = "no-repeat";
+            btn.setAttribute("aria-label", label + " · " + percent + "%" + (done ? " — пройдено" : ""));
           }
         }
         function refreshGameBadges() {
