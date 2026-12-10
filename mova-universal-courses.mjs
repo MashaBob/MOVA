@@ -191,7 +191,7 @@ new MutationObserver(()=>{if(home.classList.contains('active'))safeRefresh()}).o
 
 const legacyCatalogRender=renderCourses;
 function catalogCover(card,key,title=''){const themes={ru:['#dceff5','#498da8','❄','Москва'],es:['#fff0cf','#dc9650','☀','Español'], 'es-mx':['#d9f3e6','#168b76','🌵','México'],'es-es':['#fff0d8','#c77c40','☀','España']};const t=themes[key]||['#e1f5f3','#168f91','✦',key.toUpperCase()];const art=document.createElement('div');art.setAttribute('aria-hidden','true');art.style.cssText='position:relative;overflow:hidden;display:grid;place-items:center;min-height:120px;border-radius:16px;margin-bottom:12px;background:linear-gradient(135deg,'+t[0]+','+t[1]+');color:#173b43';const symbol=document.createElement('span');symbol.style.cssText='font-size:48px;line-height:1';symbol.textContent=/падеж|casos/i.test(title)?'А → Я':/sustantivos/i.test(title)?'А Б В':/kids/i.test(title)?'🧩':/повседнев/i.test(title)?'☕':t[2];art.append(symbol);card.append(art)}
-function catalogGroup(c){return c.language==='es'?(/méxico|мексик/i.test(c.title)?'es-mx':/españa|испани[ия]/i.test(c.title)?'es-es':'es'):c.language}
+function catalogGroup(c){return c.language==='es'?(/méxico|мексик/i.test(c.title)?'es-mx':/españa|испани[ия]/i.test(c.title)?'es-es':'es-mx'):c.language}
 let catalogLanguage=null,catalogAccount=null;
 const languageNames={ru:'Ruso',es:'Español general','es-mx':'Español de México','es-es':'Español de España',en:'Inglés',it:'Italiano',fr:'Francés',de:'Alemán',pt:'Portugués',ja:'Japonés',zh:'Chino',ko:'Coreano'};
 const languageSymbols={ru:'РУ',es:'ES',en:'EN',it:'IT',fr:'FR',de:'DE',pt:'PT',ja:'日本',zh:'中文',ko:'한국'};
