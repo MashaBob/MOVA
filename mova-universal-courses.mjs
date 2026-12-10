@@ -1,11 +1,10 @@
+import { renderSpeech } from './mova-universal-speech.mjs';
 import { catalogCover, catalogGroup } from './mova-catalog-presentation.mjs';
 /** Каталог, импорт, публикация и отображение универсальных курсов. */
 export function installUniversalCourses(context){
 /* MOVA data-defined course catalog, importer and renderer. */
 const legacyCourseIds=new Set([context.spanishCourseId,'f2ed520b-e3e5-4401-b695-0e5ac4495eb8']);
 let catalogEpoch=0,universalEpoch=0;
-function renderSpeech(parent,{expected,locale,onAnswer,readOnly=false}){const {e,b}=window.MovaLessonCore;const status=e('p','Reconocimiento de palabras; no califica el acento.',parent);if(readOnly)return;const R=window.SpeechRecognition||window.webkitSpeechRecognition;let recognition=null;const button=b(parent,'🎙 Hablar',()=>{if(!R){status.textContent='Reconocimiento no disponible en este navegador.';return}try{recognition?.abort();recognition=new R();recognition.lang=locale;recognition.interimResults=false;recognition.onresult=event=>{if(!parent.isConnected)return;const value=event.results[0][0].transcript;status.textContent='Escuché: '+value;onAnswer(value)};recognition.onerror=()=>{if(parent.isConnected)status.textContent='No se pudo reconocer la voz. Intenta otra vez.'};recognition.onend=()=>{button.disabled=false};recognition.start();button.disabled=true;status.textContent='Escuchando…'}catch{button.disabled=false;status.textContent='Revisa los permisos del micrófono.'}});b(parent,'Detener',()=>recognition?.abort());const observer=new MutationObserver(()=>{if(!parent.isConnected){recognition?.abort();observer.disconnect()}});observer.observe(document.body,{childList:true,subtree:true})}
-
 const mediaPrefix='https://mtxkuijgvygclgubttgz.supabase.co/storage/v1/object/authenticated/mova-studio-media/';
 async function resolveMedia(url){if(!url.startsWith(mediaPrefix))return url;const q=await context.client.storage.from('mova-studio-media').createSignedUrl(url.slice(mediaPrefix.length),3600);if(q.error)throw q.error;return q.data.signedUrl}
 function attachMedia(node,url,attribute='src'){if(!url.startsWith(mediaPrefix)){node[attribute]=url;return}const uid=context.currentUser;resolveMedia(url).then(src=>{if(node.isConnected&&uid===context.currentUser)node[attribute]=src}).catch(()=>{if(node.isConnected&&uid===context.currentUser){const msg=document.createElement('p');msg.textContent='No se pudo cargar el archivo.';node.after(msg)}})}
