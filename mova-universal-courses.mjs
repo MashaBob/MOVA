@@ -43,7 +43,7 @@ async function openUniversalCourse(course,student=null){
  if(!uid||(!owner&&!course.published)||(review&&!owner))return;
  const core=window.MovaLessonCore,{e,b}=core,valid=()=>uid===context.currentUser&&run===universalEpoch&&panel.isConnected&&panel.classList.contains('active');
  document.getElementById('mova-universal-panel')?.remove();
- const panel=e('section','',document.getElementById('lesson-view').parentElement);panel.id='mova-universal-panel';panel.className='view active';document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v===panel));
+ const panel=e('section','',document.getElementById('lesson-view').parentElement);panel.id='mova-universal-panel';panel.dataset.keyboardLanguage=course.language;panel.className='view active';document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v===panel));
  const close=()=>{universalEpoch++;window.movaTTSStop?.();watch.disconnect();panel.remove();window.removeEventListener('mova-nika-account-change',close)};
  const watch=new MutationObserver(()=>{if(!panel.classList.contains('active'))close()});watch.observe(panel,{attributes:true,attributeFilter:['class']});window.addEventListener('mova-nika-account-change',close);
  b(panel,'← Cursos',()=>{close();show('courses')});e('h2',course.title,panel);const status=e('p','Cargando…',panel),body=e('div','',panel);body.className='lesson-content';
