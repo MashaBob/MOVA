@@ -1,2 +1,17 @@
 /* MOVA: theme */
 body{background:#06192f!important;background-image:radial-gradient(circle at 78% 8%,rgba(20,214,223,.24),transparent 24rem),radial-gradient(circle at 38% 80%,rgba(86,77,230,.22),transparent 28rem)!important}.main{position:relative;overflow:hidden;background:rgba(245,252,255,.97)!important}.main:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background-image:linear-gradient(rgba(12,171,202,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(12,171,202,.13) 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(to bottom,black,transparent 72%)}.hero-card,.lesson-hero{background:linear-gradient(125deg,#072d59,#087eaa 58%,#1bc6c8)!important;box-shadow:0 24px 60px rgba(3,47,88,.3)}.stats article,.course-grid article,.game-card{border:1px solid rgba(23,170,198,.22)!important;box-shadow:0 12px 32px rgba(5,52,93,.08)!important}.nika-float{right:24px!important;bottom:22px!important;z-index:50!important}.nika-launch{min-width:178px!important;border:0!important;background:linear-gradient(135deg,#12bfd0,#1767bd)!important;color:#fff!important;box-shadow:0 16px 38px rgba(8,102,183,.42)!important;animation:nikaPulse 2.4s infinite}.nika-launch span{display:none}.nika-visual{width:90px;height:90px;object-fit:cover;object-position:center;border-radius:50%;border:3px solid #7df7ff;box-shadow:0 0 0 6px rgba(125,247,255,.14);float:left;margin:0 13px 8px 0;animation:nikaFloat 2.8s ease-in-out infinite}.nika-panel{display:none!important;width:min(370px,calc(100vw - 36px))!important;max-height:560px!important;background:linear-gradient(160deg,#06325e,#075977)!important;border:1px solid rgba(126,249,255,.8)!important;border-radius:26px!important;color:#fff!important;box-shadow:0 28px 80px rgba(0,14,36,.5)!important}.nika-panel.nika-open{display:flex!important;flex-direction:column!important;animation:nikaEnter .45s cubic-bezier(.2,.9,.2,1)}.nika-head{background:transparent!important}.nika-messages{min-height:118px!important;background:rgba(255,255,255,.08)!important;border-radius:18px!important;margin:0 14px!important;padding:12px!important}.nika-bubble{background:rgba(255,255,255,.96)!important;color:#08345c!important;border-radius:16px!important;padding:12px!important}.nika-panel input{background:rgba(255,255,255,.96)!important}.nika-mic{margin:8px 14px 12px;border:1px solid #7df7ff;border-radius:16px;padding:10px;background:transparent;color:#fff;font-weight:700}.nika-status{font-size:12px;opacity:.86;margin:0 14px 10px}@keyframes nikaEnter{from{transform:translateY(70px) scale(.72);opacity:0}to{transform:none;opacity:1}}@keyframes nikaFloat{50%{transform:translateY(-7px)}}@keyframes nikaPulse{50%{box-shadow:0 16px 38px rgba(8,102,183,.42),0 0 0 12px rgba(20,214,223,0)}}
+
+/* Course catalogue: clear primary and secondary actions. */
+#course-grid .course-card > button {
+  min-height:44px; margin:8px 0 0!important; padding:11px 16px!important;
+  border:1px solid #9ad9d8!important; border-radius:12px!important;
+  background:#edfafa!important; color:#145b60!important;
+  font-weight:600; line-height:1.35; box-shadow:none!important;
+}
+#course-grid .course-card > button:first-of-type {
+  margin-top:auto!important; background:#087e83!important;
+  border-color:#087e83!important; color:#fff!important;
+}
+#course-grid .course-card > button:hover:not(:disabled) {filter:brightness(.96)}
+#course-grid .course-card > button:focus-visible {outline:3px solid #45c8c8;outline-offset:3px}
+#course-grid .course-card > button:disabled {opacity:.55;cursor:not-allowed}
