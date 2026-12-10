@@ -1,3 +1,4 @@
+import { createSpanishLessonState } from './mova-spanish-lesson-state.mjs';
 import { startSpanishListenGame } from "./mova-spanish-listen-game.mjs";
 import { startSpanishLettersGame } from "./mova-spanish-letters-game.mjs";
 import { startSpanishWordSearch } from "./mova-spanish-word-search.mjs";
@@ -156,16 +157,7 @@ export function installSpanishCourse(context) {
       );
       const reviews = new Map(reviewResult.data.map((x) => [x.day, x]));
       const saveArtifact = createSpanishArtifactSaver({ valid, review, preview, artifacts, context, uid, ES_COURSE });
-      const lessonState = (d) =>
-        window.MovaLessonCore.roundState({
-          count: count(d),
-          rounds: rounds(d),
-          key: (i, j) => taskKey(d, i, j),
-          read: (k) => answers.get(d + ":" + k),
-        });
-      const blockDone = (d, i) => lessonState(d).blockDone(i);
-      const completed = (d) => lessonState(d).finished();
-      const nextDay = () => l.data.find((x) => !completed(x.day))?.day || 30;
+      const { lessonState, blockDone, completed, nextDay } = createSpanishLessonState({ core: window.MovaLessonCore, answers, lessons: l.data });
       const dayList = e("div", "", program);
       dayList.className = "mova-spanish-day-list";
       const body = e("div", "", content);
