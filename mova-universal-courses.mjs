@@ -70,7 +70,7 @@ async function openUniversalCourse(course,student=null){
 }
 
 // Studio uses the existing validated package, submission and progress pipeline.
-installStudio({context,readPackage,courseImportUI,openUniversalCourse,legacyCourseIds,validateCoursePackage,importUniversalCourse,mediaPrefix,attachMedia});
+installStudio({context,readPackage,courseImportUI,openUniversalCourse,legacyCourseIds,validateCoursePackage,importUniversalCourse,mediaPrefix:'https://mtxkuijgvygclgubttgz.supabase.co/storage/v1/object/authenticated/mova-studio-media/',attachMedia});
 
 
 const home=document.getElementById('home-view'),legacyHead=home.querySelector(':scope > .section-head'),legacyCard=home.querySelector(':scope > .continue-card');
