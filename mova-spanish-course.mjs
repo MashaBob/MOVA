@@ -1,3 +1,4 @@
+import { practiceHint } from "./mova-practice-hints.mjs";
 import { createSpanishPracticeContent } from "./mova-spanish-practice-content.mjs";
 import { createSpanishVocabulary } from "./mova-spanish-vocabulary.mjs";
 import { createSpanishDialogues } from "./mova-spanish-dialogues.mjs";
@@ -1490,6 +1491,10 @@ export function installSpanishCourse(context) {
                 Math.min(failures, 3) +
                 " / 3";
             if (correct || failures >= 3) reveal();
+            else {
+              explanation.hidden = false;
+              explanation.textContent = "Подсказка: " + practiceHint({ mode, grammar, thematic, personal, override, failures, expected });
+            }
             f.style.color = correct ? "#16734a" : "#a33930";
             updatePractice();
             if (
