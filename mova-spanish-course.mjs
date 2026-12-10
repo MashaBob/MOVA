@@ -169,15 +169,27 @@ export function installSpanishCourse(context) {
       dayList.className = "mova-spanish-day-list";
       const body = e("div", "", content);
       const dayButtons = new Map();
-      let selectedDay = review || preview ? 1 : nextDay();
-      let selectedPage = 0;
-      let keepPos = 0,
-        keepDialog = 0;
+      const resumeRows = [...artifacts.entries()].filter(([key,value]) => key.endsWith(":resume:location") && value?.saved_at);
+      resumeRows.sort((a,b)=>String(b[1].saved_at).localeCompare(String(a[1].saved_at)));
+      const latest = resumeRows[0];
+      let selectedDay = latest && l.data.some(x=>x.day===Number(latest[0].split(":")[0])) ? Number(latest[0].split(":")[0]) : review || preview ? 1 : nextDay();
+      const readLocation = day => artifacts.get(day + ":resume:location") || {};
+      let selectedPage = Math.max(0,Math.min(5,Number(readLocation(selectedDay).page)||0));
+      let keepPos = Math.max(0,Number(readLocation(selectedDay).card)||0),
+        keepDialog = Math.max(0,Number(readLocation(selectedDay).dialog)||0);
+      let locationWrites = Promise.resolve();
+      function persistLocation(day) {
+        if (review || preview || !valid()) return;
+        const payload = {page:selectedPage,card:keepPos,dialog:keepDialog,saved_at:new Date().toISOString()};
+        artifacts.set(day+":resume:location",payload);
+        locationWrites=locationWrites.catch(()=>{}).then(()=>saveArtifact(day,"resume","location",payload)).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
+      }
       function chooseDay(day) {
         if (!valid() || !dayButtons.has(day)) return;
-        keepPos = 0;
-        keepDialog = 0;
-        selectedPage = day === 30 ? 3 : 0;
+        const saved = readLocation(day);
+        keepPos = Math.max(0,Number(saved.card)||0);
+        keepDialog = Math.max(0,Number(saved.dialog)||0);
+        selectedPage = day === 30 ? 3 : Math.max(0,Math.min(5,Number(saved.page)||0));
         selectedDay = day;
         draw(day);
         if (matchMedia("(max-width:900px)").matches) program.open = false;
@@ -312,7 +324,7 @@ export function installSpanishCourse(context) {
         const menu = e("nav", "", body);
         menu.style.cssText =
           "display:flex;gap:8px;flex-wrap:wrap;margin:16px 0";
-        const { vocab, isTranslationHidden } = createSpanishVocabulary({ block, e, button, audio, lesson, editFields, getKeepPos: () => keepPos, setKeepPos: (i) => { keepPos = i; }, review, artifacts, day: d, saveArtifact, onDialogues: () => page(2) });
+        const { vocab, isTranslationHidden } = createSpanishVocabulary({ block, e, button, audio, lesson, editFields, getKeepPos: () => keepPos, setKeepPos: (i) => { if(keepPos!==i){keepPos = i; if(selectedPage===1)persistLocation(d);} }, review, artifacts, day: d, saveArtifact, onDialogues: () => page(2) });
         const gram = block("01 · Грамматика");
         const detailedGrammar = [
           [
@@ -582,7 +594,7 @@ export function installSpanishCourse(context) {
           const nextWords = button(gram, "Далее · Слова →", () => page(1));
           nextWords.dataset.movaNextWords = "1";
         }
-        const { dia, dialogs } = createSpanishDialogues({ block, e, button, audio, lesson, editFields, getKeepDialog: () => keepDialog, setKeepDialog: (i) => { keepDialog = i; }, isTranslationHidden, onExercises: () => page(3) });
+        const { dia, dialogs } = createSpanishDialogues({ block, e, button, audio, lesson, editFields, getKeepDialog: () => keepDialog, setKeepDialog: (i) => { if(keepDialog!==i){keepDialog = i; if(selectedPage===2)persistLocation(d);} }, isTranslationHidden, onExercises: () => page(3) });
         const practice = block(
           d === 30 ? "Итоговый экзамен · 38 вопросов" : "Практика шаг за шагом",
         );
@@ -1161,7 +1173,7 @@ export function installSpanishCourse(context) {
         }
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
-        const page = createSpanishNavigation({pages,menu,button,day:d,review,userId:uid,client:context.client,studentId:student||uid,canWrite:!review&&!preview,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
+        const page = createSpanishNavigation({pages,menu,button,day:d,review,userId:uid,client:context.client,studentId:student||uid,canWrite:!review&&!preview,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;persistLocation(d);},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
         const examPool = l.data
           .filter((x) => x.day < 30)
           .flatMap((x) => x.content.v);
