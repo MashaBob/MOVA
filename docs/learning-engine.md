@@ -27,3 +27,6 @@ New courses should use course_id and language, data-defined exercises, a shared 
 - Verify cross-account isolation, mobile audio, recording, NIKA quota, certificate and game progress.
 - Check production alias, rollback commit and deployment readiness.
 - Remaining work: unify legacy Russian renderers with shared exercise input components, migrate editable Russian content without changing IDs, unify course-scoped persistence and audio/voice/game adapters. Full parity has not been established.
+
+## Canonical course inventory and content lookup
+Use public.courses as the catalogue and publication flag source. For database-backed courses, always join public.mova_language_lessons on course_id and count distinct day values; inspect content.format, exercises, vocabulary and dialogues before judging readiness. The legacy public.lessons table is not authoritative for universal courses; an empty result there does not mean a course is empty. Russian legacy static content must be checked in its existing adapters as well. Preserve all course IDs and task indexes. Do not publish solely on a row count: validate content and renderer compatibility first. Realtime synchronization must cover all course IDs, not a language-specific allowlist. Existing tables remain intact until an audited migration is complete.
