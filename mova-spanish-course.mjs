@@ -94,7 +94,9 @@ export function installSpanishCourse(context) {
     content.className = "lesson-content";
     const status = e("p", "Consultando…", content);
     if (review) e("p", "Vista pedagógica · " + name, content);
+    let lessonChannel=null;
     const cleanup = () => {
+      if(lessonChannel)context.client.removeChannel(lessonChannel);
       if (run === esRun) esRun++;
       observer.disconnect();
       modal.remove();
@@ -225,6 +227,16 @@ export function installSpanishCourse(context) {
         const subtitle = e("small", x.content.title, label);
         dayButtons.set(x.day, { button: item, subtitle });
       }
+      const updateNotice=e("div","",content);content.insertBefore(updateNotice,body);
+      lessonChannel=context.client.channel("mova-spanish-content-"+run).on("postgres_changes",{event:"UPDATE",schema:"public",table:"mova_language_lessons",filter:"course_id=eq."+ES_COURSE},event=>{
+        if(!valid()||!event.new?.content)return;
+        const row=l.data.find(x=>x.day===event.new.day);if(!row)return;
+        row.content=event.new.content;
+        const item=dayButtons.get(row.day);if(item)item.subtitle.textContent=row.content.title;
+        if(selectedDay!==row.day||owner&&!review)return;
+        updateNotice.replaceChildren();e("p","Материал обновлён. Сохраните текущий ответ перед обновлением.",updateNotice);
+        button(updateNotice,"Обновить урок",()=>{if(!valid())return;updateNotice.replaceChildren();draw(selectedDay)});
+      }).subscribe();
       function stopEsAudio() {
         window.movaTTSStop?.();
       }
