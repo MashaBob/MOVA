@@ -1,3 +1,4 @@
+import { createTheoryDisclosure } from './mova-lesson-theory.mjs';
 import {installLocale} from './mova-interface-locale.mjs?v=1';
 import './mova-lesson-world.mjs?v=20';
 import {installQuests} from './mova-quests.mjs?v=31';
@@ -35,6 +36,7 @@ window.movaChooseLanguage=async function(language){const uid=currentUser;if(!uid
 document.getElementById('student-language-save').onclick=async()=>{const msg=document.getElementById('student-profile-status');try{await window.movaChooseLanguage(document.getElementById('student-language').value);msg.textContent='Idioma guardado. Puedes cambiarlo cuando quieras.'}catch(e){msg.textContent=e.message||'No se pudo guardar'}};
 const nameLabel=document.getElementById('mova-name-label');function openAccount(mode){nameLabel.hidden=mode!=='signup';const lang=document.getElementById('mova-language-label');lang.hidden=mode!=='signup';lang.querySelector('select').required=mode==='signup';nameLabel.querySelector('input').required=mode==='signup'&&!currentUser;form.querySelector('[value=login]').hidden=mode==='signup';form.querySelector('[value=signup]').hidden=mode==='login';if(!dialog.open)dialog.showModal()}window.movaOpenAccount=openAccount;button.onclick=()=>openAccount('login');const portal=document.getElementById('living-portal');dialog.addEventListener('close',()=>portal.contentWindow?.postMessage('mova-reset',location.origin));
 document.getElementById('mova-account-close').onclick=()=>dialog.close();
+window.movaCreateTheoryDisclosure=createTheoryDisclosure;
 const {openSpanish,ES_COURSE}=installSpanishCourse(context);
 const {openUniversalCourse,importUniversalCourse}=installUniversalCourses(Object.create(context,{spanishCourseId:{value:ES_COURSE}}));
 
