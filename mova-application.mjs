@@ -9,8 +9,8 @@ import {installAdmin} from './mova-admin.mjs?v=2';
 import {installBilling} from './mova-billing.mjs?v=11';
 import {installStudentPortal} from './mova-student-portal.mjs?v=7';
 import {installLearningSync} from './mova-learning-sync.mjs?v=8';
-import {installSpanishCourse} from './mova-spanish-course.mjs?v=32';
-import {installUniversalCourses} from './mova-universal-courses.mjs?v=32';
+import {installCourseEngine} from './mova-course-engine.mjs';
+
 
 const button=document.getElementById('mova-account-button'),dialog=document.getElementById('mova-account-dialog'),form=document.getElementById('mova-account-form'),status=document.getElementById('mova-account-status'),logout=document.getElementById('mova-account-logout');
 let client,currentUser=null;
@@ -37,8 +37,7 @@ document.getElementById('student-language-save').onclick=async()=>{const msg=doc
 const nameLabel=document.getElementById('mova-name-label');function openAccount(mode){nameLabel.hidden=mode!=='signup';const lang=document.getElementById('mova-language-label');lang.hidden=mode!=='signup';lang.querySelector('select').required=mode==='signup';nameLabel.querySelector('input').required=mode==='signup'&&!currentUser;form.querySelector('[value=login]').hidden=mode==='signup';form.querySelector('[value=signup]').hidden=mode==='login';if(!dialog.open)dialog.showModal()}window.movaOpenAccount=openAccount;button.onclick=()=>openAccount('login');const portal=document.getElementById('living-portal');dialog.addEventListener('close',()=>portal.contentWindow?.postMessage('mova-reset',location.origin));
 document.getElementById('mova-account-close').onclick=()=>dialog.close();
 window.movaCreateTheoryDisclosure=createTheoryDisclosure;
-const {openSpanish,ES_COURSE}=installSpanishCourse(context);
-const {openUniversalCourse,importUniversalCourse}=installUniversalCourses(Object.create(context,{spanishCourseId:{value:ES_COURSE}}));
+const {openSpanish,ES_COURSE,openUniversalCourse,importUniversalCourse}=installCourseEngine(context);
 
 async function loadCourseAccess(uid){if(!uid||uid!==currentUser)return;const [a,b]=await Promise.all([client.from('mova_course_access').select('language').eq('user_id',uid).maybeSingle(),client.from('mova_staff').select('role').eq('user_id',uid).maybeSingle()]);if(uid!==currentUser)return;window.movaCourseLanguage=a.error?null:a.data?.language||null;window.movaCourseOwner=b.data?.role==='owner';window.dispatchEvent(new Event('mova-course-access'));const lang=document.getElementById('student-language');if(lang){lang.value=window.movaCourseLanguage||'';lang.disabled=false;}const save=document.getElementById('student-language-save');if(save)save.hidden=false;}
 
