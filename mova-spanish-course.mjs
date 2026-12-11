@@ -1,3 +1,4 @@
+import { renderLessonTheory } from './mova-lesson-theory.mjs';
 import { createSpanishAnswerStorage } from "./mova-spanish-answer-storage.mjs";
 import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs";
 import { practiceHint } from "./mova-practice-hints.mjs";
@@ -559,16 +560,7 @@ export function installSpanishCourse(context) {
             ". Прочитай объяснение, прослушай примеры и переходи к практике.",
           gram,
         );
-        for (const [label, txt] of [
-          ["Основное правило", rules[1]],
-          ["Как строить фразы", rules[2]],
-        ]) {
-          const sub = e("section", "", gram);
-          sub.style.cssText =
-            "padding:14px;border:1px solid #9acbd1;border-radius:14px;margin:12px 0";
-          e("h4", label, sub);
-          e("p", txt, sub);
-        }
+        renderLessonTheory(gram,{language:'es',purpose:lesson.purpose,goals:lesson.goals,summary:rules[1],details:rules[2]});
         const examples = e("section", "", gram);
         examples.style.cssText =
           "padding:14px;border:1px solid #9acbd1;border-radius:14px;margin:12px 0";
