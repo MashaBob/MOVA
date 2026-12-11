@@ -1,3 +1,4 @@
+import { spanishTaskIdentity } from './mova-course-identity.mjs';
 // Stable Spanish lesson rules and persisted task identifiers.
 export const norm = (s) =>
   String(s)
@@ -11,4 +12,4 @@ export const counts = [
 ];
 export const count = (d) => counts[d - 1];
 export const rounds = (d) => (d === 30 ? 1 : 6);
-export const taskKey = (d, i, j) => (j === 0 ? i : 1000 + i * 6 + j);
+export const taskKey = spanishTaskIdentity;
