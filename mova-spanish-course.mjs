@@ -168,6 +168,27 @@ export function installSpanishCourse(context) {
       );
       const reviews = new Map(reviewResult.data.map((x) => [x.day, x]));
       const saveArtifact = createSpanishArtifactSaver({ valid, review, preview, artifacts, context, uid, ES_COURSE });
+      let draftWrites=Promise.resolve();
+      function bindDraft(input,day,item){
+        if(!input)return;
+        const key=day+":draft:"+item,localKey="mova-es-draft:"+ (student||uid)+":"+ES_COURSE+":"+key;
+        input.dataset.movaDraftKey=key;
+        let local=null;try{if(!review&&!preview)local=JSON.parse(localStorage.getItem(localKey)||"null")}catch{}
+        const remote=artifacts.get(key),draft=local&&(!remote||local.saved_at>remote.saved_at)?local:remote;
+        if(typeof draft?.value==="string")input.value=draft.value;
+        if(review||preview)return;
+        input.addEventListener("input",()=>{
+          if(!valid())return;
+          const payload={value:input.value,saved_at:new Date().toISOString()};
+          artifacts.set(key,payload);try{localStorage.setItem(localKey,JSON.stringify(payload))}catch{}
+          draftWrites=draftWrites.catch(()=>{}).then(async()=>{
+            if(context.currentUser!==uid)return;
+            const q=await window.MovaLearningStore.create(context.client).save("artifacts",{user_id:uid,course_id:ES_COURSE,day,kind:"draft",item,payload,updated_at:payload.saved_at});
+            if(q.error)throw q.error;
+          }).catch(()=>{if(valid())status.textContent="Не удалось синхронизировать черновик. Он сохранён на устройстве.";});
+        });
+      }
+
       const { lessonState, blockDone, completed, nextDay } = createSpanishLessonState({ core: window.MovaLessonCore, answers, lessons: l.data });
       const dayList = e("div", "", program);
       dayList.className = "mova-spanish-day-list";
@@ -238,6 +259,12 @@ export function installSpanishCourse(context) {
         if(selectedDay!==row.day||owner&&!review)return;
         updateNotice.replaceChildren();e("p","Материал обновлён. Сохраните текущий ответ перед обновлением.",updateNotice);
         button(updateNotice,"Обновить урок",()=>{if(!valid())return;updateNotice.replaceChildren();draw(selectedDay)});
+      }).on("postgres_changes",{event:"*",schema:"public",table:"mova_language_artifacts",filter:"user_id=eq."+(student||uid)},event=>{
+        const row=event.new;if(!valid()||preview||row?.user_id!==(student||uid)||row.course_id!==ES_COURSE||row.kind!=="draft"||typeof row.payload?.value!=="string")return;
+        const key=row.day+":draft:"+row.item,old=artifacts.get(key);
+        if(old?.saved_at>=row.payload.saved_at)return;
+        artifacts.set(key,row.payload);
+        for(const input of body.querySelectorAll("[data-mova-draft-key]"))if(input.dataset.movaDraftKey===key&&document.activeElement!==input)input.value=row.payload.value;
       }).subscribe();
       function stopEsAudio() {
         window.movaTTSStop?.();
@@ -1488,6 +1515,7 @@ export function installSpanishCourse(context) {
             element: e,
             shuffle,
           });
+          if(kind==='write')bindDraft(stage.querySelector('textarea,input[type=text],input:not([type])'),d,String(k));
           editFields(
             stage,
             "Editar ejercicio",
@@ -1537,6 +1565,7 @@ export function installSpanishCourse(context) {
           "width:100%;min-height:120px;box-sizing:border-box;font:inherit";
         written.value = artifacts.get(d + ":writing:main")?.text || "";
         written.readOnly = review;
+        bindDraft(written,d,'writing-main');
         const feedbackWrite = e("p", "", extra);
         if (!review)
           button(extra, "Сохранить для проверки", async () => {
