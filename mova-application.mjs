@@ -9,7 +9,6 @@ import {installAssessment} from './mova-assessment.mjs?v=1';
 import {installAdmin} from './mova-admin.mjs?v=2';
 import {installBilling} from './mova-billing.mjs?v=11';
 import {installStudentPortal} from './mova-student-portal.mjs?v=7';
-import {installLearningSync} from './mova-learning-sync.mjs?v=8';
 import {installCourseEngine} from './mova-course-engine.mjs';
 
 
@@ -17,7 +16,6 @@ const button=document.getElementById('mova-account-button'),dialog=document.getE
 let client,currentUser=null;
 const context={get client(){return client},get currentUser(){return currentUser},get openSpanish(){return openSpanish},get refreshAdmin(){return refreshAdmin}};
 const interfaceLocale=installLocale(context);
-const {syncMovaBlocks,connectDrafts}=installLearningSync(context);
 installNikaTutor(context);
 const certificateCourses={'Español en 30 días':'cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb','Ruso en 30 días':'f2ed520b-e3e5-4401-b695-0e5ac4495eb8'};
 window.movaCertificates={async issue({course,score,accountId}){if(!client||!accountId||currentUser!==accountId||window.movaCertificateIdentity?.id!==accountId)throw Error('Sesión cerrada');const courseId=certificateCourses[course];if(!courseId)throw Error('Curso inválido');const find=()=>client.from('mova_certificates').select('*').eq('user_id',accountId).eq('course_id',courseId).maybeSingle();const previous=await find();if(previous.error)throw previous.error;if(currentUser!==accountId)throw Error('Sesión cerrada');if(previous.data)return previous.data;const inserted=await client.from('mova_certificates').insert({user_id:accountId,course_id:courseId,student_name:window.movaCertificateIdentity.name,score}).select('*').single();if(currentUser!==accountId)throw Error('Sesión cerrada');if(inserted.error){if(inserted.error.code==='23505'){const existing=await find();if(existing.error||!existing.data)throw existing.error||Error('Certificado no encontrado');return existing.data}throw inserted.error}return inserted.data}};
@@ -39,7 +37,7 @@ document.getElementById('student-language-save').onclick=async()=>{const msg=doc
 const nameLabel=document.getElementById('mova-name-label');function openAccount(mode){nameLabel.hidden=mode!=='signup';const lang=document.getElementById('mova-language-label');lang.hidden=mode!=='signup';lang.querySelector('select').required=mode==='signup';nameLabel.querySelector('input').required=mode==='signup'&&!currentUser;form.querySelector('[value=login]').hidden=mode==='signup';form.querySelector('[value=signup]').hidden=mode==='login';if(!dialog.open)dialog.showModal()}window.movaOpenAccount=openAccount;button.onclick=()=>openAccount('login');const portal=document.getElementById('living-portal');dialog.addEventListener('close',()=>portal.contentWindow?.postMessage('mova-reset',location.origin));
 document.getElementById('mova-account-close').onclick=()=>dialog.close();
 window.movaCreateTheoryDisclosure=createTheoryDisclosure;
-const {openSpanish,ES_COURSE,openUniversalCourse,importUniversalCourse}=installCourseEngine(context);
+const {openSpanish,ES_COURSE,openUniversalCourse,importUniversalCourse,syncMovaBlocks,connectDrafts}=installCourseEngine(context);
 
 async function loadCourseAccess(uid){if(!uid||uid!==currentUser)return;const [a,b]=await Promise.all([client.from('mova_course_access').select('language').eq('user_id',uid).maybeSingle(),client.from('mova_staff').select('role').eq('user_id',uid).maybeSingle()]);if(uid!==currentUser)return;window.movaCourseLanguage=a.error?null:a.data?.language||null;window.movaCourseOwner=b.data?.role==='owner';window.dispatchEvent(new Event('mova-course-access'));const lang=document.getElementById('student-language');if(lang){lang.value=window.movaCourseLanguage||'';lang.disabled=false;}const save=document.getElementById('student-language-save');if(save)save.hidden=false;}
 
