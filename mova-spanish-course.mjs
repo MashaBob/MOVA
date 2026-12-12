@@ -30,6 +30,7 @@ export function installSpanishCourse(context) {
   const ES_COURSE = "cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb";
   let esRun = 0;
   async function openSpanish(student = null, name = "") {
+    if(!await window.movaCheckCourseAccess?.()){show("subscription");return;}
     if (
       !student &&
       !window.movaCourseOwner &&

@@ -1,3 +1,4 @@
+import {installCourseAccess} from './mova-course-access.mjs';
 import { createTheoryDisclosure } from './mova-lesson-theory.mjs';
 import {installLocale} from './mova-interface-locale.mjs?v=1';
 import './mova-lesson-world.mjs?v=20';
@@ -28,6 +29,7 @@ const certificatesPanel=document.getElementById('student-certificates-view');if(
 
 const {refreshAdmin}=installAdmin(context);
 const {refreshWallet}=installBilling(context);
+installCourseAccess(context);
 const {refreshStaffRole,ownerProgress,studentProgress}=installStudentPortal(context);
 installAssessment(context);
 installQuests(context);
