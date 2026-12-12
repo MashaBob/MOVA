@@ -265,9 +265,9 @@ export function installSpanishCourse(context) {
         if(row.kind==="resume"&&row.item==="location"&&row.payload?.saved_at&&dayButtons.has(row.day)){
           const key=row.day+":resume:location";
           const newest=[...artifacts.entries()].filter(([k])=>k.endsWith(":resume:location")).reduce((stamp,[,v])=>String(v?.saved_at||"")>stamp?String(v.saved_at):stamp,"");
-          if(String(row.payload.saved_at)<=String(artifacts.get(key)?.saved_at||""))return;
+          if(!context.learningSession.isNewer(row.payload,artifacts.get(key)))return;
           artifacts.set(key,row.payload);
-          if(!review&&String(row.payload.saved_at)>newest){
+          if(!review&&context.learningSession.isNewer(row.payload,{saved_at:newest})){
             selectedPage=Math.max(0,Math.min(5,Number(row.payload.page)||0));
             keepPos=Math.max(0,Number(row.payload.card)||0);
             keepDialog=Math.max(0,Number(row.payload.dialog)||0);
