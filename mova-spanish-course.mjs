@@ -203,8 +203,9 @@ export function installSpanishCourse(context) {
       let keepPos = Math.max(0,Number(readLocation(selectedDay).card)||0),
         keepDialog = Math.max(0,Number(readLocation(selectedDay).dialog)||0);
       let locationWrites = Promise.resolve();
+      let applyingRemoteLocation=false;
       function persistLocation(day) {
-        if (review || preview || !valid()) return;
+        if (review || preview || applyingRemoteLocation || !valid()) return;
         const payload = {page:selectedPage,card:keepPos,dialog:keepDialog,saved_at:new Date().toISOString()};
         artifacts.set(day+":resume:location",payload);
         locationWrites=locationWrites.catch(()=>{}).then(()=>saveArtifact(day,"resume","location",payload)).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
@@ -260,7 +261,19 @@ export function installSpanishCourse(context) {
         updateNotice.replaceChildren();e("p","Материал обновлён. Сохраните текущий ответ перед обновлением.",updateNotice);
         button(updateNotice,"Обновить урок",()=>{if(!valid())return;updateNotice.replaceChildren();draw(selectedDay)});
       }).on("postgres_changes",{event:"*",schema:"public",table:"mova_language_artifacts",filter:"user_id=eq."+(student||uid)},event=>{
-        const row=event.new;if(!valid()||preview||row?.user_id!==(student||uid)||row.course_id!==ES_COURSE||row.kind!=="draft"||typeof row.payload?.value!=="string")return;
+        const row=event.new;if(!valid()||preview||row?.user_id!==(student||uid)||row.course_id!==ES_COURSE)return;
+        if(row.kind==="resume"&&row.item==="location"){
+          const p=row.payload,key=row.day+":resume:location";
+          if(!p||typeof p.saved_at!=="string"||!Number.isInteger(p.page)||p.page<0||p.page>5||!dayButtons.has(row.day)||artifacts.get(key)?.saved_at>=p.saved_at)return;
+          artifacts.set(key,p);
+          if(review||owner||row.day!==selectedDay)return;
+          const card=Math.max(0,Number(p.card)||0),dialog=Math.max(0,Number(p.dialog)||0);
+          if(selectedPage===p.page&&keepPos===card&&keepDialog===dialog)return;
+          applyingRemoteLocation=true;
+          try{selectedPage=p.page;keepPos=card;keepDialog=dialog;draw(row.day)}finally{applyingRemoteLocation=false}
+          return;
+        }
+        if(row.kind!=="draft"||typeof row.payload?.value!=="string")return;
         const key=row.day+":draft:"+row.item,old=artifacts.get(key);
         if(old?.saved_at>=row.payload.saved_at)return;
         artifacts.set(key,row.payload);
