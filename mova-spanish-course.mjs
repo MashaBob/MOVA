@@ -216,6 +216,7 @@ export function installSpanishCourse(context) {
         keepDialog = Math.max(0,Number(saved.dialog)||0);
         selectedPage = day === 30 ? 3 : Math.max(0,Math.min(5,Number(saved.page)||0));
         selectedDay = day;
+        persistLocation(day);
         draw(day);
         if (matchMedia("(max-width:900px)").matches) program.open = false;
       }
@@ -260,7 +261,21 @@ export function installSpanishCourse(context) {
         updateNotice.replaceChildren();e("p","Материал обновлён. Сохраните текущий ответ перед обновлением.",updateNotice);
         button(updateNotice,"Обновить урок",()=>{if(!valid())return;updateNotice.replaceChildren();draw(selectedDay)});
       }).on("postgres_changes",{event:"*",schema:"public",table:"mova_language_artifacts",filter:"user_id=eq."+(student||uid)},event=>{
-        const row=event.new;if(!valid()||preview||row?.user_id!==(student||uid)||row.course_id!==ES_COURSE||row.kind!=="draft"||typeof row.payload?.value!=="string")return;
+        const row=event.new;if(!valid()||preview||row?.user_id!==(student||uid)||row.course_id!==ES_COURSE)return;
+        if(row.kind==="resume"&&row.item==="location"&&row.payload?.saved_at&&dayButtons.has(row.day)){
+          const key=row.day+":resume:location";
+          const newest=[...artifacts.entries()].filter(([k])=>k.endsWith(":resume:location")).reduce((stamp,[,v])=>String(v?.saved_at||"")>stamp?String(v.saved_at):stamp,"");
+          if(String(row.payload.saved_at)<=String(artifacts.get(key)?.saved_at||""))return;
+          artifacts.set(key,row.payload);
+          if(!review&&String(row.payload.saved_at)>newest){
+            selectedPage=Math.max(0,Math.min(5,Number(row.payload.page)||0));
+            keepPos=Math.max(0,Number(row.payload.card)||0);
+            keepDialog=Math.max(0,Number(row.payload.dialog)||0);
+            draw(row.day);
+          }
+          return;
+        }
+        if(row.kind!=="draft"||typeof row.payload?.value!=="string")return;
         const key=row.day+":draft:"+row.item,old=artifacts.get(key);
         if(old?.saved_at>=row.payload.saved_at)return;
         artifacts.set(key,row.payload);
