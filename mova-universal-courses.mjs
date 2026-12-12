@@ -31,7 +31,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  const l=await context.client.from('mova_language_lessons').select('day,content').eq('course_id',course.id).order('day');if(l.error)throw l.error;if(!valid())return;
  const engine=window.MovaUniversalEngine;engine.validateRows(course,l.data);if(!owner&&!review)remember(course.id);
  const answers=new Map(),store=window.MovaLearningStore.create(context.client);if(!owner||review){const q=await store.readAll('answers',{userId:student||uid,courseId:course.id,columns:'day,task,answer,correct',isCurrent:valid});if(!valid())return;if(q.error)throw q.error;q.data.forEach(x=>answers.set(universalTaskIdentity(x.day,x.task),x))}
- const resumeKey='mova-resume:'+uid+':'+course.id;
+ const resumeKey=context.learningSession.resumeKey(uid,course.id);
  const readLocal=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch{return null}};
  const writeLocal=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
  const personal=!owner&&!review;
@@ -58,7 +58,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  const row=event.new;if(!valid()||!row||row.user_id!==(student||uid)||row.course_id!==course.id)return;
  if(row.kind==='resume'&&row.item==='location'&&personal&&row.payload?.saved_at){
  const current=readLocal(resumeKey);
- if(String(row.payload.saved_at)<=String(current?.saved_at||'')||!engine.canOpen(row.day,l.data,answers,owner))return;
+ if(!context.learningSession.isNewer(row.payload,current)||!engine.canOpen(row.day,l.data,answers,owner))return;
  const location={day:row.day,block:row.payload.block,saved_at:row.payload.saved_at};
  writeLocal(resumeKey,location);
  draw(location.day,location.block,false).catch(err=>{if(valid())status.textContent=err.message||'Error al sincronizar posición'});
