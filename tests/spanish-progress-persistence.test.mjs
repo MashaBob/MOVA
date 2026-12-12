@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {universalTaskIdentity,spanishTaskIdentity} from '../mova-course-identity.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 
@@ -22,5 +23,7 @@ test('Spanish answers are upserted with user, course, day and task identity',()=
 test('Spanish day switching preserves the same answer map and allows every day',()=>{
  assert.match(course,/functionchooseDay\(day\)\{if\(!valid\(\)\|\|!dayButtons\.has\(day\)\)return;/);
  assert.match(course,/item\.button\.disabled=false/);
- assert.match(storage,/answers\.set\(d\+':'\+k,record\)/);
+ assert.match(storage,/answers\.set\(universalTaskIdentity\(d,k\),record\)/);
 });
+
+test('Shared identity preserves all legacy Spanish answer keys',()=>{for(let d=1;d<=30;d++)for(let k=0;k<68;k++)for(let j=0;j<(d===30?1:6);j++){const old=j===0?k:1000+k*6+j;assert.equal(universalTaskIdentity(d,spanishTaskIdentity(d,k,j)),d+':'+old);}});
