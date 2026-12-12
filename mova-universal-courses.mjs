@@ -16,6 +16,7 @@ const { resolveMedia, attachMedia } = createUniversalMedia(context);
 const { validateCoursePackage, importUniversalCourse, template, downloadPackage, readPackage } = createCoursePackages(context);
 function courseImportUI(grid){return renderCourseImportUI(grid,{context,validateCoursePackage,importUniversalCourse,template,downloadPackage,renderCourses,e,b})}
 async function openUniversalCourse(course,student=null){
+if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  const uid=context.currentUser,owner=window.movaCourseOwner,review=!!student,run=++universalEpoch;
  if(!uid||(!owner&&!course.published)||(review&&!owner))return;
  const core=window.MovaLessonCore,{e,b}=core,valid=()=>uid===context.currentUser&&run===universalEpoch&&panel.isConnected&&panel.classList.contains('active');
