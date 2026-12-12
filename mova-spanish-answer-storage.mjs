@@ -1,3 +1,4 @@
+import {universalTaskIdentity} from './mova-course-identity.mjs';
 export function createSpanishAnswerStorage({ spanishAnswerNormalizer, personal, review, valid, current, k, uid, ES_COURSE, d, preview, temp, f, context, answers, refresh }) {
   const submit = window.MovaLessonCore.createAnswerSubmission({
     normalize: spanishAnswerNormalizer(personal),
@@ -24,7 +25,7 @@ export function createSpanishAnswerStorage({ spanishAnswerNormalizer, personal, 
       ).save("answers", record);
       if (result.error) throw result.error;
       if (valid()) {
-        answers.set(d + ":" + k, record);
+        answers.set(universalTaskIdentity(d, k), record);
         refresh();
       }
     },
