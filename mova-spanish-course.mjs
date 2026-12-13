@@ -204,10 +204,12 @@ export function installSpanishCourse(context) {
         keepDialog = Math.max(0,Number(readLocation(selectedDay).dialog)||0);
       let locationWrites = Promise.resolve();
       let applyingRemoteLocation=false;
+      let latestLocationStamp=latest?.[1]?.saved_at||'';
       function persistLocation(day) {
         if (review || preview || applyingRemoteLocation || !valid()) return;
         const payload = {page:selectedPage,card:keepPos,dialog:keepDialog,saved_at:new Date().toISOString()};
         artifacts.set(day+":resume:location",payload);
+        latestLocationStamp=payload.saved_at;
         locationWrites=locationWrites.catch(()=>{}).then(()=>saveArtifact(day,"resume","location",payload)).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
       }
       function chooseDay(day) {
@@ -218,6 +220,7 @@ export function installSpanishCourse(context) {
         selectedPage = day === 30 ? 3 : Math.max(0,Math.min(5,Number(saved.page)||0));
         selectedDay = day;
         draw(day);
+        persistLocation(day);
         if (matchMedia("(max-width:900px)").matches) program.open = false;
       }
       program.open = !matchMedia("(max-width:900px)").matches;
@@ -266,9 +269,10 @@ export function installSpanishCourse(context) {
           const p=row.payload,key=row.day+":resume:location";
           if(!p||typeof p.saved_at!=="string"||!Number.isInteger(p.page)||p.page<0||p.page>5||!dayButtons.has(row.day)||artifacts.get(key)?.saved_at>=p.saved_at)return;
           artifacts.set(key,p);
-          if(review||owner||row.day!==selectedDay)return;
+          if(review||owner||p.saved_at<=latestLocationStamp)return;
+          latestLocationStamp=p.saved_at;
           const card=Math.max(0,Number(p.card)||0),dialog=Math.max(0,Number(p.dialog)||0);
-          if(selectedPage===p.page&&keepPos===card&&keepDialog===dialog)return;
+          if(row.day===selectedDay&&selectedPage===p.page&&keepPos===card&&keepDialog===dialog)return;
           applyingRemoteLocation=true;
           try{selectedPage=p.page;keepPos=card;keepDialog=dialog;draw(row.day)}finally{applyingRemoteLocation=false}
           return;
