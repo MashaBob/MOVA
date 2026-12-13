@@ -6,15 +6,7 @@ export function createSpanishAnswerStorage({ spanishAnswerNormalizer, personal, 
     isCurrent: valid,
     write: async ({ value, correct }) => {
       if (!correct && current(k)?.correct) return;
-      const record = {
-        user_id: uid,
-        course_id: ES_COURSE,
-        day: d,
-        task: k,
-        answer: value,
-        correct,
-        updated_at: new Date().toISOString(),
-      };
+      const record = window.MovaLessonCore.createAnswerRecord({userId:uid,courseId:ES_COURSE,day:d,task:k,value,correct});
       if (preview) {
         temp.set(k, record);
         return;
