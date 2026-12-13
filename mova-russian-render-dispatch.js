@@ -2,7 +2,7 @@
 const renderers=new Map();
 const base=renderLesson;
 window.MovaRussianRender=Object.freeze({
- register(day,renderer){if(!Number.isInteger(day)||day<2||day>30||typeof renderer!=='function'||renderers.has(day))throw Error('Invalid Russian renderer '+day);renderers.set(day,renderer);},
+ register(day,renderer){if(!Number.isInteger(day)||day<1||day>30||typeof renderer!=='function'||renderers.has(day))throw Error('Invalid Russian renderer '+day);renderers.set(day,renderer);},
  days(){return [...renderers.keys()].sort((a,b)=>a-b);}
 });
 renderLesson=function(...args){
