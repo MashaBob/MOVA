@@ -151,7 +151,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  const previousButton=b(pager,russian?'← Назад':'← Anterior',()=>move(-1));
  const counter=e('span','',pager);counter.setAttribute('aria-live','polite');
  const nextButton=b(pager,russian?'Далее →':'Siguiente →',()=>move(1));
- function move(delta){const keys=visibleKeys.filter(k=>groupFor(k)===currentGroup);const key=keys[keys.indexOf(currentKey)+delta];if(!key)return;activateGroup(currentGroup,key);rememberPosition(day,key);core.scrollToExercise(orderedNodes.get(key));}
+ function move(delta){const keys=visibleKeys.filter(k=>groupFor(k)===currentGroup);const index=core.navigationIndex(keys.indexOf(currentKey),delta,keys.length);if(index===null)return;const key=keys[index];activateGroup(currentGroup,key);rememberPosition(day,key);core.scrollToExercise(orderedNodes.get(key));}
  const activateGroup=(group,preferred)=>{const keys=visibleKeys.filter(k=>groupFor(k)===group);currentGroup=group;currentKey=keys.includes(preferred)?preferred:keys[0];for(const key of visibleKeys){const node=orderedNodes.get(key);const active=key===currentKey;node.hidden=!active;node.style.display=active?'':'none';}const index=keys.indexOf(currentKey);pager.hidden=keys.length<=1;pager.style.display=keys.length<=1?'none':'flex';previousButton.disabled=index<=0;nextButton.disabled=index>=keys.length-1;counter.textContent=(russian?'Задание ':'Actividad ')+(index+1)+' / '+keys.length; if(currentKey)orderedNodes.get(currentKey).after(pager);};
  const initialGroup=resumeBlock&&visibleKeys.includes(resumeBlock)?groupFor(resumeBlock):groups.keys().next().value;
  activateGroup(initialGroup,resumeBlock);
