@@ -1,4 +1,4 @@
-import {installKidsAdmin} from './mova-kids-admin.mjs';
+import {installKidsAdmin} from './mova-kids-admin.mjs?v=2';
 import {installCourseAccess} from './mova-course-access.mjs';
 import { createTheoryDisclosure } from './mova-lesson-theory.mjs';
 import {installLocale} from './mova-interface-locale.mjs?v=1';
@@ -15,7 +15,7 @@ import {installCourseEngine} from './mova-course-engine.mjs?v=8';
 
 const button=document.getElementById('mova-account-button'),dialog=document.getElementById('mova-account-dialog'),form=document.getElementById('mova-account-form'),status=document.getElementById('mova-account-status'),logout=document.getElementById('mova-account-logout');
 let client,currentUser=null;
-const context={get client(){return client},get currentUser(){return currentUser},get openSpanish(){return openSpanish},get refreshAdmin(){return refreshAdmin}};
+const context={get client(){return client},get currentUser(){return currentUser},get openUniversalCourse(){return openUniversalCourse},get openSpanish(){return openSpanish},get refreshAdmin(){return refreshAdmin}};
 const interfaceLocale=installLocale(context);
 installKidsAdmin(context);
 installNikaTutor(context);
