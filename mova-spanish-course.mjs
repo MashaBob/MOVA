@@ -1232,6 +1232,7 @@ export function installSpanishCourse(context) {
         const pages = [gram, vocab, dia, practice, game, audioBlock];
         let practiceReady = false;
         const page = createSpanishNavigation({pages,menu,button,day:d,review,userId:uid,client:context.client,studentId:student||uid,canWrite:!review&&!preview,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;persistLocation(d);},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
+        window.MovaLessonUI?.attach(menu,d,{review,language:'es',totalDays:l.data.length,showEditor:false});
         const examPool = l.data
           .filter((x) => x.day < 30)
           .flatMap((x) => x.content.v);
