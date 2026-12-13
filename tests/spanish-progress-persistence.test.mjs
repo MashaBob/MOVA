@@ -2,6 +2,8 @@ import test from 'node:test';
 import {universalTaskIdentity,spanishTaskIdentity} from '../mova-course-identity.mjs';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+import {createSpanishAnswerStorage} from '../mova-spanish-answer-storage.mjs';
 
 const course=readFileSync(new URL('../mova-spanish-course.mjs',import.meta.url),'utf8').replace(/\s+/g,'').replace(/\x22/g,String.fromCharCode(39)).replace(/,([)\]}])/g,'$1').replace(/;}/g,'}').replace(/\(([a-z])\)=>/g,'$1=>');
 const storage=readFileSync(new URL('../mova-spanish-answer-storage.mjs',import.meta.url),'utf8').replace(/\s+/g,'').replace(/\x22/g,String.fromCharCode(39)).replace(/,([)\]}])/g,'$1').replace(/;}/g,'}').replace(/\(([a-z])\)=>/g,'$1=>');
@@ -12,12 +14,21 @@ test('Spanish course reloads saved answers from the current learner and course',
  assert.match(course,/newMap\(a\.data\.map\(x=>\[x\.day\+':'\+x\.task,x\]\)\)/);
 });
 
-test('Spanish answers are upserted with user, course, day and task identity',()=>{
- assert.match(course,/constsubmit=createSpanishAnswerStorage\(/);
- assert.match(storage,/user_id:uid,course_id:ES_COURSE,day:d,task:k,answer:value,correct,updated_at/);
- assert.match(storage,/save\('answers',record\)/);
- assert.match(store,/answers:\{table:'mova_language_answers',conflict:'user_id,course_id,day,task',course:true/);
- assert.match(store,/upsert\(records,\{onConflict:s\.conflict/);
+test('Spanish answers are upserted with user, course, day and task identity',async()=>{
+ const window={};
+ for(const name of ['mova-lesson-core.js','mova-learning-store.js'])runInNewContext(readFileSync(new URL('../'+name,import.meta.url),'utf8'),{window});
+ const previous=globalThis.window;globalThis.window=window;
+ try{
+ const calls=[],answers=new Map();let refreshed=0;
+ const submit=createSpanishAnswerStorage({spanishAnswerNormalizer:()=>v=>v.trim().toLowerCase(),personal:false,review:false,valid:()=>true,current:k=>answers.get('3:'+k),k:7,uid:'student',ES_COURSE:'course',d:3,preview:false,temp:new Map(),f:{},context:{client:{from:table=>({upsert:(rows,options)=>{calls.push({table,rows,options});return {error:null}}})}},answers,refresh:()=>refreshed++});
+ assert.equal((await submit('Hola','hola')).status,'saved');
+ assert.equal(calls.length,1);assert.equal(calls[0].table,'mova_language_answers');
+ assert.equal(calls[0].options.onConflict,'user_id,course_id,day,task');
+ const record=answers.get('3:7');
+ assert.equal(record.user_id,'student');assert.equal(record.course_id,'course');assert.equal(record.day,3);assert.equal(record.task,7);assert.equal(record.answer,'Hola');assert.equal(record.correct,true);
+ assert.ok(Number.isFinite(Date.parse(record.updated_at)));assert.equal(refreshed,1);
+ assert.equal((await submit('wrong','hola')).status,'saved');assert.equal(calls.length,1);
+ }finally{if(previous===undefined)delete globalThis.window;else globalThis.window=previous}
 });
 
 test('Spanish day switching preserves the same answer map and allows every day',()=>{
