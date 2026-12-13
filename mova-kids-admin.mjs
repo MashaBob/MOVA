@@ -1,26 +1,21 @@
-import {AGE_GROUPS,LESSON_FORMATS} from './mova-kids-policy.mjs';
+import {AGE_GROUPS} from './mova-kids-policy.mjs';
 export function installKidsAdmin(context){
- const anchor=document.getElementById('role-switch');
- if(!anchor)return;
- const button=document.createElement('button');
- button.type='button';button.textContent='MOVA Kids';button.hidden=true;
- anchor.after(button);
- const dialog=document.createElement('dialog');
- dialog.style.cssText='width:min(920px,94vw);max-height:90dvh;border:1px solid #b7e6e3;border-radius:20px;padding:24px;overflow:auto;background:#f7ffff;color:#153d46';
- const title=document.createElement('h2');title.textContent='MOVA Kids Studio';
- const close=document.createElement('button');close.textContent='Cerrar';close.type='button';close.onclick=()=>dialog.close();
- const status=document.createElement('p');status.textContent='Vista de configuración. Alumnos y tutores pendientes de conexión segura.';
- const grid=document.createElement('div');grid.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px';
- for(const group of AGE_GROUPS){
-  const card=document.createElement('article');card.style.cssText='background:white;border:1px solid #b7e6e3;border-radius:16px;padding:18px';
-  const h=document.createElement('h3');h.textContent='MOVA '+group.id[0].toUpperCase()+group.id.slice(1);
-  const p=document.createElement('p');p.textContent=group.min+'–'+group.max+' años · '+group.minutes+' min';
-  const list=document.createElement('ul');for(const format of LESSON_FORMATS[group.id]){const li=document.createElement('li');li.textContent=format.replaceAll('_',' ');list.append(li);}
-  card.append(h,p,list);grid.append(card);
- }
- dialog.append(title,close,status,grid);document.body.append(dialog);
- const allowed=()=>Boolean(context.currentUser&&window.movaCourseOwner);
- function sync(){button.hidden=!allowed();if(!allowed()&&dialog.open)dialog.close();}
- button.onclick=()=>{if(allowed()&&!dialog.open)dialog.showModal();};
- window.addEventListener('mova-course-access',sync);sync();
+ const anchor=document.getElementById('role-switch');if(!anchor)return;
+ const button=document.createElement('button');button.type='button';button.textContent='MOVA Kids';button.hidden=true;anchor.after(button);
+ const dialog=document.createElement('dialog');dialog.className='mk-workspace';
+ dialog.innerHTML=`<style>
+ .mk-workspace{position:fixed;inset:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:#f4fafb;color:#153d46;overflow:auto;font:16px 'DM Sans',sans-serif}
+ .mk-shell{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100%}.mk-nav{background:#083e50;color:white;padding:24px 16px;display:flex;flex-direction:column;gap:8px}.mk-nav button{background:transparent;color:white;border:0;border-radius:12px;text-align:left;padding:12px;font:inherit;cursor:pointer}.mk-nav button[aria-current=true]{background:#ffffff28}.mk-main{padding:clamp(18px,4vw,48px);min-width:0}.mk-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}.mk-card{background:white;border:1px solid #d1e9e9;border-radius:20px;overflow:hidden;padding:16px}.mk-art{height:150px;border-radius:14px;display:grid;place-items:center;font-size:64px}.mk-card button,.mk-action{background:#087f86;color:white;border:0;border-radius:10px;padding:12px;font:inherit;cursor:pointer}.mk-main h1{font-size:clamp(25px,4vw,40px)}@media(max-width:700px){.mk-shell{grid-template-columns:1fr}.mk-nav{position:sticky;top:0;z-index:2;padding:12px;display:flex;flex-direction:row;overflow:auto;align-items:center}.mk-nav button{white-space:nowrap}.mk-nav strong{white-space:nowrap}.mk-grid{grid-template-columns:1fr}}
+ </style><div class="mk-shell"><nav class="mk-nav" aria-label="MOVA Kids"><strong>MOVA KIDS</strong></nav><main class="mk-main"><h1></h1><div class="mk-content"></div></main></div>`;
+ document.body.append(dialog);const nav=dialog.querySelector('nav'),target=dialog.querySelector('.mk-content'),title=dialog.querySelector('h1');
+ const sections=['Inicio','Alumnos','Familias','Cursos','Kids Studio','Vista previa','Estadísticas'];
+ const names=['Little','Junior','Teens'],themes=['#dff5ce','#ffe4b5','#d9e5ff'],symbols=['🦊','🏝️','🌆'],descriptions=['Aprender jugando con imágenes, canciones y voz.','Historias, aventuras y retos interactivos.','Conversaciones reales, cultura y misiones.'];
+ function node(tag,value,parent){const el=document.createElement(tag);el.textContent=value;parent.append(el);return el;}
+ function action(label,parent,fn){const b=node('button',label,parent);b.type='button';b.onclick=fn;return b;}
+ function cards(){const grid=node('div','',target);grid.className='mk-grid';AGE_GROUPS.forEach((g,i)=>{const card=node('article','',grid);card.className='mk-card';const art=node('div',symbols[i],card);art.className='mk-art';art.style.background=themes[i];node('h2',names[i],card);node('p',g.min+'–'+g.max+' años · '+g.minutes+' min',card);node('p',descriptions[i],card);action('Vista previa',card,()=>preview(i));});}
+ function preview(i){show(5);target.replaceChildren();node('h2',names[i]+' · Actividad de ejemplo',target);node('p','Elige el color azul.',target);const feedback=node('p','',target);feedback.setAttribute('role','status');for(const [label,correct] of [['🔴 Rojo',false],['🔵 Azul',true],['🟢 Verde',false]]){const b=action(label,target,()=>feedback.textContent=correct?'¡Muy bien!':'Inténtalo otra vez.');b.className='mk-action';b.style.margin='5px';}node('p','Demostración sin guardar progreso.',target);}
+ function show(i){title.textContent=sections[i];target.replaceChildren();nav.querySelectorAll('[data-section]').forEach(b=>b.setAttribute('aria-current',String(Number(b.dataset.section)===i)));if(i===0||i===3||i===5){node('p',i===0?'Tu espacio para organizar el aprendizaje infantil.':'Selecciona un grupo de edad.',target);cards();return;}const messages={1:'La gestión de alumnos infantiles todavía no está conectada.',2:'La vinculación segura de padres y tutores está pendiente.',4:'El editor de lecciones infantiles todavía no está conectado.',6:'No hay estadísticas conectadas todavía.'};node('p',messages[i],target);}
+ sections.forEach((s,i)=>{const b=action(s,nav,()=>show(i));b.dataset.section=i;});action('← Volver a MOVA',nav,()=>dialog.close());
+ const allowed=()=>Boolean(context.currentUser&&window.movaCourseOwner);function sync(){button.hidden=!allowed();if(!allowed()&&dialog.open)dialog.close();}
+ button.onclick=()=>{if(allowed()&&!dialog.open){show(0);dialog.showModal();}};window.addEventListener('mova-course-access',sync);sync();
 }
