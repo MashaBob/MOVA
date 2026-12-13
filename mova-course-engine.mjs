@@ -1,5 +1,5 @@
 import {adaptRussianLessons} from './mova-russian-data-adapter.mjs';
-import {installSpanishCourse} from './mova-spanish-course.mjs?v=35';
+import {installSpanishCourse} from './mova-spanish-course.mjs?v=36';
 import {installUniversalCourses} from './mova-universal-courses.mjs?v=36';
 
 import {installLearningSync} from './mova-learning-sync.mjs?v=9';
