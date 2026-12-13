@@ -1,3 +1,4 @@
+import {installKidsAdmin} from './mova-kids-admin.mjs';
 import {installCourseAccess} from './mova-course-access.mjs';
 import { createTheoryDisclosure } from './mova-lesson-theory.mjs';
 import {installLocale} from './mova-interface-locale.mjs?v=1';
@@ -16,6 +17,7 @@ const button=document.getElementById('mova-account-button'),dialog=document.getE
 let client,currentUser=null;
 const context={get client(){return client},get currentUser(){return currentUser},get openSpanish(){return openSpanish},get refreshAdmin(){return refreshAdmin}};
 const interfaceLocale=installLocale(context);
+installKidsAdmin(context);
 installNikaTutor(context);
 const certificateCourses={'Español en 30 días':'cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb','Ruso en 30 días':'f2ed520b-e3e5-4401-b695-0e5ac4495eb8'};
 window.movaCertificates={async issue({course,score,accountId}){if(!client||!accountId||currentUser!==accountId||window.movaCertificateIdentity?.id!==accountId)throw Error('Sesión cerrada');const courseId=certificateCourses[course];if(!courseId)throw Error('Curso inválido');const find=()=>client.from('mova_certificates').select('*').eq('user_id',accountId).eq('course_id',courseId).maybeSingle();const previous=await find();if(previous.error)throw previous.error;if(currentUser!==accountId)throw Error('Sesión cerrada');if(previous.data)return previous.data;const inserted=await client.from('mova_certificates').insert({user_id:accountId,course_id:courseId,student_name:window.movaCertificateIdentity.name,score}).select('*').single();if(currentUser!==accountId)throw Error('Sesión cerrada');if(inserted.error){if(inserted.error.code==='23505'){const existing=await find();if(existing.error||!existing.data)throw existing.error||Error('Certificado no encontrado');return existing.data}throw inserted.error}return inserted.data}};
