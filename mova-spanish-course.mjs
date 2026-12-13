@@ -240,10 +240,7 @@ export function installSpanishCourse(context) {
         for (const [d, item] of dayButtons) {
           item.button.disabled = false;
           item.button.classList.toggle("active", d === selectedDay);
-          item.button.setAttribute(
-            "aria-current",
-            d === selectedDay ? "step" : "false",
-          );
+          window.MovaLessonCore.setNavigationCurrent(item.button,d===selectedDay);
         }
       };
       for (const x of l.data) {
