@@ -1,12 +1,3 @@
-export const teensCourse={id:'es-teens',audience:'kids',ageGroup:'teens',language:'es',instructionLanguage:'ru',title:'Español Teens',missions:[
-{id:1,title:'¡Hola, Madrid!',topic:'Знакомство',words:[['Hola','Привет'],['Me llamo','Меня зовут'],['Tengo doce años','Мне двенадцать лет'],['¿De dónde eres?','Откуда ты?'],['Mucho gusto','Приятно познакомиться']],dialogue:[['Alex','¡Hola! ¿Cómo te llamas?'],['Sam','Me llamo Sam. ¿Y tú?'],['Alex','Soy Alex. ¡Mucho gusto!'],['Sam','Igualmente. ¿De dónde eres?'],['Alex','Soy de Madrid.']],exercises:[{type:'choice',prompt:'Как представиться?',options:['Me llamo Alex','Hasta mañana','Gracias'],answers:['Me llamo Alex']},{type:'text',prompt:'Напиши «Мне двенадцать лет»',answers:['Tengo doce años','Tengo 12 años']},{type:'choice',prompt:'Что значит ¿De dónde eres?',options:['Откуда ты?','Как дела?','Сколько тебе лет?'],answers:['Откуда ты?']}],mission:'Представься новому другу: имя, возраст, страна и один интерес.'},
-{id:2,title:'Mi avatar',topic:'Внешность и характер'},
-{id:3,title:'Un día en el colegio',topic:'Школа'},
-{id:4,title:'Mi mundo',topic:'Увлечения'},
-{id:5,title:'Explora la ciudad',topic:'Город'},
-{id:6,title:'¡Pizza para todos!',topic:'Кафе'},
-{id:7,title:'Festival de música',topic:'Музыка'},
-{id:8,title:'El equipo ideal',topic:'Спорт'},
-{id:9,title:'De viaje',topic:'Путешествия'},
-{id:10,title:'La gran misión',topic:'Повторение'}
-]};
+// Content only: import through existing MOVA Studio course package importer.
+export const teensCourse={format:'mova-universal-v1',title:'Español Teens',language:'es',level:'A1',description:'Misiones de español para adolescentes de 12 a 17 años.',lessons:[{title:'¡Hola, Madrid!',grammar:'Me llamo + имя. Soy de + страна. Tengo + возраст + años.',vocabulary:[['Hola','Привет'],['Me llamo','Меня зовут'],['Tengo doce años','Мне двенадцать лет'],['¿De dónde eres?','Откуда ты?'],['Mucho gusto','Приятно познакомиться']],dialogues:[[['¡Hola! ¿Cómo te llamas?','Привет! Как тебя зовут?'],['Me llamo Sam. ¿Y tú?','Меня зовут Сэм. А тебя?'],['Soy Alex. ¡Mucho gusto!','Я Алекс. Приятно познакомиться!'],['Igualmente. ¿De dónde eres?','Взаимно. Откуда ты?'],['Soy de Madrid.','Я из Мадрида.']]],exercises:[{kind:'choice',prompt:'Как представиться?',options:['Me llamo Alex','Hasta mañana','Gracias'],answer:'Me llamo Alex'},{kind:'write',prompt:'Напиши «Мне двенадцать лет»',answer:'Tengo doce años',acceptedAnswers:['Tengo 12 años']},{kind:'choice',prompt:'Что значит ¿De dónde eres?',options:['Откуда ты?','Как дела?','Сколько тебе лет?'],answer:'Откуда ты?'}]}]};
+export const plannedMissions=['Mi avatar','Un día en el colegio','Mi mundo','Explora la ciudad','¡Pizza para todos!','Festival de música','El equipo ideal','De viaje','La gran misión'];
