@@ -22,7 +22,14 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  if(!uid||(!owner&&!course.published)||(review&&!owner))return;
  const core=window.MovaLessonCore,{e,b}=core,valid=()=>uid===context.currentUser&&run===universalEpoch&&panel.isConnected&&panel.classList.contains('active');
  document.getElementById('mova-universal-panel')?.remove();
- const panel=e('section','',document.getElementById('lesson-view').parentElement);panel.id='mova-universal-panel';panel.dataset.keyboardLanguage=course.language;panel.className='view active';document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v===panel));
+ const panel=e('section','',document.getElementById('lesson-view').parentElement);panel.id='mova-universal-panel';panel.dataset.keyboardLanguage=course.language;panel.className='view active';const theme=e('style','',panel);theme.textContent=`
+#mova-universal-panel .lesson-content button:not([aria-current]){appearance:none;box-sizing:border-box;font:inherit;font-size:15px;font-weight:600;line-height:1.35;min-height:46px;padding:10px 16px;margin:4px;border:1px solid #78c9cf;border-radius:12px;background:#eaf8fa;color:#164c60;white-space:normal;overflow-wrap:anywhere;cursor:pointer;transition:background .15s,box-shadow .15s}
+#mova-universal-panel .lesson-content button:not([aria-current]):hover:not(:disabled){background:#d1f0f2;box-shadow:0 2px 8px #168f9120}
+#mova-universal-panel .lesson-content button:focus-visible{outline:3px solid #168f91;outline-offset:2px}
+#mova-universal-panel .lesson-content button:disabled{opacity:.5;cursor:default}
+#mova-universal-panel .lesson-content>button:last-child{display:block;margin:18px 0 0 auto;background:#087f9c;color:white;border-color:#087f9c;min-height:48px}
+@media(max-width:600px){#mova-universal-panel .lesson-content button:not([aria-current]){font-size:14px;padding:10px;max-width:100%}}
+`;document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v===panel));
  let lessonChannel=null;
  const close=()=>{universalEpoch++;window.movaTTSStop?.();watch.disconnect();if(lessonChannel)context.client.removeChannel(lessonChannel);panel.remove();window.removeEventListener('mova-nika-account-change',close)};
  const watch=new MutationObserver(()=>{if(!panel.classList.contains('active'))close()});watch.observe(panel,{attributes:true,attributeFilter:['class']});window.addEventListener('mova-nika-account-change',close);
