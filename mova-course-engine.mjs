@@ -1,3 +1,4 @@
+import {installKidsAdmin} from './mova-kids-admin.mjs?v=3';
 import {adaptRussianLessons} from './mova-russian-data-adapter.mjs';
 import {installSpanishCourse} from './mova-spanish-course.mjs?v=38';
 import {installUniversalCourses} from './mova-universal-courses.mjs?v=42';
@@ -8,6 +9,8 @@ import {installLearningSync} from './mova-learning-sync.mjs?v=10';
 // Keep Russian storage identities and renderers intact during migration.
 export function installCourseEngine(context){
  const russian=installLearningSync(context);
+ // Kids is a specialized renderer installed by the shared engine, not a Russian lesson.
+ installKidsAdmin(context);
  const spanish=installSpanishCourse(context);
  const russianId='f2ed520b-e3e5-4401-b695-0e5ac4495eb8';
  const openCourse=async(course,{day,owner=false,remember=()=>{},student=null}={})=>{
