@@ -1326,11 +1326,7 @@ export function installSpanishCourse(context) {
             ri = j;
             drawRound();
             if (initializingPractice) return;
-            const position = {
-              block: i,
-              round: j,
-              saved_at: new Date().toISOString(),
-            };
+            const position = window.MovaLessonCore.navigationSnapshot({block:i,round:j});
             artifacts.set(practicePositionKey, position);
             positionWrite = positionWrite
               .catch(() => {})
