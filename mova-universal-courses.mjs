@@ -70,7 +70,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  l.data=next;refresh();
  if(Number(select.value)!==event.new.day)return;
  updateNotice.replaceChildren();e('p',course.language==='es'?'Материал урока обновлён. Сохраните текущий ответ перед обновлением.':'La lección se actualizó. Guarda tu respuesta antes de actualizar.',updateNotice);
- b(updateNotice,course.language==='es'?'Обновить урок':'Actualizar lección',()=>{if(!valid())return;updateNotice.replaceChildren();draw(Number(select.value))});
+ b(updateNotice,course.language==='es'?'Обновить урок':'Actualizar lección',()=>{if(!valid())return;updateNotice.replaceChildren();draw(Number(select.value),readLocal(resumeKey)?.block,true)});
  }).on('postgres_changes',{event:'*',schema:'public',table:'mova_language_artifacts',filter:'user_id=eq.'+(student||uid)},event=>{
  const row=event.new;if(!valid()||!row||row.user_id!==(student||uid)||row.course_id!==course.id)return;
  if(row.kind==='resume'&&row.item==='location'){
@@ -80,10 +80,12 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  draw(row.day,p.block,true);
  return;
  }
- if(row.kind!=='draft'||typeof row.payload?.value!=='string')return;
+ if(row.kind!=='draft'||!row.payload||typeof row.payload.saved_at!=='string')return;
  const key=row.day+':'+row.item,previous=remoteDrafts.get(key);if(previous?.saved_at&&previous.saved_at>=row.payload.saved_at)return;
  remoteDrafts.set(key,row.payload);
  if(Number(select.value)!==row.day)return;
+ if(/^card-\d+$/.test(row.item)&&Number.isInteger(row.payload.index)){const blockKey='exercises:'+row.item.slice(5);const local=readLocal(resumeKey);if(personal&&local?.day===row.day&&local?.block===blockKey)draw(row.day,blockKey,true);return;}
+ if(typeof row.payload.value!=='string')return;
  const block=body.querySelector('[data-mova-draft-task="'+String(Number(row.item))+'"]');
  const input=block?.querySelector('textarea,input[type=text],input:not([type])');
  if(input&&document.activeElement!==input)input.value=row.payload.value;
@@ -184,7 +186,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  continueButton.style.setProperty('background','#087f9c','important');continueButton.style.setProperty('color','#fff','important');continueButton.style.setProperty('opacity','1','important');continueButton.style.setProperty('border-color','#087f9c','important');continueButton.style.setProperty('box-shadow','none','important');continueButton.style.setProperty('min-height','48px','important');
  core.scrollToExercise(orderedNodes.get(currentKey)||lessonHeading);
  }
- select.onchange=()=>draw(Number(select.value)).catch(err=>{if(valid())status.textContent=err.message||'Error al cargar curso'});const next=refresh().next,local=personal?readLocal(resumeKey):null,saved=personal?(latestRemote&&(!local?.saved_at||latestRemote.saved_at>local.saved_at)?latestRemote:local):null;await (saved&&engine.canOpen(saved.day,l.data,answers,owner)?draw(saved.day,saved.block):draw(next));
+ select.onchange=()=>draw(Number(select.value)).catch(err=>{if(valid())status.textContent=err.message||'Error al cargar curso'});const next=refresh().next,local=personal?readLocal(resumeKey):null,saved=personal?(latestRemote&&(!local?.saved_at||latestRemote.saved_at>local.saved_at)?latestRemote:local):null;await (saved&&engine.canOpen(saved.day,l.data,answers,owner)?draw(saved.day,saved.block,true):draw(next));
  }catch(err){if(valid())status.textContent=err.message||'Error al cargar curso'}
 }
 
