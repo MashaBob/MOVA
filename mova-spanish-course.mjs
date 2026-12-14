@@ -18,7 +18,7 @@ import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.
 import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
 import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
 import { createSpanishNavigation } from "./mova-spanish-navigation.mjs?v=3";
-import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs";
+import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs?v=2";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
 import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
 import {
@@ -656,7 +656,7 @@ export function installSpanishCourse(context) {
           const buttons = menu.querySelectorAll("button");
           const practiceTotal = count(d)*rounds(d);
           const practiceCorrect = Array.from({length:count(d)},(_,i)=>Array.from({length:rounds(d)},(_,j)=>answers.get(d+":"+taskKey(d,i,j))?.correct===true)).flat().filter(Boolean).length;
-          const practicePercent = practiceTotal ? Math.floor(100*practiceCorrect/practiceTotal) : 0;
+          const practicePercent = context.progressService.percent(practiceCorrect,practiceTotal);
           const practiceDone = Array.from({length: count(d)}, (_, i) =>
             Array.from({length: rounds(d)}, (_, j) => answers.get(d + ":" + taskKey(d, i, j))?.correct === true).every(Boolean)
           ).every(Boolean);
