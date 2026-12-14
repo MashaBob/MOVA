@@ -217,7 +217,7 @@ export function installSpanishCourse(context) {
         const saved = readLocation(day);
         keepPos = Math.max(0,Number(saved.card)||0);
         keepDialog = Math.max(0,Number(saved.dialog)||0);
-        selectedPage = day === 30 ? 3 : Math.max(0,Math.min(5,Number(saved.page)||0));
+        selectedPage = day === 30 ? 3 : Math.max(0,Math.min(8,Number(saved.page)||0));
         selectedDay = day;
         draw(day);
         persistLocation(day);
@@ -264,7 +264,7 @@ export function installSpanishCourse(context) {
         const row=event.new;if(!valid()||preview||row?.user_id!==(student||uid)||row.course_id!==ES_COURSE)return;
         if(row.kind==="resume"&&row.item==="location"){
           const p=row.payload,key=row.day+":resume:location";
-          if(!p||typeof p.saved_at!=="string"||!Number.isInteger(p.page)||p.page<0||p.page>5||!dayButtons.has(row.day)||artifacts.get(key)?.saved_at>=p.saved_at)return;
+          if(!p||typeof p.saved_at!=="string"||!Number.isInteger(p.page)||p.page<0||p.page>8||!dayButtons.has(row.day)||artifacts.get(key)?.saved_at>=p.saved_at)return;
           artifacts.set(key,p);
           if(review||owner||p.saved_at<=latestLocationStamp)return;
           latestLocationStamp=p.saved_at;
