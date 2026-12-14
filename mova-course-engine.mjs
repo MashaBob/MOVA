@@ -1,10 +1,10 @@
 import {createProgressService} from './mova-progress-service.mjs';
 import {installKidsAdmin} from './mova-kids-admin.mjs?v=3';
 import {adaptRussianLessons} from './mova-russian-data-adapter.mjs';
-import {installSpanishCourse} from './mova-spanish-course.mjs?v=39';
-import {installUniversalCourses} from './mova-universal-courses.mjs?v=46';
+import {installSpanishCourse} from './mova-spanish-course.mjs?v=40';
+import {installUniversalCourses} from './mova-universal-courses.mjs?v=47';
 
-import {installLearningSync} from './mova-learning-sync.mjs?v=12';
+import {installLearningSync} from './mova-learning-sync.mjs?v=13';
 
 // Shared installation boundary for Russian, Spanish and universal courses.
 // Keep Russian storage identities and renderers intact during migration.
