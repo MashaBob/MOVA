@@ -17,7 +17,7 @@ import { refreshSpanishGameBadges } from "./mova-spanish-game-badges.mjs";
 import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.mjs";
 import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
 import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
-import { createSpanishNavigation } from "./mova-spanish-navigation.mjs?v=3";
+import { createSpanishNavigation } from "./mova-spanish-navigation.mjs?v=4";
 import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs?v=2";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
 import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
@@ -1706,10 +1706,10 @@ export function installSpanishCourse(context) {
           ]).percent;
           e("p", done + " / " + count(d) + " · " + points + "%", resultPanel);
           for (const [k, v] of artifacts) {
-            if (k.startsWith(d + ":game:"))
+            if (k.startsWith(d + ":game:") && Number.isFinite(v?.score) && Number.isFinite(v?.total) && v.total > 0)
               e(
                 "p",
-                k.split(":").at(-1) + " · " + v.score + "/" + v.total,
+                ({letters:"Construir palabras",memory:"Memory",soup:"Sopa de letras",translation:"Traducción",listen:"Audio",world:"MOVA World"}[k.split(":").at(-1)] || k.split(":").at(-1)) + " · " + v.score + "/" + v.total,
                 resultPanel,
               );
           }
