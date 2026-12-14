@@ -199,7 +199,7 @@ export function installSpanishCourse(context) {
       const latest = resumeRows[0];
       let selectedDay = latest && l.data.some(x=>x.day===Number(latest[0].split(":")[0])) ? Number(latest[0].split(":")[0]) : review || preview ? 1 : nextDay();
       const readLocation = day => artifacts.get(day + ":resume:location") || {};
-      let selectedPage = Math.max(0,Math.min(5,Number(readLocation(selectedDay).page)||0));
+      let selectedPage = Math.max(0,Math.min(8,Number(readLocation(selectedDay).page)||0));
       let keepPos = Math.max(0,Number(readLocation(selectedDay).card)||0),
         keepDialog = Math.max(0,Number(readLocation(selectedDay).dialog)||0);
       let locationWrites = Promise.resolve();
