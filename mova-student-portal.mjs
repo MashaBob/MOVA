@@ -2,7 +2,7 @@
 export function installStudentPortal(context){
 let staffRun=0;async function refreshStaffRole(){const run=++staffRun,uid=context.currentUser;window.movaStaffRole=null;document.body.classList.remove('mova-owner','mova-teacher');document.getElementById('mova-profile-role').textContent='Estudiante';if(!uid)return;const {data}=await context.client.from('mova_staff').select('role').eq('user_id',uid).maybeSingle();if(run!==staffRun||uid!==context.currentUser)return;if(['owner','teacher'].includes(data?.role)){window.movaStaffRole=data.role;document.body.classList.add('mova-'+data.role);if(data.role==='owner'){document.getElementById('mova-profile-role').textContent='Fundadora de MOVA';document.getElementById('mova-profile-plan').textContent='Owner · Acceso completo';const eyebrow=document.querySelector('#home-view>.section-head .eyebrow');if(eyebrow)eyebrow.textContent='CONTINUAR PRUEBA';context.refreshAdmin()}}}window.addEventListener('mova-nika-account-change',refreshStaffRole);/* Teacher Hub: refresh on entry, account change or explicit Actualizar only. Avoid destroying the active CRM DOM and scroll position every 15 seconds. */
 let portalRun=0;
-window.movaOpenStudentPortal=async function(student,name,preferred){const language=await context.client.from('mova_course_access').select('language').eq('user_id',student).maybeSingle();if((preferred||language.data?.language)==='es'){return context.openSpanish(student,name);} 
+const openLegacyRussian=async function(student,name,preferred){const language=await context.client.from('mova_course_access').select('language').eq('user_id',student).maybeSingle();if((preferred||language.data?.language)==='es'){return context.openSpanish(student,name);} 
  const uid=context.currentUser,run=++portalRun;const valid=()=>run===portalRun&&uid===context.currentUser&&window.movaStaffRole==='owner';
  if(!valid())return;
  document.getElementById('mova-student-portal')?.remove();
@@ -45,6 +45,29 @@ const restoreAll=()=>{restore();restoreChecked()};const original=renderLesson;re
  }.toString()+')('+JSON.stringify(snapshot).replace(/</g,'\\u003c')+');';doc.head.append(boot);
  const frame=document.createElement('iframe');frame.title='Portal del alumno';frame.setAttribute('sandbox','allow-scripts');frame.style.cssText='display:block;width:100%;height:calc(100% - 90px);border:0';frame.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;status.remove();panel.append(frame);
  }catch(e){if(valid())status.textContent='No se pudo abrir el portal. '+(e.message||'Intenta nuevamente.')}
+};
+window.movaOpenStudentPortal=async function(student,name,preferred){
+ const uid=context.currentUser;if(!uid||window.movaStaffRole!=='owner')return;
+ const access=await context.client.from('mova_course_access').select('language').eq('user_id',student).maybeSingle();
+ if(uid!==context.currentUser||window.movaStaffRole!=='owner')return;
+ const lang=preferred||access.data?.language;if(!['ru','es'].includes(lang)){alert('No se pudo determinar el idioma del alumno');return;}
+ document.getElementById('mova-pedagogical-panel')?.remove();
+ const panel=document.createElement('section');panel.id='mova-pedagogical-panel';panel.className='view active';document.getElementById('lesson-view').parentElement.append(panel);document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v===panel));
+ const add=(tag,t,parent=panel)=>{const n=document.createElement(tag);n.textContent=t;parent.append(n);return n;};
+ const valid=()=>panel.isConnected&&panel.classList.contains('active')&&uid===context.currentUser&&window.movaStaffRole==='owner';
+ const back=add('button','← Mis alumnos');back.onclick=()=>show('admin');
+ add('h2','Vista pedagógica · '+name);add('p',lang==='ru'?'Aprende ruso':'Aprende español');
+ const account=add('p','Consultando suscripción…'),status=add('p','Consultando progreso…'),open=add('button','Abrir lección del alumno');open.onclick=()=>lang==='es'?context.openSpanish(student,name):openLegacyRussian(student,name,'ru');
+ const details=add('div','');let selected=null,seq=0;
+ const course=lang==='ru'?'f2ed520b-e3e5-4401-b695-0e5ac4495eb8':null;
+ async function refresh(){const run=++seq;const [m,w,d,b]=await Promise.all([context.client.from('mova_student_memberships').select('access_type,subscription_until,active').eq('user_id',student).maybeSingle(),context.client.from('mova_nika_wallets').select('plan,period_end,allowance_seconds,used_seconds').eq('user_id',student).maybeSingle(),lang==='ru'?context.client.from('mova_exercise_drafts').select('day_number,field_key,value,updated_at').eq('user_id',student).order('updated_at',{ascending:false}).limit(500):Promise.resolve({data:[]}),lang==='ru'?context.client.from('mova_completed_blocks').select('day_number,block_number').eq('user_id',student).limit(1000):Promise.resolve({data:[]})]);if(!valid()||run!==seq)return;
+ const end=Date.parse(m.data?.subscription_until||w.data?.period_end);account.textContent=(w.data?.plan||m.data?.access_type||'Plan no disponible')+' · '+(Number.isFinite(end)?'Hasta '+new Date(end).toLocaleString('es-MX')+' · '+Math.max(0,Math.ceil((end-Date.now())/3600000))+' h restantes':'Fecha no disponible')+' · NIKA: '+(w.data?Math.floor(Math.max(0,w.data.allowance_seconds-w.data.used_seconds)/60)+' min':'No disponible');
+ if(lang==='es'){status.textContent='Abre la lección para observar respuestas y progreso en directo.';return;}
+ if(d.error||b.error){status.textContent='No se pudo consultar el progreso';return;}
+ const rows=d.data||[],day=Number(rows.find(x=>x.field_key==='resume-day')?.value)||rows[0]?.day_number||1;status.textContent='Día actual: '+day+' · Bloques completados: '+(b.data||[]).length;
+ details.replaceChildren();const nav=add('select','',details);for(let i=1;i<=30;i++){const opt=add('option','Día '+i,nav);opt.value=i;}nav.value=selected||day;nav.onchange=()=>{selected=Number(nav.value);refresh();};const current=Number(nav.value);add('h3','Respuestas guardadas · Día '+current,details);for(const row of rows.filter(x=>x.day_number===current&&!x.field_key.startsWith('resume-'))){const p=add('p',row.field_key+': '+row.value,details);p.style.overflowWrap='anywhere';}
+ }
+ const channel=context.client.channel('mova-pedagogical-'+student+'-'+Date.now());for(const table of ['mova_exercise_drafts','mova_completed_blocks','mova_student_memberships','mova_nika_wallets'])channel.on('postgres_changes',{event:'*',schema:'public',table,filter:'user_id=eq.'+student},()=>refresh());channel.subscribe();const timer=setInterval(()=>{if(valid())refresh()},15000);const cleanup=()=>{clearInterval(timer);context.client.removeChannel(channel);observer.disconnect();panel.remove();window.removeEventListener('mova-nika-account-change',cleanup);};const observer=new MutationObserver(()=>{if(!valid())cleanup()});observer.observe(panel,{attributes:true,attributeFilter:['class']});window.addEventListener('mova-nika-account-change',cleanup);refresh();
 };
 async function ownerProgress(target=null,student=null){
 const root=target instanceof HTMLElement?target:document.getElementById('owner-progress-data'),uid=context.currentUser;
