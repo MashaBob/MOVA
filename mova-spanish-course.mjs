@@ -207,10 +207,10 @@ export function installSpanishCourse(context) {
       let latestLocationStamp=latest?.[1]?.saved_at||'';
       function persistLocation(day) {
         if (review || preview || applyingRemoteLocation || !valid()) return;
-        const payload = {...window.MovaLessonCore.navigationSnapshot({day,block:"page:"+selectedPage}),page:selectedPage,card:keepPos,dialog:keepDialog};
+        const payload = context.progressService.snapshot(day,"page:"+selectedPage,{page:selectedPage,card:keepPos,dialog:keepDialog});
         artifacts.set(day+":resume:location",payload);
         latestLocationStamp=payload.saved_at;
-        locationWrites=locationWrites.catch(()=>{}).then(()=>saveArtifact(day,"resume","location",payload)).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
+        locationWrites=locationWrites.catch(()=>{}).then(()=>context.progressService.save(uid,ES_COURSE,payload)).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
       }
       function chooseDay(day) {
         if (!valid() || !dayButtons.has(day)) return;
