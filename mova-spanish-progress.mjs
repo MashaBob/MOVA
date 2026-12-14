@@ -5,19 +5,7 @@ async function saveArtifact(day, kind, item, payload) {
     artifacts.set(day + ":" + kind + ":" + item, payload);
     return true;
   }
-  const q = await window.MovaLearningStore.create(context.client).save(
-    "artifacts",
-    {
-      user_id: uid,
-      course_id: ES_COURSE,
-      day,
-      kind,
-      item,
-      payload,
-      updated_at: new Date().toISOString(),
-    },
-  );
-  if (q.error) throw q.error;
+  await context.progressService.saveArtifact(uid,ES_COURSE,day,kind,item,payload);
   artifacts.set(day + ":" + kind + ":" + item, payload);
   return true;
 }
