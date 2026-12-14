@@ -239,6 +239,7 @@ export function installSpanishCourse(context) {
           " lecciones";
         for (const [d, item] of dayButtons) {
           item.button.disabled = false;
+          const complete=count(d)>0&&Array.from({length:count(d)},(_,i)=>blockDone(d,i)).every(Boolean);const marker=item.button.querySelector("b");if(marker)marker.textContent=(complete?"✓ ":"")+d+" →";
           item.button.classList.toggle("active", d === selectedDay);
           window.MovaLessonCore.setNavigationCurrent(item.button,d===selectedDay);
         }
