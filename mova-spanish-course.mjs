@@ -207,7 +207,7 @@ export function installSpanishCourse(context) {
       let latestLocationStamp=latest?.[1]?.saved_at||'';
       function persistLocation(day) {
         if (review || preview || applyingRemoteLocation || !valid()) return;
-        const payload = {page:selectedPage,card:keepPos,dialog:keepDialog,saved_at:new Date().toISOString()};
+        const payload = {...window.MovaLessonCore.navigationSnapshot({day,block:"page:"+selectedPage}),page:selectedPage,card:keepPos,dialog:keepDialog};
         artifacts.set(day+":resume:location",payload);
         latestLocationStamp=payload.saved_at;
         locationWrites=locationWrites.catch(()=>{}).then(()=>saveArtifact(day,"resume","location",payload)).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
