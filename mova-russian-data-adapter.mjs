@@ -29,6 +29,8 @@ export function planRussianMigration(source){
   return adaptRussianLessons(source).map(lesson=>{
     const blocks=lesson.exercises.map(task=>{
       const {legacyKind:kind,parameters,legacyId,prompt}=task;
+      if(kind==='free')return {legacyId,kind,status:'candidate',exercises:[{kind:'free-writing',prompt,answer:'completed'}]};
+      if(kind==='game'||kind==='nika'||kind==='examgrammar'||kind==='legacy-day1'||kind==='context')return {legacyId,kind,status:'requires-legacy-adapter',exercises:[]};
       const indexed=['choice','listen','write','dict','order','record'].includes(kind);
       const pairs=indexed?parameters.map(i=>lesson.vocabulary[i]):[];
       const unsupported= !indexed || !pairs.length || pairs.some(p=>!Array.isArray(p)||typeof p[0]!=='string'||typeof p[1]!=='string');
@@ -47,4 +49,11 @@ export function planRussianMigration(source){
     });
     return {day:lesson.day,blocks,ready:blocks.every(b=>b.status==='candidate'),original:lesson.original};
   });
+}
+
+/** A preview manifest only: never activate a partially converted course. */
+export function russianMigrationReport(source){
+  const lessons=planRussianMigration(source);
+  const pending=lessons.flatMap(l=>l.blocks.filter(b=>b.status!=='candidate').map(b=>({day:l.day,id:b.legacyId,kind:b.kind})));
+  return {days:lessons.length,legacyBlocks:lessons.reduce((n,l)=>n+l.blocks.length,0),candidateExercises:lessons.reduce((n,l)=>n+l.blocks.reduce((m,b)=>m+b.exercises.length,0),0),pending,readyForContentReview:pending.length===0};
 }
