@@ -16,6 +16,13 @@ export function installCourseEngine(context){
  const spanish=installSpanishCourse(context);
  const russianId='f2ed520b-e3e5-4401-b695-0e5ac4495eb8';
  const openCourse=async(course,{day,owner=false,remember=()=>{},student=null}={})=>{
+  // Only explicitly migrated legacy courses may enter the universal renderer.
+  if((course.id===spanish.ES_COURSE||course.id===russianId)&&course.unified_migration_verified===true){
+   const rows=await context.client.from('mova_language_lessons').select('*').eq('course_id',course.id).order('day');
+   if(rows.error)throw Error('No se pudo comprobar el curso migrado');
+   window.MovaUniversalEngine.validateRows(course,rows.data);
+   return universal.openUniversalCourse(course,student);
+  }
   if(course.id===spanish.ES_COURSE)return spanish.openSpanish();
   if(course.id===russianId){
    if(!owner&&window.movaCourseLanguage!=='ru')await window.movaChooseLanguage('ru');
