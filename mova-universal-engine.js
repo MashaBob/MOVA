@@ -39,6 +39,26 @@ function validate(raw){
  }
  return raw;
 }
+// Strict authoring gate for new adult courses; existing course IDs remain readable.
+const SECTION_ORDER=Object.freeze(['intro','grammar','flashcards','games','dialogues','audio','practice','nika','results','homework']);
+function validateNewCourse(raw){
+ validate(raw);
+ for(const [i,l] of raw.lessons.entries()){
+  const need=(ok,name)=>{if(!ok)fail('Lección '+(i+1)+': falta '+name)};
+  need(str(l.objective,2000),'objetivo');
+  need(l.media?.some(m=>m.kind==='image'),'imagen');
+  need(str(l.grammar),'gramática');
+  need(l.vocabulary?.length>=2,'vocabulario');
+  need(l.dialogues?.length>=1,'diálogos');
+  need(l.exercises.some(x=>x.kind==='flashcards'),'tarjetas');
+  need(l.exercises.some(x=>['memory','matching','word-search','maze'].includes(x.kind)),'juegos');
+  need(l.exercises.some(x=>['tts','audio'].includes(x.stimulus?.kind)),'comprensión auditiva');
+  need(new Set(l.exercises.filter(x=>!['flashcards','memory','matching','word-search','maze'].includes(x.kind)).map(x=>x.kind)).size>=3,'práctica variada');
+  need(l.nika&&l.exercises.some(x=>x.kind==='dialogue-mission'),'misión conversacional y alternativa escrita');
+  need(str(l.homework,10000),'tarea');
+ }
+ return raw;
+}
 function validateRows(course,rows){
  if(!Array.isArray(rows)||rows.length!==course.total_days||rows.some((r,i)=>r.day!==i+1||r.content?.format!==FORMAT))fail('Curso incompleto o numeración de lecciones inválida');
  validate({title:course.title,language:course.language,lessons:rows.map(x=>x.content)});
@@ -57,5 +77,5 @@ function progress(rows,answers){
 function canOpen(day,rows,answers,preview=false){return Number.isInteger(day)&&rows.some(r=>r.day===day)}
 function locale(language){return language==='es'?'es-MX':language==='ru'?'ru-RU':language}
 function summarize(raw){const p=validate(raw);return {lessons:p.lessons.length,exercises:p.lessons.reduce((n,l)=>n+l.exercises.length,0),words:p.lessons.reduce((n,l)=>n+(l.vocabulary?.length||0),0),dialogues:p.lessons.reduce((n,l)=>n+(l.dialogues?.length||0),0)}}
-window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize});
+window.MovaUniversalEngine=Object.freeze({FORMAT,SECTION_ORDER,validateNewCourse,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize});
 })();
