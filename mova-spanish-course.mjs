@@ -196,7 +196,11 @@ export function installSpanishCourse(context) {
       const dayButtons = new Map();
       const resumeRows = [...artifacts.entries()].filter(([key,value]) => key.endsWith(":resume:location") && value?.saved_at);
       resumeRows.sort((a,b)=>String(b[1].saved_at).localeCompare(String(a[1].saved_at)));
-      const latest = resumeRows[0];
+      const remoteLocation = resumeRows[0];
+      const localLocation = !review && !preview ? context.progressService.read(uid,ES_COURSE) : null;
+      const chosenLocation = context.progressService.newest(remoteLocation?.[1] ? {...remoteLocation[1],day:Number(remoteLocation[0].split(":")[0])} : null,localLocation);
+      const latest = chosenLocation && l.data.some(x=>x.day===chosenLocation.day) ? [chosenLocation.day+":resume:location",chosenLocation] : remoteLocation;
+      if(latest) artifacts.set(latest[0],latest[1]);
       let selectedDay = latest && l.data.some(x=>x.day===Number(latest[0].split(":")[0])) ? Number(latest[0].split(":")[0]) : review || preview ? 1 : nextDay();
       const readLocation = day => artifacts.get(day + ":resume:location") || {};
       let selectedPage = Math.max(0,Math.min(8,Number(readLocation(selectedDay).page)||0));
@@ -210,6 +214,7 @@ export function installSpanishCourse(context) {
         const payload = context.progressService.snapshot(day,"page:"+selectedPage,{page:selectedPage,card:keepPos,dialog:keepDialog});
         artifacts.set(day+":resume:location",payload);
         latestLocationStamp=payload.saved_at;
+        context.progressService.cache(uid,ES_COURSE,payload);
         locationWrites=locationWrites.catch(()=>{}).then(()=>context.progressService.save(uid,ES_COURSE,payload)).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
       }
       function chooseDay(day) {
