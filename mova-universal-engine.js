@@ -18,7 +18,9 @@ function validate(raw){
   if(l.nika!==undefined&&(!l.nika||!str(l.nika.instructions)||!str(l.nika.firstPrompt)))fail('Instrucciones NIKA inválidas');
   if(l.layout!==undefined){const expected=[...(l.grammar?['grammar:0']:[]),...(l.vocabulary?.length?['vocabulary:0']:[]),...(l.dialogues||[]).map((_,i)=>'dialogues:'+i),...(l.media||[]).map((_,i)=>'media:'+i),...l.exercises.map((_,i)=>'exercises:'+i),...(l.nika?['nika:0']:[])];if(!Array.isArray(l.layout)||l.layout.length!==expected.length||new Set(l.layout).size!==expected.length||l.layout.some(k=>!expected.includes(k)))fail('Orden de bloques inválido');}
   for(const x of l.exercises){
-   if(!x||!['write','choice','order','memory','matching','flashcards','speech','dictation','recording','free-writing','dialogue-mission','maze'].includes(x.kind)||!str(x.prompt)||!str(x.answer))fail('Ejercicio inválido en lección '+(i+1));
+   if(!x||!['write','choice','order','memory','matching','flashcards','speech','dictation','recording','free-writing','dialogue-mission','maze','letters','gap'].includes(x.kind)||!str(x.prompt)||!str(x.answer))fail('Ejercicio inválido en lección '+(i+1));
+   if(x.kind==='letters'&&(!/^[\p{L}\p{M}]+$/u.test(x.answer)||Array.from(x.answer).length>32))fail('Palabra inválida para ordenar letras');
+   if(x.kind==='gap'&&!x.prompt.includes('___'))fail('Completa el espacio marcado con ___');
    if(x.kind==='dictation'&&(!x.stimulus||!['tts','audio'].includes(x.stimulus.kind)))fail('El dictado requiere audio');
    if(x.kind==='recording'&&(x.answer!=='completed'||!Array.isArray(x.prompts)||!x.prompts.length||x.prompts.length>30||x.prompts.some(p=>!str(p))))fail('Grabación inválida');
    if(x.kind==='free-writing'&&x.answer!=='completed')fail('Respuesta libre inválida');
