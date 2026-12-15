@@ -23,6 +23,7 @@ function validate(raw){
    if(x.kind==='listen-letters'&&(!x.stimulus||!['tts','audio'].includes(x.stimulus.kind)))fail('Se requiere audio');
    if(x.kind==='image-choice'&&(!Array.isArray(x.images)||x.images.length<2||x.images.length>12||x.images.some(p=>!p||!str(p.label,500)||!str(p.url,2048)||!/^https:\/\//i.test(p.url))||new Set(x.images.map(p=>p.label)).size!==x.images.length||!x.images.some(p=>p.label===x.answer)))fail('Opciones visuales inválidas');
    if(x.kind==='word-search'&&(x.answer!=='completed'||!Array.isArray(x.words)||x.words.length<2||x.words.length>8||x.words.some(w=>typeof w!=='string'||!/^\p{L}{3,9}$/u.test(w))||new Set(x.words.map(w=>w.toLowerCase())).size!==x.words.length))fail('Sopa de letras inválida');
+   if(x.cardImages!==undefined&&(x.kind!=='flashcards'||!Array.isArray(x.cardImages)||x.cardImages.length!==x.pairs?.length||x.cardImages.some(url=>url!==null&&(!str(url,2048)||!/^https:\/\//i.test(url)))))fail('Imágenes de tarjetas inválidas');
    if(x.kind==='gap'&&!x.prompt.includes('___'))fail('Completa el espacio marcado con ___');
    if(x.kind==='dictation'&&(!x.stimulus||!['tts','audio'].includes(x.stimulus.kind)))fail('El dictado requiere audio');
    if(x.kind==='recording'&&(x.answer!=='completed'||!Array.isArray(x.prompts)||!x.prompts.length||x.prompts.length>30||x.prompts.some(p=>!str(p))))fail('Grabación inválida');
