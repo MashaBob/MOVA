@@ -456,7 +456,7 @@ document.addEventListener('click',event=>{const day=event.target.closest('[data-
 
 // Course progress: count persisted exercise blocks, not the highest opened day.
 function movaCourseProgress(read){return window.MovaLessonCore.russianCourseProgress(read)}
-function movaRefreshDayProgress(){if(activeCourse!==0||!window.MovaLessonCore)return;const p=movaCourseProgress(k=>localStorage.getItem(k));document.querySelectorAll('#day-list [data-day]').forEach(btn=>{const i=Number(btn.dataset.day)-1,total=p.totals[i],done=p.counts[i];if(!total)return;const percent=Math.floor(100*done/total);let badge=btn.querySelector('.mova-day-percent');if(!badge){badge=document.createElement('small');badge.className='mova-day-percent';badge.style.cssText='margin-left:auto;white-space:nowrap;font-weight:700';btn.append(badge)}badge.textContent=(done===total?'✓ ':'')+percent+'% →';badge.style.color=done===total?'#16845d':'inherit';btn.setAttribute('aria-label','Día '+(i+1)+' · '+percent+'%');});}
+function movaRefreshDayProgress(){if(activeCourse!==0||!window.MovaLessonCore)return;const p=movaCourseProgress(k=>localStorage.getItem(k));document.querySelectorAll('#day-list [data-day]').forEach(btn=>{const i=Number(btn.dataset.day)-1,total=p.totals[i],done=p.counts[i];if(!total)return;const percent=Math.floor(100*done/total);let badge=btn.querySelector('.mova-day-percent');if(!badge){badge=document.createElement('small');badge.className='mova-day-percent';badge.style.cssText='margin-left:auto;white-space:nowrap;font-weight:700';btn.append(badge)}badge.textContent=percent+'% →';const marker=btn.querySelector('b');if(marker){marker.textContent=done===total?'✓':String(i+1);marker.style.background=done===total?'#16734a':'';}badge.style.color=done===total?'#16845d':'inherit';btn.setAttribute('aria-label','Día '+(i+1)+' · '+percent+'%');});}
 window.addEventListener('mova-progress-synced',movaRefreshDayProgress);window.addEventListener('mova-game-restore',movaRefreshDayProgress);
 function movaRefreshProgress(){movaRefreshDayProgress();
   const p=movaCourseProgress(k=>localStorage.getItem(k));
@@ -465,3 +465,6 @@ function movaRefreshProgress(){movaRefreshDayProgress();
 }
 
 window.addEventListener('mova-course-access',()=>{renderCourses();if(document.getElementById('lesson-view')?.classList.contains('active')&&!window.movaCourseOwner&&window.movaCourseLanguage!=='ru')show('courses')});
+
+// Reapply persisted day markers whenever legacy lesson renderers rebuild the program.
+const movaDayList=document.getElementById('day-list');if(movaDayList){let queued=false;new MutationObserver(records=>{if(!records.some(r=>Array.from(r.addedNodes).some(n=>n.nodeType===1&&(n.matches?.('[data-day]')||n.querySelector?.('[data-day]')))))return;if(!queued){queued=true;queueMicrotask(()=>{queued=false;movaRefreshDayProgress()})}}).observe(movaDayList,{childList:true,subtree:true});movaRefreshDayProgress();}
