@@ -23,3 +23,28 @@ export function adaptRussianLessons(source){
     };
   });
 }
+
+/** Build a non-destructive migration plan; legacy blocks remain the progress unit. */
+export function planRussianMigration(source){
+  return adaptRussianLessons(source).map(lesson=>{
+    const blocks=lesson.exercises.map(task=>{
+      const {legacyKind:kind,parameters,legacyId,prompt}=task;
+      const indexed=['choice','listen','write','dict','order','record'].includes(kind);
+      const pairs=indexed?parameters.map(i=>lesson.vocabulary[i]):[];
+      const unsupported= !indexed || !pairs.length || pairs.some(p=>!Array.isArray(p)||typeof p[0]!=='string'||typeof p[1]!=='string');
+      if(unsupported)return {legacyId,kind,status:'requires-legacy-adapter',exercises:[]};
+      const exercises=kind==='record'?[{kind:'recording',prompt,answer:'completed',prompts:pairs.map(p=>p[0])}]:pairs.map((p,i)=>{
+        const base={prompt:prompt+' · '+p[1],answer:p[0]};
+        if(kind==='dict')return {kind:'dictation',prompt:prompt+' · '+(i+1),answer:p[0],stimulus:{kind:'tts',value:p[0]}};
+        if(kind==='order'&&p[0].trim().split(/\s+/).join(' ')===p[0])return {...base,kind:'order',words:p[0].split(' ')};
+        if(kind==='choice'||kind==='listen'){
+          const options=[...new Set([kind==='listen'?p[1]:p[0],...lesson.vocabulary.filter(q=>q[0]!==p[0]&&q[1]!==p[1]).map(q=>kind==='listen'?q[1]:q[0])])].slice(0,4);
+          if(options.length>=2)return kind==='listen'?{kind:'choice',prompt:prompt+' · '+(i+1),answer:p[1],options,stimulus:{kind:'tts',value:p[0]}}:{...base,kind:'choice',options};
+        }
+        return {...base,kind:'write'};
+      });
+      return {legacyId,kind,status:'candidate',exercises};
+    });
+    return {day:lesson.day,blocks,ready:blocks.every(b=>b.status==='candidate'),original:lesson.original};
+  });
+}
