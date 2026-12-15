@@ -239,7 +239,10 @@ export function installSpanishCourse(context) {
           " lecciones";
         for (const [d, item] of dayButtons) {
           item.button.disabled = false;
-          const complete=count(d)>0&&Array.from({length:count(d)},(_,i)=>blockDone(d,i)).every(Boolean);const marker=item.button.querySelector("b");if(marker)marker.textContent=(complete?"✓ ":"")+d+" →";
+          const total=count(d)*rounds(d);let done=0;for(let i=0;i<count(d);i++)for(let j=0;j<rounds(d);j++)if(answers.get(d+":"+taskKey(d,i,j))?.correct)done++;
+          const complete=total>0&&done===total;
+          const marker=item.button.querySelector("b");if(marker){marker.textContent=complete?"✓":String(d);marker.style.background=complete?"#16734a":"";}
+          item.progress.textContent=complete?"100% · Completado":(total?Math.floor(done/total*100):0)+"%";
           item.button.classList.toggle("active", d === selectedDay);
           window.MovaLessonCore.setNavigationCurrent(item.button,d===selectedDay);
         }
@@ -250,7 +253,7 @@ export function installSpanishCourse(context) {
         e("b", String(x.day), item);
         const label = e("span", "Día " + x.day, item);
         const subtitle = e("small", x.content.title, label);
-        dayButtons.set(x.day, { button: item, subtitle });
+        const progress=e("small","0%",label); dayButtons.set(x.day, { button: item, subtitle, progress });
       }
       const updateNotice=e("div","",content);content.insertBefore(updateNotice,body);
       lessonChannel=context.client.channel("mova-spanish-content-"+run).on("postgres_changes",{event:"UPDATE",schema:"public",table:"mova_language_lessons",filter:"course_id=eq."+ES_COURSE},event=>{
@@ -275,12 +278,13 @@ export function installSpanishCourse(context) {
           try{selectedPage=p.page;keepPos=card;keepDialog=dialog;draw(row.day)}finally{applyingRemoteLocation=false}
           return;
         }
+        if(row.kind==="practice"&&row.item==="cursor"){artifacts.set(row.day+":practice:cursor",row.payload);return;}
         if(row.kind!=="draft"||typeof row.payload?.value!=="string")return;
         const key=row.day+":draft:"+row.item,old=artifacts.get(key);
         if(old?.saved_at>=row.payload.saved_at)return;
         artifacts.set(key,row.payload);
         for(const input of body.querySelectorAll("[data-mova-draft-key]"))if(input.dataset.movaDraftKey===key&&document.activeElement!==input)input.value=row.payload.value;
-      }).subscribe();
+      }).on("postgres_changes",{event:"*",schema:"public",table:"mova_language_answers",filter:"user_id=eq."+(student||uid)},event=>{const row=event.new;if(!valid()||preview||row?.user_id!==(student||uid)||row.course_id!==ES_COURSE)return;answers.set(row.day+":"+row.task,row);refresh();}).subscribe();
       function stopEsAudio() {
         window.movaTTSStop?.();
       }
