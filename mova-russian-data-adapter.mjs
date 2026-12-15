@@ -30,6 +30,12 @@ export function planRussianMigration(source){
     const blocks=lesson.exercises.map(task=>{
       const {legacyKind:kind,parameters,legacyId,prompt}=task;
       if(kind==='free')return {legacyId,kind,status:'candidate',exercises:[{kind:'free-writing',prompt,answer:'completed'}]};
+      if(kind==='game'){
+        const scenes=lesson.original.hotelScenes||[];
+        const scene=scenes.find(s=>Array.isArray(s)&&s[0]===prompt);
+        const steps=scene?.[3]?.map(row=>({prompt:row[0],options:row[2],answer:row[2]?.[row[3]]}));
+        if(steps?.length&&steps.every(t=>typeof t.prompt==='string'&&Array.isArray(t.options)&&t.options.length>=2&&typeof t.answer==='string'&&t.options.includes(t.answer)))return {legacyId,kind,status:'candidate',exercises:[{kind:'dialogue-mission',prompt,answer:'completed',steps}]};
+      }
       if(kind==='game'||kind==='nika'||kind==='examgrammar'||kind==='legacy-day1'||kind==='context')return {legacyId,kind,status:'requires-legacy-adapter',exercises:[]};
       const indexed=['choice','listen','write','dict','order','record'].includes(kind);
       const pairs=indexed?parameters.map(i=>lesson.vocabulary[i]):[];
