@@ -12,7 +12,7 @@ export function createSpanishPracticePosition({ day, count, rounds, taskKey, cur
     const p = artifacts.get(practicePositionKey);
     if (p && Number.isInteger(p.block) && Number.isInteger(p.round) &&
         p.block >= 0 && p.block < count(day) &&
-        p.round >= 0 && p.round < rounds(day)) return [p.block, p.round];
+        p.round >= 0 && p.round < rounds(day) && !current(taskKey(day,p.block,p.round))?.correct) return [p.block, p.round];
     return firstPendingPosition();
   }
   return { practicePositionKey, savedPracticePosition, firstPendingPosition };
