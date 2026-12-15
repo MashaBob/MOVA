@@ -63,3 +63,19 @@ export function russianMigrationReport(source){
   const pending=lessons.flatMap(l=>l.blocks.filter(b=>b.status!=='candidate').map(b=>({day:l.day,id:b.legacyId,kind:b.kind})));
   return {days:lessons.length,legacyBlocks:lessons.reduce((n,l)=>n+l.blocks.length,0),candidateExercises:lessons.reduce((n,l)=>n+l.blocks.reduce((m,b)=>m+b.exercises.length,0),0),pending,readyForContentReview:pending.length===0};
 }
+
+/** Validate candidate blocks using the same engine as imported courses.
+ * Never publish this preview or rewrite legacy completion identifiers. */
+export function validateRussianMigration(source,engine){
+  if(!engine||typeof engine.validate!=='function')throw Error('Universal engine required');
+  const plan=planRussianMigration(source);
+  const issues=[];
+  for(const lesson of plan){
+    for(const block of lesson.blocks){
+      if(block.status!=='candidate'){issues.push({day:lesson.day,id:block.legacyId,kind:block.kind,reason:'legacy adapter required'});continue;}
+      try{engine.validate({title:'Russian migration preview',language:'ru',lessons:[{title:'Day '+lesson.day,exercises:block.exercises}]});}
+      catch(error){issues.push({day:lesson.day,id:block.legacyId,kind:block.kind,reason:error.message});}
+    }
+  }
+  return {days:plan.length,issues,readyForContentReview:issues.length===0,readyForActivation:false};
+}
