@@ -35,7 +35,7 @@ function validate(raw){
 }
 
 const STANDARD='mova-lesson-standard-v1';
-const SECTIONS=Object.freeze(['intro','theory','vocabulary','dialogues','reading','listening','games','practice','mission','nika','results','homework']);
+const SECTIONS=Object.freeze(['intro','theory','flashcards','dialogues','reading','listening','games','practice','mission','nika','results','homework']);
 function validateStandard(raw){
  validate(raw);
  for(const [i,l] of raw.lessons.entries()){
@@ -44,12 +44,17 @@ function validateStandard(raw){
   require(Array.isArray(l.sections)&&l.sections.length===SECTIONS.length&&SECTIONS.every((s,j)=>l.sections[j]===s),'orden de secciones MOVA');
   require(str(l.cover,2048)&&/^https:\/\//i.test(l.cover),'portada HTTPS');
   require(str(l.purpose)&&str(l.grammar)&&Array.isArray(l.goals)&&l.goals.length&&l.goals.every(g=>str(g)),'objetivos y teoría');
-  require(l.vocabulary?.length&&l.vocabulary.every(v=>str(v[2],2048)&&/^https:\/\//i.test(v[2])),'vocabulario con imágenes');
-  require(l.dialogues?.length,'diálogos');
+  require(l.vocabulary?.length&&l.vocabulary.every(v=>str(v[2],2048)&&/^https:\/\//i.test(v[2])),'tarjetas con palabras, traducción e imágenes');
+  require(l.dialogues?.length>=10&&l.dialogues.every(d=>d.length>=6),'mínimo 10 diálogos de al menos 6 intervenciones');
   require(l.exercises.some(x=>x.stimulus?.kind==='text'),'lectura con preguntas');
   require(l.exercises.some(x=>['audio','tts'].includes(x.stimulus?.kind)),'comprensión auditiva');
   require(l.vocabulary.length>=2,'vocabulario para juegos');
-  require(l.exercises.length>=2&&new Set(l.exercises.map(x=>x.kind)).size>=2,'práctica variada');
+  require(Array.isArray(l.practiceRounds)&&l.practiceRounds.length>=7,'mínimo 7 rondas de práctica');
+  const used=new Set();
+  for(const round of l.practiceRounds){
+   require(Array.isArray(round)&&round.length>=12&&round.every(j=>Number.isInteger(j)&&j>=0&&j<l.exercises.length&&!used.has(j)&&(used.add(j),true)),'12 ejercicios distintos por ronda');
+   require(new Set(round.map(j=>l.exercises[j].kind)).size>=3,'alternar al menos 3 tipos por ronda');
+  }
   require(l.exercises.some(x=>x.kind==='dialogue-mission'),'misión');
   require(l.nika,'práctica NIKA');
   require(str(l.homework),'tarea');
