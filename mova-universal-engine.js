@@ -33,6 +33,30 @@ function validate(raw){
  }
  return raw;
 }
+
+const STANDARD='mova-lesson-standard-v1';
+const SECTIONS=Object.freeze(['intro','theory','vocabulary','dialogues','reading','listening','games','practice','mission','nika','results','homework']);
+function validateStandard(raw){
+ validate(raw);
+ for(const [i,l] of raw.lessons.entries()){
+  const require=(ok,name)=>{if(!ok)fail('Lección '+(i+1)+': '+name+' obligatorio')};
+  require(l.standard===STANDARD,'estándar MOVA');
+  require(Array.isArray(l.sections)&&l.sections.length===SECTIONS.length&&SECTIONS.every((s,j)=>l.sections[j]===s),'orden de secciones MOVA');
+  require(str(l.cover,2048)&&/^https:\/\//i.test(l.cover),'portada HTTPS');
+  require(str(l.purpose)&&str(l.grammar)&&Array.isArray(l.goals)&&l.goals.length&&l.goals.every(g=>str(g)),'objetivos y teoría');
+  require(l.vocabulary?.length&&l.vocabulary.every(v=>str(v[2],2048)&&/^https:\/\//i.test(v[2])),'vocabulario con imágenes');
+  require(l.dialogues?.length,'diálogos');
+  require(l.exercises.some(x=>x.stimulus?.kind==='text'),'lectura con preguntas');
+  require(l.exercises.some(x=>['audio','tts'].includes(x.stimulus?.kind)),'comprensión auditiva');
+  require(l.vocabulary.length>=2,'vocabulario para juegos');
+  require(l.exercises.length>=2&&new Set(l.exercises.map(x=>x.kind)).size>=2,'práctica variada');
+  require(l.exercises.some(x=>x.kind==='dialogue-mission'),'misión');
+  require(l.nika,'práctica NIKA');
+  require(str(l.homework),'tarea');
+ }
+ return raw;
+}
+
 function validateRows(course,rows){
  if(!Array.isArray(rows)||rows.length!==course.total_days||rows.some((r,i)=>r.day!==i+1||r.content?.format!==FORMAT))fail('Curso incompleto o numeración de lecciones inválida');
  validate({title:course.title,language:course.language,lessons:rows.map(x=>x.content)});
@@ -51,5 +75,5 @@ function progress(rows,answers){
 function canOpen(day,rows,answers,preview=false){return Number.isInteger(day)&&rows.some(r=>r.day===day)}
 function locale(language){return language==='es'?'es-MX':language==='ru'?'ru-RU':language}
 function summarize(raw){const p=validate(raw);return {lessons:p.lessons.length,exercises:p.lessons.reduce((n,l)=>n+l.exercises.length,0),words:p.lessons.reduce((n,l)=>n+(l.vocabulary?.length||0),0),dialogues:p.lessons.reduce((n,l)=>n+(l.dialogues?.length||0),0)}}
-window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize});
+window.MovaUniversalEngine=Object.freeze({FORMAT,STANDARD,SECTIONS,validateStandard,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize});
 })();
