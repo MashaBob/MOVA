@@ -7,11 +7,6 @@ import { createSpanishVocabulary } from "./mova-spanish-vocabulary.mjs";
 import { createSpanishDialogues } from "./mova-spanish-dialogues.mjs";
 import { createSpanishLessonEditor } from "./mova-spanish-lesson-editor.mjs";
 import { createSpanishLessonState } from './mova-spanish-lesson-state.mjs';
-import { startSpanishListenGame } from "./mova-spanish-listen-game.mjs";
-import { startSpanishLettersGame } from "./mova-spanish-letters-game.mjs";
-import { startSpanishWordSearch } from "./mova-spanish-word-search.mjs";
-import { startSpanishMemoryGame } from "./mova-spanish-memory-game.mjs";
-import { startSpanishTranslationGame } from "./mova-spanish-translation-game.mjs";
 import { createSpanishGameGrid } from "./mova-spanish-game-grid.mjs";
 import { refreshSpanishGameBadges } from "./mova-spanish-game-badges.mjs";
 import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.mjs";
@@ -717,19 +712,19 @@ export function installSpanishCourse(context) {
           return createSpanishGameGrid(e, p, n);
         }
         function matchGame() {
-          startSpanishTranslationGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, matchGame});
+          context.games.translation({gameStart, shuffle, lesson, gameBody, e, recordGame, button, matchGame});
         }
         function memoryGame() {
-          startSpanishMemoryGame({gameStart, shuffle, lesson, e, gameBody, memory: (...args) => window.MovaSpecialExercises.memory(...args), getGameEpoch: () => gameEpoch, audio, recordGame, button, memoryGame});
+          context.games.memory({gameStart, shuffle, lesson, e, gameBody, memory: (...args) => window.MovaSpecialExercises.memory(...args), getGameEpoch: () => gameEpoch, audio, recordGame, button, memoryGame});
         }
         function soupGame() {
-          startSpanishWordSearch({gameStart, shuffle, lesson, e, gameBody, gameGrid, button, recordGame, soupGame});
+          context.games.wordSearch({language:"es",gameStart, shuffle, lesson, e, gameBody, gameGrid, button, recordGame, soupGame});
         }
         function lettersGame() {
-          startSpanishLettersGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, lettersGame, norm, audio});
+          context.games.letters({gameStart, shuffle, lesson, gameBody, e, recordGame, button, lettersGame, norm, audio});
         }
         function listenGame() {
-          startSpanishListenGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio});
+          context.games.listening({gameStart, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio});
         }
         function themedWorld() {
           const run = gameStart("MOVA World · " + lesson.title);
