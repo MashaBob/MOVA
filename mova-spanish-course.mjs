@@ -1,10 +1,7 @@
-import { renderLessonTheory } from './mova-lesson-theory.mjs';
 import { createSpanishAnswerStorage } from "./mova-spanish-answer-storage.mjs?v=2";
 import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs";
 import { practiceHint } from "./mova-practice-hints.mjs";
 import { createSpanishPracticeContent } from "./mova-spanish-practice-content.mjs";
-import { createSpanishVocabulary } from "./mova-spanish-vocabulary.mjs";
-import { createSpanishDialogues } from "./mova-spanish-dialogues.mjs";
 import { createSpanishLessonEditor } from "./mova-spanish-lesson-editor.mjs";
 import { createSpanishLessonState } from './mova-spanish-lesson-state.mjs';
 import { createSpanishGameGrid } from "./mova-spanish-game-grid.mjs";
@@ -382,7 +379,7 @@ export function installSpanishCourse(context) {
         const menu = e("nav", "", body);
         menu.style.cssText =
           "display:flex;gap:8px;flex-wrap:wrap;margin:16px 0";
-        const { vocab, isTranslationHidden } = createSpanishVocabulary({ block, e, button, audio, lesson, editFields, getKeepPos: () => keepPos, setKeepPos: (i) => { if(keepPos!==i){keepPos = i; if(selectedPage===1)persistLocation(d);} }, review, artifacts, day: d, saveArtifact, onDialogues: () => page(2) });
+        const { vocab, isTranslationHidden } = context.lessonComponents.vocabulary({ block, e, button, audio, lesson, editFields, getKeepPos: () => keepPos, setKeepPos: (i) => { if(keepPos!==i){keepPos = i; if(selectedPage===1)persistLocation(d);} }, review, artifacts, day: d, saveArtifact, onDialogues: () => page(2) });
         const gram = block("01 · Грамматика");
         const detailedGrammar = [
           [
@@ -605,7 +602,7 @@ export function installSpanishCourse(context) {
             ". Прочитай объяснение, прослушай примеры и переходи к практике.",
           gram,
         );
-        renderLessonTheory(gram,{language:'es',purpose:lesson.purpose,goals:lesson.goals,summary:rules[1],details:rules[2]});
+        context.lessonComponents.theory(gram,{language:'es',purpose:lesson.purpose,goals:lesson.goals,summary:rules[1],details:rules[2]});
         const examples = e("section", "", gram);
         examples.style.cssText =
           "padding:14px;border:1px solid #9acbd1;border-radius:14px;margin:12px 0";
@@ -643,7 +640,7 @@ export function installSpanishCourse(context) {
           const nextWords = button(gram, "Далее · Слова →", () => page(1));
           nextWords.dataset.movaNextWords = "1";
         }
-        const { dia, dialogs } = createSpanishDialogues({ block, e, button, audio, lesson, editFields, getKeepDialog: () => keepDialog, setKeepDialog: (i) => { if(keepDialog!==i){keepDialog = i; if(selectedPage===2)persistLocation(d);} }, isTranslationHidden, onExercises: () => page(3) });
+        const { dia, dialogs } = context.lessonComponents.dialogues({ block, e, button, audio, lesson, editFields, getKeepDialog: () => keepDialog, setKeepDialog: (i) => { if(keepDialog!==i){keepDialog = i; if(selectedPage===2)persistLocation(d);} }, isTranslationHidden, onExercises: () => page(3) });
         const practice = block(
           d === 30 ? "Итоговый экзамен · 38 вопросов" : "Практика шаг за шагом",
         );
