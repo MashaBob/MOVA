@@ -1,13 +1,9 @@
 import { createSpanishAnswerStorage } from "./mova-spanish-answer-storage.mjs?v=2";
 import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs";
-import { practiceHint } from "./mova-practice-hints.mjs";
-import { createSpanishPracticeContent } from "./mova-spanish-practice-content.mjs";
 import { createSpanishLessonEditor } from "./mova-spanish-lesson-editor.mjs";
 import { createSpanishLessonState } from './mova-spanish-lesson-state.mjs';
 import { createSpanishGameGrid } from "./mova-spanish-game-grid.mjs";
 import { refreshSpanishGameBadges } from "./mova-spanish-game-badges.mjs";
-import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.mjs";
-import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
 import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
 import { createSpanishNavigation } from "./mova-spanish-navigation.mjs?v=4";
 import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs?v=2";
@@ -1314,10 +1310,10 @@ export function installSpanishCourse(context) {
         function updatePractice() {
           const n = guidedState.completedCount();
           practiceProgress.value = n;
-          practiceLabel.textContent = formatSpanishPracticeProgress(n, count(d));
+          practiceLabel.textContent = context.lessonComponents.practiceProgress(n, count(d));
           refreshSectionBadges();
         }
-        const { practicePositionKey, savedPracticePosition, firstPendingPosition } = createSpanishPracticePosition({ day: d, count, rounds, taskKey, current, artifacts });
+        const { practicePositionKey, savedPracticePosition, firstPendingPosition } = context.lessonComponents.practicePosition({ day: d, count, rounds, taskKey, current, artifacts });
         const cursor = window.MovaLessonCore.createGuidedCursor({
           count: count(d),
           rounds: rounds(d),
@@ -1363,7 +1359,7 @@ export function installSpanishCourse(context) {
           stage.replaceChildren();
           controls.replaceChildren();
           updatePractice();
-          const { i, j, k, pool, w, grammar, thematic, mode, clozePair, phrase, words, missing, blank, dialogue, lineIndex, plain, question, reply, expected, override, personal, promptText, tokenize, lines, contextualPairs, oldMode, types } = createSpanishPracticeContent({ day: d, block: bi, round: ri, lesson, examPool, examGrammar });
+          const { i, j, k, pool, w, grammar, thematic, mode, clozePair, phrase, words, missing, blank, dialogue, lineIndex, plain, question, reply, expected, override, personal, promptText, tokenize, lines, contextualPairs, oldMode, types } = context.lessonComponents.practiceContent({ day: d, block: bi, round: ri, lesson, examPool, examGrammar });
           window.MovaLessonCore.renderRoundHeader(
             stage,
             i + 1,
@@ -1457,7 +1453,7 @@ export function installSpanishCourse(context) {
             if (correct || failures >= 3) reveal();
             else {
               explanation.hidden = false;
-              explanation.textContent = "Подсказка: " + practiceHint({ mode, grammar, thematic, personal, override, failures, expected });
+              explanation.textContent = "Подсказка: " + context.lessonComponents.practiceHint({ mode, grammar, thematic, personal, override, failures, expected });
             }
             f.style.color = correct ? "#16734a" : "#a33930";
             updatePractice();
