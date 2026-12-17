@@ -927,7 +927,7 @@ export function installSpanishCourse(context) {
               player = e("audio", "", parent);
             player.autoplay = true;
             player.setAttribute("playsinline", "");
-            window.MovaNikaVoice.mount({
+            context.lessonComponents.mountNika({
               parent,
               root: modal,
               player,
@@ -1834,7 +1834,7 @@ export function installSpanishCourse(context) {
         const player = e("audio", "", mission);
         player.autoplay = true;
         player.setAttribute("playsinline", "");
-        window.MovaNikaVoice.mount({
+        context.lessonComponents.mountNika({
           parent: mission,
           root: modal,
           player,
