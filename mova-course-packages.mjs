@@ -1,6 +1,6 @@
 /** Course package validation, draft import and export. */
 export function createCoursePackages(context){
-function validateCoursePackage(raw){return window.MovaUniversalEngine.validate(raw)}
+function validateCoursePackage(raw){return context.validator.validate(raw)}
 async function importUniversalCourse(raw){
  if(!window.movaCourseOwner||!context.currentUser)throw Error('Solo organizadora');
  const p=validateCoursePackage(raw),uid=context.currentUser,id=crypto.randomUUID();
@@ -15,8 +15,8 @@ async function importUniversalCourse(raw){
  return id;
 }
 /** Редактор пакета: предварительная проверка без записи, импорт и экспорт черновиков. */
-const template=()=>({format:window.MovaUniversalEngine.FORMAT,title:'Mi curso',language:'es',level:'A1',description:'',lessons:[{title:'Saludos',grammar:'Hola es un saludo.',vocabulary:[['Hola','Привет']],dialogues:[[['Hola','Привет'],['Buenos días','Доброе утро']]],exercises:[{kind:'choice',prompt:'Elige la traducción de Hola',answer:'Привет',options:['Привет','Пока']},{kind:'write',prompt:'Escribe Hola',answer:'Hola'}]}]});
+const template=()=>({format:context.validator.FORMAT,title:'Mi curso',language:'es',level:'A1',description:'',lessons:[{title:'Saludos',grammar:'Hola es un saludo.',vocabulary:[['Hola','Привет']],dialogues:[[['Hola','Привет'],['Buenos días','Доброе утро']]],exercises:[{kind:'choice',prompt:'Elige la traducción de Hola',answer:'Привет',options:['Привет','Пока']},{kind:'write',prompt:'Escribe Hola',answer:'Hola'}]}]});
 function downloadPackage(p,name='mova-course'){const url=URL.createObjectURL(new Blob([JSON.stringify(p,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name.replace(/[^a-zA-Z0-9_-]/g,'-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-async function readPackage(course){const q=await context.client.from('mova_language_lessons').select('day,content').eq('course_id',course.id).order('day');if(q.error)throw q.error;window.MovaUniversalEngine.validateRows(course,q.data);return {format:window.MovaUniversalEngine.FORMAT,title:course.title,language:course.language,level:course.level,description:course.description||'',lessons:q.data.map(r=>r.content)}}
+async function readPackage(course){const q=await context.client.from('mova_language_lessons').select('day,content').eq('course_id',course.id).order('day');if(q.error)throw q.error;context.validator.validateRows(course,q.data);return {format:context.validator.FORMAT,title:course.title,language:course.language,level:course.level,description:course.description||'',lessons:q.data.map(r=>r.content)}}
 return { validateCoursePackage, importUniversalCourse, template, downloadPackage, readPackage };
 }
