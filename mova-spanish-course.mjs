@@ -183,8 +183,7 @@ export function installSpanishCourse(context) {
           artifacts.set(key,payload);try{localStorage.setItem(localKey,JSON.stringify(payload))}catch{}
           draftWrites=draftWrites.catch(()=>{}).then(async()=>{
             if(context.currentUser!==uid)return;
-            const q=await window.MovaLearningStore.create(context.client).save("artifacts",{user_id:uid,course_id:ES_COURSE,day,kind:"draft",item,payload,updated_at:payload.saved_at});
-            if(q.error)throw q.error;
+            await context.progressService.saveArtifact(uid,ES_COURSE,day,"draft",item,payload);
           }).catch(()=>{if(valid())status.textContent="Не удалось синхронизировать черновик. Он сохранён на устройстве.";});
         });
       }
@@ -194,23 +193,26 @@ export function installSpanishCourse(context) {
       dayList.className = "mova-spanish-day-list";
       const body = e("div", "", content);
       const dayButtons = new Map();
-      const resumeRows = [...artifacts.entries()].filter(([key,value]) => key.endsWith(":resume:location") && value?.saved_at);
-      resumeRows.sort((a,b)=>String(b[1].saved_at).localeCompare(String(a[1].saved_at)));
-      const latest = resumeRows[0];
-      let selectedDay = latest && l.data.some(x=>x.day===Number(latest[0].split(":")[0])) ? Number(latest[0].split(":")[0]) : review || preview ? 1 : nextDay();
+      const resumeRows = [...artifacts.entries()].filter(([key,value]) => key.endsWith(":resume:location") && value?.saved_at).map(([key,value])=>({...value,day:Number(key.split(":")[0])}));
+      const local = !review&&!preview&&!owner ? context.progressService.read(uid,ES_COURSE) : null;
+      const latest = context.progressService.newest(local,...resumeRows);
+      if(latest&&l.data.some(x=>x.day===latest.day)){
+        artifacts.set(latest.day+":resume:location",latest);
+        if(!review&&!preview&&!owner)context.progressService.cache(uid,ES_COURSE,latest);
+      }
+      let selectedDay = latest && l.data.some(x=>x.day===latest.day) ? latest.day : review || preview ? 1 : nextDay();
       const readLocation = day => artifacts.get(day + ":resume:location") || {};
       let selectedPage = Math.max(0,Math.min(8,Number(readLocation(selectedDay).page)||0));
       let keepPos = Math.max(0,Number(readLocation(selectedDay).card)||0),
         keepDialog = Math.max(0,Number(readLocation(selectedDay).dialog)||0);
-      let locationWrites = Promise.resolve();
       let applyingRemoteLocation=false;
-      let latestLocationStamp=latest?.[1]?.saved_at||'';
+      let latestLocationStamp=latest?.saved_at||'';
       function persistLocation(day) {
         if (review || preview || applyingRemoteLocation || !valid()) return;
         const payload = context.progressService.snapshot(day,"page:"+selectedPage,{page:selectedPage,card:keepPos,dialog:keepDialog});
         artifacts.set(day+":resume:location",payload);
         latestLocationStamp=payload.saved_at;
-        locationWrites=locationWrites.catch(()=>{}).then(()=>context.progressService.save(uid,ES_COURSE,payload)).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
+        context.progressService.save(uid,ES_COURSE,payload).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
       }
       function chooseDay(day) {
         if (!valid() || !dayButtons.has(day)) return;
@@ -272,6 +274,7 @@ export function installSpanishCourse(context) {
           artifacts.set(key,p);
           if(review||owner||p.saved_at<=latestLocationStamp)return;
           latestLocationStamp=p.saved_at;
+          context.progressService.cache(uid,ES_COURSE,p);
           const card=Math.max(0,Number(p.card)||0),dialog=Math.max(0,Number(p.dialog)||0);
           if(row.day===selectedDay&&selectedPage===p.page&&keepPos===card&&keepDialog===dialog)return;
           applyingRemoteLocation=true;
