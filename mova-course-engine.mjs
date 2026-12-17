@@ -25,7 +25,7 @@ import {installLearningSync} from './mova-learning-sync.mjs?v=13';
 export function installCourseEngine(context){
  const games=Object.freeze({wordSearch:startWordSearch,letters:startSpanishLettersGame,listening:startSpanishListenGame,memory:startSpanishMemoryGame,translation:startSpanishTranslationGame});
  const lessonComponents=Object.freeze({vocabulary:createSpanishVocabulary,dialogues:createSpanishDialogues,theory:renderLessonTheory,practiceHint,practiceContent:createSpanishPracticeContent,practiceProgress:formatSpanishPracticeProgress,practicePosition:createSpanishPracticePosition,speech:renderSpeech,mountNika:options=>window.MovaNikaVoice.mount(options)});
- context=Object.create(context,{progressService:{value:createProgressService(context)},games:{value:games},lessonComponents:{value:lessonComponents},media:{value:Object.freeze(createUniversalMedia(context))}});
+ context=Object.create(context,{progressService:{value:createProgressService(context)},games:{value:games},lessonComponents:{value:lessonComponents},media:{value:Object.freeze(createUniversalMedia(context))},validator:{get:()=>window.MovaUniversalEngine}});
  const russian=installLearningSync(context);
  // Kids is a specialized renderer installed by the shared engine, not a Russian lesson.
  installKidsAdmin(context);
@@ -41,5 +41,5 @@ export function installCourseEngine(context){
  };
  const universal=installUniversalCourses(Object.create(context,{spanishCourseId:{value:spanish.ES_COURSE},openCourse:{value:openCourse}}));
  const readRussianLessons=()=>adaptRussianLessons(window.MovaRussianData);
- return Object.freeze({...russian,...spanish,...universal,readRussianLessons,openCourse,games,lessonComponents});
+ return Object.freeze({...russian,...spanish,...universal,readRussianLessons,openCourse,games,lessonComponents, get validator(){return context.validator}});
 }
