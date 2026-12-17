@@ -1,3 +1,7 @@
+import {practiceHint} from './mova-practice-hints.mjs';
+import {createSpanishPracticeContent} from './mova-spanish-practice-content.mjs';
+import {formatSpanishPracticeProgress} from './mova-spanish-practice-progress.mjs';
+import {createSpanishPracticePosition} from './mova-spanish-practice-position.mjs';
 import {createSpanishVocabulary} from './mova-spanish-vocabulary.mjs';
 import {createSpanishDialogues} from './mova-spanish-dialogues.mjs';
 import {renderLessonTheory} from './mova-lesson-theory.mjs';
@@ -18,7 +22,7 @@ import {installLearningSync} from './mova-learning-sync.mjs?v=13';
 // Keep Russian storage identities and renderers intact during migration.
 export function installCourseEngine(context){
  const games=Object.freeze({wordSearch:startWordSearch,letters:startSpanishLettersGame,listening:startSpanishListenGame,memory:startSpanishMemoryGame,translation:startSpanishTranslationGame});
- const lessonComponents=Object.freeze({vocabulary:createSpanishVocabulary,dialogues:createSpanishDialogues,theory:renderLessonTheory});
+ const lessonComponents=Object.freeze({vocabulary:createSpanishVocabulary,dialogues:createSpanishDialogues,theory:renderLessonTheory,practiceHint,practiceContent:createSpanishPracticeContent,practiceProgress:formatSpanishPracticeProgress,practicePosition:createSpanishPracticePosition});
  context=Object.create(context,{progressService:{value:createProgressService(context)},games:{value:games},lessonComponents:{value:lessonComponents}});
  const russian=installLearningSync(context);
  // Kids is a specialized renderer installed by the shared engine, not a Russian lesson.
