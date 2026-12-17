@@ -1,3 +1,8 @@
+import {startWordSearch} from './mova-word-search.mjs';
+import {startSpanishLettersGame} from './mova-spanish-letters-game.mjs';
+import {startSpanishListenGame} from './mova-spanish-listen-game.mjs';
+import {startSpanishMemoryGame} from './mova-spanish-memory-game.mjs';
+import {startSpanishTranslationGame} from './mova-spanish-translation-game.mjs';
 import {createProgressService} from './mova-progress-service.mjs';
 import {installKidsAdmin} from './mova-kids-admin.mjs?v=3';
 import {adaptRussianLessons} from './mova-russian-data-adapter.mjs';
@@ -9,7 +14,8 @@ import {installLearningSync} from './mova-learning-sync.mjs?v=13';
 // Shared installation boundary for Russian, Spanish and universal courses.
 // Keep Russian storage identities and renderers intact during migration.
 export function installCourseEngine(context){
- context=Object.create(context,{progressService:{value:createProgressService(context)}});
+ const games=Object.freeze({wordSearch:startWordSearch,letters:startSpanishLettersGame,listening:startSpanishListenGame,memory:startSpanishMemoryGame,translation:startSpanishTranslationGame});
+ context=Object.create(context,{progressService:{value:createProgressService(context)},games:{value:games}});
  const russian=installLearningSync(context);
  // Kids is a specialized renderer installed by the shared engine, not a Russian lesson.
  installKidsAdmin(context);
@@ -25,5 +31,5 @@ export function installCourseEngine(context){
  };
  const universal=installUniversalCourses(Object.create(context,{spanishCourseId:{value:spanish.ES_COURSE},openCourse:{value:openCourse}}));
  const readRussianLessons=()=>adaptRussianLessons(window.MovaRussianData);
- return Object.freeze({...russian,...spanish,...universal,readRussianLessons,openCourse});
+ return Object.freeze({...russian,...spanish,...universal,readRussianLessons,openCourse,games});
 }
