@@ -1,3 +1,4 @@
+import {speakKids} from './mova-kids-engine.mjs';
 export async function launchBlock3D(target,back){
 const T=await import('https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js');
 const root=document.createElement('section');root.style.cssText='position:relative;background:#183c45;color:white;padding:8px';target.replaceChildren(root);
@@ -10,7 +11,7 @@ box(0,-.5,0,120,1,120,0x79ad52,false);for(let i=0;i<65;i++){let x=Math.sin(i*91)
 const places=[{x:0,z:-8,word:'árbol',phrase:'Ve al árbol'},{x:12,z:-8,word:'tienda',phrase:'Ve a la tienda'},{x:-12,z:5,word:'casa',phrase:'Regresa a casa'}];box(0,1,-8,.8,2,.8,0x82532f);box(0,3,-8,3,2,3,0x398842,false);box(12,1.5,-8,5,3,4,0xe3a04d);box(-12,1.5,5,5,3,5,0xb87944);
 let coins=10,food=1,hunger=100,wood=5,mission=0,vy=0,yaw=0,pitch=0,frame=0,last=performance.now(),walk=0,ac;const keys=new Set();
 function sound(){try{ac??=new AudioContext();ac.resume();const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=75;g.gain.setValueAtTime(.06,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+.09);o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.1)}catch{}}
-function say(){const u=new SpeechSynthesisUtterance(places[mission].phrase);u.lang='es-ES';speechSynthesis.speak(u)}
+function say(){speakKids(places[mission].phrase,{lang:'es-ES'})}
 const controls=document.createElement('div');controls.style.cssText='display:flex;flex-wrap:wrap;gap:8px;padding:8px';root.append(controls);function button(label,fn){const b=document.createElement('button');b.textContent=label;b.className='mk-action';b.onclick=fn;controls.append(b);return b}
 function hold(label,key){const b=button(label,()=>{});b.style.touchAction='none';b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);keys.add(key)};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>keys.delete(key)}
 hold('↑','w');hold('←','a');hold('↓','s');hold('→','d');function jump(){if(camera.position.y<=1.71)vy=6}button('Прыжок',jump);button('🔊 Миссия',say);button('🍎 Купить · 3',()=>{if(Math.hypot(camera.position.x-12,camera.position.z+8)<5&&coins>=3){coins-=3;food++}});button('🍎 Есть',()=>{if(food&&hunger<100){food--;hunger=Math.min(100,hunger+35)}});button('🧱 Строить',()=>{if(!wood)return;const x=Math.round(camera.position.x-Math.sin(yaw)*3),z=Math.round(camera.position.z-Math.cos(yaw)*3);if(solids.some(s=>Math.abs(x-s.x)<s.w/2+.5&&Math.abs(z-s.z)<s.d/2+.5))return;box(x,.5,z,1,1,1,0xb87944);wood--});button('⛶',()=>{if(document.fullscreenElement)document.exitFullscreen();else root.requestFullscreen?.().catch(()=>{})});button('← Игры',()=>{cleanup();back()});
