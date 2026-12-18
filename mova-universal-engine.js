@@ -51,5 +51,21 @@ function progress(rows,answers){
 function canOpen(day,rows,answers,preview=false){return Number.isInteger(day)&&rows.some(r=>r.day===day)}
 function locale(language){return language==='es'?'es-MX':language==='ru'?'ru-RU':language}
 function summarize(raw){const p=validate(raw);return {lessons:p.lessons.length,exercises:p.lessons.reduce((n,l)=>n+l.exercises.length,0),words:p.lessons.reduce((n,l)=>n+(l.vocabulary?.length||0),0),dialogues:p.lessons.reduce((n,l)=>n+(l.dialogues?.length||0),0)}}
-window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize});
+// Non-destructive pedagogical audit; legacy lessons remain readable.
+function auditLesson(l){
+ const missing=[];
+ if(!str(l.grammar))missing.push('grammar');
+ if(!l.vocabulary?.length)missing.push('vocabulary');
+ if((l.dialogues?.length||0)<10)missing.push('ten-dialogues');
+ const ex=l.exercises||[];
+ if(!ex.some(x=>x.stimulus?.kind==='text'))missing.push('reading');
+ if(!ex.some(x=>['audio','tts'].includes(x.stimulus?.kind)))missing.push('listening');
+ if(!ex.some(x=>['memory','matching','maze'].includes(x.kind)))missing.push('games');
+ if(new Set(ex.map(x=>x.kind)).size<3)missing.push('practice-variety');
+ if(!l.nika)missing.push('nika');
+ if(!ex.some(x=>x.kind==='dialogue-mission'))missing.push('mission');
+ return missing;
+}
+function auditPackage(raw){const p=validate(raw);return p.lessons.map((l,i)=>({day:i+1,missing:auditLesson(l)}));}
+window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize,auditPackage});
 })();
