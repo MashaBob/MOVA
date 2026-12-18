@@ -18,7 +18,7 @@
  for(const line of layouts[lang])row(line.split(' ').map(c=>{const k=upper?c.toUpperCase():c;return [k,()=>insert(k)]}));
  row([['⇧',()=>{upper=!upper;render()}],['.',()=>insert('.')],[',',()=>insert(',')],['␣',()=>insert(' ')],['⌫',()=>insert('DEL')]]);
  }
- document.addEventListener('focusin',e=>{if(panel.contains(e.target)||e.target===toggle)return;if(!eligible(e.target)){return}if(target!==e.target){target=e.target;const root=target.closest(selector);lang=root.id==='mova-es-panel'?'es':root.dataset.keyboardLanguage==='es'?'es':'ru';upper=false;render()}toggle.hidden=false;panel.hidden=false;toggle.setAttribute('aria-expanded','true');clampPanel();requestAnimationFrame(reveal)});
+ document.addEventListener('focusin',e=>{if(panel.contains(e.target)||e.target===toggle)return;if(!eligible(e.target)){target=null;toggle.hidden=true;close();return}if(target!==e.target){target=e.target;const root=target.closest(selector);lang=root.id==='mova-es-panel'?'es':root.dataset.keyboardLanguage==='es'?'es':'ru';upper=false;render()}toggle.hidden=false;if(!panel.hidden){clampPanel();requestAnimationFrame(reveal)}});
  toggle.addEventListener('pointerdown',e=>e.preventDefault());toggle.onclick=()=>{if(!eligible(target))return;panel.hidden=!panel.hidden;toggle.setAttribute('aria-expanded',String(!panel.hidden));if(!panel.hidden){render();clampPanel();requestAnimationFrame(reveal)}};
  window.addEventListener('resize',clampPanel);
  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
