@@ -18,3 +18,20 @@ export function convertRussianStandardBlock(block, vocabulary, day, blockIndex){
   return {kind:'write',prompt:es,answer:ru,source};
  });
 }
+
+export function convertRussianMaterials(lesson){
+ const vocabulary=lesson.vocabulary.map(([ru,es,visual])=>[ru,es,{tts:true,...(typeof visual==='string'&&visual?(/^https:\/\//i.test(visual)?{image:visual}:{legacyVisual:visual}):{})}]);
+ const dialogues=lesson.dialogues.map(dialogue=>dialogue.map(pair=>[pair[0],pair[1]]));
+ const grammar=lesson.grammarRows.map(row=>Array.isArray(row)?row.join(' — '):String(row)).join('\n');
+ return {vocabulary,dialogues,...(grammar.trim()?{grammar}:{})};
+}
+export function inspectRussianMigration(lessons){
+ return lessons.map(lesson=>{
+  const exercises=[],unsupported=[];
+  for(const block of lesson.exercises){
+   try{exercises.push(...convertRussianStandardBlock([block.prompt,block.legacyKind,...block.parameters],lesson.vocabulary,lesson.day,block.legacyIndex));}
+   catch(error){unsupported.push({id:block.legacyId,kind:block.legacyKind,reason:error.message});}
+  }
+  return {day:lesson.day,...convertRussianMaterials(lesson),exercises,unsupported,ready:unsupported.length===0};
+ });
+}
