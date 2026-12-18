@@ -1,5 +1,6 @@
 import {createProgressService} from './mova-progress-service.mjs';
 import {installKidsAdmin} from './mova-kids-admin.mjs?v=3';
+import {inspectRussianMigration} from './mova-legacy-format-bridge.mjs';
 import {adaptRussianLessons} from './mova-russian-data-adapter.mjs';
 import {installSpanishCourse} from './mova-spanish-course.mjs?v=41';
 import {installUniversalCourses} from './mova-universal-courses.mjs?v=49';
@@ -25,5 +26,6 @@ export function installCourseEngine(context){
  };
  const universal=installUniversalCourses(Object.create(context,{spanishCourseId:{value:spanish.ES_COURSE},openCourse:{value:openCourse}}));
  const readRussianLessons=()=>adaptRussianLessons(window.MovaRussianData);
- return Object.freeze({...russian,...spanish,...universal,readRussianLessons,openCourse});
+ const inspectLegacyRussian=()=>inspectRussianMigration(readRussianLessons());
+ return Object.freeze({...russian,...spanish,...universal,readRussianLessons,inspectLegacyRussian,openCourse});
 }
