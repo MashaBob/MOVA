@@ -7,7 +7,7 @@ function setup(){
  const events={},body=node(),root={id:'lesson-view',dataset:{}};
  function node(){return {children:[],style:{},attrs:{},hidden:false,append(...x){this.children.push(...x)},replaceChildren(){this.children=[]},setAttribute(k,v){this.attrs[k]=v},addEventListener(){},contains(x){return this===x||this.children.some(c=>c.contains(x))}}}
  const document={body,createElement:node,addEventListener(k,f){events[k]=f}};
- vm.runInNewContext(source,{document,Event:class{constructor(type){this.type=type}},MutationObserver:class{observe(){}}});
+ vm.runInNewContext(source,{document,window:{addEventListener(){}},requestAnimationFrame(){},Event:class{constructor(type){this.type=type}},MutationObserver:class{observe(){}}});
  const [toggle,panel]=body.children;
  const field={value:'',selectionStart:0,selectionEnd:0,isConnected:true,matches:()=>true,closest:s=>s.startsWith('#')?root:null,setRangeText(v,a,b){this.value=this.value.slice(0,a)+v+this.value.slice(b);this.selectionStart=this.selectionEnd=a+v.length},dispatchEvent(e){this.lastEvent=e.type}};
  const key=k=>panel.children.flatMap(r=>r.children).find(b=>b.textContent===k).onclick();
