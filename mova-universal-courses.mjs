@@ -1,3 +1,4 @@
+import { counts as spanishLessonCounts, rounds as spanishLessonRounds } from './mova-spanish-lesson-rules.mjs';
 import { startSpanishTranslationGame } from './mova-spanish-translation-game.mjs';
 import { startSpanishMemoryGame } from './mova-spanish-memory-game.mjs';
 import { startSpanishLettersGame } from './mova-spanish-letters-game.mjs';
@@ -262,7 +263,7 @@ if(course.id===ruId){const core=window.MovaLessonCore,totals=core.russianTotals;
 else{const result=await store.readAll('answers',{userId:uid,courseId:course.id,columns:'day,task,correct,updated_at',isCurrent:current});if(!current())return;if(result.error)throw result.error;const artifacts=await store.readAll('artifacts',{userId:uid,courseId:course.id,columns:'day,kind,item,updated_at',isCurrent:current});if(!current())return;if(artifacts.error)throw artifacts.error;recordActivity(result.data);recordActivity(artifacts.data);started=started||result.data.length>0||artifacts.data.length>0;if(!started)continue;
 const lessons=await context.client.from('mova_language_lessons').select('day,content').eq('course_id',course.id).order('day');if(!current())return;if(lessons.error)throw lessons.error;
 const answers=new Map(result.data.map(x=>[x.day+':'+x.task,x]));
-if(course.id===esId){const counts=[17,17,17,17,25,30,28,28,26,30,30,30,30,30,30,30,30,30,68,30,30,38,34,34,34,34,56,20,16,38];let total=0,done=0,first=null;counts.forEach((n,i)=>{let completed=0;for(let k=0;k<n;k++)for(let j=0;j<(i===29?1:6);j++){total++;if(answers.get(universalTaskIdentity(i+1,spanishTaskIdentity(i+1,k,j)))?.correct){done++;completed++}}if(first===null&&completed<n*(i===29?1:6))first=i+1});percent=context.progressService.percent(done,total);next=first??30;open=()=>context.openCourse(course)}
+if(course.id===esId){const counts=spanishLessonCounts;let total=0,done=0,first=null;counts.forEach((n,i)=>{let completed=0;for(let k=0;k<n;k++)for(let j=0;j<spanishLessonRounds(i+1);j++){total++;if(answers.get(universalTaskIdentity(i+1,spanishTaskIdentity(i+1,k,j)))?.correct){done++;completed++}}if(first===null&&completed<n*spanishLessonRounds(i+1))first=i+1});percent=context.progressService.percent(done,total);next=first??30;open=()=>context.openCourse(course)}
 else{window.MovaUniversalEngine.validateRows(course,lessons.data);const p=window.MovaUniversalEngine.progress(lessons.data,answers);percent=context.progressService.percent(p.done,p.total);next=p.next;open=()=>context.openCourse(course)}
 label=lessons.data.find(r=>r.day===next)?.content?.title||'';}
 if(started)items.push({course,percent,next,label,open,stamp:marks[course.id]||0});
