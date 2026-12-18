@@ -66,6 +66,15 @@ function auditLesson(l){
  if(!ex.some(x=>x.kind==='dialogue-mission'))missing.push('mission');
  return missing;
 }
-function auditPackage(raw){const p=validate(raw);return p.lessons.map((l,i)=>({day:i+1,missing:auditLesson(l)}));}
+// Optional metadata is backward compatible with existing vocabulary pairs.
+function auditExtendedLesson(l){
+ const missing=auditLesson(l);
+ if(!l.vocabulary?.length||l.vocabulary.some(v=>!v[2]||!str(v[2].image,2048)||!/^https:\/\//i.test(v[2].image)))missing.push('card-images');
+ if(!l.vocabulary?.length||l.vocabulary.some(v=>!v[2]||!(v[2].tts===true||(str(v[2].audio,2048)&&/^https:\/\//i.test(v[2].audio)))))missing.push('card-audio');
+ if(!Array.isArray(l.rounds)||!l.rounds.length||l.rounds.some(r=>!Array.isArray(r)||!r.length||r.some(i=>!Number.isInteger(i)||i<0||i>=l.exercises.length)))missing.push('practice-rounds');
+ if(!str(l.homework))missing.push('homework');
+ return missing;
+}
+function auditPackage(raw,{extended=false}={}){const p=validate(raw);return p.lessons.map((l,i)=>({day:i+1,missing:extended?auditExtendedLesson(l):auditLesson(l)}));}
 window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize,auditPackage});
 })();
