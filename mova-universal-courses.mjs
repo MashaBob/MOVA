@@ -4,7 +4,7 @@ import { startSpanishLettersGame } from './mova-spanish-letters-game.mjs';
 import { startSpanishListenGame } from './mova-spanish-listen-game.mjs';
 import { startWordSearch, normalizeWordSearchText } from './mova-word-search.mjs';
 import { createSpanishAnswerExplanation } from './mova-spanish-answer-explanation.mjs';
-import { createNikaEvaluator, assessAnswer } from './mova-answer-assessment.mjs?v=1';
+import { createNikaEvaluator, assessAnswer } from './mova-answer-assessment.mjs?v=2';
 import { practiceHint } from './mova-practice-hints.mjs';
 import {universalTaskIdentity,spanishTaskIdentity} from './mova-course-identity.mjs';
 import { renderLessonTheory } from './mova-lesson-theory.mjs';
