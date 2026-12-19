@@ -18,7 +18,7 @@ import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.
 import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
 import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
 import { createSpanishNavigation } from "./mova-spanish-navigation.mjs?v=4";
-import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs?v=2";
+import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs?v=3";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
 import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
 import {
