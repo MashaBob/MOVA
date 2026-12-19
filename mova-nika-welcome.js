@@ -1,8 +1,16 @@
 (()=>{'use strict';
 let active=null,epoch=0;
 const steps=[
+ ['[data-view="home"]','Inicio: aquí encuentras tu resumen y puedes continuar estudiando.','Главная: здесь можно продолжить обучение.'],
  ['[data-go="courses"],[data-view="courses"]','Aquí puedes elegir tu curso y empezar una lección.','Здесь можно выбрать курс и начать урок.'],
  ['[data-view="student-progress"]','Consulta tu progreso y continúa donde te quedaste.','Здесь можно посмотреть прогресс и продолжить обучение.'],
+ ['[data-view="subscription"]','Aquí puedes consultar tu suscripción y minutos de NIKA.','Здесь можно посмотреть подписку и минуты Ники.'],
+ ['[data-view="student-classes"]','Aquí encontrarás tus clases.','Здесь находятся твои занятия.'],
+ ['[data-view="quests"]','Completa misiones para practicar.','Выполняй миссии для практики.'],
+ ['[data-view="assessment"]','Consulta tus tareas y evaluaciones.','Здесь домашние задания и оценки.'],
+ ['[data-view="student-certificates"]','Aquí encontrarás tus certificados.','Здесь находятся твои сертификаты.'],
+ ['[data-view="student-profile"]','Aquí puedes consultar tu perfil.','Здесь находится твой профиль.'],
+ ['[data-view="student-help"]','Si necesitas ayuda, entra aquí.','Если нужна помощь, нажми сюда.'],
  ['#nika-launch','Pulsa mi icono para conversar conmigo o pedir una traducción.','Нажми на мой значок, чтобы поговорить со мной или попросить перевод.'],
  ['#mova-account-button','Aquí puedes gestionar tu cuenta. ¡Empecemos!','Здесь можно управлять аккаунтом. Начнём!']
 ];
@@ -21,13 +29,13 @@ async function start(manual=false){
  const body=document.createElement('p');body.textContent=t('Te mostraré cómo usar MOVA.','Я покажу тебе, как пользоваться MOVA.');
  const counter=document.createElement('p');let i=-1,highlight=null;
  const clear=()=>{if(highlight){highlight.style.outline=highlight.dataset.welcomeOutline||'';delete highlight.dataset.welcomeOutline;highlight=null;}};
- const speak=()=>{if(!window.speechSynthesis)return;window.speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(body.textContent);u.lang=ru?'ru-RU':'es-MX';window.speechSynthesis.speak(u);};
+ const speak=()=>{if(!window.speechSynthesis)return;const synth=window.speechSynthesis;synth.cancel();synth.resume();const u=new SpeechSynthesisUtterance(body.textContent);u.lang=ru?'ru-RU':'es-MX';const voices=synth.getVoices();const voice=voices.find(v=>v.lang===u.lang)||voices.find(v=>v.lang.startsWith(ru?'ru':'es'));if(voice)u.voice=voice;u.volume=1;u.rate=0.95;window.movaWelcomeUtterance=u;u.onerror=()=>{counter.textContent=t('Audio no disponible. Pulsa Repetir audio.','Звук недоступен. Нажми Повторить.');};synth.speak(u);};
  const finish=async()=>{clear();stop();try{if(!manual)localStorage.setItem(key,'1');}catch{}try{const client=await window.MovaBackend.getClient();const s=await window.MovaBackend.getSession();if(!manual&&s?.user?.id===user.id)await client.auth.updateUser({data:{mova_welcome_v1:true}});}catch{}};
  const button=(label,fn)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='padding:12px;margin:5px;border-radius:12px;border:1px solid #7ce4e4;background:#096e83;color:white';b.onclick=fn;return b;};
- const next=button(t('Empezar con audio','Начать с озвучкой'),()=>{clear();i++;if(i>=steps.length){finish();return;}const [sel,es,r]=steps[i];body.textContent=t(es,r);counter.textContent=(i+1)+' / '+steps.length;highlight=[...document.querySelectorAll(sel)].find(el=>el.getClientRects().length);if(highlight){highlight.dataset.welcomeOutline=highlight.style.outline;highlight.style.outline='3px solid #32e4d7';}next.textContent=i===steps.length-1?t('Terminar','Завершить'):t('Siguiente','Далее');speak();});
+ const next=button(t('Empezar con audio','Начать с озвучкой'),()=>{clear();i++;if(i>=steps.length){finish();return;}const [sel,es,r]=steps[i];body.textContent=t(es,r);counter.textContent=(i+1)+' / '+steps.length;highlight=[...document.querySelectorAll(sel)].find(el=>el.getClientRects().length);if(!highlight&&sel.includes('data-view')&&document.getElementById('mobile-menu')?.getClientRects().length){document.getElementById('mobile-menu').click();highlight=[...document.querySelectorAll(sel)].find(el=>el.getClientRects().length);}if(highlight){highlight.scrollIntoView({block:'nearest'});highlight.dataset.welcomeOutline=highlight.style.outline;highlight.style.outline='3px solid #32e4d7';}next.textContent=i===steps.length-1?t('Terminar','Завершить'):t('Siguiente','Далее');speak();});
  dialog.append(avatar,title,body,counter,next,button(t('Repetir audio','Повторить'),speak),button(t('Omitir','Пропустить'),finish));
  dialog.addEventListener('cancel',e=>{e.preventDefault();finish();});dialog.addEventListener('close',clear);
- document.body.append(dialog);dialog.showModal();
+ document.body.append(dialog);dialog.show();dialog.style.position='fixed';dialog.style.inset='auto 12px 12px auto';dialog.style.zIndex='2147483646';
 }
 window.addEventListener('mova-nika-account-change',()=>{epoch++;stop();});
 window.addEventListener('mova-course-access',()=>{if(window.movaCourseLanguage)start().catch(()=>{});});
