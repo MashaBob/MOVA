@@ -5,7 +5,8 @@ async function saveArtifact(day, kind, item, payload) {
     artifacts.set(day + ":" + kind + ":" + item, payload);
     return true;
   }
-  await context.progressService.saveArtifact(uid,ES_COURSE,day,kind,item,payload);
+  payload={...payload,saved_at:payload.saved_at||new Date().toISOString()};
+  await context.progressService.saveDraft(uid,ES_COURSE,day,item,payload,kind);
   artifacts.set(day + ":" + kind + ":" + item, payload);
   return true;
 }
