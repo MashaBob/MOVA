@@ -4,7 +4,12 @@ export async function assessAnswer({value,expected=[],prompt='',language='',leve
  const normalize=v=>String(v??'').normalize('NFC').trim().toLocaleLowerCase().replace(/[.,!?;:¿¡]+/gu,'').replace(/\s+/g,' ');
  if(!answer)return {status:'empty'};
  const variants=(Array.isArray(expected)?expected:[expected]).filter(v=>typeof v==='string'&&v.trim());
- if(!openEnded&&variants.some(v=>normalize(v)===normalize(answer)))return {status:'correct',source:'accepted-variant'};
+ const spanishFirstPerson=/^(?:yo\s+)?(?:vivo|resido|soy|estoy|tengo|trabajo|estudio|hablo|aprendo|quiero|necesito|puedo|prefiero|voy|me llamo)\b/iu;
+ const optionalSubject=v=>normalize(v).replace(/^yo\s+/u,'');
+ const explicitSubjectRequired=/\b(?:pronombre|pronouns?|subject pronoun|pronombre sujeto)\b|местоимени/iu.test(prompt);
+ if(!openEnded&&variants.some(v=>normalize(v)===normalize(answer)||(
+  language==='es'&&!explicitSubjectRequired&&spanishFirstPerson.test(normalize(v))&&spanishFirstPerson.test(normalize(answer))&&optionalSubject(v)===optionalSubject(answer)
+ )))return {status:'correct',source:'accepted-variant'};
  if(typeof evaluate!=='function')return {status:'pending',source:'manual'};
  try{
   const result=await evaluate({answer,expected:variants,prompt,language,level,openEnded});
