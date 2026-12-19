@@ -1,5 +1,6 @@
 import { renderLessonTheory } from './mova-lesson-theory.mjs';
 import { createSpanishAnswerStorage } from "./mova-spanish-answer-storage.mjs?v=2";
+import { createNikaEvaluator, assessAnswer } from "./mova-answer-assessment.mjs?v=2";
 import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs";
 import { practiceHint } from "./mova-practice-hints.mjs";
 import { createSpanishPracticeContent } from "./mova-spanish-practice-content.mjs";
@@ -18,7 +19,7 @@ import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.
 import { createSpanishPracticePosition } from "./mova-spanish-practice-position.mjs";
 import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
 import { createSpanishNavigation } from "./mova-spanish-navigation.mjs?v=4";
-import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs?v=2";
+import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs?v=3";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
 import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
 import {
@@ -174,7 +175,7 @@ export function installSpanishCourse(context) {
         const key=day+":draft:"+item,localKey="mova-es-draft:"+ (student||uid)+":"+ES_COURSE+":"+key;
         input.dataset.movaDraftKey=key;
         let local=null;try{if(!review&&!preview)local=JSON.parse(localStorage.getItem(localKey)||"null")}catch{}
-        const remote=artifacts.get(key),draft=local&&(!remote||local.saved_at>remote.saved_at)?local:remote;
+        const remote=artifacts.get(key),draft=context.progressService.newest(local,remote,review||preview?null:context.progressService.readDraft(uid,ES_COURSE,day,item));
         if(typeof draft?.value==="string")input.value=draft.value;
         if(review||preview)return;
         input.addEventListener("input",()=>{
@@ -183,8 +184,7 @@ export function installSpanishCourse(context) {
           artifacts.set(key,payload);try{localStorage.setItem(localKey,JSON.stringify(payload))}catch{}
           draftWrites=draftWrites.catch(()=>{}).then(async()=>{
             if(context.currentUser!==uid)return;
-            const q=await window.MovaLearningStore.create(context.client).save("artifacts",{user_id:uid,course_id:ES_COURSE,day,kind:"draft",item,payload,updated_at:payload.saved_at});
-            if(q.error)throw q.error;
+            await context.progressService.saveDraft(uid,ES_COURSE,day,item,payload);
           }).catch(()=>{if(valid())status.textContent="Не удалось синхронизировать черновик. Он сохранён на устройстве.";});
         });
       }
@@ -717,13 +717,14 @@ export function installSpanishCourse(context) {
           startSpanishTranslationGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, matchGame});
         }
         function memoryGame() {
-          startSpanishMemoryGame({gameStart, shuffle, lesson, e, gameBody, memory: (...args) => window.MovaSpecialExercises.memory(...args), getGameEpoch: () => gameEpoch, audio, recordGame, button, memoryGame});
+          startSpanishMemoryGame({gameStart, shuffle, lesson, e, gameBody, memory: (parent,options) => {const item='memory-board';const initial=context.progressService.newest(artifacts.get(d+':draft:'+item),review||preview?null:context.progressService.readDraft(uid,ES_COURSE,d,item))?.state;return window.MovaSpecialExercises.memory(parent,{...options,initial,onState:state=>{if(!review&&!preview&&valid())saveArtifact(d,'draft',item,{state,saved_at:new Date().toISOString()}).catch(()=>{});}});}, getGameEpoch: () => gameEpoch, audio, recordGame, button, memoryGame});
         }
         function soupGame() {
           startSpanishWordSearch({gameStart, shuffle, lesson, e, gameBody, gameGrid, button, recordGame, soupGame});
         }
-        function lettersGame() {
-          startSpanishLettersGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, lettersGame, norm, audio});
+        function lettersGame(reset=false) {
+          const item='letters-board';const initial=reset===true?null:context.progressService.newest(artifacts.get(d+':draft:'+item),review||preview?null:context.progressService.readDraft(uid,ES_COURSE,d,item))?.state;
+          startSpanishLettersGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, lettersGame:()=>lettersGame(true), norm, audio,initial,onState:state=>{if(!review&&!preview&&valid())saveArtifact(d,'draft',item,{state,saved_at:new Date().toISOString()}).catch(()=>{});}});
         }
         function listenGame() {
           startSpanishListenGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio});
@@ -1424,6 +1425,23 @@ export function installSpanishCourse(context) {
               : "",
             stage,
           );
+          const assessmentKey = d + ":assessment:" + k;
+          function showAssessment(saved) {
+            if (!saved?.assessment) return;
+            const grade = saved.assessment;
+            const prefix = grade.status === "correct" ? "✓ " : grade.status === "incorrect" ? "✗ " : "◷ ";
+            f.textContent = (review ? "Ответ ученика: " + saved.value + "\n" : "") + prefix + (grade.explanation || (grade.status === "pending" ? "Ожидает проверки" : grade.status === "correct" ? "Верно" : "Попробуй ещё раз")) + (grade.correction ? "\n" + grade.correction : "");
+            f.style.whiteSpace = "pre-wrap";
+            f.style.color = grade.status === "correct" ? "#16734a" : grade.status === "incorrect" ? "#a33930" : "#8b6b30";
+          }
+          const savedAssessment = context.progressService.newest(artifacts.get(assessmentKey), review || preview ? null : context.progressService.readDraft(uid, ES_COURSE, d, String(k), "assessment"));
+          const savedDraft = context.progressService.newest(artifacts.get(d + ":draft:" + k), review || preview ? null : context.progressService.readDraft(uid, ES_COURSE, d, String(k)));
+          if (savedAssessment && (!savedDraft || savedDraft.value === savedAssessment.value)) showAssessment(savedAssessment);
+          const persistAssessment = async (value, grade) => {
+            const payload = {value:String(value), assessment:grade, submitted:true, saved_at:new Date().toISOString()};
+            await saveArtifact(d, "assessment", String(k), payload);
+            return payload;
+          };
           const explanation = e("div", "", stage);
           explanation.setAttribute("aria-live", "polite");
           explanation.style.cssText =
@@ -1442,7 +1460,63 @@ export function installSpanishCourse(context) {
           if (review && previous) reveal();
           const submit = createSpanishAnswerStorage({ spanishAnswerNormalizer, personal, review, valid, current, k, uid, ES_COURSE, d, preview, temp, f, context, answers, refresh });
           async function save(v) {
-            const result = await submit(v, expected);
+            let result, nikaGrade = null;
+            const written = personal || kind === "write";
+            if (written && !review && String(v ?? "").trim()) {
+              try {
+                const evaluator = createNikaEvaluator({
+                  base: window.MovaBackend?.base,
+                  key: window.MovaBackend?.key,
+                  getSession: async () => (await context.client.auth.getSession()).data.session,
+                });
+                const grade = await assessAnswer({
+                  value: v,
+                  expected: Array.isArray(expected) ? expected : expected ? [expected] : [],
+                  prompt: question || phrase || lesson.title,
+                  language: "es",
+                  level: lesson.level || "A1",
+                  openEnded: personal,
+                  evaluate: evaluator,
+                });
+                if (!valid() || bi !== i || ri !== j) return;
+                nikaGrade = grade.status === 'pending' ? null : grade;
+                if (grade.status === "pending") {
+                  const pending = await persistAssessment(v, {...grade, explanation:"Ожидает проверки. NIKA не смогла уверенно оценить ответ."});
+                  if (valid() && bi === i && ri === j) showAssessment(pending);
+                  return;
+                }
+                if (grade.status === "correct" || grade.status === "incorrect") {
+                  result = await submit(v, grade.status === "correct" ? [v] : ["__nika_marked_incorrect__"]);
+                  if (result.status === "saved" && valid()) {
+                    await persistAssessment(v, grade);
+                    if (!valid() || bi !== i || ri !== j) return;
+                    f.textContent = (grade.status === "correct" ? "✓ " : "✗ ") + (grade.explanation || (grade.status === "correct" ? "Respuesta válida" : "Revisa tu respuesta"));
+                    if (grade.correction) f.textContent += "\n" + grade.correction;
+                    f.style.whiteSpace = "pre-wrap";
+                  }
+                } else if (personal) {
+                  // Never fall back to exact-string grading for an open-ended answer.
+                  // Keep the student's text in place and leave it ungraded for teacher review.
+                  result = { status: "ignored" };
+                  f.textContent = "◷ NIKA no pudo determinarlo con seguridad. Tu respuesta queda pendiente de revisión; no se marcará como incorrecta.";
+                } else {
+                  result = await submit(v, expected);
+                  if (result.status === "saved" && valid()) {
+                    f.textContent = "◷ NIKA no pudo determinarlo con seguridad. Se aplicó la respuesta modelo del ejercicio.";
+                  }
+                }
+              } catch (error) {
+                if (personal) {
+                  result = { status: "ignored" };
+                  f.textContent = "◷ NIKA no está disponible. Tu respuesta queda pendiente de revisión y no se marcará como incorrecta.";
+                } else {
+                  f.textContent = "NIKA no está disponible; se comprobará con la respuesta modelo del ejercicio.";
+                  result = await submit(v, expected);
+                }
+              }
+            } else {
+              result = await submit(v, expected);
+            }
             if (!valid() || bi !== i || ri !== j) return;
             if (result.status === "error") {
               f.textContent = "Не удалось сохранить. Повтори попытку.";
@@ -1463,6 +1537,11 @@ export function installSpanishCourse(context) {
             else {
               explanation.hidden = false;
               explanation.textContent = "Подсказка: " + practiceHint({ mode, grammar, thematic, personal, override, failures, expected });
+            }
+            if (nikaGrade) {
+              f.textContent = (nikaGrade.status === "correct" ? "✓ " : "✗ ") + (nikaGrade.explanation || (nikaGrade.status === "correct" ? "Respuesta válida" : "Revisa tu respuesta"));
+              if (nikaGrade.correction) f.textContent += "\n" + nikaGrade.correction;
+              f.style.whiteSpace = "pre-wrap";
             }
             f.style.color = correct ? "#16734a" : "#a33930";
             updatePractice();

@@ -1,15 +1,16 @@
-import {createProgressService} from './mova-progress-service.mjs';
-import {installKidsAdmin} from './mova-kids-admin.mjs?v=3';
+import {createProgressService} from './mova-progress-service.mjs?v=2';
+import {installKidsAdmin} from './mova-kids-admin.mjs?v=4';
 import {adaptRussianLessons} from './mova-russian-data-adapter.mjs';
-import {installSpanishCourse} from './mova-spanish-course.mjs?v=41';
-import {installUniversalCourses} from './mova-universal-courses.mjs?v=48';
+import {installSpanishCourse} from './mova-spanish-course.mjs?v=46';
+import {installUniversalCourses} from './mova-universal-courses.mjs?v=52';
 
-import {installLearningSync} from './mova-learning-sync.mjs?v=13';
+import {installLearningSync} from './mova-learning-sync.mjs?v=19';
 
 // Shared installation boundary for Russian, Spanish and universal courses.
 // Keep Russian storage identities and renderers intact during migration.
 export function installCourseEngine(context){
  context=Object.create(context,{progressService:{value:createProgressService(context)}});
+ const recover=()=>context.progressService.recoverDrafts()?.catch(e=>console.warn('MOVA draft recovery',e.message));window.addEventListener('online',recover);window.addEventListener('mova-course-access',recover);
  const russian=installLearningSync(context);
  // Kids is a specialized renderer installed by the shared engine, not a Russian lesson.
  installKidsAdmin(context);

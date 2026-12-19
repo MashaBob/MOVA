@@ -8,8 +8,8 @@ import {installAssessment} from './mova-assessment.mjs?v=1';
 /** Точка входа приложения: авторизация и подключение модулей. */
 import {installAdmin} from './mova-admin.mjs?v=2';
 import {installBilling} from './mova-billing.mjs?v=11';
-import {installStudentPortal} from './mova-student-portal.mjs?v=7';
-import {installCourseEngine} from './mova-course-engine.mjs?v=17';
+import {installStudentPortal} from './mova-student-portal.mjs?v=8';
+import {installCourseEngine} from './mova-course-engine.mjs?v=20';
 
 
 const button=document.getElementById('mova-account-button'),dialog=document.getElementById('mova-account-dialog'),form=document.getElementById('mova-account-form'),status=document.getElementById('mova-account-status'),logout=document.getElementById('mova-account-logout');
