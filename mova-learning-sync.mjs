@@ -1,4 +1,4 @@
-import { createNikaEvaluator, assessAnswer } from './mova-answer-assessment.mjs?v=2';
+import { createNikaEvaluator, assessAnswer } from './mova-answer-assessment.mjs?v=3';
 /** Синхронизация черновиков, прогресса русского курса и голосовых файлов. */
 export function installLearningSync(context){
 let draftChannel=null,draftEpoch=0,draftSending=false,loadingDrafts=false;
@@ -7,6 +7,16 @@ const draftDay=()=>document.getElementById('lesson-view')?.classList.contains('a
 const draftFields=()=>Array.from(draftRoot.querySelectorAll('textarea,input:not([type]),input[type="text"],input[type="number"],input[type="search"]')).filter(el=>!el.closest('[data-russian-editor]'));
 
 const remoteAssessments=new Map();
+window.movaAssessRussianAnswer=async ({value,expected,prompt,item,isCurrent=()=>true})=>{
+ const uid=context.currentUser,day=draftDay();if(!uid||!day||window.movaCourseOwner||window.movaReviewMode)return {status:'pending',source:'manual'};
+ const evaluator=createNikaEvaluator({base:window.MovaBackend?.base,key:window.MovaBackend?.key,getSession:async()=>(await context.client.auth.getSession()).data.session});
+ const grade=await assessAnswer({value,expected:Array.isArray(expected)?expected:[expected],prompt,language:'ru',level:window.movaCourseLevel||'A1',evaluate:evaluator});
+ if(context.currentUser!==uid||draftDay()!==day||!isCurrent())return null;
+ const payload={value,submitted:true,assessment:grade,saved_at:new Date().toISOString()};
+ await context.progressService.saveDraft(uid,russianCourseId,day,item,payload,'assessment');
+ remoteAssessments.set(uid+':'+day+':'+item,payload);
+ return context.currentUser===uid&&draftDay()===day&&isCurrent()?grade:null;
+};
 function renderRussianAssessment(field,feedback,payload){
  if(!feedback||!payload?.assessment||payload.value!==field.value)return;
  const grade=payload.assessment;
@@ -26,7 +36,7 @@ function restoreRussianAssessments(){
 function attachRussianNikaChecks(){
  if(window.movaCourseOwner||!context.currentUser||!draftDay())return;
  for(const field of draftFields()){
-  if(field.dataset.movaNikaAssessment==='1'||field.disabled||field.type==='number'||field.type==='search')continue;
+  if(field.dataset.movaManagedAssessment==='1'||field.dataset.movaNikaAssessment==='1'||field.disabled||field.type==='number'||field.type==='search')continue;
   field.dataset.movaNikaAssessment='1';
   const action=document.createElement('button');action.type='button';action.textContent='Проверить с NIKA';action.className='mova-nika-assess-button';action.style.cssText='display:block;margin:8px 0 4px;padding:9px 14px;border:1px solid #58bfc1;border-radius:10px;background:#e8f8f8;color:#14525a;font:inherit;font-weight:600;cursor:pointer';
   const feedback=document.createElement('p');feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');feedback.style.cssText='white-space:pre-wrap;margin:4px 0 12px;font-size:14px';
