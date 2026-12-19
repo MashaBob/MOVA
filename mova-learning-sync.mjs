@@ -1,9 +1,44 @@
+import { createNikaEvaluator, assessAnswer } from './mova-answer-assessment.mjs?v=1';
 /** Синхронизация черновиков, прогресса русского курса и голосовых файлов. */
 export function installLearningSync(context){
 let draftChannel=null,draftEpoch=0,draftSending=false,loadingDrafts=false;
 const draftRoot=document.getElementById('lesson-content');
 const draftDay=()=>document.getElementById('lesson-view')?.classList.contains('active')&&typeof activeCourse!=='undefined'&&activeCourse===0&&Number.isInteger(activeDay)&&activeDay>=1&&activeDay<=30?activeDay:0;
 const draftFields=()=>Array.from(draftRoot.querySelectorAll('textarea,input:not([type]),input[type="text"],input[type="number"],input[type="search"]')).filter(el=>!el.closest('[data-russian-editor]'));
+const russianCourseId='f2ed520b-e3e5-4401-b695-0e5ac4495eb8';
+function attachRussianNikaChecks(){
+ if(window.movaCourseOwner||!context.currentUser)return;
+ for(const field of draftFields()){
+  if(field.dataset.movaNikaAssessment==='1'||field.disabled||field.type==='number'||field.type==='search')continue;
+  field.dataset.movaNikaAssessment='1';
+  const action=document.createElement('button');action.type='button';action.textContent='Проверить с NIKA';action.className='mova-nika-assess-button';action.style.cssText='display:block;margin:8px 0 4px;padding:9px 14px;border:1px solid #58bfc1;border-radius:10px;background:#e8f8f8;color:#14525a;font:inherit;font-weight:600;cursor:pointer';
+  const feedback=document.createElement('p');feedback.setAttribute('role','status');feedback.setAttribute('aria-live','polite');feedback.style.cssText='white-space:pre-wrap;margin:4px 0 12px;font-size:14px';
+  field.insertAdjacentElement('afterend',action);action.insertAdjacentElement('afterend',feedback);
+ }
+}
+draftRoot.addEventListener('click',async event=>{
+ const action=event.target.closest('.mova-nika-assess-button');if(!action||!draftRoot.contains(action))return;
+ const field=action.previousElementSibling;if(!field||!draftRoot.contains(field)||!field.value?.trim())return;
+ const uid=context.currentUser,day=draftDay();if(!uid||!day)return;
+ const section=field.closest('.lesson-block,section')||field.parentElement;
+ const title=section?.querySelector('h3,h2,h4')?.textContent?.trim()||'Ejercicio de ruso';
+ const label=field.closest('label')?.textContent||field.previousElementSibling?.textContent||field.getAttribute('aria-label')||field.placeholder||'';
+ const prompt=(String(label).trim()||title).slice(0,1200);
+ const feedback=action.nextElementSibling;action.disabled=true;feedback.textContent='NIKA проверяет ответ…';
+ try{
+  const evaluator=createNikaEvaluator({base:window.MovaBackend?.base,key:window.MovaBackend?.key,getSession:async()=>(await context.client.auth.getSession()).data.session});
+  const grade=await assessAnswer({value:field.value,prompt,language:'ru',level:window.movaCourseLevel||'A1',openEnded:true,evaluate:evaluator});
+  if(context.currentUser!==uid)return;
+  const savedAt=new Date().toISOString();
+  const payload={value:field.value,submitted:true,assessment:{status:grade.status,explanation:grade.explanation||'',correction:grade.correction||'',source:grade.source||'nika'},saved_at:savedAt};
+  await context.progressService.saveDraft(uid,russianCourseId,day,'assessment-'+draftKey(field,draftFields().indexOf(field)),payload,'assessment');
+  if(context.currentUser!==uid)return;
+  if(grade.status==='pending')feedback.textContent='NIKA не может оценить ответ уверенно. Отправь его преподавателю на проверку.';
+  else feedback.textContent=(grade.status==='correct'?'✓ Верно. ':'✗ Нужно исправить. ')+(grade.explanation||'')+(grade.correction?'\n'+grade.correction:'');
+ }catch(error){if(context.currentUser===uid)feedback.textContent=error.message||'Не удалось связаться с NIKA. Попробуй ещё раз.';}
+ finally{if(context.currentUser===uid)action.disabled=false;}
+});
+
 const draftStore=d=>'mova-live-drafts-'+(context.currentUser||'signed-out')+'-'+d;
 function draftRead(d){try{return JSON.parse(localStorage.getItem(draftStore(d))||'{}')||{}}catch{return {}}}
 function draftWrite(d,a){localStorage.setItem(draftStore(d),JSON.stringify(a))}
@@ -26,7 +61,8 @@ function restoreRussianPosition(){const d=draftDay();if(!d||!context.currentUser
 const lessonView=document.getElementById('lesson-view');
 new MutationObserver(()=>{if(draftDay()&&!loadingDrafts){restoreRussianDay();restoreDrafts();window.dispatchEvent(new Event('mova-game-restore'));restoreRussianPosition();}}).observe(lessonView,{attributes:true,attributeFilter:['class']});
 document.getElementById('day-list')?.addEventListener('click',event=>{if(event.target.closest('[data-day]'))queueMicrotask(()=>{saveRussianDay();restoreDrafts();restoreRussianPosition();});});
-new MutationObserver(()=>{restoreDrafts();restoreRussianPosition()}).observe(draftRoot,{childList:true,subtree:true});
+new MutationObserver(()=>{restoreDrafts();restoreRussianPosition();attachRussianNikaChecks()}).observe(draftRoot,{childList:true,subtree:true});
+attachRussianNikaChecks();
 async function flushDrafts(){if(!context.currentUser||!context.client||draftSending)return;const uid=context.currentUser,epoch=draftEpoch;draftSending=true;try{for(let d=1;d<=30;d++){if(epoch!==draftEpoch||context.currentUser!==uid)return;const a=draftRead(d);for(const [key,row] of Object.entries(a)){if(!row.pending)continue;if(epoch!==draftEpoch||context.currentUser!==uid)return;const result=await window.MovaLearningStore.create(context.client).save('drafts',{user_id:uid,day_number:d,field_key:key,value:row.value,updated_at:row.updated_at});if(result.error)throw result.error;if(epoch!==draftEpoch||context.currentUser!==uid)return;const latest=draftRead(d);if(latest[key]?.updated_at===row.updated_at&&latest[key]?.value===row.value){latest[key].pending=false;draftWrite(d,latest)}}}}catch(e){console.warn('MOVA draft sync:',e.message)}finally{draftSending=false}}
 async function connectDrafts(){const epoch=++draftEpoch,uid=context.currentUser;if(draftChannel){context.client.removeChannel(draftChannel);draftChannel=null}if(!uid)return;loadingDrafts=true;draftChannel=context.client.channel('mova-drafts-'+uid).on('postgres_changes',{event:'*',schema:'public',table:'mova_exercise_drafts',filter:'user_id=eq.'+uid},event=>{if(epoch===draftEpoch&&event.new?.field_key)acceptDraft(event.new)}).on('postgres_changes',{event:'INSERT',schema:'public',table:'mova_completed_blocks',filter:'user_id=eq.'+uid},()=>{if(epoch===draftEpoch)syncMovaBlocks()}).subscribe();try{for(let d=1;d<=30;d++){const {data,error}=await window.MovaLearningStore.create(context.client).select('drafts','*').eq('user_id',uid).eq('day_number',d);if(epoch!==draftEpoch)return;if(error)throw error;data.forEach(acceptDraft)}try{const rows=await window.MovaLearningStore.create(context.client).readAll('artifacts',{userId:uid,courseId:russianCourseId,columns:'day,kind,item,payload,updated_at',isCurrent:()=>epoch===draftEpoch&&context.currentUser===uid});if(epoch!==draftEpoch||context.currentUser!==uid)return;if(!rows.error)for(const row of rows.data||[]){if(row.kind==='game'&&row.payload&&Object.prototype.hasOwnProperty.call(row.payload,'value'))acceptDraft({user_id:uid,day_number:row.day,field_key:row.item,value:JSON.stringify(row.payload.value),updated_at:row.payload.saved_at||row.updated_at});}const shared=await context.progressService.load(uid,russianCourseId);if(epoch!==draftEpoch||context.currentUser!==uid)return;const legacy=draftRead(1)['resume-day'];if(shared&&Number.isInteger(shared.day)&&shared.day>=1&&shared.day<=30&&shared.saved_at>(legacy?.updated_at||'')){const first=draftRead(1);first['resume-day']={value:String(shared.day),updated_at:shared.saved_at,pending:false};draftWrite(1,first);if(/^\d+$/.test(shared.block||'')){const current=draftRead(shared.day);if(!current['resume-position']||current['resume-position'].updated_at<shared.saved_at){current['resume-position']={value:shared.block,updated_at:shared.saved_at,pending:false};draftWrite(shared.day,current)}}}}catch(e){console.warn('MOVA shared resume restore',e.message)}loadingDrafts=false;restoreRussianDay();restoreDrafts();window.dispatchEvent(new Event('mova-game-restore'));restoreRussianPosition();flushDrafts()}catch(e){console.warn('MOVA draft restore:',e.message)}finally{if(epoch===draftEpoch)loadingDrafts=false}}
 setInterval(flushDrafts,1000);
