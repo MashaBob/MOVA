@@ -1469,15 +1469,25 @@ export function installSpanishCourse(context) {
                     if (grade.correction) f.textContent += "\n" + grade.correction;
                     f.style.whiteSpace = "pre-wrap";
                   }
+                } else if (personal) {
+                  // Never fall back to exact-string grading for an open-ended answer.
+                  // Keep the student's text in place and leave it ungraded for teacher review.
+                  result = { status: "ignored" };
+                  f.textContent = "◷ NIKA no pudo determinarlo con seguridad. Tu respuesta queda pendiente de revisión; no se marcará como incorrecta.";
                 } else {
                   result = await submit(v, expected);
                   if (result.status === "saved" && valid()) {
-                    f.textContent = "◷ NIKA no pudo determinarlo con seguridad. Respuesta enviada para revisión.";
+                    f.textContent = "◷ NIKA no pudo determinarlo con seguridad. Se aplicó la respuesta modelo del ejercicio.";
                   }
                 }
               } catch (error) {
-                f.textContent = "NIKA no está disponible; tu respuesta se comprobará con los criterios del ejercicio.";
-                result = await submit(v, expected);
+                if (personal) {
+                  result = { status: "ignored" };
+                  f.textContent = "◷ NIKA no está disponible. Tu respuesta queda pendiente de revisión y no se marcará como incorrecta.";
+                } else {
+                  f.textContent = "NIKA no está disponible; se comprobará con la respuesta modelo del ejercicio.";
+                  result = await submit(v, expected);
+                }
               }
             } else {
               result = await submit(v, expected);
