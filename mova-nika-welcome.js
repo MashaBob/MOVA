@@ -32,4 +32,10 @@ async function start(manual=false){
 window.addEventListener('mova-nika-account-change',()=>{epoch++;stop();});
 window.addEventListener('mova-course-access',()=>{if(window.movaCourseLanguage)start().catch(()=>{});});
 const replay=document.createElement('button');replay.type='button';replay.textContent='NIKA · Guía / Инструкция';replay.className='nav-link';replay.onclick=()=>start(true).catch(()=>{});document.querySelector('[data-view="student-progress"]')?.after(replay);const preview=replay.cloneNode(true);preview.textContent='▶ Probar bienvenida NIKA';preview.onclick=()=>start(true).catch(()=>{});document.getElementById('owner-home-summary')?.append(preview);
+const mode=document.createElement('button');mode.type='button';mode.hidden=true;mode.textContent='Modo alumno';document.getElementById('role-switch')?.after(mode);
+const style=document.createElement('style');style.textContent='body.mova-student-preview #owner-home-summary,body.mova-student-preview #owner-preview-nav,body.mova-student-preview [data-view="admin"],body.mova-student-preview [data-view="builder"],body.mova-student-preview [data-view="owner-progress"]{display:none!important}body.mova-student-preview [data-view="courses"],body.mova-student-preview [data-view="student-progress"],body.mova-student-preview [data-view="student-profile"],body.mova-student-preview [data-view="student-help"]{display:flex!important}';document.head.append(style);
+function resetMode(){document.body.classList.remove('mova-student-preview');mode.textContent='Modo alumno';}
+function syncMode(){mode.hidden=!window.movaCourseOwner;if(mode.hidden)resetMode();}
+mode.onclick=()=>{if(!window.movaCourseOwner)return;const on=document.body.classList.toggle('mova-student-preview');mode.textContent=on?'Volver a administración':'Modo alumno';document.querySelector('[data-view="home"]')?.click();if(on)start(true).catch(()=>{});};
+window.addEventListener('mova-course-access',syncMode);window.addEventListener('mova-nika-account-change',()=>{resetMode();mode.hidden=true;});syncMode();
 })();
