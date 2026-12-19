@@ -721,8 +721,9 @@ export function installSpanishCourse(context) {
         function soupGame() {
           startSpanishWordSearch({gameStart, shuffle, lesson, e, gameBody, gameGrid, button, recordGame, soupGame});
         }
-        function lettersGame() {
-          startSpanishLettersGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, lettersGame, norm, audio});
+        function lettersGame(reset=false) {
+          const item='letters-board';const initial=reset===true?null:context.progressService.newest(artifacts.get(d+':draft:'+item),review||preview?null:context.progressService.readDraft(uid,ES_COURSE,d,item))?.state;
+          startSpanishLettersGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, lettersGame:()=>lettersGame(true), norm, audio,initial,onState:state=>{if(!review&&!preview&&valid())saveArtifact(d,'draft',item,{state,saved_at:new Date().toISOString()}).catch(()=>{});}});
         }
         function listenGame() {
           startSpanishListenGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio});
