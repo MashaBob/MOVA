@@ -1,15 +1,25 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
 
-const allowedOrigins = [
-  "https://heymova.com",
-  "https://mashabob.github.io",
-  "https://mova-language-mashabobylevam-5276s-projects.vercel.app",
-];
+function isAllowedOrigin(origin: string) {
+  try {
+    const url = new URL(origin);
+    if (url.protocol !== "https:") return false;
+    const host = url.hostname.toLowerCase();
+    return host === "heymova.com"
+      || host === "www.heymova.com"
+      || host.endsWith(".heymova.com")
+      || host === "mashabob.github.io"
+      || host === "mova-language.vercel.app"
+      || /^mova-language-[a-z0-9-]+-mashabobylevam-5276s-projects\\.vercel\\.app$/.test(host);
+  } catch {
+    return false;
+  }
+}
 
 Deno.serve(async (req: Request) => {
   const origin = req.headers.get("Origin") || "";
   const cors = {
-    "Access-Control-Allow-Origin": allowedOrigins.includes(origin) ? origin : allowedOrigins[0],
+    "Access-Control-Allow-Origin": isAllowedOrigin(origin) ? origin : "https://heymova.com",
     "Vary": "Origin",
     "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
     "Access-Control-Allow-Methods": "POST, OPTIONS",
