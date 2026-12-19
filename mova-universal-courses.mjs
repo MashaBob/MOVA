@@ -85,6 +85,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  const key=row.day+':'+row.item,previous=remoteDrafts.get(key);if(previous?.saved_at&&previous.saved_at>=row.payload.saved_at)return;
  remoteDrafts.set(key,row.payload);
  if(Number(select.value)!==row.day)return;
+ if(review&&/^(memory|card)-\d+$/.test(row.item)){draw(row.day,latestRemote?.day===row.day?latestRemote.block:null,true).catch(err=>{if(valid())status.textContent=err.message||'Error de seguimiento'});return;}
  if(/^card-\d+$/.test(row.item)&&Number.isInteger(row.payload.index)){const blockKey='exercises:'+row.item.slice(5);const local=readLocal(resumeKey);if(personal&&local?.day===row.day&&local?.block===blockKey)draw(row.day,blockKey,true);return;}
  if(typeof row.payload.value!=='string')return;
  const block=body.querySelector('[data-mova-draft-task="'+String(Number(row.item))+'"]');
