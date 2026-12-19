@@ -1443,7 +1443,7 @@ export function installSpanishCourse(context) {
           if (review && previous) reveal();
           const submit = createSpanishAnswerStorage({ spanishAnswerNormalizer, personal, review, valid, current, k, uid, ES_COURSE, d, preview, temp, f, context, answers, refresh });
           async function save(v) {
-            let result;
+            let result, nikaGrade = null;
             const written = personal || kind === "write";
             if (written && !review && String(v ?? "").trim()) {
               try {
@@ -1461,6 +1461,7 @@ export function installSpanishCourse(context) {
                   openEnded: personal,
                   evaluate: evaluator,
                 });
+                nikaGrade = grade.status === 'pending' ? null : grade;
                 if (grade.status === "correct" || grade.status === "incorrect") {
                   result = await submit(v, grade.status === "correct" ? [v] : ["__nika_marked_incorrect__"]);
                   if (result.status === "saved" && valid()) {
@@ -1501,6 +1502,11 @@ export function installSpanishCourse(context) {
             else {
               explanation.hidden = false;
               explanation.textContent = "Подсказка: " + practiceHint({ mode, grammar, thematic, personal, override, failures, expected });
+            }
+            if (nikaGrade) {
+              f.textContent = (nikaGrade.status === "correct" ? "✓ " : "✗ ") + (nikaGrade.explanation || (nikaGrade.status === "correct" ? "Respuesta válida" : "Revisa tu respuesta"));
+              if (nikaGrade.correction) f.textContent += "\n" + nikaGrade.correction;
+              f.style.whiteSpace = "pre-wrap";
             }
             f.style.color = correct ? "#16734a" : "#a33930";
             updatePractice();
