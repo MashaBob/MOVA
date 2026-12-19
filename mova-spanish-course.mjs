@@ -174,7 +174,7 @@ export function installSpanishCourse(context) {
         const key=day+":draft:"+item,localKey="mova-es-draft:"+ (student||uid)+":"+ES_COURSE+":"+key;
         input.dataset.movaDraftKey=key;
         let local=null;try{if(!review&&!preview)local=JSON.parse(localStorage.getItem(localKey)||"null")}catch{}
-        const remote=artifacts.get(key),draft=local&&(!remote||local.saved_at>remote.saved_at)?local:remote;
+        const remote=artifacts.get(key),draft=context.progressService.newest(local,remote,review||preview?null:context.progressService.readDraft(uid,ES_COURSE,day,item));
         if(typeof draft?.value==="string")input.value=draft.value;
         if(review||preview)return;
         input.addEventListener("input",()=>{
@@ -183,8 +183,7 @@ export function installSpanishCourse(context) {
           artifacts.set(key,payload);try{localStorage.setItem(localKey,JSON.stringify(payload))}catch{}
           draftWrites=draftWrites.catch(()=>{}).then(async()=>{
             if(context.currentUser!==uid)return;
-            const q=await window.MovaLearningStore.create(context.client).save("artifacts",{user_id:uid,course_id:ES_COURSE,day,kind:"draft",item,payload,updated_at:payload.saved_at});
-            if(q.error)throw q.error;
+            await context.progressService.saveDraft(uid,ES_COURSE,day,item,payload);
           }).catch(()=>{if(valid())status.textContent="Не удалось синхронизировать черновик. Он сохранён на устройстве.";});
         });
       }
