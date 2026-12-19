@@ -75,6 +75,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  const row=event.new;if(!valid()||!row||row.user_id!==(student||uid)||row.course_id!==course.id)return;
  if(row.kind==='resume'&&row.item==='location'){
  const p=row.payload,previous=readLocal(resumeKey);
+ if(review){if(p&&p.day===row.day&&typeof p.saved_at==='string'&&(!latestRemote||latestRemote.saved_at<p.saved_at)){latestRemote=p;draw(row.day,p.block,true).catch(err=>{if(valid())status.textContent=err.message||'Error de seguimiento'});}return;}
  if(!personal||!p||p.day!==row.day||typeof p.saved_at!=='string'||(p.block!==null&&typeof p.block!=='string')||previous?.saved_at>=p.saved_at||!engine.canOpen(row.day,l.data,answers,owner))return;
  writeLocal(resumeKey,p);
  draw(row.day,p.block,true);
@@ -186,7 +187,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  continueButton.style.setProperty('background','#087f9c','important');continueButton.style.setProperty('color','#fff','important');continueButton.style.setProperty('opacity','1','important');continueButton.style.setProperty('border-color','#087f9c','important');continueButton.style.setProperty('box-shadow','none','important');continueButton.style.setProperty('min-height','48px','important');
  core.scrollToExercise(orderedNodes.get(currentKey)||lessonHeading);
  }
- select.onchange=()=>draw(Number(select.value)).catch(err=>{if(valid())status.textContent=err.message||'Error al cargar curso'});const next=refresh().next,local=personal?readLocal(resumeKey):null,saved=personal?(latestRemote&&(!local?.saved_at||latestRemote.saved_at>local.saved_at)?latestRemote:local):null;await (saved&&engine.canOpen(saved.day,l.data,answers,owner)?draw(saved.day,saved.block,true):draw(next));
+ select.onchange=()=>draw(Number(select.value)).catch(err=>{if(valid())status.textContent=err.message||'Error al cargar curso'});const next=refresh().next,local=personal?readLocal(resumeKey):null,saved=review?latestRemote:personal?(latestRemote&&(!local?.saved_at||latestRemote.saved_at>local.saved_at)?latestRemote:local):null;await (saved&&engine.canOpen(saved.day,l.data,answers,owner)?draw(saved.day,saved.block,true):draw(next));
  }catch(err){if(valid())status.textContent=err.message||'Error al cargar curso'}
 }
 
