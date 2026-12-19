@@ -26,7 +26,6 @@ export function installQuests(context){
  const active=()=>uid&&uid===context.currentUser;
  const ownerPreview=()=>active()&&uid==='ca96ec25-cec1-46a8-81c0-079b16bfe5a4'&&window.movaCourseOwner===true;
  const unlockedThrough=()=>ownerPreview()?rooms.length:state.unlocked;
- const ownerPreview=()=>active()&&uid==='ca96ec25-cec1-46a8-81c0-079b16bfe5a4'&&window.movaCourseOwner===true;
  const availableRoom=()=>ownerPreview()?rooms.length:state.unlocked;
  const key=()=> 'mova-escape-v3:'+uid+':'+lang+':'+level;
  function save(){if(active())try{localStorage.setItem(key(),JSON.stringify(state))}catch{}}
