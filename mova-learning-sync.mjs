@@ -5,7 +5,7 @@ let draftChannel=null,draftEpoch=0,draftSending=false,loadingDrafts=false;
 const draftRoot=document.getElementById('lesson-content');
 const draftDay=()=>document.getElementById('lesson-view')?.classList.contains('active')&&typeof activeCourse!=='undefined'&&activeCourse===0&&Number.isInteger(activeDay)&&activeDay>=1&&activeDay<=30?activeDay:0;
 const draftFields=()=>Array.from(draftRoot.querySelectorAll('textarea,input:not([type]),input[type="text"],input[type="number"],input[type="search"]')).filter(el=>!el.closest('[data-russian-editor]'));
-const russianCourseId='f2ed520b-e3e5-4401-b695-0e5ac4495eb8';
+
 function attachRussianNikaChecks(){
  if(window.movaCourseOwner||!context.currentUser)return;
  for(const field of draftFields()){
