@@ -2,7 +2,7 @@ import {installCourseAccess} from './mova-course-access.mjs';
 import { createTheoryDisclosure } from './mova-lesson-theory.mjs';
 import {installLocale} from './mova-interface-locale.mjs?v=1';
 import './mova-lesson-world.mjs?v=20';
-import {installQuests} from './mova-quests.mjs?v=31';
+import {installQuests} from './mova-quests.mjs?v=32';
 import {installNikaTutor} from './mova-nika-tutor.mjs?v=1';
 import {installAssessment} from './mova-assessment.mjs?v=1';
 /** Точка входа приложения: авторизация и подключение модулей. */
