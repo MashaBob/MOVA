@@ -1425,6 +1425,23 @@ export function installSpanishCourse(context) {
               : "",
             stage,
           );
+          const assessmentKey = d + ":assessment:" + k;
+          function showAssessment(saved) {
+            if (!saved?.assessment) return;
+            const grade = saved.assessment;
+            const prefix = grade.status === "correct" ? "✓ " : grade.status === "incorrect" ? "✗ " : "◷ ";
+            f.textContent = (review ? "Ответ ученика: " + saved.value + "\n" : "") + prefix + (grade.explanation || (grade.status === "pending" ? "Ожидает проверки" : grade.status === "correct" ? "Верно" : "Попробуй ещё раз")) + (grade.correction ? "\n" + grade.correction : "");
+            f.style.whiteSpace = "pre-wrap";
+            f.style.color = grade.status === "correct" ? "#16734a" : grade.status === "incorrect" ? "#a33930" : "#8b6b30";
+          }
+          const savedAssessment = context.progressService.newest(artifacts.get(assessmentKey), review || preview ? null : context.progressService.readDraft(uid, ES_COURSE, d, String(k), "assessment"));
+          const savedDraft = context.progressService.newest(artifacts.get(d + ":draft:" + k), review || preview ? null : context.progressService.readDraft(uid, ES_COURSE, d, String(k)));
+          if (savedAssessment && (!savedDraft || savedDraft.value === savedAssessment.value)) showAssessment(savedAssessment);
+          const persistAssessment = async (value, grade) => {
+            const payload = {value:String(value), assessment:grade, submitted:true, saved_at:new Date().toISOString()};
+            await saveArtifact(d, "assessment", String(k), payload);
+            return payload;
+          };
           const explanation = e("div", "", stage);
           explanation.setAttribute("aria-live", "polite");
           explanation.style.cssText =
@@ -1454,17 +1471,25 @@ export function installSpanishCourse(context) {
                 });
                 const grade = await assessAnswer({
                   value: v,
-                  expected: expected ? [expected] : [],
+                  expected: Array.isArray(expected) ? expected : expected ? [expected] : [],
                   prompt: question || phrase || lesson.title,
                   language: "es",
                   level: lesson.level || "A1",
                   openEnded: personal,
                   evaluate: evaluator,
                 });
+                if (!valid() || bi !== i || ri !== j) return;
                 nikaGrade = grade.status === 'pending' ? null : grade;
+                if (grade.status === "pending") {
+                  const pending = await persistAssessment(v, {...grade, explanation:"Ожидает проверки. NIKA не смогла уверенно оценить ответ."});
+                  if (valid() && bi === i && ri === j) showAssessment(pending);
+                  return;
+                }
                 if (grade.status === "correct" || grade.status === "incorrect") {
                   result = await submit(v, grade.status === "correct" ? [v] : ["__nika_marked_incorrect__"]);
                   if (result.status === "saved" && valid()) {
+                    await persistAssessment(v, grade);
+                    if (!valid() || bi !== i || ri !== j) return;
                     f.textContent = (grade.status === "correct" ? "✓ " : "✗ ") + (grade.explanation || (grade.status === "correct" ? "Respuesta válida" : "Revisa tu respuesta"));
                     if (grade.correction) f.textContent += "\n" + grade.correction;
                     f.style.whiteSpace = "pre-wrap";
