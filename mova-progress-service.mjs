@@ -5,7 +5,7 @@ export function createProgressService(context){
  const newest=(...items)=>items.filter(x=>x&&typeof x.saved_at==='string').sort((a,b)=>b.saved_at.localeCompare(a.saved_at))[0]||null;
  const snapshot=(day,block,extra={})=>({...extra,day,block,saved_at:new Date().toISOString()});
  const cache=(uid,course,p)=>{if(context.currentUser!==uid)return;try{localStorage.setItem(key(uid,course),JSON.stringify(newest(read(uid,course),p)))}catch{}};
- async function save(uid,course,p){if(context.currentUser!==uid)return;cache(uid,course,p);const q=await window.MovaLearningStore.create(context.client).save('artifacts',{user_id:uid,course_id:course,day:p.day,kind:'resume',item:'location',payload:p,updated_at:p.saved_at});if(q.error)throw q.error;}
+ async function save(uid,course,p){if(context.currentUser!==uid)return;cache(uid,course,p);return saveDraft(uid,course,p.day,'location',p,'resume');}
  async function load(uid,course){const q=await window.MovaLearningStore.create(context.client).readAll('artifacts',{userId:uid,courseId:course,columns:'day,kind,item,payload,updated_at',isCurrent:()=>context.currentUser===uid});if(q.error)throw q.error;return newest(read(uid,course),...q.data.filter(r=>r.kind==='resume'&&r.item==='location').map(r=>({...r.payload,day:r.day,saved_at:r.payload?.saved_at||r.updated_at})));}
  const pending=new Map();let flushing=null;
  const draftKey=(uid,course,day,item,kind='draft')=>'mova-written:'+JSON.stringify(kind==='draft'?[uid,course,day,item]:[uid,course,day,item,kind]);
