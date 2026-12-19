@@ -137,7 +137,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  const input=e('textarea','',block),saved=context.progressService.newest(remoteDrafts.get(day+':'+i),personal?context.progressService.readDraft(uid,course.id,day,String(i)):null);
  input.value=saved?.value||'';input.disabled=review;input.style.width='100%';
  const pending=()=>{mark.textContent='◷';mark.style.color='#8b6b30';feedback.textContent='Guardado · pendiente de revisión / Сохранено · ожидает проверки'};
- if(saved?.submitted)pending();
+ if(saved?.submitted)pending();if(saved?.assessment){showMark(saved.assessment.status==='correct');feedback.style.whiteSpace='pre-wrap';feedback.textContent=(saved.assessment.status==='correct'?'✓ ':'✗ ')+(saved.assessment.explanation||'')+(saved.assessment.correction?'\n'+saved.assessment.correction:'');}
  const save=b(block,'Guardar para revisión',async()=>{if(!input.value.trim()||!valid())return;const payload={value:input.value,submitted:true,saved_at:new Date().toISOString()};try{if(!owner)await context.progressService.saveDraft(uid,course.id,day,String(i),payload);if(!valid())return;remoteDrafts.set(day+':'+i,payload);pending()}catch{feedback.textContent='No se pudo sincronizar. Intenta de nuevo.'}});
  save.disabled=review;
  const check=b(block,'Comprobar con NIKA',async()=>{
