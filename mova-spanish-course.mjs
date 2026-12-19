@@ -1,5 +1,6 @@
 import { renderLessonTheory } from './mova-lesson-theory.mjs';
 import { createSpanishAnswerStorage } from "./mova-spanish-answer-storage.mjs?v=2";
+import { createNikaEvaluator, assessAnswer } from "./mova-answer-assessment.mjs?v=1";
 import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs";
 import { practiceHint } from "./mova-practice-hints.mjs";
 import { createSpanishPracticeContent } from "./mova-spanish-practice-content.mjs";
@@ -1442,7 +1443,44 @@ export function installSpanishCourse(context) {
           if (review && previous) reveal();
           const submit = createSpanishAnswerStorage({ spanishAnswerNormalizer, personal, review, valid, current, k, uid, ES_COURSE, d, preview, temp, f, context, answers, refresh });
           async function save(v) {
-            const result = await submit(v, expected);
+            let result;
+            const written = personal || kind === "write";
+            if (written && !review && String(v ?? "").trim()) {
+              try {
+                const evaluator = createNikaEvaluator({
+                  base: window.MovaBackend?.base,
+                  key: window.MovaBackend?.key,
+                  getSession: async () => (await context.client.auth.getSession()).data.session,
+                });
+                const grade = await assessAnswer({
+                  value: v,
+                  expected: expected ? [expected] : [],
+                  prompt: question || phrase || lesson.title,
+                  language: "es",
+                  level: lesson.level || "A1",
+                  openEnded: personal,
+                  evaluate: evaluator,
+                });
+                if (grade.status === "correct" || grade.status === "incorrect") {
+                  result = await submit(v, grade.status === "correct" ? [v] : ["__nika_marked_incorrect__"]);
+                  if (result.status === "saved" && valid()) {
+                    f.textContent = (grade.status === "correct" ? "✓ " : "✗ ") + (grade.explanation || (grade.status === "correct" ? "Respuesta válida" : "Revisa tu respuesta"));
+                    if (grade.correction) f.textContent += "\n" + grade.correction;
+                    f.style.whiteSpace = "pre-wrap";
+                  }
+                } else {
+                  result = await submit(v, expected);
+                  if (result.status === "saved" && valid()) {
+                    f.textContent = "◷ NIKA no pudo determinarlo con seguridad. Respuesta enviada para revisión.";
+                  }
+                }
+              } catch (error) {
+                f.textContent = "NIKA no está disponible; tu respuesta se comprobará con los criterios del ejercicio.";
+                result = await submit(v, expected);
+              }
+            } else {
+              result = await submit(v, expected);
+            }
             if (!valid() || bi !== i || ri !== j) return;
             if (result.status === "error") {
               f.textContent = "Не удалось сохранить. Повтори попытку.";
