@@ -1,4 +1,4 @@
-import { createNikaEvaluator, assessAnswer } from './mova-answer-assessment.mjs?v=1';
+import { createNikaEvaluator, assessAnswer } from './mova-answer-assessment.mjs?v=2';
 /** Синхронизация черновиков, прогресса русского курса и голосовых файлов. */
 export function installLearningSync(context){
 let draftChannel=null,draftEpoch=0,draftSending=false,loadingDrafts=false;
