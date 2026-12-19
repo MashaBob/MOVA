@@ -1,6 +1,9 @@
 // Convert standard Russian vocabulary questions without treating block completion as answers.
 export function convertRussianStandardBlock(block, vocabulary, day, blockIndex){
  const [title,type,...ids]=block;
+ if(type==='record'&&ids.length&&ids.every(id=>Number.isInteger(id)&&typeof vocabulary[id]?.[0]==='string')){
+  return [{kind:'recording',prompt:title,answer:'completed',prompts:ids.map(id=>vocabulary[id][0]),source:{day,block:blockIndex,question:0},requiresReview:true}];
+ }
  if(!['write','choice','listen','dict','order'].includes(type))throw Error('Unsupported legacy block '+day+':'+blockIndex+' ('+type+')');
  if(!ids.length)throw Error('Empty legacy block '+day+':'+blockIndex);
  return ids.map((id,question)=>{
