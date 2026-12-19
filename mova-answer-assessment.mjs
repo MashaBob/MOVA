@@ -34,3 +34,15 @@ export function createNikaEvaluator({base,key,getSession}={}){
   return data;
  };
 }
+
+/** Exact game targets use stable IDs, not language-model judgements. */
+export function matchesGameTarget(value, expected) {
+ return value != null && expected != null && value === expected;
+}
+/** An unordered collection must contain exactly the requested distinct items. */
+export function matchesGameCollection(values, expected) {
+ return Array.isArray(values) && Array.isArray(expected) &&
+ values.length === expected.length && new Set(values).size === values.length &&
+ new Set(expected).size === expected.length &&
+ expected.every(item => values.some(value => matchesGameTarget(value,item)));
+}
