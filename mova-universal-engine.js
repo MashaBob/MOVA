@@ -13,6 +13,7 @@ function validate(raw){
   if(l.section!==undefined&&!str(l.section,160))fail('Nombre de sección inválido');
   if(l.media!==undefined&&(!Array.isArray(l.media)||l.media.length>100||l.media.some(m=>!m||!['image','video','audio','pdf'].includes(m.kind)||!str(m.url,2048)||!/^https:\/\//i.test(m.url)||typeof m.caption!=='string'||m.caption.length>1000)))fail('Material multimedia inválido: usa URL HTTPS');
   if(l.grammar!==undefined&&!str(l.grammar))fail('Gramática inválida');
+  if(l.roundSize!==undefined&&(!Number.isInteger(l.roundSize)||l.roundSize<1||l.roundSize>50))fail('Lección '+(i+1)+': tamaño de ronda inválido (1–50)');
   if(l.vocabulary!==undefined&&(!Array.isArray(l.vocabulary)||l.vocabulary.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1]))))fail('Vocabulario inválido');
   if(l.dialogues!==undefined&&(!Array.isArray(l.dialogues)||l.dialogues.some(d=>!Array.isArray(d)||!d.length||d.some(v=>!Array.isArray(v)||!str(v[0])||!str(v[1])))))fail('Diálogos inválidos');
   if(l.nika!==undefined&&(!l.nika||!str(l.nika.instructions)||!str(l.nika.firstPrompt)))fail('Instrucciones NIKA inválidas');
@@ -51,5 +52,30 @@ function progress(rows,answers){
 function canOpen(day,rows,answers,preview=false){return Number.isInteger(day)&&rows.some(r=>r.day===day)}
 function locale(language){return language==='es'?'es-MX':language==='ru'?'ru-RU':language}
 function summarize(raw){const p=validate(raw);return {lessons:p.lessons.length,exercises:p.lessons.reduce((n,l)=>n+l.exercises.length,0),words:p.lessons.reduce((n,l)=>n+(l.vocabulary?.length||0),0),dialogues:p.lessons.reduce((n,l)=>n+(l.dialogues?.length||0),0)}}
-window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize});
+// Non-destructive pedagogical audit; legacy lessons remain readable.
+function auditLesson(l){
+ const missing=[];
+ if(!str(l.grammar))missing.push('grammar');
+ if(!l.vocabulary?.length)missing.push('vocabulary');
+ if((l.dialogues?.length||0)<10)missing.push('ten-dialogues');
+ const ex=l.exercises||[];
+ if(!ex.some(x=>x.stimulus?.kind==='text'))missing.push('reading');
+ if(!ex.some(x=>['audio','tts'].includes(x.stimulus?.kind)))missing.push('listening');
+ if(!ex.some(x=>['memory','matching','maze'].includes(x.kind)))missing.push('games');
+ if(new Set(ex.map(x=>x.kind)).size<3)missing.push('practice-variety');
+ if(!l.nika)missing.push('nika');
+ if(!ex.some(x=>x.kind==='dialogue-mission'))missing.push('mission');
+ return missing;
+}
+// Optional metadata is backward compatible with existing vocabulary pairs.
+function auditExtendedLesson(l){
+ const missing=auditLesson(l);
+ if(!l.vocabulary?.length||l.vocabulary.some(v=>!v[2]||!str(v[2].image,2048)||!/^https:\/\//i.test(v[2].image)))missing.push('card-images');
+ if(!l.vocabulary?.length||l.vocabulary.some(v=>!v[2]||!(v[2].tts===true||(str(v[2].audio,2048)&&/^https:\/\//i.test(v[2].audio)))))missing.push('card-audio');
+ if(!Number.isInteger(l.roundSize)||l.roundSize<1||l.roundSize>50)missing.push('practice-rounds');
+ if(!str(l.homework))missing.push('homework');
+ return missing;
+}
+function auditPackage(raw,{extended=false}={}){const p=validate(raw);return p.lessons.map((l,i)=>({day:i+1,missing:extended?auditExtendedLesson(l):auditLesson(l)}));}
+window.MovaUniversalEngine=Object.freeze({FORMAT,validate,validateRows,taskIdentity,progress,canOpen,locale,summarize,auditPackage});
 })();
