@@ -716,7 +716,7 @@ export function installSpanishCourse(context) {
           startSpanishTranslationGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, matchGame});
         }
         function memoryGame() {
-          startSpanishMemoryGame({gameStart, shuffle, lesson, e, gameBody, memory: (...args) => window.MovaSpecialExercises.memory(...args), getGameEpoch: () => gameEpoch, audio, recordGame, button, memoryGame});
+          startSpanishMemoryGame({gameStart, shuffle, lesson, e, gameBody, memory: (parent,options) => {const item='memory-board';const initial=context.progressService.newest(artifacts.get(d+':draft:'+item),review||preview?null:context.progressService.readDraft(uid,ES_COURSE,d,item))?.state;return window.MovaSpecialExercises.memory(parent,{...options,initial,onState:state=>{if(!review&&!preview&&valid())saveArtifact(d,'draft',item,{state,saved_at:new Date().toISOString()}).catch(()=>{});}});}, getGameEpoch: () => gameEpoch, audio, recordGame, button, memoryGame});
         }
         function soupGame() {
           startSpanishWordSearch({gameStart, shuffle, lesson, e, gameBody, gameGrid, button, recordGame, soupGame});
