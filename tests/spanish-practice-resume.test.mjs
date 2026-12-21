@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createSpanishNavigation} from '../mova-spanish-navigation.mjs';
 import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
 const course=readFileSync(new URL('../mova-spanish-course.mjs',import.meta.url),'utf8').replace(/\s+/g,'').replace(/\x22/g,String.fromCharCode(39)).replace(/,([)\]}])/g,'$1').replace(/;}/g,'}').replace(/\(([a-z])\)=>/g,'$1=>');
 test('Spanish practice restores the exact saved task and round for this learner and day',()=>{
  const artifacts=new Map([['2:practice:cursor',{block:1,round:2}]]);
@@ -27,11 +28,12 @@ test('Spanish practice does not use a fixed jump to exercise ten',()=>{
 
 test('navigation resumes practice only when ready and on practice page',()=>{
  const previous=globalThis.window, previousDocument=globalThis.document;
- const element=()=>({style:{},children:[],append(child){this.children.push(child)},textContent:''});
+ const element=()=>({style:{},children:[],attributes:{},append(...children){this.children.push(...children)},setAttribute(k,v){this.attributes[k]=v},textContent:''});
  globalThis.document={createElement:element};
- let selected=0,ready=false,starts=0;const buttons=[];const pages=Array(6).fill(null);
- globalThis.window={MovaLessonCore:{bindPageNavigation(p,b,n){assert.equal(n,selected);}}};
- try {const page=createSpanishNavigation({pages,menu:{querySelectorAll:()=>buttons,before(node){assert.equal(node.children.length,2)}},button:(m,t,click)=>buttons.push({t,click,style:{}}),day:1,review:false,getSelectedPage:()=>selected,setSelectedPage:n=>{selected=n},isPracticeReady:()=>ready,startPractice:()=>{starts++}});
+ let selected=0,ready=false,starts=0;const buttons=[];const pages=Array.from({length:6},element);
+ globalThis.window={};
+ runInNewContext(readFileSync(new URL('../mova-lesson-core.js',import.meta.url),'utf8'),{window:globalThis.window,document:globalThis.document});
+ try {const page=createSpanishNavigation({pages,menu:{querySelectorAll:()=>buttons,before(node){assert.equal(node.children.length,2)}},button:(m,t,click)=>buttons.push(Object.assign(element(),{t,click})),day:1,review:false,getSelectedPage:()=>selected,setSelectedPage:n=>{selected=n},isPracticeReady:()=>ready,startPractice:()=>{starts++}});
  assert.equal(buttons.length,6);page(3);assert.equal(starts,0);ready=true;page(2);assert.equal(starts,0);buttons[3].click();assert.equal(starts,1);assert.equal(selected,3);assert.match(buttons[3].textContent,/^✓ /);
  } finally {globalThis.window=previous;if(previousDocument===undefined)delete globalThis.document;else globalThis.document=previousDocument;}
 });

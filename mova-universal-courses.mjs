@@ -156,31 +156,50 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  const visibleKeys=[...orderedNodes.keys()].filter(k=>!orderedNodes.get(k).hidden).sort((a,b)=>teen?0:order.indexOf(groupFor(a))-order.indexOf(groupFor(b)));
  const groups=new Map();for(const key of visibleKeys){const group=groupFor(key);if(!groups.has(group))groups.set(group,orderedNodes.get(key));}
  const pager=e('div','',body);pager.style.cssText='display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0;flex-wrap:wrap';
- let currentGroup=null,currentKey=null;
+ let currentGroup=null,currentKey=null;let onGroupActivated=()=>{};
  const previousButton=b(pager,russian?'← Назад':'← Anterior',()=>move(-1));
  const counter=e('span','',pager);counter.setAttribute('aria-live','polite');
  const nextButton=b(pager,russian?'Далее →':'Siguiente →',()=>move(1));
  function move(delta){const keys=visibleKeys.filter(k=>groupFor(k)===currentGroup);const index=core.navigationIndex(keys.indexOf(currentKey),delta,keys.length);if(index===null)return;const key=keys[index];activateGroup(currentGroup,key);rememberPosition(day,key);core.scrollToExercise(orderedNodes.get(key));}
- const activateGroup=(group,preferred)=>{const keys=visibleKeys.filter(k=>groupFor(k)===group);currentGroup=group;currentKey=keys.includes(preferred)?preferred:keys[0];for(const key of visibleKeys){const node=orderedNodes.get(key);const active=key===currentKey;node.hidden=!active;node.style.display=active?'':'none';}const index=keys.indexOf(currentKey);pager.hidden=keys.length<=1;pager.style.display=keys.length<=1?'none':'flex';previousButton.disabled=index<=0;nextButton.disabled=index>=keys.length-1;counter.textContent=group==='exercises'?(russian?'Раунд ':'Ronda ')+(Math.floor(index/12)+1)+' / '+Math.ceil(keys.length/12)+' · '+(index%12+1)+' / '+Math.min(12,keys.length-Math.floor(index/12)*12):(russian?'Задание ':'Actividad ')+(index+1)+' / '+keys.length; if(currentKey)orderedNodes.get(currentKey).after(pager);};
+ const activateGroup=(group,preferred)=>{const keys=visibleKeys.filter(k=>groupFor(k)===group);currentGroup=group;currentKey=keys.includes(preferred)?preferred:keys[0];for(const key of visibleKeys){const node=orderedNodes.get(key);const active=key===currentKey;node.hidden=!active;node.style.display=active?'':'none';}const index=keys.indexOf(currentKey);pager.hidden=keys.length<=1;pager.style.display=keys.length<=1?'none':'flex';previousButton.disabled=index<=0;nextButton.disabled=index>=keys.length-1;counter.textContent=group==='exercises'?(russian?'Раунд ':'Ronda ')+(Math.floor(index/12)+1)+' / '+Math.ceil(keys.length/12)+' · '+(index%12+1)+' / '+Math.min(12,keys.length-Math.floor(index/12)*12):(russian?'Задание ':'Actividad ')+(index+1)+' / '+keys.length; if(currentKey)orderedNodes.get(currentKey).after(pager);onGroupActivated(group);};
  const gameKeys=visibleKeys.filter(k=>groupFor(k)==='games');if(gameKeys.length){const menu=e('div','',body);menu.style.cssText='display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0';const names={translation:russian?'Перевод':'Traducción',letters:russian?'Собери слово':'Forma la palabra',listen:russian?'Аудиоигра':'Juego de audio',memory:russian?'Memory':'Memoria',matching:russian?'Найди пары':'Parejas',soup:russian?'Суп из букв':'Sopa de letras',maze:'MOVA World',world:'MOVA World'};for(const key of gameKeys){const type=key.split(':')[0];const kind=type==='exercises'?lesson.exercises[Number(key.split(':')[1])]?.kind:type.replace('game-','');const button=b(menu,names[kind]||kind,()=>{activateGroup('games',key);rememberPosition(day,key);});button.style.cssText='min-height:48px;white-space:normal';}const refreshMenu=()=>{menu.style.display=currentGroup==='games'?'grid':'none';if(currentGroup==='games'&&currentKey)orderedNodes.get(currentKey).before(menu);};const observer=new MutationObserver(refreshMenu);for(const key of gameKeys)observer.observe(orderedNodes.get(key),{attributes:true,attributeFilter:['hidden']});refreshMenu();}
  const initialGroup=resumeBlock&&visibleKeys.includes(resumeBlock)?groupFor(resumeBlock):groups.keys().next().value;
  activateGroup(initialGroup,resumeBlock);if(!remote&&currentKey)rememberPosition(day,currentKey);
  nav.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:8px;margin:12px 0 20px;align-items:stretch';
- const progressKey='mova-section-progress:'+uid+':'+course.id+':'+day;
  const progressUser=student||uid;
- let viewed={};try{viewed=JSON.parse(localStorage.getItem(progressKey)||'{}')||{}}catch{}
- const serverProgress=await context.client.from('mova_section_progress').select('section_key').eq('user_id',progressUser).eq('course_id',course.id).eq('day',day);
- if(!valid()||Number(select.value)!==day||!nav.isConnected)return;
- if(!serverProgress.error)for(const row of serverProgress.data||[])viewed[row.section_key]=true;
- const progressWrap=e('div','',body);progressWrap.style.cssText='margin:8px 0 14px;padding:12px 14px;border:1px solid #b9e7ee;border-radius:14px;background:#f5fcfd;order:-1';
- nav.after(progressWrap);
- const progressLabel=e('p','',progressWrap);progressLabel.style.cssText='font-size:13px;font-weight:700;margin:0 0 8px;color:#087fae';
- const progressTrack=e('div','',progressWrap);progressTrack.style.cssText='height:8px;border-radius:20px;background:#d9eff2;overflow:hidden';
- const progressFill=e('i','',progressTrack);progressFill.style.cssText='display:block;height:100%;width:0;background:linear-gradient(90deg,#087fae,#27c5ce);border-radius:20px;transition:width .25s';
- const updateSectionProgress=()=>{const count=[...groups.keys()].filter(k=>viewed[k]).length,total=groups.size;progressLabel.textContent=(course.language==='ru'?'Прогресс разделов · ':'Progreso de secciones · ')+count+'/'+total+(course.language==='ru'?' просмотрено':' vistas');progressFill.style.width=(total?count/total*100:0)+'%';};
- let navIndex=0;for(const [group,node] of groups){const number=String(++navIndex).padStart(2,'0');const btn=b(nav,(viewed[group]?'✓ ':'○ ')+number+' · '+(labels[group]||group),async()=>{for(const tab of nav.querySelectorAll(':scope > button'))core.setNavigationCurrent(tab,tab===btn);viewed[group]=true;try{localStorage.setItem(progressKey,JSON.stringify(viewed))}catch{}btn.textContent='✓ '+number+' · '+(labels[group]||group);btn.style.background='#e2f8f2';btn.style.borderColor='#73cdb1';updateSectionProgress();rememberPosition(day,[...orderedNodes].find(([,n])=>n===node)?.[0]||null);activateGroup(group);core.scrollToExercise(node);if(!review){const saved=await context.client.from('mova_section_progress').upsert({user_id:progressUser,course_id:course.id,day,section_key:group,viewed_at:new Date().toISOString()},{onConflict:'user_id,course_id,day,section_key'});if(saved.error&&valid())status.textContent='No se pudo sincronizar el progreso. Se conservará localmente hasta reintentar.'}});btn.style.cssText='font-size:13px;min-height:42px;padding:8px 12px;border-radius:12px;white-space:normal;border:1px solid #c9e8ef;background:#fff';if(viewed[group]){btn.style.background='#e2f8f2';btn.style.borderColor='#73cdb1'}btn.setAttribute('aria-current',initialGroup===group?'step':'false');node.style.scrollMarginTop='90px';}
+ const progressKey='mova-section-progress:'+progressUser+':'+course.id+':'+day;
+ const sectionProgress=core.createSectionProgress(()=>[...groups.keys()]);
+ try{const saved=JSON.parse(localStorage.getItem(progressKey)||'{}');sectionProgress.merge(Object.keys(saved||{}).filter(k=>saved[k]===true));}catch{}
+ const serverProgress=await core.readSectionViews(context.client,{userId:progressUser,courseId:course.id,day});
+ const sectionCurrent=()=>valid()&&Number(select.value)===day&&nav.isConnected;
+ if(!sectionCurrent())return;
+ if(!serverProgress.error)sectionProgress.merge((serverProgress.data||[]).map(row=>row.section_key));
+ const sectionMeter=core.createSectionMeter({heading:course.language==='ru'?'Прогресс разделов · ':'Progreso de secciones · ',suffix:course.language==='ru'?' просмотрено':' vistas'});
+ nav.after(sectionMeter.root);
+ const tabs=new Map();
+ let navIndex=0;
+ for(const [group,node] of groups){
+  const label=String(++navIndex).padStart(2,'0')+' · '+(labels[group]||group);
+  const btn=b(nav,label,()=>{if(!sectionCurrent())return;activateGroup(group);rememberPosition(day,[...orderedNodes].find(([,n])=>n===node)?.[0]||null);core.scrollToExercise(node)});
+  btn.style.cssText='font-size:13px;min-height:42px;padding:8px 12px;border-radius:12px;white-space:normal;border:1px solid #c9e8ef;background:#fff';
+  tabs.set(group,{btn,label});node.style.scrollMarginTop='90px';
+ }
+ function updateSectionProgress(){sectionMeter.update(sectionProgress);for(const [group,{btn,label}] of tabs)core.renderSectionButton(btn,{label,viewed:sectionProgress.has(group),active:group===currentGroup})}
+ let lastGroup=null;
+ onGroupActivated=group=>{
+  if(!sectionCurrent()||!groups.has(group))return;
+  const changed=group!==lastGroup;lastGroup=group;
+  if(personal){
+   sectionProgress.mark(group);
+   if(changed){
+    try{localStorage.setItem(progressKey,JSON.stringify(Object.fromEntries(sectionProgress.values().map(k=>[k,true]))))}catch{}
+    Promise.resolve(core.saveSectionView(context.client,{userId:progressUser,courseId:course.id,day,key:group})).then(({error})=>{if(error&&sectionCurrent())status.textContent='No se pudo sincronizar el progreso. Se conservará localmente hasta reintentar.'}).catch(()=>{if(sectionCurrent())status.textContent='No se pudo sincronizar el progreso. Se conservará localmente hasta reintentar.'});
+   }
+  }
+  updateSectionProgress();
+ };
  window.MovaLessonUI?.attach(nav,day,{review,language:course.language,totalDays:course.total_days,showEditor:false});
- updateSectionProgress();
+ onGroupActivated(currentGroup);
 
  const continueButton=b(body,course.title==='Español Teens'?'Siguiente actividad →':'Siguiente lección →',()=>{const index=visibleKeys.indexOf(currentKey);if(index>=0&&index<visibleKeys.length-1){const key=visibleKeys[index+1],group=groupFor(key);activateGroup(group,key);rememberPosition(day,key);core.scrollToExercise(orderedNodes.get(key));return;}if(day<course.total_days){if(engine.canOpen(day+1,l.data,answers,owner)){draw(day+1).catch(err=>{if(valid())status.textContent=err.message||'Error al cargar curso'});}else{status.textContent='Completa las actividades obligatorias de esta misión para desbloquear la siguiente.';refresh();}}else{status.textContent='¡Has llegado al final del contenido disponible!';}});
  continueButton.style.setProperty('background','#087f9c','important');continueButton.style.setProperty('color','#fff','important');continueButton.style.setProperty('opacity','1','important');continueButton.style.setProperty('border-color','#087f9c','important');continueButton.style.setProperty('box-shadow','none','important');continueButton.style.setProperty('min-height','48px','important');

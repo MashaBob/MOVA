@@ -30,3 +30,37 @@ New courses should use course_id and language, data-defined exercises, a shared 
 
 ## Canonical course inventory and content lookup
 Use public.courses as the catalogue and publication flag source. For database-backed courses, always join public.mova_language_lessons on course_id and count distinct day values; inspect content.format, exercises, vocabulary and dialogues before judging readiness. The legacy public.lessons table is not authoritative for universal courses; an empty result there does not mean a course is empty. Russian legacy static content must be checked in its existing adapters as well. Preserve all course IDs and task indexes. Do not publish solely on a row count: validate content and renderer compatibility first. Realtime synchronization must cover all course IDs, not a language-specific allowlist. Existing tables remain intact until an audited migration is complete.
+
+## Stage 1 — shared section navigation and basic exercise controls
+The existing `MovaLessonCore` is the canonical implementation, not another parallel
+engine. All four active section-navigation paths (Russian day 1, Russian day 2–30,
+Spanish A1 and universal courses such as Mexican Spanish) now use:
+- `createSectionProgress`, `createSectionMeter`, `renderSectionButton` for section
+  identities, progress state, labels, current-section state and visual feedback.
+- `readSectionViews`, `saveSectionView` for the same section-progress database
+  contract. Numeric legacy IDs and named universal section IDs remain unchanged.
+- `renderPracticeInput` for common written and multiple-choice exercises in the
+  Russian standard/early renderers as well as Spanish and universal practice.
+  Legacy Russian answer validation, draft storage, prompt/option content and task
+  indexes remain in their adapters. Enter/Check use a single keyboard binding.
+
+Mexican Spanish uses the universal course path; switching its sections via pager
+or Continue now updates the selected tab and viewed status. Universal review
+mode reads the reviewed student's cache and does not write section progress.
+No schema migration, content rewrite or student data deletion is required.
+
+### Remaining migration work
+1. Convert Russian day 1 and special exercise types to shared controls, with
+   fixtures preserving accepted answers, completion criteria and draft identities.
+2. Extract common exercise session/renderer orchestration from the Russian,
+   Spanish and universal controllers. Keep language-specific content, locale,
+   and legacy data identifiers in adapters, not duplicated UI logic.
+3. Unify lesson audio, recording, game feedback, results and persistence adapters
+   where contracts match; verify migration/compatibility before changing keys.
+4. Run the authenticated browser acceptance checklist from the developer runbook
+   on Russian, Spanish and Mexican Spanish (including reload, mobile, owner review,
+   offline and account isolation) before merging to staging/production.
+
+Regression tests: `node --test tests/*.test.mjs`, including
+`shared-section-progress.test.mjs` and `shared-practice-controls.test.mjs`.
+This stage does not constitute a complete end-to-end single renderer.
