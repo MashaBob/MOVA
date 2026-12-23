@@ -57,7 +57,14 @@ window.movaOpenStudentPortal=async function(student,name,preferred){
  const valid=()=>panel.isConnected&&panel.classList.contains('active')&&uid===context.currentUser&&window.movaStaffRole==='owner';
  const back=add('button','← Mis alumnos');back.onclick=()=>show('admin');
  add('h2','Vista pedagógica · '+name);add('p',lang==='ru'?'Aprende ruso':'Aprende español');
- const account=add('p','Consultando suscripción…'),status=add('p','Consultando progreso…'),open=add('button','Abrir lección del alumno');open.onclick=()=>lang==='es'?context.openSpanish(student,name):openLegacyRussian(student,name,'ru');
+ const account=add('p','Consultando suscripción…'),status=add('p','Consultando progreso…'),open=add('button','Abrir lección del alumno');const picker=add('select','');picker.setAttribute('aria-label','Curso del alumno');open.disabled=true;
+ const [catalog,activity]=await Promise.all([context.client.from('courses').select('*').eq('published',true).eq('language',lang),context.client.from('mova_language_artifacts').select('course_id,updated_at').eq('user_id',student).eq('kind','resume').order('updated_at',{ascending:false}).limit(100)]);
+ if(!valid())return;
+ const courses=catalog.data||[];if(catalog.error||!courses.length){status.textContent='No se pudo cargar el catálogo del alumno';return;}
+ for(const course of courses){const option=add('option',course.title,picker);option.value=course.id;}
+ const recent=(activity.data||[]).find(row=>courses.some(course=>course.id===row.course_id));if(recent)picker.value=recent.course_id;else picker.selectedIndex=-1;
+ open.disabled=!picker.value;picker.onchange=()=>{open.disabled=!picker.value;};
+ open.onclick=()=>{const course=courses.find(c=>c.id===picker.value);if(!valid()||!course)return;if(course.id==='cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb')return context.openSpanish(student,name);if(course.id==='f2ed520b-e3e5-4401-b695-0e5ac4495eb8')return openLegacyRussian(student,name,'ru');return context.openUniversalCourse(course,student);};
  const details=add('div','');let selected=null,seq=0;
  const course=lang==='ru'?'f2ed520b-e3e5-4401-b695-0e5ac4495eb8':null;
  async function refresh(){const run=++seq;const [m,w,d,b]=await Promise.all([context.client.from('mova_student_memberships').select('access_type,subscription_until,active').eq('user_id',student).maybeSingle(),context.client.from('mova_nika_wallets').select('plan,period_end,allowance_seconds,used_seconds').eq('user_id',student).maybeSingle(),lang==='ru'?context.client.from('mova_exercise_drafts').select('day_number,field_key,value,updated_at').eq('user_id',student).order('updated_at',{ascending:false}).limit(500):Promise.resolve({data:[]}),lang==='ru'?context.client.from('mova_completed_blocks').select('day_number,block_number').eq('user_id',student).limit(1000):Promise.resolve({data:[]})]);if(!valid()||run!==seq)return;
