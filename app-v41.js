@@ -386,7 +386,7 @@ window.movaRegisterAudio?.([...W.map(w=>w[0]),...D.map(d=>d.map(j=>W[j][0]))]);
 const names=window.MovaRussianData[1].names;
 window.MovaDay1MainTasks=names;
 const key='mova-day1-v3';let S;try{S=JSON.parse(localStorage.getItem(key))||{}}catch{S={}};S.done??={};S.errors??={};S.correct??=0;S.wrong??=0;S.voice??=0;S.listening??=0;S.current??=0;S.seen??={};
-let reportAccount=null,reportHydrated=false;const persist=()=>{const uid=window.movaVoiceAccount?.();if(uid&&uid===reportAccount&&reportHydrated)window.movaGameSave?.('day1-report-v1',S);};function hydrateDay1Report(){const uid=window.movaVoiceAccount?.();if(uid!==reportAccount){reportAccount=uid;reportHydrated=false;S={done:{},errors:{},correct:0,wrong:0,voice:0,listening:0,current:0,seen:{}};}if(!uid)return;const raw=window.movaGameRead?.('day1-report-v1');if(raw&&!reportHydrated){try{const savedReport=JSON.parse(raw);if(savedReport&&typeof savedReport==='object'){S={...S,...savedReport};reportHydrated=true;}}catch{}}const blocks=window.movaRussianRestoredBlocks?.(1);if(Array.isArray(blocks)){for(const n of blocks)S.done[n]=true;reportHydrated=true;}if(activeDay===1&&activeCourse===0&&root?.querySelector('#d1report')){root.querySelector('#d1progress').textContent=Object.keys(S.done).length+' / 17';root.querySelector('#d1bar').value=Object.keys(S.done).length;root.querySelector('#d1report').textContent='Bloques completados: '+Object.keys(S.done).length+'/17 · '+(raw?'Respuestas correctas: '+S.correct+' · Intentos incorrectos: '+S.wrong:'Detalle histórico de respuestas correctas e intentos no disponible.');}}window.addEventListener('mova-progress-synced',hydrateDay1Report);window.addEventListener('mova-game-restore',hydrateDay1Report);
+let reportAccount=null,reportHydrated=false;const persist=()=>{const uid=window.movaVoiceAccount?.();if(uid&&uid===reportAccount&&reportHydrated)window.movaGameSave?.('day1-report-v1',S);};function hydrateDay1Report(){const uid=window.movaVoiceAccount?.();if(uid!==reportAccount){reportAccount=uid;reportHydrated=false;S={done:{},errors:{},correct:0,wrong:0,voice:0,listening:0,current:0,seen:{}};}if(!uid)return;const raw=window.movaGameRead?.('day1-report-v1');if(raw&&!reportHydrated){try{const savedReport=JSON.parse(raw);if(savedReport&&typeof savedReport==='object'){S={...S,...savedReport};reportHydrated=true;}}catch{}}const blocks=window.movaRussianRestoredBlocks?.(1);if(Array.isArray(blocks)){for(const n of blocks)S.done[n]=true;reportHydrated=true;}if(activeDay===1&&activeCourse===0&&root?.querySelector('#d1report')){const result=dayOneResult();root.querySelector('#d1report').textContent='Bloques completados: '+result.done+'/'+result.total+' · '+(raw?'Respuestas correctas: '+S.correct+' · Intentos incorrectos: '+S.wrong:'Detalle histórico de respuestas correctas e intentos no disponible.');}}window.addEventListener('mova-progress-synced',hydrateDay1Report);window.addEventListener('mova-game-restore',hydrateDay1Report);
 const norm=s=>s.toLowerCase().replace(/ё/g,'е').replace(/[^\p{L}\p{N} ]/gu,'').replace(/\s+/g,' ').trim();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let root,stage,rate=1,volume=1,token=0,recognition,showResults;
@@ -396,8 +396,15 @@ const nativeSpeak=window.speechSynthesis ? window.speechSynthesis.speak.bind(win
 const button=(label,fn,parent=stage)=>window.MovaLessonCore.b(parent,label,fn);
 const say=(text,parent=stage)=>button('🔊 Escuchar',()=>audio(text),parent);
 const p=(text,parent=stage)=>{const e=document.createElement('p');e.textContent=text;parent.append(e);return e};
-function report(){root.querySelector('#d1progress').textContent=Object.keys(S.done).length+' / 17 · '+Math.round(Object.keys(S.done).length/17*100)+'%';root.querySelector('#d1bar').value=Object.keys(S.done).length;root.querySelector('#d1report').textContent='Bloques completados: '+Object.keys(S.done).length+'/17 · Respuestas correctas registradas en este informe: '+S.correct+' · Intentos incorrectos: '+S.wrong+' · Comprensión auditiva: '+S.listening+' · Frases reconocidas por voz: '+S.voice+' · Vocabulario revisado: '+Object.keys(S.seen).length+'/'+W.length+'. Repasa: '+(Object.keys(S.errors).sort((a,b)=>S.errors[b]-S.errors[a]).slice(0,4).join(' · ')||'sin dificultades registradas');persist()}
-function complete(){if(stage.dataset.completed==='yes')return;stage.dataset.completed='yes';S.done[S.current]=true;report();p('✓ Actividad completada.');if(Object.keys(S.done).length===17&&!S.finished){S.finished=true;saved.progress=Math.max(saved.progress,3);saved.streak=(saved.streak||0)+1;save();persist()}if(S.current<16){const b=button('Continuar →',()=>{open(S.current+1);stage.scrollIntoView({block:'start'})});b.style.cssText='display:block;width:100%;padding:16px;background:#087fae;color:white;border:0;border-radius:14px;font-weight:700'}else button('Ver resultados',()=>showResults())}
+function dayOneResult(){
+ const core=window.MovaLessonCore;
+ const state=core.createProgressState({count:names.length,isComplete:i=>!!S.done[i]});
+ const result=core.renderLessonResult(root.querySelector('#d1progress'),state.snapshot());
+ root.querySelector('#d1bar').value=result.done;
+ return result;
+}
+function report(){const result=dayOneResult();root.querySelector('#d1report').textContent='Bloques completados: '+result.done+'/'+result.total+' · Respuestas correctas registradas en este informe: '+S.correct+' · Intentos incorrectos: '+S.wrong+' · Comprensión auditiva: '+S.listening+' · Frases reconocidas por voz: '+S.voice+' · Vocabulario revisado: '+Object.keys(S.seen).length+'/'+W.length+'. Repasa: '+(Object.keys(S.errors).sort((a,b)=>S.errors[b]-S.errors[a]).slice(0,4).join(' · ')||'sin dificultades registradas');persist();return result}
+function complete(){if(stage.dataset.completed==='yes')return;stage.dataset.completed='yes';S.done[S.current]=true;const result=report();p('✓ Actividad completada.');if(result.finished&&!S.finished){S.finished=true;saved.progress=Math.max(saved.progress,3);saved.streak=(saved.streak||0)+1;save();persist()}if(S.current<16){const b=button('Continuar →',()=>{open(S.current+1);stage.scrollIntoView({block:'start'})});b.style.cssText='display:block;width:100%;padding:16px;background:#087fae;color:white;border:0;border-radius:14px;font-weight:700'}else button('Ver resultados',()=>showResults())}
 const russianHintAttempts=new WeakMap();
 function mark(ok,word,feedback,listen=false){if(ok){russianHintAttempts.delete(feedback);S.correct++;if(listen)S.listening++;feedback.textContent='✓ Correcto.'}else{S.wrong++;S.errors[word]=(S.errors[word]||0)+1;const previous=russianHintAttempts.get(feedback);const count=previous?.word===word?previous.count+1:1;russianHintAttempts.set(feedback,{word,count});const translation=W.find(w=>w[0]===word)?.[1];const hint=listen||S.current===1?['Presta atención al sonido inicial y a las sílabas acentuadas.','Compara el inicio y el final de la grabación con las opciones.']:S.current===4?['Las letras deben formar una palabra rusa completa.','Comprueba el orden de las letras con el modelo.']:['Identifica si la expresión sirve para saludar, despedirse, presentarse o responder.','Compara la función de la expresión con la situación del ejercicio.'];feedback.textContent=count>=3?'Respuesta de referencia: '+word+(translation?' · '+translation:'')+'. '+hint[1]:'Pista: '+hint[count-1]}report()}
 function rounds(items,draw){
@@ -476,7 +483,19 @@ case 1: rounds(pick,(i,next)=>{
  const options=mix([i,...mix(pick.filter(j=>j!==i)).slice(0,2)].map(j=>W[j][2]+' '+W[j][1]));
  choices('Elige el significado.',options,W[i][2]+' '+W[i][1],W[i][0],next,false,'Continuar');
 });break;
-case 2: {let selected=null,matched=new Set();const f=p('Selecciona ruso y después su traducción.');const a=document.createElement('div'),b=document.createElement('div');stage.append(a,b);const draw=()=>{a.innerHTML='';b.innerHTML='';const batch=pick.filter(i=>!matched.has(i)).slice(0,3);batch.forEach(i=>button(W[i][0],()=>{selected=i;f.textContent=W[i][0]},a));mix(batch).forEach(i=>button(W[i][1],()=>{if(selected===null)return;mark(selected===i,W[i][0],f);if(selected===i){matched.add(i);f.textContent='Parejas: '+matched.size+'/'+pick.length;selected=null;if(matched.size===pick.length){a.innerHTML='';b.innerHTML='';complete()}else draw()}else selected=null},b))};draw();break}
+case 2: {
+ const feedback=p('Selecciona ruso y después su traducción.');
+ feedback.setAttribute('role','status');
+ const grid=window.MovaLessonCore.e('div','',stage);
+ window.MovaSpecialExercises.matching(grid,{
+  pairs:pick.map(i=>W[i]),batchSize:3,clearOnMiss:true,
+  onSelect:i=>{feedback.textContent=W[pick[i]][0]},
+  onAttempt:(ok,i)=>mark(ok,W[pick[i]][0],feedback),
+  onMatch:ids=>{feedback.textContent='Parejas: '+ids.length+'/'+pick.length},
+  onFinish:complete
+ });
+ break;
+}
 case 3: rounds(pick,(i,next)=>choices(W[i][2]+' '+W[i][1],mix([i,...mix(pick.filter(j=>j!==i)).slice(0,2)].map(j=>W[j][0])),W[i][0],W[i][0],next));break;
 case 4: rounds(['Привет','Пока','Анна','Очень','Зовут'],(w,next)=>{p('Modelo: '+w);order([...w],next,w)});break;
 case 5: rounds([0,2,3,4,5,9,10,11,13,14,15],(i,next)=>{p(W[i][0]);say(W[i][0]);voice(W[i][0],next)});break;

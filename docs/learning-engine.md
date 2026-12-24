@@ -82,11 +82,38 @@ dictation, Spanish practice, Mexican Spanish games, retry, resume and review.
 Recording checks use simulated microphone events and in-memory storage.
 Production login, real devices and the live database need separate acceptance tests.
 
+## Stage 3 — games, lesson results and resume
+
+`MovaSpecialExercises.matching` uses the original row index as the pair ID.
+Russian day one retains the three-pair guided round and the fixed order and
+`game-day1-pairs` draft in additional practice. Universal matching and flashcards
+can replay in place after completion. A failed completion can retry saving.
+Translation, listening and letter games share `mova-vocabulary-game.mjs`.
+They still record `translation`, `listen` and `letters` with the same round limits.
+
+The shared progress snapshot counts only defined tasks. `renderLessonResult`
+displays the activity count and `renderGameResults` lists optional scores
+separately. Russian activities retain their day-specific denominators. Spanish
+lesson results require every round of each block, while course progress counts
+individual rounds. The final exam has one round per task. Universal lessons use
+the original exercise index, including required games. The new `results:0`
+section is outside the exercise array and does not change content or grading.
+
+`createProgressService` caches the current position before writing the existing
+resume artifact. Writes are serialized by learner and course. A course adapter
+validates restored positions and review mode only uses the reviewed learner's
+remote data. Russian day changes still save legacy drafts. Spanish and universal
+courses also check learner, course, task and timestamp on incoming answers.
+
+The browser test exercises replay, interrupted saves, restoration of Spanish
+results, and changes delivered through simulated realtime callbacks. The
+database and device checks in the release checklist remain separate.
+
 ### Remaining migration work
 
-1. Migrate remaining special activities such as matching games and
-   conversation where their scoring and completion criteria align.
-2. Share exercise session orchestration, results and persistence where possible.
-   Preserve course-specific content, accepted answers and storage identities.
+1. Share the remaining conversation, world mission and exam controls where
+   their completion rules align. Preserve certificate checks and review access.
+2. Keep consolidating lesson session management and offline retries without
+   changing saved task identifiers.
 3. Run the authenticated acceptance checklist in the developer runbook before
    release, including cross-device sync, mobile audio, offline and owner review.

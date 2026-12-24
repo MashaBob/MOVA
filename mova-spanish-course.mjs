@@ -6,12 +6,13 @@ import { createSpanishPracticeContent } from "./mova-spanish-practice-content.mj
 import { createSpanishVocabulary } from "./mova-spanish-vocabulary.mjs";
 import { createSpanishDialogues } from "./mova-spanish-dialogues.mjs";
 import { createSpanishLessonEditor } from "./mova-spanish-lesson-editor.mjs";
-import { createSpanishLessonState } from './mova-spanish-lesson-state.mjs';
-import { startSpanishListenGame } from "./mova-spanish-listen-game.mjs";
-import { startSpanishLettersGame } from "./mova-spanish-letters-game.mjs";
+import { createSpanishLessonState, spanishProgress, isSpanishTask } from './mova-spanish-lesson-state.mjs?v=2';
+import { applyAnswerUpdate } from './mova-progress-service.mjs?v=2';
+import { startSpanishListenGame } from "./mova-spanish-listen-game.mjs?v=2";
+import { startSpanishLettersGame } from "./mova-spanish-letters-game.mjs?v=2";
 import { startSpanishWordSearch } from "./mova-spanish-word-search.mjs";
 import { startSpanishMemoryGame } from "./mova-spanish-memory-game.mjs";
-import { startSpanishTranslationGame } from "./mova-spanish-translation-game.mjs";
+import { startSpanishTranslationGame } from "./mova-spanish-translation-game.mjs?v=2";
 import { createSpanishGameGrid } from "./mova-spanish-game-grid.mjs";
 import { refreshSpanishGameBadges } from "./mova-spanish-game-badges.mjs";
 import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.mjs";
@@ -20,7 +21,7 @@ import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
 import { createSpanishNavigation } from "./mova-spanish-navigation.mjs?v=5";
 import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs?v=2";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
-import { norm, counts, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
+import { norm, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
 import {
   spanishWorldScenes,
   spanishWorldDays,
@@ -122,7 +123,7 @@ export function installSpanishCourse(context) {
         window.MovaLearningStore.create(context.client).readAll("answers", {
           userId: student || uid,
           courseId: ES_COURSE,
-          columns: "day,task,answer,correct",
+          columns: "day,task,answer,correct,updated_at",
           isCurrent: valid,
         }),
       ]);
@@ -149,7 +150,7 @@ export function installSpanishCourse(context) {
         window.MovaLearningStore.create(context.client).readAll("artifacts", {
           userId: student || uid,
           courseId: ES_COURSE,
-          columns: "day,kind,item,payload",
+          columns: "day,kind,item,payload,updated_at",
           isCurrent: valid,
         }),
         window.MovaLearningStore.create(context.client)
@@ -189,28 +190,30 @@ export function installSpanishCourse(context) {
         });
       }
 
-      const { lessonState, blockDone, completed, nextDay } = createSpanishLessonState({ core: window.MovaLessonCore, answers, lessons: l.data });
+      const { completed, nextDay } = createSpanishLessonState({ core: window.MovaLessonCore, answers, lessons: l.data });
       const dayList = e("div", "", program);
       dayList.className = "mova-spanish-day-list";
       const body = e("div", "", content);
       const dayButtons = new Map();
-      const resumeRows = [...artifacts.entries()].filter(([key,value]) => key.endsWith(":resume:location") && value?.saved_at);
-      resumeRows.sort((a,b)=>String(b[1].saved_at).localeCompare(String(a[1].saved_at)));
-      const latest = resumeRows[0];
-      let selectedDay = latest && l.data.some(x=>x.day===Number(latest[0].split(":")[0])) ? Number(latest[0].split(":")[0]) : review || preview ? 1 : nextDay();
+      const latest = context.progressService.resolve(student||uid,ES_COURSE,artResult.data,{
+        includeLocal: !review&&!preview,
+        accept: p=>l.data.some(x=>x.day===p.day)&&Number.isInteger(p.page)&&p.page>=0&&p.page<=8,
+      });
+      if(latest)artifacts.set(latest.day+":resume:location",latest);
+      let selectedDay = latest?.day??(review||preview?1:nextDay());
       const readLocation = day => artifacts.get(day + ":resume:location") || {};
       let selectedPage = Math.max(0,Math.min(8,Number(readLocation(selectedDay).page)||0));
       let keepPos = Math.max(0,Number(readLocation(selectedDay).card)||0),
         keepDialog = Math.max(0,Number(readLocation(selectedDay).dialog)||0);
-      let locationWrites = Promise.resolve();
+      let refreshActiveLesson=()=>{};
       let applyingRemoteLocation=false;
-      let latestLocationStamp=latest?.[1]?.saved_at||'';
+      let latestLocationStamp=latest?.saved_at||'';
       function persistLocation(day) {
         if (review || preview || applyingRemoteLocation || !valid()) return;
         const payload = context.progressService.snapshot(day,"page:"+selectedPage,{page:selectedPage,card:keepPos,dialog:keepDialog});
         artifacts.set(day+":resume:location",payload);
         latestLocationStamp=payload.saved_at;
-        locationWrites=locationWrites.catch(()=>{}).then(()=>context.progressService.save(uid,ES_COURSE,payload)).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
+        context.progressService.save(uid,ES_COURSE,payload).catch(()=>{if(valid())status.textContent="No se pudo guardar la posición.";});
       }
       function chooseDay(day) {
         if (!valid() || !dayButtons.has(day)) return;
@@ -220,27 +223,19 @@ export function installSpanishCourse(context) {
         selectedPage = day === 30 ? 3 : Math.max(0,Math.min(8,Number(saved.page)||0));
         selectedDay = day;
         draw(day);
-        persistLocation(day);
         if (matchMedia("(max-width:900px)").matches) program.open = false;
       }
       program.open = !matchMedia("(max-width:900px)").matches;
       const refresh = () => {
+        const progress=spanishProgress(answers,l.data);
+        const finished=[...progress.lessons.values()].filter(x=>x.finished).length;
         status.textContent =
           (review ? "Solo lectura · " : preview ? "Vista previa · " : "") +
-          Math.floor(
-            ([...answers.values()].filter((x) => x.correct).length /
-              counts.reduce((a, b, i) => a + b * rounds(i + 1), 0)) *
-              100,
-          ) +
-          "% · " +
-          l.data.filter((x) => completed(x.day)).length +
-          "/" +
-          l.data.length +
-          " lecciones";
+          context.progressService.percent(progress.done,progress.total) + "% · " +
+          finished + "/" + l.data.length + " lecciones";
         for (const [d, item] of dayButtons) {
           item.button.disabled = false;
-          const total=count(d)*rounds(d);let done=0;for(let i=0;i<count(d);i++)for(let j=0;j<rounds(d);j++)if(answers.get(d+":"+taskKey(d,i,j))?.correct)done++;
-          const complete=total>0&&done===total;
+          const {total,done,finished:complete}=progress.lessons.get(d);
           const marker=item.button.querySelector("b");if(marker){marker.textContent=complete?"✓":String(d);marker.style.background=complete?"#16734a":"";}
           item.progress.textContent=complete?"100% · Completado":(total?Math.floor(done/total*100):0)+"%";
           item.button.classList.toggle("active", d === selectedDay);
@@ -267,15 +262,26 @@ export function installSpanishCourse(context) {
       }).on("postgres_changes",{event:"*",schema:"public",table:"mova_language_artifacts",filter:"user_id=eq."+(student||uid)},event=>{
         const row=event.new;if(!valid()||preview||row?.user_id!==(student||uid)||row.course_id!==ES_COURSE)return;
         if(row.kind==="resume"&&row.item==="location"){
-          const p=row.payload,key=row.day+":resume:location";
-          if(!p||typeof p.saved_at!=="string"||!Number.isInteger(p.page)||p.page<0||p.page>8||!dayButtons.has(row.day)||artifacts.get(key)?.saved_at>=p.saved_at)return;
+          const key=row.day+":resume:location";
+          const p=context.progressService.resolve(student||uid,ES_COURSE,[row],{
+            includeLocal:false,accept:v=>Number.isInteger(v.page)&&v.page>=0&&v.page<=8&&dayButtons.has(v.day),
+          });
+          if(!p||Date.parse(artifacts.get(key)?.saved_at)>=Date.parse(p.saved_at))return;
           artifacts.set(key,p);
-          if(review||owner||p.saved_at<=latestLocationStamp)return;
+          if(review||owner||Date.parse(p.saved_at)<=Date.parse(latestLocationStamp))return;
+          context.progressService.cache(uid,ES_COURSE,p);
           latestLocationStamp=p.saved_at;
           const card=Math.max(0,Number(p.card)||0),dialog=Math.max(0,Number(p.dialog)||0);
           if(row.day===selectedDay&&selectedPage===p.page&&keepPos===card&&keepDialog===dialog)return;
           applyingRemoteLocation=true;
           try{selectedPage=p.page;keepPos=card;keepDialog=dialog;draw(row.day)}finally{applyingRemoteLocation=false}
+          return;
+        }
+        if(row.kind==="game"&&row.payload){
+          const key=row.day+":game:"+row.item;
+          if(artifacts.get(key)?.saved_at>row.payload.saved_at)return;
+          artifacts.set(key,row.payload);
+          if(row.day===selectedDay)refreshActiveLesson();
           return;
         }
         if(row.kind==="practice"&&row.item==="cursor"){artifacts.set(row.day+":practice:cursor",row.payload);return;}
@@ -284,7 +290,15 @@ export function installSpanishCourse(context) {
         if(old?.saved_at>=row.payload.saved_at)return;
         artifacts.set(key,row.payload);
         for(const input of body.querySelectorAll("[data-mova-draft-key]"))if(input.dataset.movaDraftKey===key&&document.activeElement!==input)input.value=row.payload.value;
-      }).on("postgres_changes",{event:"*",schema:"public",table:"mova_language_answers",filter:"user_id=eq."+(student||uid)},event=>{const row=event.new;if(!valid()||preview||row?.user_id!==(student||uid)||row.course_id!==ES_COURSE)return;answers.set(row.day+":"+row.task,row);refresh();}).subscribe();
+      }).on("postgres_changes",{event:"*",schema:"public",table:"mova_language_answers",filter:"user_id=eq."+(student||uid)},event=>{
+        if(!valid()||preview)return;
+        if(!applyAnswerUpdate(answers,event.new,{
+          userId: student||uid,courseId: ES_COURSE,
+          accept: (day,task)=>dayButtons.has(day)&&isSpanishTask(day,task),
+        }))return;
+        refresh();
+        if(event.new.day===selectedDay)refreshActiveLesson();
+      }).subscribe();
       function stopEsAudio() {
         window.movaTTSStop?.();
       }
@@ -308,6 +322,7 @@ export function installSpanishCourse(context) {
       function draw(d) {
         if (!valid()) return;
         selectedDay = d;
+        refreshActiveLesson=()=>{};
         refresh();
         body.replaceChildren();
         const lesson = l.data.find((x) => x.day === d)?.content;
@@ -697,8 +712,8 @@ export function installSpanishCourse(context) {
         }
         async function recordGame(name, score, total) {
           try {
-            if (await saveArtifact(d, "game", name, { score, total }))
-              refreshGameBadges();
+            const saved=await saveArtifact(d, "game", name, { score, total, saved_at:new Date().toISOString() });
+            if (saved&&gameBody.isConnected&&valid())refreshActiveLesson();
           } catch (err) {
             if (gameBody.isConnected)
               e("p", "Не удалось сохранить результат", gameBody);
@@ -714,7 +729,7 @@ export function installSpanishCourse(context) {
           return createSpanishGameGrid(e, p, n);
         }
         function matchGame() {
-          startSpanishTranslationGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, matchGame});
+          startSpanishTranslationGame({gameStart, getGameEpoch:()=>gameEpoch, shuffle, lesson, gameBody, e, recordGame, button, matchGame});
         }
         function memoryGame() {
           startSpanishMemoryGame({gameStart, shuffle, lesson, e, gameBody, memory: (...args) => window.MovaSpecialExercises.memory(...args), getGameEpoch: () => gameEpoch, audio, recordGame, button, memoryGame});
@@ -723,10 +738,10 @@ export function installSpanishCourse(context) {
           startSpanishWordSearch({gameStart, shuffle, lesson, e, gameBody, gameGrid, button, recordGame, soupGame});
         }
         function lettersGame() {
-          startSpanishLettersGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, lettersGame, norm, audio});
+          startSpanishLettersGame({gameStart, getGameEpoch:()=>gameEpoch, shuffle, lesson, gameBody, e, recordGame, button, lettersGame, norm, audio});
         }
         function listenGame() {
-          startSpanishListenGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio});
+          startSpanishListenGame({gameStart, getGameEpoch:()=>gameEpoch, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio});
         }
         function themedWorld() {
           const run = gameStart("MOVA World · " + lesson.title);
@@ -1242,9 +1257,17 @@ export function installSpanishCourse(context) {
             const dl = button(row, "↓ MP3", () => downloadEs(t, dl));
           }
         }
-        const pages = [gram, vocab, dia, practice, game, audioBlock];
-        let practiceReady = false;
-        const page = createSpanishNavigation({pages,menu,button,day:d,review,userId:uid,client:context.client,studentId:student||uid,canWrite:!review&&!preview,isCurrent:()=>valid()&&selectedDay===d&&menu.isConnected,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;persistLocation(d);},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:refreshSectionBadges});
+        // Register every page before restoring the saved index, including results and voice.
+        const extra = block("06 · Письмо и произношение");
+        const resultPanel = block("Результаты и проверка");
+        const mission = block(d === 30 ? "Устная часть экзамена" : "Разговорная миссия");
+        const pages = [gram, vocab, dia, practice, game, audioBlock, extra, resultPanel, mission];
+        let practiceReady = false, resultsActive = false;
+        const page = createSpanishNavigation({pages,menu,button,day:d,review,userId:uid,client:context.client,studentId:student||uid,canWrite:!review&&!preview,isCurrent:()=>valid()&&selectedDay===d&&menu.isConnected,getSelectedPage:()=>selectedPage,setSelectedPage:n=>{selectedPage=n;persistLocation(d);},isPracticeReady:()=>practiceReady,startPractice:()=>startPractice(),onPage:()=>{
+          refreshSectionBadges();
+          if(practiceReady&&!resultPanel.hidden&&!resultsActive)renderResults();
+          resultsActive=!resultPanel.hidden;
+        }});
         window.MovaLessonUI?.attach(menu,d,{review,language:'es',totalDays:l.data.length,showEditor:false});
         const examPool = l.data
           .filter((x) => x.day < 30)
@@ -1303,7 +1326,6 @@ export function installSpanishCourse(context) {
           key: (i, j) => taskKey(d, i, j),
           read: current,
         });
-        const blockComplete = (i) => guidedState.blockDone(i);
         const names = [
           "Узнай перевод",
           "Напиши по-испански",
@@ -1456,6 +1478,7 @@ export function installSpanishCourse(context) {
               return;
             }
             if (result.status !== "saved") return;
+            if(resultPanel.querySelector('[data-mova-result]'))updateResultNumbers();
             const { correct } = result;
             const failures = correct ? 0 : (attempts.get(d + ":" + k) || 0) + 1;
             attempts.set(d + ":" + k, failures);
@@ -1578,10 +1601,6 @@ export function installSpanishCourse(context) {
         practiceReady = true;
         startPractice();
         initializingPractice = false;
-        const extra = block("06 · Письмо и произношение");
-        pages.push(extra);
-        extra.hidden = true;
-        button(menu, "Письмо и голос", () => page(pages.indexOf(extra)));
         e("p", "Напиши 3–5 фраз на тему: " + lesson.title, extra);
         const written = e("textarea", "", extra);
         written.style.cssText =
@@ -1643,31 +1662,27 @@ export function installSpanishCourse(context) {
             },
           });
         }
-        const resultPanel = block("Результаты и проверка");
-        pages.push(resultPanel);
-        resultPanel.hidden = true;
-        button(menu, "Результаты", () => {
-          page(pages.indexOf(resultPanel));
-          renderResults();
-        });
+        function updateResultNumbers(){
+          const summary=resultPanel.querySelector('[data-mova-result]');
+          const result=guidedState.snapshot();
+          if(summary)window.MovaLessonCore.renderLessonResult(summary,result);
+          const scores=resultPanel.querySelector('[data-game-scores]');
+          if(scores)window.MovaLessonCore.renderGameResults(scores,artifacts,d,{
+            letters:"Construir palabras",memory:"Memory",soup:"Sopa de letras",translation:"Traducción",listen:"Audio",world:"MOVA World"
+          });
+          return result.percent;
+        }
+        refreshActiveLesson=()=>{
+          refreshSpanishGameBadges(gameButtons,artifacts,d);
+          updatePractice();
+          if(resultPanel.querySelector('[data-mova-result]'))updateResultNumbers();
+        };
         function renderResults() {
           resultPanel.replaceChildren();
           e("h3", "Результаты урока", resultPanel);
-          const done = Array.from({ length: count(d) }, (_, i) =>
-            blockDone(d, i),
-          ).filter(Boolean).length;
-          const points = window.MovaSpecialExercises.examScore([
-            { title: "", total: count(d), correct: done },
-          ]).percent;
-          e("p", done + " / " + count(d) + " · " + points + "%", resultPanel);
-          for (const [k, v] of artifacts) {
-            if (k.startsWith(d + ":game:") && Number.isFinite(v?.score) && Number.isFinite(v?.total) && v.total > 0)
-              e(
-                "p",
-                ({letters:"Construir palabras",memory:"Memory",soup:"Sopa de letras",translation:"Traducción",listen:"Audio",world:"MOVA World"}[k.split(":").at(-1)] || k.split(":").at(-1)) + " · " + v.score + "/" + v.total,
-                resultPanel,
-              );
-          }
+          e("p","",resultPanel).dataset.movaResult="pending";
+          e("div","",resultPanel).dataset.gameScores="";
+          const points=updateResultNumbers();
           const old = reviews.get(d);
           if (old)
             e(
@@ -1747,23 +1762,15 @@ export function installSpanishCourse(context) {
             }
           }
         }
-        const mission = block(
-          d === 30 ? "Устная часть экзамена" : "Разговорная миссия",
-        );
-        pages.push(mission);
-        mission.hidden = true;
-        button(menu, "Разговор", () => page(pages.length - 1));
+        if(!resultPanel.hidden)renderResults();
         if (d === 30) {
-          const good = Array.from(
-            { length: 38 },
-            (_, i) => answers.get("30:" + i)?.correct,
-          ).filter(Boolean).length;
+          const objective = guidedState.snapshot();
           e(
             "p",
             "Результат письменных и объективных заданий: " +
-              good +
-              "/38 · " +
-              Math.round((good / 38) * 100) +
+              objective.done +
+              "/" + objective.total + " · " +
+              objective.percent +
               "%. При самостоятельном обучении устная практика не оценивается преподавателем.",
             mission,
           );

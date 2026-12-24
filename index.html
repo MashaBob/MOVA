@@ -51,7 +51,7 @@
   <script src="mova-backend.js?v=1"></script>
 <script src="mova-tts.js?v=9"></script>
 <script src="content/ru/day1.js?v=1"></script>
-<script src="app-v41.js?v=94"></script>
+<script src="app-v41.js?v=95"></script>
   <!-- Ника: картинка, чат, озвучка и микрофон. -->
   <script src="nika-voice-fix.js?v=restored-platform-2"></script>
 <link rel="stylesheet" id="mova-modern-style" href="styles/theme.css?v=1">
@@ -69,7 +69,7 @@ function open(mode){const name=document.getElementById('mova-name-label'),lang=d
 window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==frame.contentWindow||e.data?.type!=='mova-portal'||!['login','signup'].includes(e.data.mode))return;try{if(typeof window.movaOpenAccount==='function')window.movaOpenAccount(e.data.mode);else open(e.data.mode);frame.contentWindow.postMessage({type:'mova-portal-ack',mode:e.data.mode},location.origin)}catch(err){const status=document.getElementById('portal-status');if(status)status.textContent='No se pudo abrir el acceso. Recarga la página e inténtalo de nuevo.';console.error('MOVA account handoff failed',err)}});
 })();
 </script>
-<script type="module" src="mova-application.mjs?v=138"></script>
+<script type="module" src="mova-application.mjs?v=139"></script>
 <script src="mova-guardian-panel.js?v=2"></script>
 <script src="mova-health-panel.js?v=1"></script>
 <link rel="stylesheet" href="styles/health-panel.css?v=1">
@@ -78,9 +78,9 @@ window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==
 <script src="mova30-content.js?v=1"></script>
 
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
-<script src="mova-lesson-core.js?v=engine30"></script>
+<script src="mova-lesson-core.js?v=engine31"></script>
 <script src="mova-course-keyboard.js?v=1"></script>
-<script src="mova-special-exercises.js?v=7"></script>
+<script src="mova-special-exercises.js?v=8"></script>
 <script src="mova-lesson-ui.js?v=shared2"></script>
 <script src="mova-lesson-editor.js?v=1"></script>
 <script src="mova-learning-store.js?v=1"></script>
@@ -88,8 +88,8 @@ window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==
 <script src="mova-nika-voice.js?v=8"></script>
 <script src="mova-russian-editor.js?v=8"></script>
 <script src="mova-russian-render-dispatch.js?v=2"></script>
-<script src="mova-russian-lesson-setup.js?v=25"></script>
-<script src="mova-day1-expanded.js?v=render7"></script>
+<script src="mova-russian-lesson-setup.js?v=26"></script>
+<script src="mova-day1-expanded.js?v=render8"></script>
 <script src="content/ru/day2.js?v=1"></script>
 
 <script src="mova-day2.js?v=21"></script>

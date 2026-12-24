@@ -134,8 +134,74 @@ function recognize(parent,{expected,next,free=false,norm,mark,onRecognized,getRe
 function worldScene(p,{sc,deskLabel,key,onNika,onWorld,markDone}){const room=e('div','',p);room.style.cssText='position:relative;height:280px;overflow:hidden;border-radius:22px;background:linear-gradient(160deg,#d6e8e8,#f8f1df);perspective:600px;color:#173e49';const floor=e('div','',room);floor.style.cssText='position:absolute;bottom:-50px;left:-30%;width:160%;height:160px;background:repeating-linear-gradient(90deg,#c4a98a 0 40px,#d8c2a4 40px 80px);transform:rotateX(55deg);transform-origin:top';const sign=e('div',sc[1]+' '+sc[0].toUpperCase(),room);sign.style.cssText='position:absolute;top:18px;left:12px;right:12px;text-align:center;font-weight:800;letter-spacing:2px';const avatar=e('img','',room);avatar.src='nika-v1.png';avatar.alt='NIKA';avatar.style.cssText='position:absolute;left:50%;top:65px;transform:translateX(-50%);width:112px;height:145px;object-fit:cover;border-radius:55px 55px 20px 20px;box-shadow:0 8px 22px #2345';const desk=e('div',deskLabel,room);desk.style.cssText='position:absolute;bottom:25px;left:12%;width:76%;height:68px;background:linear-gradient(#a8d9d6 0 12px,#267c83 12px);color:white;border-radius:8px;text-align:center;padding-top:28px;box-shadow:0 15px 18px #2344;transform:rotateX(-8deg)';const qbox=e('div','',p);const total=sc[3].length;let initial=0;try{initial=Number(localStorage.getItem(key))||0}catch{}
 const createState=position=>window.MovaLessonCore.createGameState({total,initial:position,onProgress:step=>localStorage.setItem(key,String(step))});
 let game=createState(initial);function draw(){qbox.innerHTML='';if(game.completed){e('h3','✓ Misión completada',qbox);markDone();b(qbox,'🎙 Hablar con NIKA',onNika);b(qbox,'Volver al mundo',onWorld);b(qbox,'Repetir',()=>{game=createState(0);localStorage.setItem(key,'0');draw()});return}const step=game.position;const q=sc[3][step];e('small','Misión '+(step+1)+' / '+total,qbox);e('h3',q[0],qbox);audio(qbox,q[0]);b(qbox,'Ver traducción',()=>e('p',q[1],qbox));const feedback=e('p','',qbox);q[2].forEach((v,j)=>{const btn=b(qbox,v,()=>{if(j!==q[3]){feedback.textContent='Inténtalo otra vez';return}feedback.textContent='✓ Correcto';qbox.querySelectorAll('button').forEach(x=>x.disabled=true);b(qbox,'Continuar →',()=>{game.advance();draw()})});btn.style.cssText='display:block;width:100%;margin:8px 0;text-align:left'} )}draw()}
+// Pair IDs always refer to the original row, even when the visible batch changes.
+function matching(parent,{
+ pairs,batchSize=0,shuffle=window.MovaLessonCore.shuffleItems,clearOnMiss=false,
+ onSelect=()=>{},onAttempt=()=>{},onMatch=()=>{},onFinish=()=>{},
+ isCurrent=()=>parent.isConnected,matchedClass=''
+}){
+ const left=e('div','',parent),right=e('div','',parent);
+ const ids=pairs.map((_,i)=>i),matched=new Set();
+ let selected=null,revision=0,finished=false;
+ function draw(){
+  const version=++revision;
+  const active=()=>version===revision&&isCurrent()&&!finished;
+  left.replaceChildren();
+  right.replaceChildren();
+  selected=null;
+  const visible=batchSize?ids.filter(i=>!matched.has(i)).slice(0,batchSize):ids;
+  const buttons=new Map();
+  function select(index){
+   selected=index;
+   for(const [id,btn] of buttons){
+    btn.setAttribute('aria-pressed',String(index===id));
+    btn.style.outline=index===id?'2px solid #087f9c':'';
+   }
+  }
+  function decorate(btn,id){
+   btn.disabled=matched.has(id);
+   if(btn.disabled&&matchedClass)btn.classList.add(matchedClass);
+   return btn;
+  }
+  for(const id of visible){
+   const btn=decorate(b(left,pairs[id][0],()=>{
+    if(!active()||matched.has(id))return;
+    select(id);
+    onSelect(id);
+   }),id);
+   btn.setAttribute('aria-pressed','false');
+   buttons.set(id,btn);
+  }
+  for(const id of shuffle([...visible])){
+   const btn=decorate(b(right,pairs[id][1],()=>{
+    if(!active()||selected===null||matched.has(id))return;
+    const correct=selected===id;
+    onAttempt(correct,id);
+    if(!correct){if(clearOnMiss)select(null);return}
+    matched.add(id);
+    select(null);
+    decorate(buttons.get(id),id);
+    decorate(btn,id);
+    onMatch([...matched]);
+    if(batchSize)draw();
+    finish();
+   }),id);
+  }
+ }
+ function finish(){
+  if(!finished&&ids.length&&matched.size===ids.length){finished=true;onFinish()}
+ }
+ function restore(values){
+  if(!isCurrent()||finished||!Array.isArray(values))return;
+  const size=matched.size;
+  for(const id of values)if(Number.isInteger(id)&&id>=0&&id<ids.length)matched.add(id);
+  if(size!==matched.size){draw();finish()}
+ }
+ draw();
+ return {restore,get count(){return matched.size}};
+}
 /** Общая механика Memory: совпадение пар и завершение игры. */
 function memory(parent,{cards,total,columns=2,delay=800,onReveal=()=>{},onMatch=()=>{},onFinish,onMismatch=()=>{},decorate=()=>{},isCurrent=()=>parent.isConnected}){const grid=e('div','',parent);grid.style.cssText='display:grid;grid-template-columns:repeat('+columns+',minmax(0,1fr));gap:6px';let first=null,locked=false,attempts=0;
 const game=window.MovaLessonCore.createGameState({total});for(const card of cards){const btn=b(grid,'?',()=>{if(!isCurrent()||locked||btn.disabled||btn===first?.btn)return;btn.textContent=card.text;onReveal(card,btn);if(!first){first={card,btn};return}attempts++;const prev=first;first=null;if(prev.card.id===card.id){prev.btn.disabled=btn.disabled=true;game.advance();onMatch(game.position,attempts,prev.btn,btn);if(game.completed)onFinish(game.position,total)}else{locked=true;onMismatch(attempts);setTimeout(()=>{if(!isCurrent())return;prev.btn.textContent=btn.textContent='?';prev.btn.style.background=btn.style.background='';locked=false},delay)}});decorate(btn)}return grid}
 function examScore(blocks){const rows=blocks.map(({title,total,correct})=>({title,total:Math.max(0,total),correct:Math.min(Math.max(0,correct),Math.max(0,total))}));const total=rows.reduce((a,x)=>a+x.total,0),correct=rows.reduce((a,x)=>a+x.correct,0);return {rows,total,correct,percent:total?Math.round(100*correct/total):0}}
-window.MovaSpecialExercises=Object.freeze({record,recording,writing,recognize,worldScene,memory,examScore});})();
+window.MovaSpecialExercises=Object.freeze({record,recording,writing,recognize,worldScene,matching,memory,examScore});})();

@@ -15,10 +15,25 @@ window.movaGameRead=(key)=>draftRead(draftDay())[key]?.value;window.movaGameSave
 draftRoot.addEventListener('input',e=>{const d=draftDay(),i=draftFields().indexOf(e.target);if(!context.currentUser||!d||i<0)return;const a=draftRead(d);const key=draftKey(e.target,i),stamp=new Date().toISOString();a[key]={value:e.target.value,updated_at:stamp,pending:true};const section=e.target.closest('.lesson-block,section');const label=e.target.closest('label');const previous=e.target.previousElementSibling;const context={title:section?.querySelector('h3,h2,h4')?.textContent||'',prompt:(label?.textContent||previous?.textContent||e.target.getAttribute('aria-label')||e.target.placeholder||'').trim().slice(0,1000)};a['context-'+key]={value:JSON.stringify(context),updated_at:stamp,pending:true};draftWrite(d,a);flushDrafts()});
 let applyingRemoteDay=false;
 const russianCourseId='f2ed520b-e3e5-4401-b695-0e5ac4495eb8';
-function saveSharedRussian(day,block){if(window.movaCourseOwner)return;const uid=context.currentUser,p=context.progressService.snapshot(day,block);context.progressService.save(uid,russianCourseId,p).catch(e=>console.warn('MOVA shared resume',e.message));}
+function saveSharedRussian(p){
+ if(window.movaCourseOwner)return;
+ const uid=context.currentUser;
+ context.progressService.save(uid,russianCourseId,p).catch(e=>console.warn('MOVA shared resume',e.message));
+}
 function restoreRussianDay(){const current=draftDay();if(!current||!context.currentUser||applyingRemoteDay)return;const row=draftRead(1)['resume-day'];const day=Number(row?.value);if(!Number.isInteger(day)||day<1||day>30||day===current)return;applyingRemoteDay=true;try{activeDay=day;renderLesson();restoreDrafts();restoreRussianPosition()}finally{applyingRemoteDay=false}}
-function saveRussianDay(){const day=draftDay();if(!day||!context.currentUser||applyingRemoteDay||loadingDrafts)return;const a=draftRead(1);if(a['resume-day']?.value===String(day))return;a['resume-day']={value:String(day),updated_at:new Date().toISOString(),pending:true};draftWrite(1,a);flushDrafts()}
-function saveRussianPosition(event){const d=draftDay();if(!d||!context.currentUser||loadingDrafts||applyingRemoteDay)return;saveRussianDay();const block=event.target.closest('[data-block]');if(!block||!draftRoot.contains(block))return;const key=String(block.dataset.block);if(!/^\d+$/.test(key))return;const a=draftRead(d);if(a['resume-position']?.value===key)return;a['resume-position']={value:key,updated_at:new Date().toISOString(),pending:true};draftWrite(d,a);flushDrafts();saveSharedRussian(d,key);}
+function saveRussianDay(){
+ const day=draftDay();
+ if(!day||!context.currentUser||applyingRemoteDay||loadingDrafts)return;
+ const a=draftRead(1);
+ if(a['resume-day']?.value===String(day))return;
+ const last=draftRead(day)['resume-position']?.value;
+ const p=context.progressService.snapshot(day,/^\d+$/.test(last||'')?last:null);
+ a['resume-day']={value:String(day),updated_at:p.saved_at,pending:true};
+ draftWrite(1,a);
+ flushDrafts();
+ saveSharedRussian(p);
+}
+function saveRussianPosition(event){const d=draftDay();if(!d||!context.currentUser||loadingDrafts||applyingRemoteDay)return;saveRussianDay();const block=event.target.closest('[data-block]');if(!block||!draftRoot.contains(block))return;const key=String(block.dataset.block);if(!/^\d+$/.test(key))return;const a=draftRead(d);if(a['resume-position']?.value===key)return;const p=context.progressService.snapshot(d,key);a['resume-position']={value:key,updated_at:p.saved_at,pending:true};draftWrite(d,a);flushDrafts();saveSharedRussian(p);}
 draftRoot.addEventListener('focusin',saveRussianPosition);
 draftRoot.addEventListener('click',event=>{queueMicrotask(()=>{const visible=[...draftRoot.querySelectorAll('[data-block]')].filter(el=>el.getClientRects().length);if(visible.length===1)saveRussianPosition({target:visible[0]});else saveRussianPosition(event);});});
 let restoredPositionRoot=null,restoredPositionDay=0;

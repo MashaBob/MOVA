@@ -19,7 +19,13 @@ function enter(input,value){
 }
 
 // In-memory rows obey the same account, course, day and task filters as the adapters.
-const tables={},writes=[];
+const tables={},writes=[],channels=new Set();
+let failNextAnswer=false;
+function emit(table,row){
+ for(const channel of channels)for(const handler of channel.handlers){
+  if(handler.table===table)handler.callback({new:row});
+ }
+}
 const client={
  auth:{getSession:async()=>({data:{session:{user:{id:'qa'}}}})},
  from(table){
@@ -32,6 +38,10 @@ const client={
     return Promise.resolve({data,error:null}).then(resolve,reject);
    },
    async upsert(record,{onConflict}){
+    if(failNextAnswer&&table==='mova_language_answers'){
+     failNextAnswer=false;
+     return {error:Error('Test write failure')};
+    }
     for(const row of [record].flat()){
      writes.push({table,...row});
      const previous=rows.find(x=>onConflict.split(',').every(k=>x[k]===row[k]));
@@ -41,7 +51,12 @@ const client={
    }
   };
  },
- channel(){return {on(){return this},subscribe(){return this}}},removeChannel(){}
+ channel(){return {
+  handlers:[],
+  on(_,filter,callback){this.handlers.push({table:filter.table,callback});return this},
+  subscribe(){channels.add(this);return this}
+ }},
+ removeChannel(channel){channels.delete(channel)}
 };
 const context={client,currentUser:'qa'};
 context.progressService=createProgressService(context);
@@ -89,6 +104,10 @@ async function russian(){
  assert(writes.some(r=>r.table==='mova_section_progress'&&r.day===1&&r.section_key==='3'&&r.user_id==='qa'),'Day 1 practice ID');
  const stage=root.querySelector('#d1stage'),select=root.querySelector('#d1select');
  const open=i=>{select.value=i;select.dispatchEvent(new Event('change'))};
+ open(2);
+ click(stage,'Привет!');click(stage,'Hola formal');
+ click(stage,'Привет!');click(stage,'Hola informal');
+ assert(stage.textContent.includes('Parejas: 1/'),'Russian guided pairs');
  open(3);
  click(stage,'Привет!');click(stage,'Continuar →');
  assert(stage.textContent.includes('Ronda 2 /'),'Russian choice did not advance');
@@ -106,6 +125,12 @@ async function russian(){
  enter(stage.querySelector('input'),'Привет!');
  assert(stage.textContent.includes('Ronda 2 /'),'Speech fallback did not advance');
  click(root,'Práctica adicional · 17 ejercicios');
+ const pairs=root.querySelector('.m1-pairs'),words=window.MovaRussianData[1].words;
+ click(pairs,words[0][0]);click(pairs,words[0][1]);
+ assert(drafts.get('game-day1-pairs')==='[0]','Russian matching ID changed');
+ drafts.set('game-day1-pairs','[0,1,99,1]');
+ window.dispatchEvent(new Event('mova-game-restore'));
+ assert(pairs.querySelectorAll('button:disabled').length===4,'Russian pairs restore');
  const extra=root.querySelector('#m1-new input');
  enter(extra,'зовут');
  assert([...drafts.keys()].some(k=>k.startsWith('answer-')),'Day 1 extra draft missing');
@@ -122,6 +147,8 @@ async function russian(){
  assert(JSON.parse(drafts.get('listening-exercises-v1'))[0].correct,'Russian listening save');
  audio.click();
  assert(root.querySelector('input[placeholder="Escribe en ruso"]').value===clip,'Russian listening restore');
+ tabs(root)[4].click();
+ assert(root.querySelector('[data-mova-result]')?.textContent.includes('0 / 17'),'Russian day 2 denominator');
 }
 
 async function spanish(){
@@ -152,6 +179,30 @@ async function spanish(){
  assert(upload?.uid==='qa'&&upload.day===1&&upload.action==='save'&&upload.key==='es-recording-main'&&upload.size>0,'Spanish voice storage identity');
  assert(writes.some(r=>r.kind==='recording'&&r.course_id===ES_COURSE&&r.item==='main'&&r.payload.path==='qa/1/es-recording-main'),'Spanish recording artifact');
  assert(panel.textContent.includes('✓ Запись сохранена для преподавателя'),'Spanish recording status');
+ tabs(panel)[4].click();
+ click(panel,'Перевод');
+ const lookup=new Map(tables.mova_language_lessons[0].content.v.map(([es,ru])=>[ru,es]));
+ for(let i=0;i<lookup.size;i++){
+  const prompt=controls(panel,'h2').find(n=>!n.closest('[hidden]')&&lookup.has(n.textContent));
+  assert(prompt,'Spanish translation game prompt');
+  click(prompt.parentElement,lookup.get(prompt.textContent));
+ }
+ await tick();
+ tabs(panel)[7].click();
+ const summary=panel.querySelector('[data-mova-result]');
+ assert(summary&&!summary.closest('[hidden]')&&summary.textContent==='0 / 17 · 0%','Incomplete Spanish rounds counted');
+ assert(summary.parentElement.textContent.includes('Traducción · 4/4'),'Spanish bonus game score');
+ for(let i=1;i<=5;i++){
+  const row={user_id:'qa',course_id:ES_COURSE,day:1,task:1000+i,answer:'test',correct:true,updated_at:new Date().toISOString()};
+  tables.mova_language_answers.push(row);
+  emit('mova_language_answers',row);
+ }
+ assert(summary.textContent==='1 / 17 · 6%','Spanish realtime round completion');
+ await tick();
+ await openSpanish();
+ const reopened=document.querySelector('#mova-es-panel');
+ assert(tabs(reopened)[7]?.getAttribute('aria-current')==='step','Spanish results reopened the wrong tab');
+ assert(reopened.querySelector('[data-mova-result]')?.textContent===summary.textContent,'Spanish result after reopening');
  return ES_COURSE;
 }
 
@@ -174,6 +225,23 @@ async function mexico(spanishCourseId){
  click(panel,'Parejas');
  assert(task(0).hidden&&!task(1).hidden,'First unfinished game');
  assert(context.progressService.read('qa','mx').block==='exercises:1','Game resume key');
+ click(task(1),'uno');click(task(1),'two');click(task(1),'one');
+ failNextAnswer=true;
+ click(task(1),'dos');click(task(1),'two');
+ await tick();
+ click(task(1),'Reintentar guardar');
+ await tick();
+ click(task(1),'Volver a jugar');
+ click(task(1),'uno');click(task(1),'one');click(task(1),'dos');click(task(1),'two');
+ await tick();
+ assert(writes.filter(r=>r.table==='mova_language_answers'&&r.course_id==='mx'&&r.task===1).length===1,'Replay duplicated a completed result');
+ tabs(panel).find(b=>b.textContent.includes('Resultados')).click();
+ const result=panel.querySelector('[data-mova-result]');
+ assert(result.textContent==='2 / 4 · 50%','Mexican partial results');
+ click(panel,'Ir a la primera actividad pendiente');
+ assert(!task(2).hidden,'First pending task');
+ tabs(panel).find(b=>b.textContent.includes('Juegos')).click();
+ click(panel,'Siguiente →');
  click(panel,'Siguiente lección →');
  assert(current().includes('Práctica')&&!task(2).hidden,'Continue did not update active tab');
  assert(writes.some(r=>r.course_id==='mx'&&r.section_key==='exercises'),'Practice section progress missing');
@@ -193,6 +261,12 @@ async function mexico(spanishCourseId){
  enter(card.querySelector('input'),'¡Buenos días!');
  assert(card.textContent.includes('✓ Correcto')&&card.textContent.includes('✓ ¡Muy bien!'),'Mexican dictation variant');
  await tick();
+ tabs(panel).find(b=>b.textContent.includes('Resultados')).click();
+ const completed=panel.querySelector('[data-mova-result]');
+ assert(completed.textContent==='4 / 4 · 100%','Mexican required task total');
+ emit('mova_language_artifacts',{user_id:'qa',course_id:'mx',day:1,kind:'game',item:'listen',payload:{score:2,total:2}});
+ assert(completed.parentElement.textContent.includes('Juego de audio · 2/2'),'Missing remote game score');
+ await tick();
  const before=writes.length;
  window.movaCourseOwner=true;
  await openUniversalCourse(course,'qa');
@@ -201,6 +275,16 @@ async function mexico(spanishCourseId){
  assert(task(2).querySelector('input').readOnly,'Review input must be read only');
  await tick();
  assert(writes.length===before,'Review changed student records');
+ window.movaCourseOwner=false;
+ tables.mova_language_lessons.push({course_id:'cards',day:1,content:{
+  format:'mova-universal-v1',title:'Tarjetas',exercises:[{...match,kind:'flashcards'}]
+ }});
+ await openUniversalCourse({...course,id:'cards'});
+ panel=document.querySelector('#mova-universal-panel');
+ click(task(0),'Siguiente →');click(task(0),'Siguiente →');await tick();
+ click(task(0),'Volver a jugar');
+ assert(task(0).querySelector('h2')?.textContent==='uno','Flashcard replay did not return to first card');
+ await tick();
  window.movaSetUser('other');
  assert(!context.progressService.read('qa','mx'),'Resume leaked into another local account');
 }

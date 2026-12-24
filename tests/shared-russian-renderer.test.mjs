@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 const window={};
+runInNewContext(readFileSync(new URL('../mova-lesson-core.js',import.meta.url),'utf8'),{window});
 runInNewContext(readFileSync(new URL('../mova-russian-lesson-setup.js',import.meta.url),'utf8'),{window});
 const api=window.MovaRussianLessonSetup;
 function fixture(){

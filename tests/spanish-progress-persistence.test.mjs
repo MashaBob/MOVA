@@ -10,7 +10,7 @@ const storage=readFileSync(new URL('../mova-spanish-answer-storage.mjs',import.m
 const store=readFileSync(new URL('../mova-learning-store.js',import.meta.url),'utf8');
 
 test('Spanish course reloads saved answers from the current learner and course',()=>{
- assert.match(course,/readAll\('answers',\{userId:student\|\|uid,courseId:ES_COURSE,columns:'day,task,answer,correct',isCurrent:valid\}\)/);
+ assert.match(course,/readAll\('answers',\{userId:student\|\|uid,courseId:ES_COURSE,columns:'day,task,answer,correct,updated_at',isCurrent:valid\}\)/);
  assert.match(course,/newMap\(a\.data\.map\(x=>\[x\.day\+':'\+x\.task,x\]\)\)/);
 });
 

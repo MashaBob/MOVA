@@ -8,6 +8,7 @@ function fixture(){
  function node(tag){
   const handlers=new Map();
   return {tagName:tag.toUpperCase(),children:[],style:{},dataset:{},textContent:'',value:'',classList:{add(){}},isConnected:true,
+   replaceChildren(...children){this.children=[];this.append(...children)},
    append(...children){for(const child of children){child.previousElementSibling=this.children.at(-1);child.parentElement=this;this.children.push(child)}},
    setAttribute(k,v){this[k]=v},closest(selector){return this.parentElement||null},
    typeText(value){this.value=value;for(const fn of handlers.get('input')||[])fn()},
@@ -147,4 +148,49 @@ test('dictation preserves review and drafts, Enter equals Check, and only explic
  const review=node('div');core.renderListeningQuestion({...config,parent:review,readOnly:true});
  assert.equal(review.querySelectorAll('button').length,0);
  review.children[0].typeText('bad');review.children[0].press();assert.equal(events.length,4);
+});
+
+test('matching restores valid IDs once, keeps selection on a miss and ignores old controls',()=>{
+ const {special,node}=fixture(),grid=node('div'),matches=[],attempts=[];
+ let finished=0;
+ const game=special.matching(grid,{pairs:[['A','a'],['B','b'],['C','c']],shuffle:ids=>ids.reverse(),
+  onAttempt:(ok,id)=>attempts.push([ok,id]),onMatch:ids=>matches.push([...ids]),onFinish:()=>finished++});
+ const [left,right]=grid.children,stale=left.children[0];
+ game.restore([1,1,'2',-1,4]);game.restore(null);
+ assert.equal(game.count,1);assert.ok(left.children[1].disabled&&right.children[1].disabled);
+ stale.click();right.children[2].click();assert.equal(game.count,1);
+ left.children[0].click();right.children[0].click();right.children[2].click();
+ assert.deepEqual(attempts,[[false,2],[true,0]]);
+ assert.deepEqual(matches,[[1,0]]);
+ game.restore([2]);game.restore([2]);assert.equal(finished,1);
+ assert.equal(matches.length,1,'restoring an existing answer must not write a new draft');
+});
+
+test('guided matching retains row identity as batches change and requires re-selection on a miss',()=>{
+ const {special,node}=fixture(),grid=node('div');
+ let finished=0;
+ const game=special.matching(grid,{pairs:[['A','a'],['B','b'],['C','c']],batchSize:2,shuffle:ids=>ids,
+  clearOnMiss:true,onFinish:()=>finished++});
+ const [left,right]=grid.children;
+ left.children[0].click();right.children[1].click();right.children[0].click();
+ assert.equal(game.count,0);
+ left.children[1].click();right.children[1].click();
+ assert.deepEqual(left.children.map(n=>n.textContent),['A','C']);
+ while(left.children.length){left.children[0].click();right.children[0].click()}
+ assert.equal(finished,1);assert.equal(game.count,3);
+});
+
+test('lesson results count only defined IDs and display games separately',()=>{
+ const {core,node}=fixture(),summary=node('p'),games=node('div'),done=new Set([0,2,99]);
+ const state=core.createProgressState({count:3,isComplete:i=>done.has(i)});
+ const first=core.renderLessonResult(summary,state.snapshot());
+ assert.equal(first.finished,false);assert.equal(first.firstPending,1);
+ assert.equal(summary.textContent,'2 / 3 · 67%');
+ const saved=new Map([['1:game:letters',{score:5,total:5}],['1:game:checkpoint',{step:5}],['2:game:memory',{score:3,total:3}]]);
+ core.renderGameResults(games,saved,1,{letters:'Letters'});
+ assert.deepEqual(games.children.map(n=>n.textContent),['Letters · 5/5']);
+ assert.equal(state.finished(),false);
+ done.add(1);const complete=core.renderLessonResult(summary,state.snapshot());
+ assert.equal(complete.firstPending,null);assert.equal(complete.finished,true);
+ assert.equal(summary.textContent,'3 / 3 · 100%');
 });
