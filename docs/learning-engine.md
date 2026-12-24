@@ -49,18 +49,38 @@ or Continue now updates the selected tab and viewed status. Universal review
 mode reads the reviewed student's cache and does not write section progress.
 No schema migration, content rewrite or student data deletion is required.
 
-### Remaining migration work
-1. Convert Russian day 1 and special exercise types to shared controls, with
-   fixtures preserving accepted answers, completion criteria and draft identities.
-2. Extract common exercise session/renderer orchestration from the Russian,
-   Spanish and universal controllers. Keep language-specific content, locale,
-   and legacy data identifiers in adapters, not duplicated UI logic.
-3. Unify lesson audio, recording, game feedback, results and persistence adapters
-   where contracts match; verify migration/compatibility before changing keys.
-4. Run the authenticated browser acceptance checklist from the developer runbook
-   on Russian, Spanish and Mexican Spanish (including reload, mobile, owner review,
-   offline and account isolation) before merging to staging/production.
+## Stage 2 — day one and listening
 
-Regression tests: `node --test tests/*.test.mjs`, including
-`shared-section-progress.test.mjs` and `shared-practice-controls.test.mjs`.
-This stage does not constitute a complete end-to-end single renderer.
+The guided Russian day one lesson, its additional questions, and the written
+alternative to speech recognition use the same practice controls as other lessons.
+Ordered answers can return the original sequence of tiles for exact grading,
+including repeated letters, spaces and single words. Keep the title and feedback
+paragraph positions in the extra questions stable because they form the draft ID.
+
+Use `renderListeningQuestion` for listening choices and dictation. It shares the
+Enter and Check handling, retry behaviour, accessible status and review mode.
+Adapters supply the expected answers, normalization, labels and any storage hooks.
+`matchesAnswer` checks only the supplied variants. Russian listening continues
+to store answers under `listening-exercises-v1`.
+
+Russian day one uses one five-page menu. Its stored keys 0 through 4 still mean
+Intro, Words, Dialogues, Practice and Results. Audio settings remain a toggle.
+The old secondary local array used an extra index for audio settings. Read it
+using its original numbering without rewriting it. Remote rows have no source
+marker, so keys 1 through 4 retain their primary meanings and 5 means Results.
+No remote history is renumbered.
+
+Run `node --test tests/*.test.mjs`. The Chrome scenario runs on GitHub Actions
+and skips locally when the browser is missing. It opens real lesson modules with
+a temporary profile and in-memory records. It covers the day one menu, Russian
+dictation, Spanish practice, Mexican Spanish games, retry, resume and review.
+It does not exercise production login, media devices or the live database.
+
+### Remaining migration work
+
+1. Migrate remaining special activities such as matching games, recording and
+   conversation where their scoring and completion criteria align.
+2. Share exercise session orchestration, results and persistence where possible.
+   Preserve course-specific content, accepted answers and storage identities.
+3. Run the authenticated acceptance checklist in the developer runbook before
+   release, including cross-device sync, mobile audio, offline and owner review.

@@ -1203,20 +1203,27 @@ export function installSpanishCourse(context) {
           button(listening, "🔊 Escuchar fragmento", () => audio(chosen));
           const quiz = e("div", "", listening);
           const distractors = [...new Set(audioLines.filter(t => t !== chosen))].slice(0, 3);
-          const options = [chosen, ...distractors].sort(() => Math.random() - 0.5);
-          for (const option of options) button(quiz, option, () => {
-            quiz.querySelectorAll("button").forEach(x => x.disabled = true);
-            e("p", option === chosen ? "✓ ¡Correcto!" : "No es esa frase. Escucha otra vez.", quiz);
+          const core = window.MovaLessonCore;
+          core.renderListeningQuestion({
+            parent: quiz,
+            options: core.shuffleItems([chosen, ...distractors]),
+            expected: chosen,
+            readOnly: review,
+            labels: { success: "✓ ¡Correcto!", failure: "No es esa frase. Escucha otra vez." },
           });
           e("h4", "2. Dictado · Escribe lo que oyes", listening);
           button(listening, "🔊 Escuchar frase", () => audio(chosen));
-          const answer = e("input", "", listening);
-          answer.type = "text";
-          answer.placeholder = "Escribe la frase en español";
-          button(listening, "Comprobar dictado", () => {
-            const normAudio = value => value.toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[.,!?¿¡]/g, "").trim();
-            const result = normAudio(answer.value) === normAudio(chosen);
-            e("p", result ? "✓ Muy bien, frase correcta." : "No coincide todavía. Escucha de nuevo y vuelve a intentarlo.", listening);
+          core.renderListeningQuestion({
+            parent: listening,
+            expected: chosen,
+            readOnly: review,
+            normalize: value => value.toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[.,!?¿¡]/g, "").trim(),
+            labels: {
+              placeholder: "Escribe la frase en español",
+              check: "Comprobar dictado",
+              success: "✓ Muy bien, frase correcta.",
+              failure: "No coincide todavía. Escucha de nuevo y vuelve a intentarlo.",
+            },
           });
           e("h4", "3. Repite por partes", listening);
           audioLines.forEach((line, index) => {

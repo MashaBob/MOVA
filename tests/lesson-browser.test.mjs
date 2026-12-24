@@ -1,0 +1,64 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { execFile } from 'node:child_process';
+import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { createServer } from 'node:http';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { promisify } from 'node:util';
+
+const root=new URL('../',import.meta.url);
+const chrome=['/usr/bin/google-chrome','/usr/bin/google-chrome-stable','/usr/lib/chromium/chromium'].find(existsSync);
+
+// Only static lesson code runs. No sign-in, external requests or persistent browser profile.
+function page(){
+ const scripts=new Set([
+  'mova-account-storage.js','content/ru/day1.js','app-v41.js','mova-lesson-core.js','mova-special-exercises.js',
+  'mova-lesson-ui.js','mova-lesson-editor.js','mova-learning-store.js','mova-universal-engine.js',
+  'mova-russian-editor.js','mova-russian-render-dispatch.js','mova-russian-lesson-setup.js',
+  'mova-day1-expanded.js','content/ru/day2.js','mova-day2.js'
+ ]);
+ const html=readFileSync(new URL('index.html',root),'utf8');
+ const tags=[...html.matchAll(/<script\b[^>]*\bsrc="([^"]+)"[^>]*><\/script>/g)]
+  .filter(([,src])=>scripts.delete(src.split('?')[0])).map(([tag])=>tag);
+ assert.equal(scripts.size,0,'Missing lesson scripts '+[...scripts]);
+ const ids='main-nav page-title back-courses mobile-menu course-grid card-russian card-spanish flash-count flash-next flash-prev flash-card stat-progress stat-streak home-progress lesson-level lesson-course-title lesson-course-description day-list';
+ return '<!doctype html><meta charset="utf-8"><main class="main"><section id="home-view" class="view"></section>'+
+  '<section id="lesson-view" class="view active"><article id="lesson-content"></article></section></main>'+
+  ids.split(' ').map(id=>'<div id="'+id+'"></div>').join('')+
+  '<output id="test-result">incomplete</output><script>'+
+  'window.movaReviewMode=true; window.errors=[]; window.movaTTS=()=>{}; window.MovaNikaVoice={mount(){}};'+
+  'window.addEventListener("error",e=>errors.push(e.error?.stack||e.message));'+
+  'window.addEventListener("unhandledrejection",e=>errors.push(String(e.reason)));'+
+  '</script>'+tags.join('')+'<script type="module" src="/tests/lesson-browser.fixture.mjs"></script>';
+}
+
+test('Chrome exercises Russian, Spanish and Mexican Spanish lessons with isolated test data',async t=>{
+ const html=page();
+ if(!chrome&&!process.env.GITHUB_ACTIONS)return t.skip('Chrome is required on GitHub Actions');
+ assert.ok(chrome,'Missing Chrome on CI runner');
+ const server=createServer((req,res)=>{
+  res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:");
+  const path=req.url.split('?')[0];
+  if(path==='/'){res.setHeader('Content-Type','text/html; charset=utf-8');res.end(html);return}
+  if(/^\/(?:(?:mova-[\w-]+|app-v41)|content\/(?:ru|es)\/[\w-]+|tests\/lesson-browser\.fixture)\.m?js$/.test(path)){
+   const file=new URL(path.slice(1),root);
+   if(existsSync(file)){res.setHeader('Content-Type','text/javascript; charset=utf-8');res.end(readFileSync(file));return}
+  }
+  res.writeHead(404).end();
+ });
+ const profile=mkdtempSync(join(tmpdir(),'mova-lessons-'));
+ try{
+  await new Promise((resolve,reject)=>server.once('error',reject).listen(0,'127.0.0.1',resolve));
+  const {stdout}=await promisify(execFile)(chrome,[
+   '--headless','--disable-gpu','--disable-dev-shm-usage','--disable-background-networking',
+   '--no-first-run','--no-default-browser-check','--user-data-dir='+profile,
+   '--window-size=390,844','--virtual-time-budget=5000','--dump-dom','http://127.0.0.1:'+server.address().port+'/'
+  ],{timeout:30000,maxBuffer:4*1024*1024});
+  const result=stdout.match(/<output id="test-result">([\s\S]*?)<\/output>/)?.[1];
+  assert.equal(result,'passed',result||'Browser scenario did not finish');
+ }finally{
+  server.close();
+  rmSync(profile,{recursive:true,force:true,maxRetries:3});
+ }
+});

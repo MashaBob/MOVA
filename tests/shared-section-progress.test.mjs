@@ -107,7 +107,7 @@ test('Spanish navigation uses the common controls, restores saved views, and ign
 });
 
 test('all four runtime paths delegate section rendering and persistence to the common core',()=>{
- for(const path of ['mova-lesson-core.js','mova-day1-expanded.js','mova-spanish-navigation.mjs','mova-universal-courses.mjs']){
+ for(const path of ['mova-lesson-core.js','app-v41.js','mova-spanish-navigation.mjs','mova-universal-courses.mjs']){
   const source=read(path);
   for(const name of ['createSectionProgress','createSectionMeter','renderSectionButton','readSectionViews','saveSectionView'])assert.ok(source.includes(name),path+' missing '+name);
   if(path!=='mova-lesson-core.js')assert.doesNotMatch(source,/\.from\(['"]mova_section_progress['"]\)/);

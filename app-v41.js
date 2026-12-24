@@ -377,7 +377,7 @@ document.querySelectorAll('.nav-link').forEach(b=>b.onclick=()=>show(b.dataset.v
   };
 })();
 
-/* DAY 1 — independent module; other lessons untouched */
+/* Day 1 keeps the original report and prompts, with shared lesson controls. */
 (()=>{
 const previous=renderLesson;
 const {W,D}=window.MovaRussianData[1];
@@ -389,32 +389,113 @@ const key='mova-day1-v3';let S;try{S=JSON.parse(localStorage.getItem(key))||{}}c
 let reportAccount=null,reportHydrated=false;const persist=()=>{const uid=window.movaVoiceAccount?.();if(uid&&uid===reportAccount&&reportHydrated)window.movaGameSave?.('day1-report-v1',S);};function hydrateDay1Report(){const uid=window.movaVoiceAccount?.();if(uid!==reportAccount){reportAccount=uid;reportHydrated=false;S={done:{},errors:{},correct:0,wrong:0,voice:0,listening:0,current:0,seen:{}};}if(!uid)return;const raw=window.movaGameRead?.('day1-report-v1');if(raw&&!reportHydrated){try{const savedReport=JSON.parse(raw);if(savedReport&&typeof savedReport==='object'){S={...S,...savedReport};reportHydrated=true;}}catch{}}const blocks=window.movaRussianRestoredBlocks?.(1);if(Array.isArray(blocks)){for(const n of blocks)S.done[n]=true;reportHydrated=true;}if(activeDay===1&&activeCourse===0&&root?.querySelector('#d1report')){root.querySelector('#d1progress').textContent=Object.keys(S.done).length+' / 17';root.querySelector('#d1bar').value=Object.keys(S.done).length;root.querySelector('#d1report').textContent='Bloques completados: '+Object.keys(S.done).length+'/17 · '+(raw?'Respuestas correctas: '+S.correct+' · Intentos incorrectos: '+S.wrong:'Detalle histórico de respuestas correctas e intentos no disponible.');}}window.addEventListener('mova-progress-synced',hydrateDay1Report);window.addEventListener('mova-game-restore',hydrateDay1Report);
 const norm=s=>s.toLowerCase().replace(/ё/g,'е').replace(/[^\p{L}\p{N} ]/gu,'').replace(/\s+/g,' ').trim();
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let root,stage,rate=1,volume=1,token=0,recognition;
+let root,stage,rate=1,volume=1,token=0,recognition,showResults;
 const recorded={'привет':'privet','здравствуйте':'zdravstvuyte','как тебя зовут':'kak-tebya-zovut','очень приятно':'ochen-priyatno','пока':'poka','как вас зовут':'kak-vas-zovut','меня зовут мария':'menya-zovut-mariya','меня зовут':'menya-zovut','я анна':'ya-anna','меня зовут маша':'menya-zovut-masha'};let player; const extraAudio={'меня зовут анна':'menya-zovut-anna','до свидания':'do-svidaniya','доброе утро':'dobroe-utro','добрый день':'dobry-den','добрый вечер':'dobry-vecher','а тебя':'a-tebya','мне тоже':'mne-tozhe','до встречи':'do-vstrechi'}; Object.assign(recorded,extraAudio);
 function audio(text,after){const match=/^dialogo completo ([123])$/.exec(text);const value=match?D[Number(match[1])-1].map(j=>W[j][0]).join('\n'):text;window.movaTTS(value,{rate,volume,after});}
 const nativeSpeak=window.speechSynthesis ? window.speechSynthesis.speak.bind(window.speechSynthesis) : ()=>{};
-const button=(label,fn,parent=stage)=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;parent.append(b);return b};
+const button=(label,fn,parent=stage)=>window.MovaLessonCore.b(parent,label,fn);
 const say=(text,parent=stage)=>button('🔊 Escuchar',()=>audio(text),parent);
 const p=(text,parent=stage)=>{const e=document.createElement('p');e.textContent=text;parent.append(e);return e};
 function report(){root.querySelector('#d1progress').textContent=Object.keys(S.done).length+' / 17 · '+Math.round(Object.keys(S.done).length/17*100)+'%';root.querySelector('#d1bar').value=Object.keys(S.done).length;root.querySelector('#d1report').textContent='Bloques completados: '+Object.keys(S.done).length+'/17 · Respuestas correctas registradas en este informe: '+S.correct+' · Intentos incorrectos: '+S.wrong+' · Comprensión auditiva: '+S.listening+' · Frases reconocidas por voz: '+S.voice+' · Vocabulario revisado: '+Object.keys(S.seen).length+'/'+W.length+'. Repasa: '+(Object.keys(S.errors).sort((a,b)=>S.errors[b]-S.errors[a]).slice(0,4).join(' · ')||'sin dificultades registradas');persist()}
-function complete(){if(stage.dataset.completed==='yes')return;stage.dataset.completed='yes';S.done[S.current]=true;report();p('✓ Actividad completada.');if(Object.keys(S.done).length===17&&!S.finished){S.finished=true;saved.progress=Math.max(saved.progress,3);saved.streak=(saved.streak||0)+1;save();persist()}if(S.current<16){const b=button('Continuar →',()=>{open(S.current+1);stage.scrollIntoView({block:'start'})});b.style.cssText='display:block;width:100%;padding:16px;background:#087fae;color:white;border:0;border-radius:14px;font-weight:700'}else button('Ver resultados',()=>{const report=root.querySelector('#d1report').closest('.lesson-block');report.style.display='';report.scrollIntoView({block:'start'})})}
+function complete(){if(stage.dataset.completed==='yes')return;stage.dataset.completed='yes';S.done[S.current]=true;report();p('✓ Actividad completada.');if(Object.keys(S.done).length===17&&!S.finished){S.finished=true;saved.progress=Math.max(saved.progress,3);saved.streak=(saved.streak||0)+1;save();persist()}if(S.current<16){const b=button('Continuar →',()=>{open(S.current+1);stage.scrollIntoView({block:'start'})});b.style.cssText='display:block;width:100%;padding:16px;background:#087fae;color:white;border:0;border-radius:14px;font-weight:700'}else button('Ver resultados',()=>showResults())}
 const russianHintAttempts=new WeakMap();
 function mark(ok,word,feedback,listen=false){if(ok){russianHintAttempts.delete(feedback);S.correct++;if(listen)S.listening++;feedback.textContent='✓ Correcto.'}else{S.wrong++;S.errors[word]=(S.errors[word]||0)+1;const previous=russianHintAttempts.get(feedback);const count=previous?.word===word?previous.count+1:1;russianHintAttempts.set(feedback,{word,count});const translation=W.find(w=>w[0]===word)?.[1];const hint=listen||S.current===1?['Presta atención al sonido inicial y a las sílabas acentuadas.','Compara el inicio y el final de la grabación con las opciones.']:S.current===4?['Las letras deben formar una palabra rusa completa.','Comprueba el orden de las letras con el modelo.']:['Identifica si la expresión sirve para saludar, despedirse, presentarse o responder.','Compara la función de la expresión con la situación del ejercicio.'];feedback.textContent=count>=3?'Respuesta de referencia: '+word+(translation?' · '+translation:'')+'. '+hint[1]:'Pista: '+hint[count-1]}report()}
-function rounds(items,draw){let i=0;const activity=S.current;const next=()=>{if(S.current!==activity)return;stage.innerHTML='';if(i===items.length){complete();return}p((activity+1)+' / 17 · '+names[activity]);p('Ronda '+(i+1)+' / '+items.length);let advanced=false;draw(items[i],()=>{if(advanced||S.current!==activity)return;advanced=true;i++;next()})};next()}
-function choices(prompt,options,answer,word,next,listen=false){p(prompt);const f=p('');let locked=false;options.forEach(x=>button(x,()=>{if(locked)return;const ok=x===answer;mark(ok,word,f,listen);if(ok){locked=true;button('Continuar →',next)}}))}
-function mix(a){return a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
-function order(parts,next,word){let chosen=[];const out=p('');const f=p('');const buttons=mix(parts).map(x=>{const tile=button(x===' '?'Espacio ␣':x,()=>{},stage);tile.dataset.orderValue=x;return tile;});/* use separate handlers to retain each tile */buttons.forEach(b=>b.onclick=()=>{chosen.push(b.dataset.orderValue);b.disabled=true;out.textContent=chosen.join(parts.every(x=>x.length===1)?'':' ')});button('Reiniciar',()=>{chosen=[];out.textContent='';buttons.forEach(b=>b.disabled=false)});button('Comprobar',()=>{const ok=chosen.join('|')===parts.join('|');mark(ok,word,f);if(ok){buttons.forEach(b=>b.disabled=true);next()}})}
+function rounds(items,draw){
+ let i=0;
+ const activity=S.current;
+ function next(){
+  if(S.current!==activity)return;
+  stage.innerHTML='';
+  if(i===items.length){complete();return}
+  window.MovaLessonCore.renderRoundHeader(stage,activity+1,names.length,names[activity],i+1,items.length);
+  let advanced=false;
+  draw(items[i],()=>{
+   if(advanced||S.current!==activity)return;
+   advanced=true;
+   i++;
+   next();
+  });
+ }
+ next();
+}
+function choices(prompt,options,answer,word,next,listen=false,continueLabel='Continuar →'){
+ p(prompt);
+ const f=p('');
+ f.setAttribute('role','status');
+ const core=window.MovaLessonCore;
+ const controls=core.renderPracticeInput({
+  parent:stage,kind:'choice',options,sortChoices:false,
+  onAnswer(value){
+   const ok=core.matchesAnswer(value,answer);
+   mark(ok,word,f,listen);
+   if(ok){
+    controls.forEach(btn=>btn.disabled=true);
+    button(continueLabel,next);
+   }
+  }
+ });
+}
+function mix(a){return window.MovaLessonCore.shuffleItems(a)}
+function order(parts,next,word){
+ const f=p('');
+ f.setAttribute('role','status');
+ window.MovaLessonCore.renderPracticeInput({
+  parent:stage,kind:'order',words:parts,shuffle:mix,singleWordAsInput:false,
+  labels:{letterMode:parts.every(x=>x.length===1)},
+  onAnswer(_,selected){
+   const ok=selected.length===parts.length&&selected.every((v,i)=>v===parts[i]);
+   mark(ok,word,f);
+   if(ok)next();
+  }
+ });
+}
 function voice(expected,next,free=false){window.MovaSpecialExercises.recognize(stage,{expected,next,free,norm,mark,onRecognized:()=>{S.voice++;report()},getRecognition:()=>recognition,setRecognition:r=>{recognition=r}})}
 function dialog(d,parent){const box=document.createElement('div');box.className='lesson-block';parent.append(box);let hideR=false,hideT=false;const lines=document.createElement('div');const draw=()=>{lines.innerHTML='';d.forEach((id,i)=>{const w=W[id];const row=document.createElement('div');row.style.cssText='margin:8px 0;padding:12px;border:1px solid #b8dce4;border-radius:12px;background:'+(i%2?'rgba(35,185,174,.09)':'rgba(120,170,200,.08)');p((i%2?'B: ':'A: ')+(hideR?'•••':w[0]),row);if(!hideT){const tr=p(w[1],row);tr.style.cssText='font-size:.85em;opacity:.8;margin:5px 0 8px'}say(w[0],row);lines.append(row);window.MovaRussianContent?.mainCard(row,id,draw)})};button('Mostrar / ocultar ruso',()=>{hideR=!hideR;draw()},box);button('Mostrar / ocultar traducción',()=>{hideT=!hideT;draw()},box);button('🔊 Diálogo completo',()=>{audio('dialogo completo '+(D.indexOf(d)+1))},box);box.append(lines);draw();}
-function maze(mission){const map=['.....','.###.','...#.','.#...','.....'];let x=0,y=0,got=new Set();const targets=mission?[[2,0,0],[4,2,2],[0,4,4]]:[[2,0,0],[4,2,5]];p('Usa las flechas. Visita los personajes marcados y llega a la puerta.');const grid=document.createElement('div');grid.style.cssText='display:grid;grid-template-columns:repeat(5,1fr);gap:4px;max-width:360px';stage.append(grid);const info=p('');const task=document.createElement('div');stage.append(task);let busy=false;function draw(){grid.innerHTML='';map.forEach((row,j)=>[...row].forEach((cell,i)=>{const t=targets.findIndex(a=>a[0]===i&&a[1]===j);const b=button(x===i&&y===j?'🧍':cell==='#'?'▧':i===4&&j===4?'🚪':t>=0?(got.has(t)?'✓':'👩'):'·',()=>move(i-x,j-y),grid);b.style.cssText='aspect-ratio:1;min-width:0;padding:0;background:'+(cell==='#'?'#b4d6df':'#e1f8fa');b.disabled=cell==='#'}));info.textContent='Encuentros: '+got.size+'/'+targets.length}function move(dx,dy){if(busy||Math.abs(dx)+Math.abs(dy)!==1)return;const a=x+dx,b=y+dy;if(!map[b]||!map[b][a]||map[b][a]==='#')return;x=a;y=b;draw();const t=targets.findIndex(v=>v[0]===x&&v[1]===y);if(t>=0&&!got.has(t)){busy=true;const w=W[targets[t][2]];task.innerHTML='';p('Personaje: '+w[1],task);say(w[0],task);mix([w[0],W[1][0],W[6][0]].filter((v,i,a)=>a.indexOf(v)===i)).forEach(v=>button(v,()=>{if(v===w[0]){got.add(t);busy=false;task.innerHTML='';draw()}else p('Pista: escucha otra vez.',task)},task))}if(x===4&&y===4){if(got.size===targets.length){busy=true;complete()}else info.textContent='Visita todos los personajes antes de salir.'}}[['↑',0,-1],['←',-1,0],['↓',0,1],['→',1,0]].forEach(([a,b,c])=>button(a,()=>move(b,c)));draw()}
+function maze(mission){const map=['.....','.###.','...#.','.#...','.....'];let x=0,y=0,got=new Set();const targets=mission?[[2,0,0],[4,2,2],[0,4,4]]:[[2,0,0],[4,2,5]];p('Usa las flechas. Visita los personajes marcados y llega a la puerta.');const grid=document.createElement('div');grid.style.cssText='display:grid;grid-template-columns:repeat(5,1fr);gap:4px;max-width:360px';stage.append(grid);const info=p('');const task=document.createElement('div');stage.append(task);let busy=false;function draw(){grid.innerHTML='';map.forEach((row,j)=>[...row].forEach((cell,i)=>{const t=targets.findIndex(a=>a[0]===i&&a[1]===j);const b=button(x===i&&y===j?'🧍':cell==='#'?'▧':i===4&&j===4?'🚪':t>=0?(got.has(t)?'✓':'👩'):'·',()=>move(i-x,j-y),grid);b.style.cssText='aspect-ratio:1;min-width:0;padding:0;background:'+(cell==='#'?'#b4d6df':'#e1f8fa');b.disabled=cell==='#'}));info.textContent='Encuentros: '+got.size+'/'+targets.length}function move(dx,dy){if(busy||Math.abs(dx)+Math.abs(dy)!==1)return;const a=x+dx,b=y+dy;if(!map[b]||!map[b][a]||map[b][a]==='#')return;x=a;y=b;draw();const t=targets.findIndex(v=>v[0]===x&&v[1]===y);if(t>=0&&!got.has(t)){busy=true;const w=W[targets[t][2]];task.innerHTML='';p('Personaje: '+w[1],task);say(w[0],task);
+ const feedback=p('',task);
+ window.MovaLessonCore.renderPracticeInput({
+  parent:task,kind:'choice',options:mix([w[0],W[1][0],W[6][0]]),sortChoices:false,
+  onAnswer(value){
+   if(!window.MovaLessonCore.matchesAnswer(value,w[0])){feedback.textContent='Pista: escucha otra vez.';return}
+   got.add(t);
+   busy=false;
+   task.innerHTML='';
+   draw();
+  }
+ });
+}if(x===4&&y===4){if(got.size===targets.length){busy=true;complete()}else info.textContent='Visita todos los personajes antes de salir.'}}[['↑',0,-1],['←',-1,0],['↓',0,1],['→',1,0]].forEach(([a,b,c])=>button(a,()=>move(b,c)));draw()}
 function open(n){recognition?.abort();S.current=n;persist();stage.innerHTML='';stage.dataset.completed='';root.querySelector('#d1select').value=n;const h=document.createElement('h4');h.textContent=(n+1)+'. '+names[n];stage.append(h);window.MovaRussianContent?.mainTask(stage,n,()=>open(n));const ids=W.map((_,i)=>i);const pick=ids.filter(i=>i!==16);switch(n){
 case 0: rounds(ids,(i,next)=>{const w=W[i];p(w[2]+' '+w[0]);p(w[1]+' · '+w[3]);say(w[0]);button('He revisado esta tarjeta',()=>{S.seen[w[0]]=true;report();next()})});break;
-case 1: rounds(pick,(i,next)=>{say(W[i][0]);let visual=false;button('Alternativa: mostrar frase rusa',()=>{visual=true;let t=stage.querySelector('.d1transcript');if(t){t.hidden=!t.hidden;return}t=p(W[i][0]);t.className='d1transcript'});const f=p('Elige el significado.');let locked=false;mix([i,...mix(pick.filter(j=>j!==i)).slice(0,2)].map(j=>W[j][2]+' '+W[j][1])).forEach(v=>button(v,()=>{if(locked)return;const ok=v===W[i][2]+' '+W[i][1];mark(ok,W[i][0],f,false);if(ok){locked=true;button('Continuar',next)}}))});break;
+case 1: rounds(pick,(i,next)=>{
+ say(W[i][0]);
+ button('Alternativa: mostrar frase rusa',()=>{
+  let t=stage.querySelector('.d1transcript');
+  if(t){t.hidden=!t.hidden;return}
+  t=p(W[i][0]);t.className='d1transcript';
+ });
+ const options=mix([i,...mix(pick.filter(j=>j!==i)).slice(0,2)].map(j=>W[j][2]+' '+W[j][1]));
+ choices('Elige el significado.',options,W[i][2]+' '+W[i][1],W[i][0],next,false,'Continuar');
+});break;
 case 2: {let selected=null,matched=new Set();const f=p('Selecciona ruso y después su traducción.');const a=document.createElement('div'),b=document.createElement('div');stage.append(a,b);const draw=()=>{a.innerHTML='';b.innerHTML='';const batch=pick.filter(i=>!matched.has(i)).slice(0,3);batch.forEach(i=>button(W[i][0],()=>{selected=i;f.textContent=W[i][0]},a));mix(batch).forEach(i=>button(W[i][1],()=>{if(selected===null)return;mark(selected===i,W[i][0],f);if(selected===i){matched.add(i);f.textContent='Parejas: '+matched.size+'/'+pick.length;selected=null;if(matched.size===pick.length){a.innerHTML='';b.innerHTML='';complete()}else draw()}else selected=null},b))};draw();break}
 case 3: rounds(pick,(i,next)=>choices(W[i][2]+' '+W[i][1],mix([i,...mix(pick.filter(j=>j!==i)).slice(0,2)].map(j=>W[j][0])),W[i][0],W[i][0],next));break;
 case 4: rounds(['Привет','Пока','Анна','Очень','Зовут'],(w,next)=>{p('Modelo: '+w);order([...w],next,w)});break;
 case 5: rounds([0,2,3,4,5,9,10,11,13,14,15],(i,next)=>{p(W[i][0]);say(W[i][0]);voice(W[i][0],next)});break;
-case 6: rounds([0,5,4,2,1,9,10,11,14,15],(i,next)=>{say(W[i][0]);button('Alternativa visual: ver modelo',()=>p(W[i][0]));const input=document.createElement('input');input.placeholder='Escribe en ruso';stage.append(input);const f=p('');button('Comprobar',()=>{const ok=norm(input.value)===norm(W[i][0]);mark(ok,W[i][0],f,false);if(ok)next()});button('Modo inicial: letras',()=>{order([...W[i][0].replace(/[!.]/g,'')],next,W[i][0])})});break;
+case 6: rounds([0,5,4,2,1,9,10,11,14,15],(i,next)=>{
+ const word=W[i][0],core=window.MovaLessonCore;
+ say(word);
+ button('Alternativa visual: ver modelo',()=>p(word));
+ const f=p('');
+ f.setAttribute('role','status');
+ core.renderPracticeInput({
+  parent:stage,kind:'write',labels:{placeholder:'Escribe en ruso'},advanceOnEnter:false,
+  onAnswer(value){
+   const ok=core.matchesAnswer(value,word,norm);
+   mark(ok,word,f,false);
+   if(ok)next();
+  }
+ });
+ button('Modo inicial: letras',()=>order([...word.replace(/[!.]/g,'')],next,word));
+});break;
 case 7: rounds([['Как ___ зовут?','тебя',['тебя','меня','приятно']],['Меня ___ Анна.','зовут',['зовут','тебя','пока']],['Очень ___!','приятно',['приятно','зовут','меня']]],(a,next)=>choices(a[0],mix(a[2]),a[1],a[1],next));break;
 case 8: rounds([2,3,4,7,8,9,10,11,12,13,14,15],(i,next)=>{p(W[i][1]);order(W[i][0].split(' '),next,W[i][0])});break;
 case 9:{const memoryIds=[0,2,3,4,5,14];const cards=mix(memoryIds.flatMap(i=>[{id:i,text:W[i][0]},{id:i,text:W[i][1]}]));window.MovaSpecialExercises.memory(stage,{cards,total:memoryIds.length,onFinish:()=>complete()});break}
@@ -433,17 +514,66 @@ const words=root.querySelector('#d1words'), dialogs=root.querySelector('#d1dialo
 const welcome=root.querySelector('.lesson-block'), audioBox=root.querySelector('#d1audio').closest('.lesson-block'), reportBox=root.querySelector('#d1report').closest('.lesson-block');
 const nav=document.createElement('div');nav.style.cssText='display:flex;gap:8px;flex-wrap:wrap;margin:16px 0';welcome.before(nav);
 const pages=[welcome,words,dialogs,practice,reportBox];const labels=['01 · Inicio','02 · Palabras','03 · Diálogos','04 · Práctica','05 · Resultados'];const navButtons=[];
-const sectionProgressKey='mova-section-progress:'+String(window.movaCertificateIdentity?.id||'student')+':ru:'+activeDay;
-let viewedSections={};try{viewedSections=JSON.parse(localStorage.getItem(sectionProgressKey)||'{}')||{}}catch{}
-const progressWrap=document.createElement('div');progressWrap.className='mova-section-progress';progressWrap.style.cssText='width:100%;padding:12px 14px;border:1px solid #b9e7ee;border-radius:14px;background:#f5fcfd';nav.after(progressWrap);
-const progressLabel=document.createElement('p');progressLabel.style.cssText='font-size:13px;font-weight:700;margin:0 0 8px;color:#087fae';progressWrap.append(progressLabel);
-const progressTrack=document.createElement('div');progressTrack.style.cssText='height:8px;border-radius:20px;background:#d9eff2;overflow:hidden';progressWrap.append(progressTrack);
-const progressFill=document.createElement('i');progressFill.style.cssText='display:block;height:100%;width:0;background:linear-gradient(90deg,#087fae,#27c5ce);border-radius:20px;transition:width .25s';progressTrack.append(progressFill);
-function updateSectionProgress(){const count=pages.filter((_,i)=>viewedSections[i]).length;progressLabel.textContent='Progreso de secciones · '+count+'/'+pages.length+' vistas';progressFill.style.width=(count/pages.length*100)+'%';}
-function showPage(i){pages.forEach((el,j)=>{el.style.display=i===j?'':'none'});audioBox.style.display='none';viewedSections[i]=true;try{localStorage.setItem(sectionProgressKey,JSON.stringify(viewedSections))}catch{}navButtons.forEach((b,j)=>{b.textContent=(viewedSections[j]?'✓ ':'○ ')+labels[j];b.style.background=i===j?'#087fae':viewedSections[j]?'#e2f8f2':'#fff';b.style.color=i===j?'white':'#063c66';b.style.border=viewedSections[j]?'1px solid #73cdb1':'1px solid #c9e8ef';b.setAttribute('aria-current',i===j?'step':'false')});updateSectionProgress();window.MovaLessonUI?.attach(nav,1);const learner=window.movaCertificateIdentity?.id;if(learner&&window.MovaBackend?.getClient){window.MovaBackend.getClient().then(client=>client.from('mova_section_progress').upsert({user_id:learner,course_id:'f2ed520b-e3e5-4401-b695-0e5ac4495eb8',day:activeDay,section_key:String(i),viewed_at:new Date().toISOString()},{onConflict:'user_id,course_id,day,section_key'})).catch(()=>{});}}
-labels.forEach((label,i)=>navButtons.push(button((viewedSections[i]?'✓ ':'○ ')+label,()=>showPage(i),nav)));
-updateSectionProgress();
-const learnerId=window.movaCertificateIdentity?.id;if(learnerId&&window.MovaBackend?.getClient){window.MovaBackend.getClient().then(client=>client.from('mova_section_progress').select('section_key').eq('user_id',learnerId).eq('course_id','f2ed520b-e3e5-4401-b695-0e5ac4495eb8').eq('day',activeDay)).then(({data,error})=>{if(error||!Array.isArray(data))return;for(const row of data)viewedSections[Number(row.section_key)]=true;navButtons.forEach((b,j)=>{b.textContent=(viewedSections[j]?'✓ ':'○ ')+labels[j]});updateSectionProgress()}).catch(()=>{});}
+const core=window.MovaLessonCore;
+const learnerId=window.movaCertificateIdentity?.id,courseId='f2ed520b-e3e5-4401-b695-0e5ac4495eb8';
+const sectionProgressKey='mova-section-progress:'+(learnerId||'student')+':ru:1';
+const progress=core.createSectionProgress(()=>pages.map((_,i)=>i));
+const meter=core.createSectionMeter();
+meter.root.id='mova-day1-section-progress';
+nav.before(meter.root);
+const current=()=>nav.isConnected&&activeDay===1&&activeCourse===0&&learnerId===window.movaCertificateIdentity?.id;
+const canSave=()=>current()&&!window.movaCourseOwner;
+let selected=0;
+function drawSections(){
+ meter.update(progress);
+ navButtons.forEach((btn,i)=>core.renderSectionButton(btn,{label:labels[i],viewed:progress.has(i),active:selected===i}));
+}
+function readLocalSections(){
+ try{
+  const saved=JSON.parse(localStorage.getItem(sectionProgressKey)||'{}');
+  progress.merge(Object.keys(saved||{}).filter(k=>saved[k]===true));
+ }catch{}
+ // The retired extra toolbar counted audio settings as a separate page at index 1.
+ if(learnerId)try{
+  const old=core.readCompleted(localStorage.getItem('mova-section-progress:ru:1:'+learnerId),6);
+  progress.merge(old.map(i=>[0,null,1,2,3,4][i]));
+ }catch{}
+}
+const session={userId:learnerId,courseId,day:1};
+const clientPromise=learnerId&&canSave()&&window.MovaBackend?.getClient
+ ?Promise.resolve().then(()=>window.MovaBackend.getClient()).catch(()=>null):null;
+async function restoreSections(){
+ const client=await clientPromise;
+ if(!client||!canSave())return;
+ const {data,error}=await core.readSectionViews(client,session);
+ if(error||!canSave())return;
+ // Remote keys 0..4 belong to the primary menu. Only 5 is unique to the old toolbar.
+ progress.merge((data||[]).map(row=>String(row.section_key)==='5'?4:row.section_key));
+ drawSections();
+}
+async function saveSection(i){
+ const client=await clientPromise;
+ if(!client||!canSave())return;
+ const {error}=await core.saveSectionView(client,{...session,key:i});
+ if(error)throw error;
+}
+function showPage(i){
+ if(!current()||!Number.isInteger(i)||i<0||i>=pages.length)return;
+ selected=i;
+ core.bindPageNavigation(pages,navButtons,i);
+ audioBox.style.display='none';
+ if(canSave()){
+  readLocalSections();
+  progress.mark(i);
+  try{localStorage.setItem(sectionProgressKey,JSON.stringify(Object.fromEntries(progress.values().map(k=>[k,true]))))}catch{}
+  saveSection(i).catch(e=>console.warn('MOVA day 1 progress save',e?.message||e));
+ }
+ drawSections();
+ window.MovaLessonUI?.attach(nav,1);
+}
+showResults=()=>{showPage(4);reportBox.scrollIntoView({block:'start'})};
+labels.forEach((label,i)=>navButtons.push(button(label,()=>showPage(i),nav)));
+restoreSections().catch(e=>console.warn('MOVA day 1 progress restore',e?.message||e));
 const cards=[...words.querySelectorAll('article')];const groups=[[0,1,9,10,11],[2,7,16,3,8,12,13,4,14],[5,6,15]];let group=0,pos=0;const controls=document.createElement('div');controls.style.cssText='display:flex;flex-wrap:wrap;gap:8px;margin:12px 0';words.append(controls);const count=p('',controls);const title=p('',words);words.insertBefore(title,cards[0]);title.style.fontWeight='700';
 function drawCard(){cards.forEach((el,i)=>{el.style.display=i===groups[group][pos]?'':'none';el.style.width='100%';el.style.minWidth='0';el.style.boxSizing='border-box';el.style.padding='24px';el.style.textAlign='center';const ru=el.querySelector('.d1ru');if(ru)ru.style.cssText='font-size:clamp(24px,6vw,36px);font-weight:700;overflow-wrap:break-word'});title.textContent=['Saludos','Presentación','Despedidas'][group];count.textContent='Grupo '+(group+1)+' de 3 · Tarjeta '+(pos+1)+' de '+groups[group].length;}
 button('← Anterior',()=>{if(pos>0)pos--;else if(group>0){group--;pos=groups[group].length-1}drawCard()},controls);button('Siguiente →',()=>{if(pos<groups[group].length-1)pos++;else if(group<2){group++;pos=0}else{showPage(2);return}drawCard()},controls);drawCard();
