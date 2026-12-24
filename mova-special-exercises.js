@@ -1,13 +1,120 @@
 /** Общие специальные упражнения: запись, письменные ответы и распознавание речи. */
 (()=>{'use strict';const {e,b,audio}=window.MovaLessonCore;
-function recording(parent,{prompts,heading='',download=false,maxMs=60000,onComplete,filename='mova-recording',play=audio}){if(heading)e('p',heading,parent);for(const prompt of prompts){e('p',prompt,parent);play(parent,prompt)}
-const status=e('p','',parent),player=e('audio','',parent);player.controls=true;
-let rec=null,stream=null,url=null,timer=null,busy=false;
-const link=download?e('a','Descargar grabación',parent):null;if(link)link.hidden=true;
-const stopTracks=()=>{stream?.getTracks().forEach(t=>t.stop());stream=null};
-const start=b(parent,'🎙 Grabar',async()=>{if(busy||rec?.state==='recording')return;busy=true;start.disabled=true;try{stream=await navigator.mediaDevices.getUserMedia({audio:true});if(!parent.isConnected){stopTracks();return}rec=new MediaRecorder(stream);const chunks=[];const current=rec;current.ondataavailable=x=>{if(x.data.size)chunks.push(x.data)};current.onstop=()=>{clearTimeout(timer);stopTracks();if(!parent.isConnected)return;if(url)URL.revokeObjectURL(url);const blob=new Blob(chunks,{type:current.mimeType});start.disabled=false;stop.disabled=true;if(!blob.size){status.textContent='No se grabó audio. Intenta otra vez.';return}url=URL.createObjectURL(blob);player.src=url;if(link){link.href=url;link.download=filename+'-'+Date.now()+(blob.type.includes('mp4')?'.m4a':'.webm');link.hidden=false}status.textContent=download?'Escucha tu grabación. Puedes descargarla para tu profesor.':'Grabación lista · autoevaluación';onComplete()};current.start();stop.disabled=false;status.textContent='Grabando…';timer=setTimeout(()=>{if(current.state==='recording')current.stop()},maxMs)}catch{stopTracks();start.disabled=false;stop.disabled=true;status.textContent='Revisa los permisos del micrófono.'}finally{busy=false}});
-const stop=b(parent,'Detener',()=>{if(rec?.state==='recording')rec.stop()});stop.disabled=true;
-const observer=new MutationObserver(()=>{if(parent.isConnected)return;clearTimeout(timer);if(rec?.state==='recording')rec.stop();stopTracks();if(url)URL.revokeObjectURL(url);observer.disconnect()});observer.observe(document.body,{childList:true,subtree:true});
+function recording(parent,{
+ prompts=[],heading='',download=false,maxMs=60000,onComplete,filename='mova-recording',
+ play=audio,isCurrent=()=>true,labels={},player,status
+}){
+ if(heading)e('p',heading,parent);
+ for(const prompt of prompts){e('p',prompt,parent);play(parent,prompt)}
+ status??=e('p','',parent);
+ status.setAttribute('role','status');
+ player??=e('audio','',parent);
+ player.controls=true;
+ const text={
+  start:'🎙 Grabar',stop:'Detener',recording:'Grabando…',
+  ready:download?'Escucha tu grabación. Puedes descargarla para tu profesor.':'Grabación lista · autoevaluación',
+  empty:'No se grabó audio. Intenta otra vez.',denied:'Revisa los permisos del micrófono.',
+  error:'No se pudo guardar la grabación.',...labels
+ };
+ const link=download?e('a','Descargar grabación',parent):null;
+ if(link)link.hidden=true;
+ let active=null,url=null;
+ const start=b(parent,text.start,begin);
+ const stop=b(parent,text.stop,()=>stopRecording(active));
+ stop.disabled=true;
+ const live=run=>active===run&&parent.isConnected&&isCurrent()&&run.account===window.movaVoiceAccount?.();
+ function release(run){
+  clearTimeout(run.timer);
+  run.stream?.getTracks().forEach(track=>track.stop());
+  run.stream=null;
+ }
+ function reset(){
+  active=null;
+  start.disabled=false;
+  stop.disabled=true;
+ }
+ function stopRecording(run){
+  if(!run||run!==active||run.recorder?.state!=='recording')return;
+  stop.disabled=true;
+  run.recorder.stop();
+ }
+ function discard(){
+  const run=active;
+  reset();
+  if(run){
+   if(run.recorder?.state==='recording')run.recorder.stop();
+   release(run);
+  }
+  if(url){URL.revokeObjectURL(url);url=null;player.removeAttribute('src')}
+  if(link){link.hidden=true;link.removeAttribute('href')}
+  status.textContent='';
+ }
+ async function finish(run){
+  if(active!==run)return;
+  stop.disabled=true;
+  release(run);
+  try{
+   if(!live(run))return;
+   const blob=new Blob(run.chunks,{type:run.recorder.mimeType});
+   if(!blob.size){status.textContent=text.empty;return}
+   if(url)URL.revokeObjectURL(url);
+   url=URL.createObjectURL(blob);
+   player.src=url;
+   if(link){
+    link.href=url;
+    link.download=filename+'-'+Date.now()+(blob.type.includes('mp4')?'.m4a':'.webm');
+    link.hidden=false;
+   }
+   status.textContent=text.ready;
+   const saved=await onComplete?.(blob);
+   if(live(run)&&saved===true&&text.saved)status.textContent=text.saved;
+  }catch{
+   if(live(run))status.textContent=text.error;
+  }finally{
+   if(active===run)reset();
+  }
+ }
+ async function begin(){
+  if(active||!parent.isConnected||!isCurrent())return;
+  const run={chunks:[],account:window.movaVoiceAccount?.()};
+  active=run;
+  start.disabled=true;
+  try{
+   run.stream=await navigator.mediaDevices.getUserMedia({audio:true});
+   if(!live(run)){
+    release(run);
+    if(active===run)reset();
+    return;
+   }
+   const recorder=run.recorder=new MediaRecorder(run.stream);
+   recorder.ondataavailable=event=>{if(active===run&&event.data.size)run.chunks.push(event.data)};
+   recorder.onstop=()=>finish(run);
+   recorder.onerror=()=>{
+    if(active!==run)return;
+    release(run);
+    reset();
+    status.textContent=text.empty;
+   };
+   recorder.start();
+   stop.disabled=false;
+   status.textContent=text.recording;
+   run.timer=setTimeout(()=>stopRecording(run),maxMs);
+  }catch{
+   release(run);
+   if(active===run){reset();status.textContent=text.denied}
+  }
+ }
+ // A late permission grant or stop event must not complete a different lesson.
+ const observer=new MutationObserver(()=>{
+  if(parent.isConnected)return;
+  observer.disconnect();
+  window.removeEventListener('pagehide',discard);
+  window.removeEventListener('mova-nika-account-change',discard);
+  discard();
+ });
+ observer.observe(document.body,{childList:true,subtree:true});
+ window.addEventListener('pagehide',discard);
+ window.addEventListener('mova-nika-account-change',discard);
 }
 function record(p,ids,words,mark,i){return recording(p,{prompts:ids.map(id=>words[id][0]),heading:'Lee en voz alta y escucha tu grabación.',onComplete:()=>mark(i)})}
 function writing(p,{prompt,key,draftKey,styled,onComplete,buttonLabel='Guardar para revisión',savedLabel='Guardado · pendiente de revisión'}){e('p',prompt,p);const t=e('textarea','',p);if(draftKey){t.value=localStorage.getItem(draftKey)||'';t.oninput=()=>localStorage.setItem(draftKey,t.value)}if(styled)t.className='mova-writing';t.style.width='100%';b(p,buttonLabel,()=>{if(t.value.trim()){localStorage.setItem(key,t.value);e('p',savedLabel,p);onComplete()}})}

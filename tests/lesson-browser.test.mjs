@@ -38,7 +38,7 @@ test('Chrome exercises Russian, Spanish and Mexican Spanish lessons with isolate
  if(!chrome&&!process.env.GITHUB_ACTIONS)return t.skip('Chrome is required on GitHub Actions');
  assert.ok(chrome,'Missing Chrome on CI runner');
  const server=createServer((req,res)=>{
-  res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:");
+  res.setHeader('Content-Security-Policy',"default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src blob:");
   const path=req.url.split('?')[0];
   if(path==='/'){res.setHeader('Content-Type','text/html; charset=utf-8');res.end(html);return}
   if(/^\/(?:(?:mova-[\w-]+|app-v41)|content\/(?:ru|es)\/[\w-]+|tests\/lesson-browser\.fixture)\.m?js$/.test(path)){

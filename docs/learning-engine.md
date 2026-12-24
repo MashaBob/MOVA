@@ -70,15 +70,21 @@ using its original numbering without rewriting it. Remote rows have no source
 marker, so keys 1 through 4 retain their primary meanings and 5 means Results.
 No remote history is renumbered.
 
+`MovaSpecialExercises.recording` owns the record and stop buttons, media
+lifecycle and timeout. Only the Spanish course adapter uploads the blob to
+`es-recording-main` and saves the existing recording artifact. Russian and
+universal activities keep their existing local playback and completion rules.
+
 Run `node --test tests/*.test.mjs`. The Chrome scenario runs on GitHub Actions
 and skips locally when the browser is missing. It opens real lesson modules with
 a temporary profile and in-memory records. It covers the day one menu, Russian
 dictation, Spanish practice, Mexican Spanish games, retry, resume and review.
-It does not exercise production login, media devices or the live database.
+Recording checks use simulated microphone events and in-memory storage.
+Production login, real devices and the live database need separate acceptance tests.
 
 ### Remaining migration work
 
-1. Migrate remaining special activities such as matching games, recording and
+1. Migrate remaining special activities such as matching games and
    conversation where their scoring and completion criteria align.
 2. Share exercise session orchestration, results and persistence where possible.
    Preserve course-specific content, accepted answers and storage identities.

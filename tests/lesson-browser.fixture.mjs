@@ -46,6 +46,33 @@ const client={
 const context={client,currentUser:'qa'};
 context.progressService=createProgressService(context);
 
+// Simulate permission and the recorder event sequence without opening any device.
+const voiceUploads=[];
+let released=0;
+function installAudioFixture(){
+ Object.defineProperty(navigator,'mediaDevices',{configurable:true,value:{
+  async getUserMedia(){return {getTracks:()=>[{stop(){released++}}]}}
+ }});
+ window.MediaRecorder=class{
+  mimeType='audio/webm';
+  start(){this.state='recording'}
+  stop(){
+   this.state='inactive';
+   this.ondataavailable({data:new Blob(['test audio'])});
+   queueMicrotask(this.onstop);
+  }
+ };
+ window.movaVoiceStorage=async(action,day,key,blob,uid)=>voiceUploads.push({action,day,key,size:blob.size,uid});
+}
+async function record(parent,start='🎙 Grabar',stop='Detener'){
+ const before=released;
+ click(parent,start);
+ await tick();
+ click(parent,stop);
+ await tick();
+ assert(released===before+1,'Expected one microphone release');
+}
+
 async function russian(){
  const drafts=new Map();
  window.movaGameSave=(key,data)=>drafts.set(key,JSON.stringify(data));
@@ -82,6 +109,9 @@ async function russian(){
  const extra=root.querySelector('#m1-new input');
  enter(extra,'зовут');
  assert([...drafts.keys()].some(k=>k.startsWith('answer-')),'Day 1 extra draft missing');
+ await record(root.querySelector('#m1-new'));
+ assert(JSON.parse(localStorage.getItem('mova-day1-done')).includes(10),'Russian recording completion ID');
+ assert(voiceUploads.length===0,'Local Russian recording was uploaded');
  document.querySelector('#day-list [data-day="2"]').click();
  const audio=tabs(root).find(btn=>btn.textContent.includes('Аудирование'));
  assert(audio,'Missing day 2 listening');
@@ -116,6 +146,12 @@ async function spanish(){
  await tick();
  assert(writes.some(x=>x.table==='mova_language_answers'&&x.course_id===ES_COURSE&&x.task===0&&x.correct),'Spanish practice save');
  assert(panel.querySelector('[data-next-round]'),'Spanish practice next button');
+ tabs(panel)[6].click();
+ await record(panel,'🎙 Записать голос','Остановить');
+ const upload=voiceUploads[0];
+ assert(upload?.uid==='qa'&&upload.day===1&&upload.action==='save'&&upload.key==='es-recording-main'&&upload.size>0,'Spanish voice storage identity');
+ assert(writes.some(r=>r.kind==='recording'&&r.course_id===ES_COURSE&&r.item==='main'&&r.payload.path==='qa/1/es-recording-main'),'Spanish recording artifact');
+ assert(panel.textContent.includes('✓ Запись сохранена для преподавателя'),'Spanish recording status');
  return ES_COURSE;
 }
 
@@ -124,7 +160,8 @@ async function mexico(spanishCourseId){
  const course={id:'mx',language:'es-mx',title:'Español de México',published:true,total_days:1};
  const match={kind:'matching',answer:'completed',prompt:'Une',pairs:[['uno','one'],['dos','two']]};
  tables.mova_language_lessons.push({course_id:'mx',day:1,content:{
-  format:'mova-universal-v1',title:'Saludos',exercises:[match,{...match,prompt:'Une otra vez'},{kind:'write',prompt:'Saludo',answer:'hola'}],
+  format:'mova-universal-v1',title:'Saludos',exercises:[match,{...match,prompt:'Une otra vez'},{kind:'write',prompt:'Saludo',answer:'hola'},
+   {kind:'recording',prompt:'Graba',answer:'completed',prompts:['Hola']}],
   listening:[{title:'Escucha',question:'¿Qué escuchaste?',options:['Hola','Adiós'],answer:'Hola',acceptedAnswers:['Buenos días']}]
  }});
  tables.mova_language_answers.push({course_id:'mx',day:1,user_id:'qa',task:0,correct:true,answer:'completed'});
@@ -146,6 +183,10 @@ async function mexico(spanishCourseId){
  await openUniversalCourse(course);
  panel=document.querySelector('#mova-universal-panel');
  assert(current()?.includes('Práctica')&&task(2).querySelector('input').value==='Hola!','Draft and position after reopen');
+ click(panel,'Siguiente lección →');
+ await record(task(3));
+ assert(writes.some(r=>r.table==='mova_language_answers'&&r.course_id==='mx'&&r.task===3&&r.correct&&r.answer==='completed'),'Mexican recording completion');
+ assert(voiceUploads.length===1,'Only Spanish recording should call voice storage');
  tabs(panel).find(b=>b.textContent.includes('Comprensión auditiva')).click();
  const card=panel.querySelector('article');
  click(card,'Adiós');click(card,'Hola');
@@ -173,6 +214,7 @@ window.addEventListener('load',async()=>{
  window.MovaBackend={getClient:async()=>client};
  window.movaCheckCourseAccess=async()=>true;
  try{
+  installAudioFixture();
   await russian();
   const id=await spanish();
   await mexico(id);

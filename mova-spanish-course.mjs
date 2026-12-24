@@ -1614,11 +1614,6 @@ export function installSpanishCourse(context) {
         recPlayer.style.maxWidth = "100%";
         const recStatus = e("p", "", extra);
         const recPath = (student || uid) + "/" + d + "/es-recording-main";
-        let recorder,
-          recStream,
-          recTimer,
-          recUrl,
-          recEpoch = 0;
         async function playSaved() {
           const q = await context.client.storage
             .from("mova-voice")
@@ -1630,75 +1625,23 @@ export function installSpanishCourse(context) {
         if (artifacts.has(d + ":recording:main"))
           button(extra, "Прослушать сохранённую запись", playSaved);
         if (!review) {
-          const record = button(extra, "🎙 Записать голос", async () => {
-            if (recorder?.state === "recording" || record.disabled) return;
-            record.disabled = true;
-            const gen = ++recEpoch;
-            try {
-              const mic = await navigator.mediaDevices.getUserMedia({
-                audio: true,
-              });
-              if (!valid() || !extra.isConnected || gen !== recEpoch) {
-                mic.getTracks().forEach((t) => t.stop());
-                return;
-              }
-              recStream = mic;
-              recorder = new MediaRecorder(mic);
-              const chunks = [];
-              recorder.ondataavailable = (ev) => chunks.push(ev.data);
-              recorder.onstop = async () => {
-                clearTimeout(recTimer);
-                mic.getTracks().forEach((t) => t.stop());
-                record.disabled = false;
-                if (!valid() || !extra.isConnected || gen !== recEpoch) return;
-                const blob = new Blob(chunks, { type: recorder.mimeType });
-                if (recUrl) URL.revokeObjectURL(recUrl);
-                recUrl = URL.createObjectURL(blob);
-                recPlayer.src = recUrl;
-                recStatus.textContent = "Запись готова";
-                if (preview) return;
-                try {
-                  await window.movaVoiceStorage(
-                    "save",
-                    d,
-                    "es-recording-main",
-                    blob,
-                    uid,
-                  );
-                  await saveArtifact(d, "recording", "main", { path: recPath });
-                  recStatus.textContent =
-                    "✓ Запись сохранена для преподавателя";
-                } catch (err) {
-                  recStatus.textContent = "Не удалось сохранить запись";
-                }
-              };
-              recorder.start();
-              recStatus.textContent = "Запись…";
-              recTimer = setTimeout(() => {
-                if (recorder.state === "recording") recorder.stop();
-              }, 60000);
-            } catch (err) {
-              record.disabled = false;
-              recStream?.getTracks().forEach((t) => t.stop());
-              recStatus.textContent = "Микрофон недоступен";
-            }
+          window.MovaSpecialExercises.recording(extra, {
+            player: recPlayer,
+            status: recStatus,
+            isCurrent: () => valid() && selectedDay === d,
+            labels: {
+              start: "🎙 Записать голос", stop: "Остановить", recording: "Запись…",
+              ready: "Запись готова", saved: "✓ Запись сохранена для преподавателя",
+              empty: "Не удалось записать звук. Попробуй ещё раз.",
+              denied: "Микрофон недоступен", error: "Не удалось сохранить запись",
+            },
+            async onComplete(blob) {
+              if (preview || !valid() || !extra.isConnected) return false;
+              await window.movaVoiceStorage("save", d, "es-recording-main", blob, uid);
+              if (!valid() || !extra.isConnected || selectedDay !== d) return false;
+              return saveArtifact(d, "recording", "main", { path: recPath });
+            },
           });
-          button(extra, "Остановить", () => {
-            if (recorder?.state === "recording") recorder.stop();
-          });
-          const stopRec = () => {
-            recEpoch++;
-            clearTimeout(recTimer);
-            if (recorder?.state === "recording") recorder.stop();
-            recStream?.getTracks().forEach((t) => t.stop());
-            if (recUrl) URL.revokeObjectURL(recUrl);
-            recWatch.disconnect();
-          };
-          const recWatch = new MutationObserver(() => {
-            if (!extra.isConnected) stopRec();
-          });
-          recWatch.observe(host, { childList: true, subtree: true });
-          window.addEventListener("pagehide", stopRec, { once: true });
         }
         const resultPanel = block("Результаты и проверка");
         pages.push(resultPanel);
