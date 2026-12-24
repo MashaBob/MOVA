@@ -1,6 +1,6 @@
 import { renderLessonTheory } from './mova-lesson-theory.mjs';
 import { createSpanishAnswerStorage } from "./mova-spanish-answer-storage.mjs?v=2";
-import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs";
+import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs?v=2";
 import { practiceHint } from "./mova-practice-hints.mjs";
 import { createSpanishPracticeContent } from "./mova-spanish-practice-content.mjs";
 import { createSpanishVocabulary } from "./mova-spanish-vocabulary.mjs";

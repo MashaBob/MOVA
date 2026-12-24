@@ -8,8 +8,9 @@ export function createSpanishAnswerExplanation({ expected, personal, override, t
     if (override?.explanation) return override.explanation;
     if (thematic || grammar) {
       const p = thematic?.prompt || grammar?.[0] || "";
-      const filled = p.replace(/_{2,}/, answerText);
+      const filled = p.replace(/^(?:Выбери подходящее слово|Вставь пропущенное слово|Completa la frase)\s*:\s*/i, "").replace(/_{2,}/, answerText);
       const rules = {
+        madrugar: "Madrugar — рано вставать. Hay que + infinitivo выражает необходимость. Mañana tengo que madrugar porque trabajo a las siete.",
         soy: "Soy — форма ser для yo. Она обозначает происхождение, профессию или личность.",
         eres: "Eres — форма ser для tú.",
         está: "Está — форма estar для él/ella/usted. Она обозначает местоположение или состояние.",
@@ -35,8 +36,7 @@ export function createSpanishAnswerExplanation({ expected, personal, override, t
         "\n" +
         (thematic?.explanation ||
           rules[answerText.toLowerCase()] ||
-          "Правило текущего урока: " +
-            String(lesson.grammar || "").trim())
+          (pool.find((x) => norm(x[0]) === norm(answerText))?.[1] ? "Значение ответа: " + pool.find((x) => norm(x[0]) === norm(answerText))[1] : "Правильный вариант для этой фразы: " + answerText))
       );
     }
     if (mode === 7 && words.length >= 3)
