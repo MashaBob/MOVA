@@ -116,6 +116,9 @@ Use the following shared components in lesson adapters.
 - `MovaSpecialExercises.conversation` mounts the managed NIKA controller. Keep
   scenario prompts, languages, minimum turns and completion hooks in each course.
   The controller owns microphone access, the session timer and quota handling.
+  Required Russian oral blocks, including the first 14 days, complete after
+  three accepted exchanges. Optional conversations have no completion threshold.
+  The mission adapter supplies the selected role and opening question.
   `speechControls` manages recognition separately, including abort and stale
   callback handling. A typed fallback still uses the original grading rules.
 - `missionChoices` controls answer selection, locking, retries and advancement.

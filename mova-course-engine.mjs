@@ -4,7 +4,7 @@ import {adaptRussianLessons} from './mova-russian-data-adapter.mjs';
 import {installSpanishCourse} from './mova-spanish-course.mjs?v=47';
 import {installUniversalCourses} from './mova-universal-courses.mjs?v=53';
 
-import {installLearningSync} from './mova-learning-sync.mjs?v=15';
+import {installLearningSync} from './mova-learning-sync.mjs?v=16';
 
 // Shared installation boundary for Russian, Spanish and universal courses.
 // Keep Russian storage identities and renderers intact during migration.

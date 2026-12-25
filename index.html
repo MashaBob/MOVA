@@ -69,7 +69,7 @@ function open(mode){const name=document.getElementById('mova-name-label'),lang=d
 window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==frame.contentWindow||e.data?.type!=='mova-portal'||!['login','signup'].includes(e.data.mode))return;try{if(typeof window.movaOpenAccount==='function')window.movaOpenAccount(e.data.mode);else open(e.data.mode);frame.contentWindow.postMessage({type:'mova-portal-ack',mode:e.data.mode},location.origin)}catch(err){const status=document.getElementById('portal-status');if(status)status.textContent='No se pudo abrir el acceso. Recarga la página e inténtalo de nuevo.';console.error('MOVA account handoff failed',err)}});
 })();
 </script>
-<script type="module" src="mova-application.mjs?v=140"></script>
+<script type="module" src="mova-application.mjs?v=141"></script>
 <script src="mova-guardian-panel.js?v=2"></script>
 <script src="mova-health-panel.js?v=1"></script>
 <link rel="stylesheet" href="styles/health-panel.css?v=1">
@@ -88,8 +88,8 @@ window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==
 <script src="mova-nika-voice.js?v=9"></script>
 <script src="mova-russian-editor.js?v=8"></script>
 <script src="mova-russian-render-dispatch.js?v=2"></script>
-<script src="mova-russian-lesson-setup.js?v=27"></script>
-<script src="mova-day1-expanded.js?v=render9"></script>
+<script src="mova-russian-lesson-setup.js?v=28"></script>
+<script src="mova-day1-expanded.js?v=render10"></script>
 <script src="content/ru/day2.js?v=1"></script>
 
 <script src="mova-day2.js?v=21"></script>
@@ -120,7 +120,7 @@ window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==
 <script src="content/ru/day14.js?v=1"></script>
 <script src="mova-day14.js?v=21"></script>
 <script src="content/ru/day15.js?v=1"></script>
-<script src="mova-day15.js?v=21"></script>
+<script src="mova-day15.js?v=22"></script>
 <script src="content/ru/day16.js?v=1"></script>
 <script src="mova-day16.js?v=21"></script>
 <script src="content/ru/day17.js?v=1"></script>
@@ -135,19 +135,19 @@ window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==
 <script src="content/ru/day21.js?v=1"></script>
 <script src="mova-day21.js?v=21"></script>
 <script src="content/ru/day22.js?v=1"></script>
-<script src="mova-day22.js?v=21"></script>
+<script src="mova-day22.js?v=22"></script>
 <script src="content/ru/day23.js?v=1"></script>
-<script src="mova-day23.js?v=21"></script>
+<script src="mova-day23.js?v=22"></script>
 <script src="content/ru/day24.js?v=1"></script>
-<script src="mova-day24.js?v=21"></script>
+<script src="mova-day24.js?v=22"></script>
 <script src="content/ru/day25.js?v=1"></script>
-<script src="mova-day25.js?v=21"></script>
+<script src="mova-day25.js?v=22"></script>
 <script src="content/ru/day26.js?v=1"></script>
-<script src="mova-day26.js?v=21"></script>
+<script src="mova-day26.js?v=22"></script>
 <script src="content/ru/day27.js?v=1"></script>
 <script src="mova-day27.js?v=21"></script>
 <script src="content/ru/day28.js?v=1"></script>
-<script src="mova-day28.js?v=21"></script>
+<script src="mova-day28.js?v=22"></script>
 <script src="content/ru/day29.js?v=3"></script>
 <script src="mova-day29.js?v=22"></script>
 <script src="content/ru/day30.js?v=1"></script>

@@ -171,3 +171,30 @@ test('the 38-question finals use per-question weighting and recheck all certific
  assert.equal(exam.eligible(exam.report().percent),false);
  assert.equal(special.examScore([{total:0,correct:1}]).percent,0);
 });
+
+test('each Russian World conversation uses its own role, opening question and task ID',()=>{
+ const {window,root}=fixture();
+ const load=name=>runInNewContext(readFileSync(new URL('../'+name,import.meta.url),'utf8'),{window});
+ load('mova-russian-lesson-setup.js');
+ const {e,b}=window.MovaLessonCore;
+ let mount,count=0;
+ window.MovaNikaVoice={mount:options=>{mount=options}};
+ for(const day of [22,23,24,25,26,28]){
+  load('content/ru/day'+day+'.js');
+  const {hotelScenes,tasks}=window.MovaRussianData[day];
+  hotelScenes.forEach((scene,k)=>{
+   const i=(day===28?1:31)+k*2,marks=[];
+   assert.equal(tasks[i][1],'nika');
+   window.MovaRussianLessonSetup.renderWorldNika({
+    p:root,root,e,b,mark:index=>marks.push(index),i,scene,showHelp:day===28
+   });
+   assert.equal(mount.minimumTurns,3);
+   assert.ok(mount.instructions.includes(scene[2]));
+   assert.ok(mount.firstPrompt.includes(scene[3][0][0]));
+   mount.onComplete();
+   assert.deepEqual(marks,[i]);
+   count++;
+  });
+ }
+ assert.equal(count,22);
+});

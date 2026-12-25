@@ -142,6 +142,7 @@ async function russian(){
  await record(root.querySelector('#m1-new'));
  assert(JSON.parse(localStorage.getItem('mova-day1-done')).includes(10),'Russian recording completion ID');
  assert(voiceUploads.length===0,'Local Russian recording was uploaded');
+ await oralPractice(root,1,15);
  document.querySelector('#day-list [data-day="2"]').click();
  const audio=tabs(root).find(btn=>btn.textContent.includes('Аудирование'));
  assert(audio,'Missing day 2 listening');
@@ -154,6 +155,11 @@ async function russian(){
  assert(root.querySelector('input[placeholder="Escribe en ruso"]').value===clip,'Russian listening restore');
  tabs(root)[4].click();
  assert(root.querySelector('[data-mova-result]')?.textContent.includes('0 / 17'),'Russian day 2 denominator');
+ window.movaGameSave('resume-practice',15);
+ tabs(root)[3].click();
+ await oralPractice(root,2,15);
+ tabs(root)[4].click();
+ assert(root.querySelector('[data-mova-result]')?.textContent.includes('1 / 17'),'Day 2 oral completion');
 }
 
 async function spanish(){
@@ -316,7 +322,7 @@ window.addEventListener('load',async()=>{
 },{once:true});
 
 // Exercise the real NIKA controller. No audio, account, model or service is contacted.
-async function oralPractice(root){
+async function oralPractice(root,day,block){
  let channel,ended=0;
  const before=released,originalFetch=window.fetch;
  window.RTCPeerConnection=class{
@@ -336,7 +342,7 @@ async function oralPractice(root){
  await tick();
  assert(channel?.onmessage,'Voice controller did not connect');
  const emit=(type,data={})=>channel.onmessage({data:JSON.stringify({type,...data})});
- const done=()=>JSON.parse(localStorage.getItem('mova-day30-done-v6')||'[]').includes(4);
+ const done=()=>JSON.parse(localStorage.getItem(window.MovaLessonCore.russianProgressKey(day))||'[]').includes(block);
  function turn(item_id,transcript){
   emit('input_audio_buffer.speech_started',{audio_start_ms:0});
   emit('input_audio_buffer.speech_stopped',{item_id,audio_end_ms:900});
@@ -353,8 +359,9 @@ async function oralPractice(root){
  turn('2','Я из Мексики');
  assert(!done(),'Noise or greeting counted as an oral turn');
  turn('3','Я студент');
- assert(done(),'Three oral turns did not complete block 4');
- tabs(root)[1].click();
+ assert(done(),'Three oral turns did not complete day '+day+' block '+block);
+ if(day===1)click(root,'Terminar conversación');
+ else tabs(root)[1].click();
  await tick();
  assert(released===before+1&&ended===1,'Conversation did not release its session on navigation');
  window.fetch=originalFetch;
@@ -380,10 +387,12 @@ async function syncRussian(writer){
   enter(root.querySelector('input[placeholder="Escribe en ruso"]'),data.words[data.tasks[3][2]][0]);
   tabs(root)[0].click();
   click(root,'5 · Conversación con NIKA');
-  await oralPractice(root);
+  await oralPractice(root,30,4);
   await sync.syncMovaBlocks();
   await tick();
-  assert(tables.mova_exercise_drafts.some(row=>row.day_number===30&&row.field_key.startsWith('answer-')),'Russian cloud answer missing');
+  const rows=tables.mova_exercise_drafts.filter(row=>row.day_number===30);
+  assert(rows.filter(row=>row.field_key.startsWith('answer-')).length===2,'Russian cloud answers missing');
+  assert(rows.some(row=>row.field_key.startsWith('field-v2-')&&row.value===data.words[data.tasks[3][2]][0]),'Russian text draft missing');
  }else{
   assert(activeDay===30,'Russian resume did not restore day 30');
   assert(JSON.parse(localStorage.getItem('mova-day30-done-v6')).includes(4),'Russian oral block not restored');
@@ -393,6 +402,13 @@ async function syncRussian(writer){
  const result=root.querySelector('[data-mova-result]');
  assert(result?.textContent.startsWith('2 / 38 · 5%'),'Russian exam '+result?.textContent);
  assert(root.textContent.includes('Conversación realizada')&&!root.textContent.includes('Finalizar curso'),'Russian exam eligibility');
+ if(!writer){
+  tabs(root)[0].click();
+  click(root,'4 · Expresión escrita');
+  await tick();
+  const data=window.MovaRussianData[30];
+  assert(root.querySelector('input[placeholder="Escribe en ruso"]').value===data.words[data.tasks[3][2]][0],'Russian draft missing on second device');
+ }
 }
 
 const dialogues=[
