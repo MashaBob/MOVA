@@ -181,3 +181,30 @@ test('Chrome opens built staging on mobile and exercises all three courses witho
  }
  assert.equal(failures.join('\n'),'');
 });
+
+test('portable review copy opens from disk without Vercel, a server or a Supabase account',async t=>{
+ const {portable}=await import('../staging/portable.mjs');
+ const {writeFileSync}=await import('node:fs');
+ const {pathToFileURL}=await import('node:url');
+ const tmp=mkdtempSync(join(tmpdir(),'mova-portable-'));
+ t.after(()=>rmSync(tmp,{recursive:true,force:true,maxRetries:3}));
+ const path=join(tmp,'MOVA-staging.html');
+ const html=portable();
+ assert.ok(html.includes("connect-src 'none'")&&html.includes('script-src data: \'sha256-'));
+ assert.ok(!html.includes(live.base)&&!html.includes(live.key)&&!html.includes('mova-backend.js'));
+ assert.ok(!/<script[^>]+ src=|<link rel="stylesheet"/.test(html));
+ writeFileSync(path,html);
+ const chrome=['/usr/bin/google-chrome','/usr/bin/google-chrome-stable','/usr/lib/chromium/chromium'].find(existsSync);
+ if(!chrome&&!process.env.GITHUB_ACTIONS)return t.skip('Chrome is required on GitHub Actions');
+ assert.ok(chrome,'Missing Chrome on CI runner');
+ for(const course of ['ru','es','mx']){
+  const {stdout}=await promisify(execFile)(chrome,[
+   '--headless','--disable-gpu','--disable-dev-shm-usage','--disable-background-networking',
+   '--no-first-run','--no-default-browser-check','--user-data-dir='+join(tmp,course),
+   '--window-size=1366,900','--virtual-time-budget=5000','--dump-dom',
+   pathToFileURL(path).href+'?course='+course
+  ],{timeout:30000,maxBuffer:12*1024*1024});
+  const result=stdout.match(/<html [^>]+>/)?.[0]||'';
+  assert.ok(result.includes('data-ready="'+course+'"')&&!result.includes('data-error'),course+' '+result);
+ }
+});
