@@ -149,7 +149,8 @@ let stopListening=null;
 function speechControls(parent,{
  locale,status,onResult,isCurrent=()=>true,onStart=()=>{},labels={}
 }){
- const R=window.SpeechRecognition||window.webkitSpeechRecognition;
+ // In the offline preview a browser speech recognizer could send audio to a remote service.
+ const R=window.MovaBackend?.environment==='sandbox'?null:window.SpeechRecognition||window.webkitSpeechRecognition;
  let active=null;
  const current=()=>parent.isConnected&&!parent.closest('[hidden],.view:not(.active)')&&isCurrent();
  function finish(recognition,abort=false){

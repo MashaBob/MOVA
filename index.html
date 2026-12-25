@@ -48,7 +48,7 @@
   </div>
   <aside class="nika-float" id="nika-float" aria-live="polite"><button class="nika-launch" id="nika-launch" aria-label="Abrir a Nika"><span>Н</span><b>Nika</b><small>tu traductora</small></button><div class="nika-panel" id="nika-panel"><div class="nika-head"><span>Н</span><div><b>Ника · Nika</b><small>Guía y traductora MOVA</small></div><button id="nika-close">×</button></div><div class="nika-messages" id="nika-messages"><p class="nika-bubble" id="nika-text">Привет! Soy Nika. Pregúntame: «¿Qué significa Привет?»</p></div><div class="nika-actions"><button id="nika-russian">🔊 Ruso</button><button id="nika-spanish">🔊 Español</button></div><form id="nika-form"><input id="nika-input" placeholder="Ej.: ¿Qué significa Привет?"><button>Enviar</button></form></div></aside>
   <!-- Логика платформы: меню, курсы, уроки и игры. -->
-  <script src="mova-backend.js?v=1"></script>
+  <script src="mova-backend.js?v=2"></script>
 <script src="mova-tts.js?v=9"></script>
 <script src="content/ru/day1.js?v=1"></script>
 <script src="app-v41.js?v=95"></script>
@@ -69,7 +69,7 @@ function open(mode){const name=document.getElementById('mova-name-label'),lang=d
 window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==frame.contentWindow||e.data?.type!=='mova-portal'||!['login','signup'].includes(e.data.mode))return;try{if(typeof window.movaOpenAccount==='function')window.movaOpenAccount(e.data.mode);else open(e.data.mode);frame.contentWindow.postMessage({type:'mova-portal-ack',mode:e.data.mode},location.origin)}catch(err){const status=document.getElementById('portal-status');if(status)status.textContent='No se pudo abrir el acceso. Recarga la página e inténtalo de nuevo.';console.error('MOVA account handoff failed',err)}});
 })();
 </script>
-<script type="module" src="mova-application.mjs?v=141"></script>
+<script type="module" src="mova-application.mjs?v=142"></script>
 <script src="mova-guardian-panel.js?v=2"></script>
 <script src="mova-health-panel.js?v=1"></script>
 <link rel="stylesheet" href="styles/health-panel.css?v=1">
@@ -78,9 +78,9 @@ window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==
 <script src="mova30-content.js?v=1"></script>
 
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js"></script>
-<script src="mova-lesson-core.js?v=engine32"></script>
+<script src="mova-lesson-core.js?v=engine33"></script>
 <script src="mova-course-keyboard.js?v=1"></script>
-<script src="mova-special-exercises.js?v=9"></script>
+<script src="mova-special-exercises.js?v=10"></script>
 <script src="mova-lesson-ui.js?v=shared2"></script>
 <script src="mova-lesson-editor.js?v=1"></script>
 <script src="mova-learning-store.js?v=1"></script>

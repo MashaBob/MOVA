@@ -1544,7 +1544,7 @@ export function installSpanishCourse(context) {
               denied: "Микрофон недоступен", error: "Не удалось сохранить запись",
             },
             async onComplete(blob) {
-              if (preview || !valid() || !extra.isConnected) return false;
+              if (window.MovaBackend?.environment === "sandbox" || preview || !valid() || !extra.isConnected) return false;
               await window.movaVoiceStorage("save", d, "es-recording-main", blob, uid);
               if (!valid() || !extra.isConnected || selectedDay !== d) return false;
               return saveArtifact(d, "recording", "main", { path: recPath });

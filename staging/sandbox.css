@@ -1,0 +1,25 @@
+body{margin:0;min-width:0;background:#f3f8fa;color:#073552;font:16px/1.5 system-ui,sans-serif}
+.qa,.main{width:min(1080px,100%);margin:auto;padding:0 clamp(14px,4vw,36px);box-sizing:border-box}
+.qa{padding-top:22px}
+.qa-line,.qa nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.qa-brand{color:#073552;font-weight:900;font-size:23px;text-decoration:none;letter-spacing:1px}
+.qa-mode{background:#ffebbd;color:#673608;font-size:12px;letter-spacing:.025em;font-weight:700;padding:5px 10px;border-radius:6px}
+#qa-reset{margin-left:auto;background:none;border:0;color:#245d79;text-decoration:underline;cursor:pointer;font:inherit;font-size:14px;padding:8px 0}
+.qa h1{font:700 clamp(25px,4vw,34px)/1.2 system-ui,sans-serif;margin:22px 0 16px}
+.qa nav a{border:1px solid #aacbd2;border-radius:12px;min-height:44px;padding:11px 16px;background:white;font-size:15px;line-height:20px;text-decoration:none;font-weight:600;color:#104760;text-align:center}
+.qa nav a[aria-current]{background:#075767;color:white;border-color:#075767}
+.qa p,.qa details{margin:12px 0;color:#38586e;font:14px/1.55 system-ui,sans-serif}
+.qa summary{color:#075767;font-weight:650;cursor:pointer}
+#qa-status{color:#8f3618;font-weight:600}
+.main .view{padding:10px 0 64px;max-width:100%;margin:auto}
+#day-list{display:flex;gap:10px;padding:8px 10px;margin-bottom:12px;flex-wrap:wrap}
+#day-list button{flex:1 1 190px}
+#day-list button:not([data-day="1"]):not([data-day="2"]),#mova-es-panel .back-course,#mova-universal-panel>button:first-of-type{display:none!important}
+#lesson-content{padding:clamp(10px,2.2vw,24px)}
+@media(max-width:600px){
+ .qa-line{gap:6px}
+ .qa nav{gap:6px}
+ .qa nav a{flex:auto;font-size:14px;padding:11px}
+ .qa h1{margin-top:12px}
+ #qa-reset{margin-left:0}
+}

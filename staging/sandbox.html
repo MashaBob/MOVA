@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+  <title>MOVA · Staging · Проверка уроков</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles/dialogues.css">
+  <link rel="stylesheet" href="styles/lesson-ui.css">
+  <link rel="stylesheet" href="styles/spanish-layout.css">
+  <link rel="stylesheet" href="styles/mobile-lessons.css">
+  <link rel="stylesheet" href="staging/sandbox.css">
+</head>
+<body>
+ <header class="qa">
+  <div class="qa-line">
+   <a class="qa-brand" href="./">MOVA</a>
+   <span class="qa-mode">STAGING · Локальные данные</span>
+   <button id="qa-reset" type="button">Сбросить ответы</button>
+  </div>
+  <h1>Проверка уроков</h1>
+  <nav aria-label="Выбор тестового курса">
+   <a href="?course=ru" data-course="ru">Русский</a>
+   <a href="?course=es" data-course="es">Испанский</a>
+   <a href="?course=mx" data-course="mx">Испанский · Мексика</a>
+  </nav>
+  <p>Проверьте ответ, смените раздел и обновите страницу. Прогресс хранится только в этой вкладке.</p>
+  <details>
+   <summary>Что можно проверить</summary>
+   <p>Доступны первые два русских урока и по одному учебному примеру для Испании и Мексики. Попробуйте ошибиться, повторить ответ, сыграть в MOVA World и посмотреть результаты.</p>
+   <p>Нет подключения к Supabase, реальным аккаунтам, NIKA и оплате. Озвучка зависит от голосов на устройстве. Запись воспроизводится в браузере. Пользуйтесь вымышленными данными.</p>
+  </details>
+  <p id="qa-status" role="status">Открываем урок…</p>
+ </header>
+ <main class="main">
+  <section id="home-view" class="view"></section>
+  <section id="lesson-view" class="view">
+   <div id="day-list" class="day-list"></div>
+   <article id="lesson-content" class="lesson-content"></article>
+  </section>
+ </main>
+ <div hidden id="qa-shell"></div>
+ <script src="staging/bootstrap.js"></script>
+ <script src="content/ru/day1.js"></script>
+ <script src="app-v41.js"></script>
+ <script src="mova-lesson-core.js"></script>
+ <script src="mova-special-exercises.js"></script>
+ <script src="mova-lesson-ui.js"></script>
+ <script src="mova-lesson-editor.js"></script>
+ <script src="mova-learning-store.js"></script>
+ <script src="mova-universal-engine.js"></script>
+ <script src="mova-russian-editor.js"></script>
+ <script src="mova-russian-render-dispatch.js"></script>
+ <script src="mova-russian-lesson-setup.js"></script>
+ <script src="mova-day1-expanded.js"></script>
+ <script src="content/ru/day2.js"></script>
+ <script src="mova-day2.js"></script>
+ <script type="module" src="staging/sandbox.mjs"></script>
+</body>
+</html>

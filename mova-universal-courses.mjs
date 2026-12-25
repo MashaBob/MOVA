@@ -14,7 +14,7 @@ import { specs, pairKinds, mediaKinds, pairs, compile, fromPackage } from './mov
 import { saveStudioDraft } from './mova-studio-draft-storage.mjs';
 import { renderCourseImportUI } from './mova-course-import-ui.mjs';
 import { createCoursePackages } from './mova-course-packages.mjs';
-import { createUniversalMedia } from './mova-universal-media.mjs';
+import { createUniversalMedia } from './mova-universal-media.mjs?v=2';
 import { renderSpeech } from './mova-universal-speech.mjs?v=2';
 import { catalogCover, catalogGroup } from './mova-catalog-presentation.mjs';
 /** Каталог, импорт, публикация и отображение универсальных курсов. */
