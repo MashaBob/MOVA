@@ -75,7 +75,7 @@ function mount({parent,root=parent,player,status,transcript,button,element,instr
  const stop=button(parent,t('Terminar conversación','Завершить разговор'),()=>close());stop.disabled=true;start.disabled=readOnly;
  const watch=new MutationObserver(()=>{if(!parent.isConnected){dispose()}else if((parent.hidden||!isCurrent())&&busy)close()});
  function dispose(){close();watch.disconnect();window.removeEventListener('pagehide',dispose);window.removeEventListener('mova-nika-account-change',dispose)}
- watch.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});window.addEventListener('pagehide',dispose,{once:true});window.addEventListener('mova-nika-account-change',dispose,{once:true});
+ watch.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']});window.addEventListener('pagehide',dispose,{once:true});window.addEventListener('mova-nika-account-change',dispose,{once:true});
  return {close,dispose};
 }
 window.MovaNikaVoice=Object.freeze({mount,stop:()=>active?.()});

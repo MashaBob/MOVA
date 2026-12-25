@@ -1,7 +1,7 @@
 import {installCourseAccess} from './mova-course-access.mjs';
 import { createTheoryDisclosure } from './mova-lesson-theory.mjs';
 import {installLocale} from './mova-interface-locale.mjs?v=1';
-import './mova-lesson-world.mjs?v=20';
+import './mova-lesson-world.mjs?v=21';
 import {installQuests} from './mova-quests.mjs?v=33';
 import {installNikaTutor} from './mova-nika-tutor.mjs?v=1';
 import {installAssessment} from './mova-assessment.mjs?v=1';
@@ -9,7 +9,7 @@ import {installAssessment} from './mova-assessment.mjs?v=1';
 import {installAdmin} from './mova-admin.mjs?v=2';
 import {installBilling} from './mova-billing.mjs?v=11';
 import {installStudentPortal} from './mova-student-portal.mjs?v=7';
-import {installCourseEngine} from './mova-course-engine.mjs?v=22';
+import {installCourseEngine} from './mova-course-engine.mjs?v=23';
 
 
 const button=document.getElementById('mova-account-button'),dialog=document.getElementById('mova-account-dialog'),form=document.getElementById('mova-account-form'),status=document.getElementById('mova-account-status'),logout=document.getElementById('mova-account-logout');

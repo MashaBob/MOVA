@@ -118,7 +118,104 @@ function recording(parent,{
 }
 function record(p,ids,words,mark,i){return recording(p,{prompts:ids.map(id=>words[id][0]),heading:'Lee en voz alta y escucha tu grabación.',onComplete:()=>mark(i)})}
 function writing(p,{prompt,key,draftKey,styled,onComplete,buttonLabel='Guardar para revisión',savedLabel='Guardado · pendiente de revisión'}){e('p',prompt,p);const t=e('textarea','',p);if(draftKey){t.value=localStorage.getItem(draftKey)||'';t.oninput=()=>localStorage.setItem(draftKey,t.value)}if(styled)t.className='mova-writing';t.style.width='100%';b(p,buttonLabel,()=>{if(t.value.trim()){localStorage.setItem(key,t.value);e('p',savedLabel,p);onComplete()}})}
-function recognize(parent,{expected,next,free=false,norm,mark,onRecognized,getRecognition,setRecognition}){const f=e('p','Reconocimiento de palabras, no evaluación fonética.',parent);const R=window.SpeechRecognition||window.webkitSpeechRecognition;let done=false;
+// The managed voice controller still owns session limits, turn counting and audio.
+function conversation(parent,{
+ root=parent,element=e,button=b,statusText,portrait=false,heading,description,
+ isCurrent=()=>true,readOnly=false,onComplete=()=>{},...voice
+}){
+ if(portrait){
+  const image=element('img','',parent);
+  image.src='nika-v1.png';image.alt='NIKA';
+  image.style.cssText='display:block;width:132px;height:132px;object-fit:cover;border-radius:50%;margin:16px auto';
+ }
+ if(heading)element('h4',heading,parent);
+ if(description)element('p',description,parent);
+ const status=element('p',statusText,parent),transcript=element('div','',parent);
+ status.setAttribute('role','status');
+ transcript.style.cssText='max-height:240px;overflow:auto;white-space:pre-wrap';
+ const player=element('audio','',parent);
+ player.autoplay=true;
+ player.setAttribute('playsinline','');
+ const current=()=>parent.isConnected!==false&&!parent.closest?.('[hidden],.view:not(.active)')&&isCurrent();
+ const locked=readOnly||!!window.movaReviewMode;
+ return window.MovaNikaVoice.mount({
+  ...voice,parent,root,player,status,transcript,button,element,readOnly:locked,isCurrent:current,
+  onComplete:()=>{if(!locked&&!window.movaReviewMode&&current())return onComplete()}
+ });
+}
+
+// Only the active exercise can accept a speech result. Its typed alternative stays available.
+let stopListening=null;
+function speechControls(parent,{
+ locale,status,onResult,isCurrent=()=>true,onStart=()=>{},labels={}
+}){
+ const R=window.SpeechRecognition||window.webkitSpeechRecognition;
+ let active=null;
+ const current=()=>parent.isConnected&&!parent.closest('[hidden],.view:not(.active)')&&isCurrent();
+ function finish(recognition,abort=false){
+  if(active!==recognition)return;
+  active=null;
+  if(stopListening===stop)stopListening=null;
+  recognition.onend=recognition.onerror=recognition.onresult=null;
+  observer?.disconnect();
+  window.removeEventListener('pagehide',stop);
+  window.removeEventListener('mova-nika-account-change',stop);
+  start.disabled=false;
+  cancel.disabled=true;
+  if(abort)try{recognition.abort()}catch{}
+ }
+ function stop(){
+  if(!active)return;
+  finish(active,true);
+  status.textContent='Escucha detenida.';
+ }
+ let observer;
+ const start=b(parent,'🎙 Hablar',()=>{
+  if(active||!current())return;
+  if(!R){status.textContent=labels.unavailable||'Reconocimiento no disponible en este navegador.';return}
+  stopListening?.();
+  try{
+   const recognition=new R();
+   active=recognition;
+   stopListening=stop;
+   recognition.lang=locale;
+   recognition.interimResults=false;
+   recognition.onresult=event=>{
+    if(active!==recognition||!current())return;
+    const result=event.results[0][0];
+    finish(recognition,true);
+    status.textContent='Escuché: '+result.transcript;
+    onResult(result);
+   };
+   recognition.onerror=()=>{
+    if(active!==recognition)return;
+    finish(recognition);
+    if(current())status.textContent=labels.error||'No se pudo reconocer la voz. Intenta otra vez.';
+   };
+   recognition.onend=()=>{
+    if(active!==recognition)return;
+    finish(recognition);
+    if(current())status.textContent='No se oyó una respuesta. Intenta otra vez.';
+   };
+   start.disabled=true;
+   cancel.disabled=false;
+   observer=new MutationObserver(()=>{if(!current())stop()});
+   observer.observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']});
+   window.addEventListener('pagehide',stop);
+   window.addEventListener('mova-nika-account-change',stop);
+   onStart(recognition);
+   status.textContent='Escuchando…';
+   recognition.start();
+  }catch{
+   if(active)finish(active,true);
+   status.textContent=labels.permission||'Revisa los permisos del micrófono.';
+  }
+ });
+ const cancel=b(parent,'Detener',stop);
+ cancel.disabled=true;
+ return stop;
+}
+function recognize(parent,{expected,next,free=false,norm,mark,onRecognized,getRecognition,setRecognition}){const f=e('p','Reconocimiento de palabras, no evaluación fonética.',parent);let done=false;
  const core=window.MovaLessonCore;
  core.renderPracticeInput({
   parent,kind:'write',advanceOnEnter:false,
@@ -130,10 +227,122 @@ function recognize(parent,{expected,next,free=false,norm,mark,onRecognized,getRe
    if(ok){done=true;next()}
   }
  });
- b(parent,'🎙 Hablar',()=>{if(done)return;if(!R){f.textContent='Reconocimiento no disponible en este navegador. Usa Safari o Chrome compatible.';return}try{getRecognition()?.abort();const recognition=new R();setRecognition(recognition);recognition.lang='ru-RU';recognition.interimResults=false;recognition.onresult=event=>{if(done||!f.isConnected)return;const a=event.results[0][0];if(a.confidence>0&&a.confidence<.55){f.textContent='No estoy segura de lo que oí. Repite, por favor.';return}const n=norm(a.transcript),ok=free?n.startsWith(norm(expected))&&n.length>norm(expected).length:n===norm(expected);f.textContent='Escuché: '+a.transcript;if(ok){done=true;onRecognized();e('p','✓ Frase reconocida.',parent);b(parent,'Continuar',next)}else f.textContent+=' · Repite el modelo; no se ha calificado tu acento.'};recognition.onerror=()=>f.textContent='No pude escuchar. Revisa el permiso y vuelve a intentar.';recognition.start();f.textContent='Escuchando…'}catch{f.textContent='No se pudo iniciar el micrófono.'}})}
-function worldScene(p,{sc,deskLabel,key,onNika,onWorld,markDone}){const room=e('div','',p);room.style.cssText='position:relative;height:280px;overflow:hidden;border-radius:22px;background:linear-gradient(160deg,#d6e8e8,#f8f1df);perspective:600px;color:#173e49';const floor=e('div','',room);floor.style.cssText='position:absolute;bottom:-50px;left:-30%;width:160%;height:160px;background:repeating-linear-gradient(90deg,#c4a98a 0 40px,#d8c2a4 40px 80px);transform:rotateX(55deg);transform-origin:top';const sign=e('div',sc[1]+' '+sc[0].toUpperCase(),room);sign.style.cssText='position:absolute;top:18px;left:12px;right:12px;text-align:center;font-weight:800;letter-spacing:2px';const avatar=e('img','',room);avatar.src='nika-v1.png';avatar.alt='NIKA';avatar.style.cssText='position:absolute;left:50%;top:65px;transform:translateX(-50%);width:112px;height:145px;object-fit:cover;border-radius:55px 55px 20px 20px;box-shadow:0 8px 22px #2345';const desk=e('div',deskLabel,room);desk.style.cssText='position:absolute;bottom:25px;left:12%;width:76%;height:68px;background:linear-gradient(#a8d9d6 0 12px,#267c83 12px);color:white;border-radius:8px;text-align:center;padding-top:28px;box-shadow:0 15px 18px #2344;transform:rotateX(-8deg)';const qbox=e('div','',p);const total=sc[3].length;let initial=0;try{initial=Number(localStorage.getItem(key))||0}catch{}
-const createState=position=>window.MovaLessonCore.createGameState({total,initial:position,onProgress:step=>localStorage.setItem(key,String(step))});
-let game=createState(initial);function draw(){qbox.innerHTML='';if(game.completed){e('h3','✓ Misión completada',qbox);markDone();b(qbox,'🎙 Hablar con NIKA',onNika);b(qbox,'Volver al mundo',onWorld);b(qbox,'Repetir',()=>{game=createState(0);localStorage.setItem(key,'0');draw()});return}const step=game.position;const q=sc[3][step];e('small','Misión '+(step+1)+' / '+total,qbox);e('h3',q[0],qbox);audio(qbox,q[0]);b(qbox,'Ver traducción',()=>e('p',q[1],qbox));const feedback=e('p','',qbox);q[2].forEach((v,j)=>{const btn=b(qbox,v,()=>{if(j!==q[3]){feedback.textContent='Inténtalo otra vez';return}feedback.textContent='✓ Correcto';qbox.querySelectorAll('button').forEach(x=>x.disabled=true);b(qbox,'Continuar →',()=>{game.advance();draw()})});btn.style.cssText='display:block;width:100%;margin:8px 0;text-align:left'} )}draw()}
+ speechControls(parent,{
+  locale:'ru-RU',status:f,isCurrent:()=>!done&&f.isConnected,
+  onStart:recognition=>{getRecognition?.()?.abort();setRecognition?.(recognition)},
+  labels:{
+   unavailable:'Reconocimiento no disponible en este navegador. Usa Safari o Chrome compatible.',
+   error:'No pude escuchar. Revisa el permiso y vuelve a intentar.',
+   permission:'No se pudo iniciar el micrófono.'
+  },
+  onResult:({transcript,confidence})=>{
+   if(confidence>0&&confidence<.55){f.textContent='No estoy segura de lo que oí. Repite, por favor.';return}
+   const n=norm(transcript),ok=free?n.startsWith(norm(expected))&&n.length>norm(expected).length:n===norm(expected);
+   if(ok){done=true;onRecognized();e('p','✓ Frase reconocida.',parent);b(parent,'Continuar',next)}
+   else f.textContent+=' · Repite el modelo; no se ha calificado tu acento.';
+  }
+ });
+}
+// Keep the original option index even when choices are shuffled or have identical labels.
+function missionChoices(parent,{
+ options,correct,feedback=e('p','',parent),button=b,shuffle=ids=>ids,language='es',
+ labels={},continueLabel,wide=false,isCurrent=()=>true,onSave=()=>{},onAdvance=()=>{},controls=[]
+}){
+ const ru=language==='ru';
+ const choices=e('div','',parent);
+ const current=()=>choices.isConnected&&feedback.isConnected&&isCurrent();
+ choices.dataset.movaMission='';
+ feedback.setAttribute('role','status');
+ let busy=false,accepted=false;
+ const buttons=shuffle(options.map((_,i)=>i)).map(i=>{
+  const option=button(choices,options[i],()=>submit(i));
+  if(wide)option.style.cssText='display:block;width:100%;margin:8px 0;text-align:left';
+  return option;
+ });
+ function lock(value){
+  for(const btn of [...buttons,...controls])btn.disabled=value;
+ }
+ if(window.movaReviewMode)lock(true);
+ async function submit(index){
+  if(window.movaReviewMode||busy||accepted||!current()||parent.closest('[hidden]'))return;
+  if(index!==correct){
+   feedback.textContent=labels.wrong||(ru?'Попробуй ещё раз':'Intenta otra vez');
+   return;
+  }
+  feedback.textContent=labels.correct||(ru?'✓ Правильно':'✓ Correcto');
+  lock(true);
+  if(!continueLabel)return save();
+  accepted=true;
+  const next=button(parent,continueLabel,()=>{
+   if(!current()||parent.closest('[hidden]')||busy||window.movaReviewMode||next.disabled)return;
+   next.disabled=true;
+   return save(next);
+  });
+ }
+ async function save(next){
+  busy=true;
+  try{
+   if(await onSave(correct)===false)throw Error('Mission was not saved');
+  }catch{
+   if(!current())return;
+   busy=false;
+   if(next)next.disabled=false;
+   else lock(false);
+   feedback.textContent=labels.error||(ru?'Не удалось сохранить. Попробуй снова.':'No se pudo guardar. Intenta de nuevo.');
+   return;
+  }
+  if(current())onAdvance(correct);
+ }
+ return {submit};
+}
+
+function worldRoom(parent,{title,deskLabel}){
+ const room=e('div','',parent);
+ room.style.cssText='position:relative;height:245px;overflow:hidden;border-radius:22px;background:linear-gradient(160deg,#d6e8e8,#f8f1df);perspective:600px;color:#173e49;text-align:center';
+ const floor=e('div','',room);
+ floor.style.cssText='position:absolute;bottom:-50px;left:-30%;width:160%;height:150px;background:repeating-linear-gradient(90deg,#c4a98a 0 40px,#d8c2a4 40px 80px);transform:rotateX(55deg)';
+ const sign=e('h4',title,room);
+ sign.style.cssText='position:absolute;top:12px;left:0;right:0';
+ const avatar=e('img','',room);
+ avatar.src='nika-v1.png';avatar.alt='NIKA';
+ avatar.style.cssText='position:absolute;left:50%;top:55px;transform:translateX(-50%);width:112px;height:145px;object-fit:cover;border-radius:55px 55px 20px 20px';
+ const desk=e('div',deskLabel,room);
+ desk.style.cssText='position:absolute;bottom:20px;left:12%;width:76%;padding:20px 0;background:#267c83;color:white;border-radius:8px';
+}
+function worldScene(p,{sc,deskLabel,key,onNika,onWorld,markDone}){
+ worldRoom(p,{title:sc[1]+' '+sc[0].toUpperCase(),deskLabel});
+ const qbox=e('div','',p),total=sc[3].length;
+ let initial=0;
+ try{initial=Number(localStorage.getItem(key))||0}catch{}
+ const createState=position=>window.MovaLessonCore.createGameState({total,initial:position});
+ let game=createState(initial);
+ function draw(){
+  qbox.replaceChildren();
+  if(game.completed){
+   e('h3','✓ Misión completada',qbox);
+   if(!window.movaReviewMode)markDone();
+   b(qbox,'🎙 Hablar con NIKA',onNika);
+   b(qbox,'Volver al mundo',onWorld);
+   if(!window.movaReviewMode)b(qbox,'Repetir',()=>{
+    try{localStorage.setItem(key,'0')}catch{e('p','No se pudo guardar.',qbox);return}
+    game=createState(0);draw();
+   });
+   return;
+  }
+  const step=game.position,q=sc[3][step];
+  e('small','Misión '+(step+1)+' / '+total,qbox);
+  e('h3',q[0],qbox);
+  audio(qbox,q[0]);
+  b(qbox,'Ver traducción',()=>e('p',q[1],qbox));
+  missionChoices(qbox,{
+   options:q[2],correct:q[3],continueLabel:'Continuar →',wide:true,
+   labels:{wrong:'Inténtalo otra vez'},controls:[...qbox.querySelectorAll('button')],
+   onSave:()=>localStorage.setItem(key,String(step+1)),
+   onAdvance:()=>{game.advance();draw()}
+  });
+ }
+ draw();
+}
 // Pair IDs always refer to the original row, even when the visible batch changes.
 function matching(parent,{
  pairs,batchSize=0,shuffle=window.MovaLessonCore.shuffleItems,clearOnMiss=false,
@@ -203,5 +412,33 @@ function matching(parent,{
 /** Общая механика Memory: совпадение пар и завершение игры. */
 function memory(parent,{cards,total,columns=2,delay=800,onReveal=()=>{},onMatch=()=>{},onFinish,onMismatch=()=>{},decorate=()=>{},isCurrent=()=>parent.isConnected}){const grid=e('div','',parent);grid.style.cssText='display:grid;grid-template-columns:repeat('+columns+',minmax(0,1fr));gap:6px';let first=null,locked=false,attempts=0;
 const game=window.MovaLessonCore.createGameState({total});for(const card of cards){const btn=b(grid,'?',()=>{if(!isCurrent()||locked||btn.disabled||btn===first?.btn)return;btn.textContent=card.text;onReveal(card,btn);if(!first){first={card,btn};return}attempts++;const prev=first;first=null;if(prev.card.id===card.id){prev.btn.disabled=btn.disabled=true;game.advance();onMatch(game.position,attempts,prev.btn,btn);if(game.completed)onFinish(game.position,total)}else{locked=true;onMismatch(attempts);setTimeout(()=>{if(!isCurrent())return;prev.btn.textContent=btn.textContent='?';prev.btn.style.background=btn.style.background='';locked=false},delay)}});decorate(btn)}return grid}
-function examScore(blocks){const rows=blocks.map(({title,total,correct})=>({title,total:Math.max(0,total),correct:Math.min(Math.max(0,correct),Math.max(0,total))}));const total=rows.reduce((a,x)=>a+x.total,0),correct=rows.reduce((a,x)=>a+x.correct,0);return {rows,total,correct,percent:total?Math.round(100*correct/total):0}}
-window.MovaSpecialExercises=Object.freeze({record,recording,writing,recognize,worldScene,matching,memory,examScore});})();
+function examScore(blocks){
+ const rows=blocks.map(({title,total,correct})=>{
+  const size=Number.isSafeInteger(total)&&total>0?total:0;
+  return {title,total:size,correct:Number.isSafeInteger(correct)?Math.min(Math.max(0,correct),size):0};
+ });
+ const total=rows.reduce((n,r)=>n+r.total,0),correct=rows.reduce((n,r)=>n+r.correct,0);
+ return {rows,total,correct,percent:total?Math.round(100*correct/total):0};
+}
+
+// Each objective question is worth one point. Oral work is a separate course rule.
+function finalExam({blocks,oralPassed,previousDaysComplete,isCurrent,accountId,readOnly=false}){
+ const report=()=>examScore(blocks());
+ function renderRows(parent,result=report()){
+  parent.replaceChildren();
+  for(const row of result.rows)e('p',row.title+': '+row.correct+' / '+row.total,parent);
+ }
+ function eligible(score){
+  if(readOnly||window.movaReviewMode||!accountId||window.movaCertificateIdentity?.id!==accountId||!isCurrent())return false;
+  const current=report();
+  return current.total>0&&current.percent===score&&score>=80&&!!oralPassed()&&!!previousDaysComplete();
+ }
+ function certificate(parent,{course,language='es',score}){
+  if(!eligible(score))return;
+  window.MovaLessonCore.certificate(parent,{
+   course,language,score,accountId,eligible:()=>eligible(score)
+  });
+ }
+ return {report,renderRows,eligible,certificate};
+}
+window.MovaSpecialExercises=Object.freeze({record,recording,writing,recognize,speechControls,conversation,missionChoices,worldRoom,worldScene,matching,memory,examScore,finalExam});})();

@@ -1,7 +1,7 @@
 # MOVA learning engine
 
 ## Reference implementation
-Russian A1 is the tested reference. Preserve its day scripts, existing local storage keys, cloud draft keys and completion records. Spanish A1 uses database-backed content and the shared core. The current architecture is transitional, not yet a single end-to-end renderer.
+Russian A1 is the tested reference. Preserve its day scripts, existing local storage keys, cloud draft keys and completion records. Spanish A1 uses database-backed content and the shared core. The courses share interactive components. Course adapters still select the layout, language, content and storage format.
 
 ## Shared runtime
 `mova-lesson-core.js` exports `window.MovaLessonCore`.
@@ -26,7 +26,7 @@ New courses should use course_id and language, data-defined exercises, a shared 
 - Test owner edit, revision export and restore; student cannot edit.
 - Verify cross-account isolation, mobile audio, recording, NIKA quota, certificate and game progress.
 - Check production alias, rollback commit and deployment readiness.
-- Remaining work: unify legacy Russian renderers with shared exercise input components, migrate editable Russian content without changing IDs, unify course-scoped persistence and audio/voice/game adapters. Full parity has not been established.
+- Check course-specific content and progress on test accounts before making release or parity claims.
 
 ## Canonical course inventory and content lookup
 Use public.courses as the catalogue and publication flag source. For database-backed courses, always join public.mova_language_lessons on course_id and count distinct day values; inspect content.format, exercises, vocabulary and dialogues before judging readiness. The legacy public.lessons table is not authoritative for universal courses; an empty result there does not mean a course is empty. Russian legacy static content must be checked in its existing adapters as well. Preserve all course IDs and task indexes. Do not publish solely on a row count: validate content and renderer compatibility first. Realtime synchronization must cover all course IDs, not a language-specific allowlist. Existing tables remain intact until an audited migration is complete.
@@ -109,11 +109,37 @@ The browser test exercises replay, interrupted saves, restoration of Spanish
 results, and changes delivered through simulated realtime callbacks. The
 database and device checks in the release checklist remain separate.
 
-### Remaining migration work
+## Stage 4 — voice, world missions and exams
 
-1. Share the remaining conversation, world mission and exam controls where
-   their completion rules align. Preserve certificate checks and review access.
-2. Keep consolidating lesson session management and offline retries without
-   changing saved task identifiers.
-3. Run the authenticated acceptance checklist in the developer runbook before
-   release, including cross-device sync, mobile audio, offline and owner review.
+Use the following shared components in lesson adapters.
+
+- `MovaSpecialExercises.conversation` mounts the managed NIKA controller. Keep
+  scenario prompts, languages, minimum turns and completion hooks in each course.
+  The controller owns microphone access, the session timer and quota handling.
+  `speechControls` manages recognition separately, including abort and stale
+  callback handling. A typed fallback still uses the original grading rules.
+- `missionChoices` controls answer selection, locking, retries and advancement.
+  A typed answer in a 3D mission submits through the same handler. Russian
+  missions retain the explicit Continue step and numbered local storage keys.
+  Data-defined dialogue exercises keep the original numeric answer task.
+- `renderDialogueWorld` in `mova-dialogue-world.mjs` generates choices from
+  dialogue turns and commits each checkpoint before changing scenes. Spanish
+  uses the existing game entry and universal courses use the draft entry, both
+  under `world-checkpoint`. The optional game score remains separate.
+- `finalExam` aggregates the four objective sections by question count. Both
+  30-day exams have 38 questions. Certificate access also requires the same
+  student account, 80% or higher, and completed days 1–29. Russian requires
+  the NIKA block. Spanish requires teacher approval unless the learner has
+  independent access. Universal courses keep their authored tasks and results.
+  No additional certificate type is registered.
+- Russian day 30 reads existing local answers first. On a new device it can
+  grade checked values from the original cloud draft keys. Keep the original
+  heading and feedback paragraph positions when editing the question layouts.
+
+The two-profile Chrome test passes only the simulated database records from
+one process to the next. It covers Russian oral completion and objective answers,
+Spanish and universal mission checkpoints, save failures, and an unfinished
+Mexican Spanish draft. NIKA uses simulated microphone, network and WebRTC
+events. The test does not require credentials. For real accounts, mobile
+audio, quotas, live synchronization and certificate issuance, use the
+acceptance checklist in `docs/developer-runbook.md`.

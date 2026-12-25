@@ -1,3 +1,4 @@
+import {renderDialogueWorld} from './mova-dialogue-world.mjs?v=1';
 import { renderLessonTheory } from './mova-lesson-theory.mjs';
 import { createSpanishAnswerStorage } from "./mova-spanish-answer-storage.mjs?v=2";
 import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs?v=2";
@@ -714,9 +715,11 @@ export function installSpanishCourse(context) {
           try {
             const saved=await saveArtifact(d, "game", name, { score, total, saved_at:new Date().toISOString() });
             if (saved&&gameBody.isConnected&&valid())refreshActiveLesson();
+            return saved;
           } catch (err) {
-            if (gameBody.isConnected)
+            if (gameBody.isConnected && name !== "world")
               e("p", "Не удалось сохранить результат", gameBody);
+            return false;
           }
         }
         function gameStart(title) {
@@ -803,22 +806,9 @@ export function installSpanishCourse(context) {
             }
           }
           function room(s) {
-            const banner = e("div", "", gameBody);
-            banner.style.cssText =
-              "position:relative;height:245px;overflow:hidden;border-radius:22px;background:linear-gradient(160deg,#d6e8e8,#f8f1df);perspective:600px;color:#173e49;text-align:center";
-            const floor = e("div", "", banner);
-            floor.style.cssText =
-              "position:absolute;bottom:-50px;left:-30%;width:160%;height:150px;background:repeating-linear-gradient(90deg,#c4a98a 0 40px,#d8c2a4 40px 80px);transform:rotateX(55deg)";
-            const sign = e("h4", s.icon + " " + s.title, banner);
-            sign.style.cssText = "position:absolute;top:12px;left:0;right:0";
-            const avatar = e("img", "", banner);
-            avatar.src = "nika-v1.png";
-            avatar.alt = "NIKA";
-            avatar.style.cssText =
-              "position:absolute;left:50%;top:55px;transform:translateX(-50%);width:112px;height:145px;object-fit:cover;border-radius:55px 55px 20px 20px";
-            const desk = e("div", "NIKA · " + s.role, banner);
-            desk.style.cssText =
-              "position:absolute;bottom:20px;left:12%;width:76%;padding:20px 0;background:#267c83;color:white;border-radius:8px";
+            window.MovaSpecialExercises.worldRoom(gameBody,{
+              title:s.icon + " " + s.title, deskLabel:"NIKA · " + s.role
+            });
           }
           function play(s) {
             if (!alive()) return;
@@ -850,69 +840,34 @@ export function installSpanishCourse(context) {
               "Вопрос " + (step + 1) + " / " + s.questions.length,
               gameBody,
             );
+            const saveStep = () => saveArtifact(d, "game", key(s), {
+              ...read(s), step:step + 1, score:step + 1, total:s.questions.length,
+            });
             if (d === 29 && window.MovaLessonWorld) {
-              window.MovaLessonWorld.mount(gameBody, {
-                lang: "es",
-                kind: s.id,
-                question: q.question,
-                translation: q.translation,
-                options: q.options,
-                correct: q.correct,
-                isCurrent: () => alive() && !game.hidden,
+              const host = e("div", "", gameBody);
+              window.MovaLessonWorld.mount(host, {
+                lang: "es", kind: s.id, question: q.question, translation: q.translation,
+                options: q.options, correct: q.correct,
+                isCurrent: () => alive() && host.isConnected && !game.hidden,
                 onCorrect: async () => {
-                  await saveArtifact(d, "game", key(s), {
-                    ...read(s),
-                    step: step + 1,
-                    score: step + 1,
-                    total: s.questions.length,
-                  });
-                  if (alive()) play(s);
+                  if (!await saveStep()) return false;
+                  if (alive() && host.isConnected) play(s);
                 },
               });
               return;
             }
             e("h3", q.question, gameBody);
             button(gameBody, "🔊 Прослушать", () => audio(q.question));
-            button(gameBody, "Показать перевод", () =>
-              e("p", q.translation, gameBody),
-            );
-            const feedback = e("p", "Выбери подходящий ответ", gameBody),
-              opts = e("div", "", gameBody);
-            let busy = false;
-            for (const i of shuffle([0, 1, 2])) {
-              const b = button(opts, q.options[i], async () => {
-                if (busy || !alive() || !opts.isConnected) return;
-                if (i !== q.correct) {
-                  feedback.textContent = "Попробуй ещё раз";
-                  return;
-                }
-                busy = true;
-                opts
-                  .querySelectorAll("button")
-                  .forEach((x) => (x.disabled = true));
-                feedback.textContent = "✓ Правильно";
-                try {
-                  await saveArtifact(d, "game", key(s), {
-                    ...read(s),
-                    step: step + 1,
-                    score: step + 1,
-                    total: s.questions.length,
-                  });
-                  if (alive() && opts.isConnected) {
-                    audio(q.options[i]);
-                    play(s);
-                  }
-                } catch {
-                  busy = false;
-                  opts
-                    .querySelectorAll("button")
-                    .forEach((x) => (x.disabled = false));
-                  feedback.textContent = "Ошибка сохранения. Попробуй ещё раз.";
-                }
-              });
-              b.style.cssText =
-                "display:block;width:100%;text-align:left;margin:8px 0";
-            }
+            button(gameBody, "Показать перевод", () => e("p", q.translation, gameBody));
+            window.MovaSpecialExercises.missionChoices(gameBody, {
+              options:q.options, correct:q.correct, shuffle, wide:true, language:"ru",
+              feedback:e("p", "Выбери подходящий ответ", gameBody),
+              isCurrent:alive, onSave:saveStep,
+              onAdvance:index=>{
+                if(!game.hidden)audio(q.options[index]);
+                play(s);
+              },
+            });
           }
           function voice(s) {
             if (!alive()) return;
@@ -946,17 +901,9 @@ export function installSpanishCourse(context) {
                 ". Ответь на вопросы NIKA по-испански.",
               parent,
             );
-            const status = e("p", "Готова к разговору", parent),
-              transcript = e("div", "", parent),
-              player = e("audio", "", parent);
-            player.autoplay = true;
-            player.setAttribute("playsinline", "");
-            window.MovaNikaVoice.mount({
-              parent,
+            window.MovaSpecialExercises.conversation(parent, {
               root: modal,
-              player,
-              status,
-              transcript,
+              statusText: "Готова к разговору",
               button,
               element: e,
               readOnly: review,
@@ -993,9 +940,9 @@ export function installSpanishCourse(context) {
           }
           home();
         }
-        function immersiveGame(restart = false) {
+        function immersiveGame() {
           if (spanishWorldDays[d]) return themedWorld();
-          gameStart("MOVA World · " + lesson.title);
+          const run = gameStart("MOVA World · " + lesson.title);
           const scenes = [
             "Знакомство",
             "Встреча с другом",
@@ -1029,12 +976,6 @@ export function installSpanishCourse(context) {
             "Итоговая практика",
           ];
           const dialogs = lesson.dialogs || [lesson.dialog];
-          const worldState = window.MovaLessonCore.createSceneState(
-            dialogs,
-            restart ? {} : artifacts.get(d + ":game:world-checkpoint"),
-          );
-          const pool = worldState.scenes;
-          const plain = (x) => (Array.isArray(x) ? x[0] : x);
           const art = [
             "👋",
             "🤝",
@@ -1067,82 +1008,14 @@ export function installSpanishCourse(context) {
             "🇲🇽",
             "🎓",
           ];
-          function play() {
-            gameBody.replaceChildren();
-            if (!worldState.current) {
-              e("h3", "✓ Все ситуации пройдены", gameBody);
-              recordGame("world", pool.length, pool.length);
-              button(gameBody, "Начать заново", () => immersiveGame(true));
-              return;
-            }
-            const { scene, turn, lines } = worldState.current;
-            const banner = e("div", "", gameBody);
-            banner.style.cssText =
-              "position:relative;height:245px;overflow:hidden;border-radius:22px;background:linear-gradient(160deg,#d6e8e8,#f8f1df);perspective:600px;color:#173e49;text-align:center";
-            const floor = e("div", "", banner);
-            floor.style.cssText =
-              "position:absolute;bottom:-50px;left:-30%;width:160%;height:150px;background:repeating-linear-gradient(90deg,#c4a98a 0 40px,#d8c2a4 40px 80px);transform:rotateX(55deg)";
-            const sign = e("h4", art[d - 1] + " " + scenes[d - 1], banner);
-            sign.style.cssText = "position:absolute;top:12px;left:0;right:0";
-            const avatar = e("img", "", banner);
-            avatar.src = "nika-v1.png";
-            avatar.alt = "NIKA";
-            avatar.style.cssText =
-              "position:absolute;left:50%;top:55px;transform:translateX(-50%);width:112px;height:145px;object-fit:cover;border-radius:55px 55px 20px 20px";
-            const desk = e("div", "NIKA · MOVA", banner);
-            desk.style.cssText =
-              "position:absolute;bottom:20px;left:12%;width:76%;padding:20px 0;background:#267c83;color:white;border-radius:8px";
-            e("p", "Ситуация " + (scene + 1) + " / " + pool.length, gameBody);
-            const question = plain(lines[turn]),
-              expected = plain(lines[turn + 1]);
-            e("p", "Собеседник: " + question, gameBody);
-            button(gameBody, "🔊 Прослушать", () => audio(question));
-            e("p", "Выбери подходящий ответ:", gameBody);
-            const distractors = [
-              ...new Set(
-                pool
-                  .filter((_, i) => i !== scene)
-                  .map((x) => plain(x[Math.min(turn + 1, x.length - 1)]))
-                  .filter((x) => x && x !== expected),
-              ),
-            ];
-            const feedback = e("p", "", gameBody);
-            for (const v of shuffle([
-              expected,
-              ...shuffle(distractors).slice(0, 3),
-            ])) {
-              button(gameBody, v, async () => {
-                if (v !== expected) {
-                  feedback.textContent = "Попробуй другой ответ";
-                  return;
-                }
-                if (
-                  worldState.current?.scene !== scene ||
-                  worldState.current?.turn !== turn
-                )
-                  return;
-                for (const b of feedback.parentElement.querySelectorAll(
-                  "button",
-                ))
-                  b.disabled = true;
-                audio(v);
-                worldState.advance();
-                try {
-                  await saveArtifact(
-                    d,
-                    "game",
-                    "world-checkpoint",
-                    worldState.snapshot,
-                  );
-                  if (feedback.isConnected && valid()) play();
-                } catch (err) {
-                  feedback.textContent =
-                    "Не удалось сохранить. Открой игру снова.";
-                }
-              });
-            }
-          }
-          play();
+          renderDialogueWorld(gameBody, {
+            title:art[d - 1] + " " + scenes[d - 1], language:"ru", dialogues:dialogs, audio,
+            checkpoint:artifacts.get(d + ":game:world-checkpoint"),
+            recorded:artifacts.has(d + ":game:world"),
+            isCurrent:()=>valid() && gameEpoch === run && gameBody.isConnected,
+            save:position=>saveArtifact(d, "game", "world-checkpoint", position),
+            record:total=>recordGame("world", total, total),
+          });
         }
         if (!review) {
           for (const [id, label, fn] of [
@@ -1151,7 +1024,7 @@ export function installSpanishCourse(context) {
             ["soup", "Суп из букв", soupGame],
             ["letters", "Собери слово", lettersGame],
             ["listen", "Аудиоигра", listenGame],
-            ["world", "MOVA World", () => immersiveGame(false)],
+            ["world", "MOVA World", immersiveGame],
           ]) {
             gameButtons.set(id, { btn: button(gameNav, label, fn), label });
           }
@@ -1297,11 +1170,15 @@ export function installSpanishCourse(context) {
           ["Me ___ los libros.", "gustan", ["gusta", "gustan", "gusto"]],
         ];
         const examTopics = [
-          "Лексика · 12",
-          "Грамматика · 10",
-          "Аудирование · 8",
-          "Письмо · 8",
+          {title:"Лексика",start:0,end:12},
+          {title:"Грамматика",start:12,end:22},
+          {title:"Аудирование",start:22,end:30},
+          {title:"Письмо",start:30,end:count(30)},
         ];
+        function topicLabel(i){
+          const topic=examTopics.find(row=>i>=row.start&&i<row.end);
+          return topic.title+" · "+(topic.end-topic.start);
+        }
         const practiceProgress = e("progress", "", practice);
         practiceProgress.max = count(d);
         practiceProgress.style.cssText = "width:100%;accent-color:#087f9c";
@@ -1326,6 +1203,18 @@ export function installSpanishCourse(context) {
           key: (i, j) => taskKey(d, i, j),
           read: current,
         });
+        const exam = d===30 ? window.MovaSpecialExercises.finalExam({
+          accountId:uid, readOnly,
+          isCurrent:()=>valid() && selectedDay===d && resultPanel.isConnected,
+          oralPassed:()=>independent || reviews.get(30)?.oral_pass===true,
+          previousDaysComplete:()=>Array.from({length:29},(_,i)=>i+1).every(completed),
+          blocks:()=>examTopics.map(({title,start,end})=>{
+            let correct=0;
+            for(let i=start;i<end;i++)if(guidedState.blockDone(i))correct++;
+            return {title,total:end-start,correct};
+          }),
+        }) : null;
+        const objectiveText=exam ? e("p","",mission) : null;
         const names = [
           "Узнай перевод",
           "Напиши по-испански",
@@ -1403,7 +1292,7 @@ export function installSpanishCourse(context) {
             i + 1,
             count(d),
             d === 30
-              ? examTopics[i < 12 ? 0 : i < 22 ? 1 : i < 30 ? 2 : 3]
+              ? topicLabel(i)
               : names[i % names.length],
             j + 1,
             rounds(d),
@@ -1478,7 +1367,7 @@ export function installSpanishCourse(context) {
               return;
             }
             if (result.status !== "saved") return;
-            if(resultPanel.querySelector('[data-mova-result]'))updateResultNumbers();
+            if(exam||resultPanel.querySelector('[data-mova-result]'))updateResultNumbers();
             const { correct } = result;
             const failures = correct ? 0 : (attempts.get(d + ":" + k) || 0) + 1;
             attempts.set(d + ":" + k, failures);
@@ -1664,7 +1553,17 @@ export function installSpanishCourse(context) {
         }
         function updateResultNumbers(){
           const summary=resultPanel.querySelector('[data-mova-result]');
-          const result=guidedState.snapshot();
+          const report=exam?.report();
+          const result=report ? {
+            done:report.correct,total:report.total,percent:report.percent,finished:report.correct===report.total,
+          } : guidedState.snapshot();
+          if(report){
+            const details=resultPanel.querySelector('[data-exam-sections]');
+            if(details)exam.renderRows(details,report);
+            objectiveText.textContent="Результат письменных и объективных заданий: " +
+              report.correct+"/"+report.total+" · "+report.percent+
+              "%. При самостоятельном обучении устная практика не оценивается преподавателем.";
+          }
           if(summary)window.MovaLessonCore.renderLessonResult(summary,result);
           const scores=resultPanel.querySelector('[data-game-scores]');
           if(scores)window.MovaLessonCore.renderGameResults(scores,artifacts,d,{
@@ -1675,12 +1574,13 @@ export function installSpanishCourse(context) {
         refreshActiveLesson=()=>{
           refreshSpanishGameBadges(gameButtons,artifacts,d);
           updatePractice();
-          if(resultPanel.querySelector('[data-mova-result]'))updateResultNumbers();
+          if(exam||resultPanel.querySelector('[data-mova-result]'))updateResultNumbers();
         };
         function renderResults() {
           resultPanel.replaceChildren();
           e("h3", "Результаты урока", resultPanel);
           e("p","",resultPanel).dataset.movaResult="pending";
+          if(exam)e("div","",resultPanel).dataset.examSections="";
           e("div","",resultPanel).dataset.gameScores="";
           const points=updateResultNumbers();
           const old = reviews.get(d);
@@ -1739,73 +1639,24 @@ export function installSpanishCourse(context) {
                 : "Сертификат: минимум 80% и подтверждённая преподавателем устная часть.",
               resultPanel,
             );
-            if (
-              points >= 80 &&
-              (independent || old?.oral_pass) &&
-              Array.from({ length: 29 }, (_, i) => completed(i + 1)).every(
-                Boolean,
-              )
-            ) {
-              window.MovaLessonCore.certificate(resultPanel, {
-                course: "Español en 30 días",
-                score: points,
-                language: "ru",
-                accountId: uid,
-                eligible: () =>
-                  valid() &&
-                  points >= 80 &&
-                  (independent || !!reviews.get(30)?.oral_pass) &&
-                  Array.from({ length: 29 }, (_, i) => completed(i + 1)).every(
-                    Boolean,
-                  ),
-              });
-            }
+            exam.certificate(resultPanel,{
+              course:"Español en 30 días",score:points,language:"ru",
+            });
           }
         }
         if(!resultPanel.hidden)renderResults();
-        if (d === 30) {
-          const objective = guidedState.snapshot();
-          e(
-            "p",
-            "Результат письменных и объективных заданий: " +
-              objective.done +
-              "/" + objective.total + " · " +
-              objective.percent +
-              "%. При самостоятельном обучении устная практика не оценивается преподавателем.",
-            mission,
-          );
-        }
+        else if(exam)updateResultNumbers();
         e(
           "p",
           "Прочитай диалог вслух, затем разыграй его своими словами без подсказки.",
           mission,
         );
-        const portrait = e("img", "", mission);
-        portrait.src = "nika-v1.png";
-        portrait.alt = "NIKA";
-        portrait.style.cssText =
-          "display:block;width:132px;height:132px;object-fit:cover;border-radius:50%;margin:16px auto";
-        e("h4", "NIKA · Твой преподаватель", mission);
-        e(
-          "p",
-          "Ника объясняет по-русски и практикует с тобой испанский. Тема: " +
-            lesson.title +
-            ".",
-          mission,
-        );
-        const voiceStatus = e("p", "Готова к разговору", mission);
-        const transcript = e("div", "", mission);
-        transcript.style.cssText =
-          "max-height:240px;overflow:auto;white-space:pre-wrap";
-        const player = e("audio", "", mission);
-        player.autoplay = true;
-        player.setAttribute("playsinline", "");
-        window.MovaNikaVoice.mount({
-          parent: mission,
+        window.MovaSpecialExercises.conversation(mission, {
           root: modal,
-          player,
-          status: voiceStatus,
-          transcript,
+          portrait: true,
+          heading: "NIKA · Твой преподаватель",
+          description: "Ника объясняет по-русски и практикует с тобой испанский. Тема: " + lesson.title + ".",
+          statusText: "Готова к разговору",
           button,
           element: e,
           readOnly: review,
