@@ -6,3 +6,38 @@ function attachMedia(node,url,attribute='src'){if(!url.startsWith(mediaPrefix)){
 
 return { resolveMedia, attachMedia };
 }
+
+// A panel has one shared TTS player, but can contain many native audio and video elements.
+export function createLessonPlayback(panel,language,isCurrent) {
+ const lang=window.MovaUniversalEngine.locale(language);
+ let pending=null;
+ function pauseOthers(except) {
+  for(const node of panel.querySelectorAll('audio,video')) {
+   if(node!==except&&!node.paused)node.pause();
+  }
+ }
+ function stop(except) {
+  pending=null;
+  window.movaTTSStop?.();
+  pauseOthers(except);
+ }
+ function onPlay({target}) {
+  if(!target.matches('audio,video')||target.paused)return;
+  if(!isCurrent()||target.closest('[hidden]')){target.pause();return}
+  stop(target);
+ }
+ // Native media events do not bubble.
+ panel.addEventListener('play',onPlay,true);
+ async function speak(value) {
+  if(!isCurrent()||!value||pending?.value===value)return;
+  pauseOthers();
+  const request=pending={value};
+  try {await window.movaTTS?.(value,{lang})}
+  finally {if(pending===request)pending=null}
+ }
+ function dispose() {
+  panel.removeEventListener('play',onPlay,true);
+  stop();
+ }
+ return {speak,stop,dispose};
+}

@@ -1,4 +1,4 @@
-export function startSpanishListenGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio}) {
+export function startSpanishListenGame({gameStart, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio, stopAudio}) {
   gameStart("Услышь и выбери");
   const pool = shuffle(lesson.v).slice(0, 10);
   let idx = 0;
@@ -21,6 +21,7 @@ export function startSpanishListenGame({gameStart, shuffle, lesson, gameBody, e,
         .map((x) => x[1]),
     ]))
       button(gameBody, v, () => {
+        stopAudio?.();
         if (v === w[1]) {
           idx++;
           round();
