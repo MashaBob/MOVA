@@ -1,4 +1,4 @@
-import {renderDialogueWorld} from './mova-dialogue-world.mjs?v=1';
+import {renderDialogueWorld} from './mova-dialogue-world.mjs?v=2';
 import { renderLessonTheory } from './mova-lesson-theory.mjs';
 import { createSpanishAnswerStorage } from "./mova-spanish-answer-storage.mjs?v=2";
 import { createSpanishAnswerExplanation } from "./mova-spanish-answer-explanation.mjs?v=2";
@@ -9,11 +9,11 @@ import { createSpanishDialogues } from "./mova-spanish-dialogues.mjs";
 import { createSpanishLessonEditor } from "./mova-spanish-lesson-editor.mjs";
 import { createSpanishLessonState, spanishProgress, isSpanishTask } from './mova-spanish-lesson-state.mjs?v=2';
 import { applyAnswerUpdate } from './mova-progress-service.mjs?v=2';
-import { startSpanishListenGame } from "./mova-spanish-listen-game.mjs?v=2";
-import { startSpanishLettersGame } from "./mova-spanish-letters-game.mjs?v=2";
+import { startSpanishListenGame } from "./mova-spanish-listen-game.mjs?v=3";
+import { startSpanishLettersGame } from "./mova-spanish-letters-game.mjs?v=3";
 import { startSpanishWordSearch } from "./mova-spanish-word-search.mjs";
 import { startSpanishMemoryGame } from "./mova-spanish-memory-game.mjs";
-import { startSpanishTranslationGame } from "./mova-spanish-translation-game.mjs?v=2";
+import { startSpanishTranslationGame } from "./mova-spanish-translation-game.mjs?v=3";
 import { createSpanishGameGrid } from "./mova-spanish-game-grid.mjs";
 import { refreshSpanishGameBadges } from "./mova-spanish-game-badges.mjs";
 import { formatSpanishPracticeProgress } from "./mova-spanish-practice-progress.mjs";
@@ -723,6 +723,7 @@ export function installSpanishCourse(context) {
           }
         }
         function gameStart(title) {
+          stopEsAudio();
           gameEpoch++;
           gameBody.replaceChildren();
           e("h4", title, gameBody);
@@ -744,7 +745,7 @@ export function installSpanishCourse(context) {
           startSpanishLettersGame({gameStart, getGameEpoch:()=>gameEpoch, shuffle, lesson, gameBody, e, recordGame, button, lettersGame, norm, audio});
         }
         function listenGame() {
-          startSpanishListenGame({gameStart, getGameEpoch:()=>gameEpoch, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio});
+          startSpanishListenGame({gameStart, getGameEpoch:()=>gameEpoch, shuffle, lesson, gameBody, e, recordGame, button, listenGame, audio, stopAudio:stopEsAudio});
         }
         function themedWorld() {
           const run = gameStart("MOVA World · " + lesson.title);
@@ -1009,7 +1010,7 @@ export function installSpanishCourse(context) {
             "🎓",
           ];
           renderDialogueWorld(gameBody, {
-            title:art[d - 1] + " " + scenes[d - 1], language:"ru", dialogues:dialogs, audio,
+            title:art[d - 1] + " " + scenes[d - 1], language:"ru", dialogues:dialogs, audio, stopAudio:stopEsAudio,
             checkpoint:artifacts.get(d + ":game:world-checkpoint"),
             recorded:artifacts.has(d + ":game:world"),
             isCurrent:()=>valid() && gameEpoch === run && gameBody.isConnected,
@@ -1097,6 +1098,7 @@ export function installSpanishCourse(context) {
             options: core.shuffleItems([chosen, ...distractors]),
             expected: chosen,
             readOnly: review,
+            onResult: stopEsAudio,
             labels: { success: "✓ ¡Correcto!", failure: "No es esa frase. Escucha otra vez." },
           });
           e("h4", "2. Dictado · Escribe lo que oyes", listening);
@@ -1105,6 +1107,7 @@ export function installSpanishCourse(context) {
             parent: listening,
             expected: chosen,
             readOnly: review,
+            onResult: stopEsAudio,
             normalize: value => value.toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[.,!?¿¡]/g, "").trim(),
             labels: {
               placeholder: "Escribe la frase en español",

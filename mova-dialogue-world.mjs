@@ -1,8 +1,8 @@
 // The same dialogue can be stored as a Spanish game or a universal draft.
 export function renderDialogueWorld(parent,{
- dialogues,checkpoint,save,record,recorded=false,audio,title,language='es',isCurrent
+ dialogues,checkpoint,save,record,recorded=false,audio,stopAudio=()=>{},title,language='es',isCurrent
 }){
- const {e,b,createSceneState,shuffleItems}=window.MovaLessonCore;
+ const {e,b,createSceneState,shuffleItems,renderPracticeInput,norm}=window.MovaLessonCore;
  const {missionChoices,worldRoom}=window.MovaSpecialExercises;
  const ru=language==='ru',plain=line=>Array.isArray(line)?line[0]:line;
  const active=node=>node.isConnected&&isCurrent();
@@ -58,19 +58,28 @@ export function renderDialogueWorld(parent,{
   b(parent,ru?'🔊 Прослушать':'Escuchar',()=>audio(question));
   const alternatives=[...new Set(state.scenes.filter((_,i)=>i!==scene)
    .map(rows=>plain(rows[Math.min(turn+1,rows.length-1)]))
-   .filter(answer=>answer&&answer!==expected))];
-  const feedback=e('p',ru?'Выбери подходящий ответ:':'',parent);
-  // Prepare the next cursor without mutating the playable turn until storage succeeds.
+   .filter(answer=>answer&&norm(answer)!==norm(expected)))];
+  const feedback=e('p',ru&&alternatives.length?'Выбери подходящий ответ:':'',parent);
+  // A turn with no distractors uses the same save, retry and stale-event guards.
   const next=createSceneState(dialogues,state.snapshot);
   next.advance();
-  missionChoices(parent,{
-   options:[expected,...shuffleItems(alternatives).slice(0,3)],correct:0,shuffle:shuffleItems,
-   feedback,language,isCurrent,onSave:()=>save(next.snapshot),
-   onAdvance:()=>{
-    if(!parent.closest('[hidden]'))audio(expected);
-    draw(next);
-   }
+  const controls=[];
+  const {submit}=missionChoices(parent,{
+   options:alternatives.length?[expected,...shuffleItems(alternatives).slice(0,3)]:[],
+   correct:0,shuffle:shuffleItems,feedback,language,isCurrent,controls,
+   onAttempt:stopAudio,onSave:()=>save(next.snapshot),onAdvance:()=>draw(next)
   });
+  if(!alternatives.length){
+   const translation=Array.isArray(lines[turn+1])&&lines[turn+1][1];
+   if(translation)e('p',(ru?'Переведи ответ — ':'Traduce la respuesta — ')+translation,parent);
+   const input=renderPracticeInput({
+    parent,kind:'write',advanceOnEnter:false,
+    labels:ru?{placeholder:'Твой ответ',check:'Проверить'}:{},
+    button(...args){const btn=b(...args);controls.push(btn);return btn},
+    onAnswer:value=>submit(norm(value)===norm(expected)?0:-1)
+   });
+   controls.push(input);
+  }
  }
  draw(createSceneState(dialogues,checkpoint||{}));
 }

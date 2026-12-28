@@ -5,7 +5,7 @@ const modes={
  letters:{limit:10,title:['Собери слово','Forma la palabra']}
 };
 export function startVocabularyGame(id,{
- gameStart,shuffle,lesson,gameBody,e,recordGame,button,audio,norm,
+ gameStart,shuffle,lesson,gameBody,e,recordGame,button,audio,stopAudio,norm,
  uiLanguage='ru',getGameEpoch,core=window.MovaLessonCore
 },replay){
  const es=uiLanguage==='es',mode=modes[id];
@@ -31,6 +31,7 @@ export function startVocabularyGame(id,{
   msg.setAttribute?.('role','status');
   function answer(value){
    if(!current())return;
+   if(id==='listen')stopAudio?.();
    const correct=id==='letters'?core.matchesAnswer(value,w[0],norm):value===w[mode.column];
    if(!correct){msg.textContent=es?'Intenta otra vez':'Попробуй ещё раз';return}
    if(id==='letters')audio(w[0]);

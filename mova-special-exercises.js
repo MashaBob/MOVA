@@ -246,7 +246,7 @@ function recognize(parent,{expected,next,free=false,norm,mark,onRecognized,getRe
 // Keep the original option index even when choices are shuffled or have identical labels.
 function missionChoices(parent,{
  options,correct,feedback=e('p','',parent),button=b,shuffle=ids=>ids,language='es',
- labels={},continueLabel,wide=false,isCurrent=()=>true,onSave=()=>{},onAdvance=()=>{},controls=[]
+ labels={},continueLabel,wide=false,isCurrent=()=>true,onAttempt=()=>{},onSave=()=>{},onAdvance=()=>{},controls=[]
 }){
  const ru=language==='ru';
  const choices=e('div','',parent);
@@ -265,6 +265,7 @@ function missionChoices(parent,{
  if(window.movaReviewMode)lock(true);
  async function submit(index){
   if(window.movaReviewMode||busy||accepted||!current()||parent.closest('[hidden]'))return;
+  onAttempt();
   if(index!==correct){
    feedback.textContent=labels.wrong||(ru?'Попробуй ещё раз':'Intenta otra vez');
    return;
