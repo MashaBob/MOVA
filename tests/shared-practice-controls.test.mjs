@@ -1,4 +1,5 @@
 import test from 'node:test';
+import {renderListening} from '../mova-universal-practice.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
@@ -193,4 +194,41 @@ test('lesson results count only defined IDs and display games separately',()=>{
  done.add(1);const complete=core.renderLessonResult(summary,state.snapshot());
  assert.equal(complete.firstPending,null);assert.equal(complete.finished,true);
  assert.equal(summary.textContent,'3 / 3 · 100%');
+});
+
+test('authored listening uses shared retry and Enter controls and keeps review read-only',()=>{
+ const {core,node}=fixture();
+ const lesson={
+  dialogues:[[['Hola','Привет'],['Adiós','Пока']]],exercises:[],
+  listening:[{audioText:'Hola. Adiós.',question:'¿Qué oyes?',options:['Hola','Adiós'],
+   answer:'Adiós',acceptedAnswers:['Hasta luego']}]
+ };
+ const sounds=[];
+ const playback={speak:text=>sounds.push(text),stop:()=>sounds.push('stop')};
+ function render(review){
+  const orderedNodes=new Map();
+  const replacement=renderListening({lesson,language:'es-mx',body:node('div'),orderedNodes,review,playback,core});
+  assert.equal(replacement,'listening:0');
+  assert.deepEqual([...orderedNodes.keys()],['listening:0']);
+  const card=orderedNodes.get(replacement).children.find(n=>n.tagName==='ARTICLE');
+  const [quiz,dictation]=card.children.filter(n=>n.tagName==='DIV');
+  return {play:card.querySelectorAll('button')[0],buttons:quiz.querySelectorAll('button'),dictation};
+ }
+ const {play,buttons,dictation}=render(false);
+ play.click();
+ buttons.find(n=>n.textContent==='Hola').click();
+ assert.ok(buttons.every(n=>!n.disabled));
+ buttons.find(n=>n.textContent==='Adiós').click();
+ assert.ok(buttons.every(n=>n.disabled));
+ const input=dictation.children[0];
+ input.typeText('¡Hasta luego!');
+ input.press('Enter',{repeat:true});
+ input.press();
+ assert.equal(dictation.children.at(-1).textContent,'✓ ¡Muy bien!');
+ assert.deepEqual(sounds,['Hola. Adiós.','stop','stop','stop']);
+ const review=render(true);
+ assert.ok(review.buttons.every(n=>n.disabled));
+ assert.equal(review.dictation.children[0].readOnly,true);
+ review.dictation.children[0].press();
+ assert.equal(sounds.length,4);
 });
