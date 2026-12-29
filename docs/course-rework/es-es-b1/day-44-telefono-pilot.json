@@ -172,14 +172,89 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye el recado.",
+      "words": [
+        "Dígale",
+        "que",
+        "he",
+        "llamado",
+        "para",
+        "confirmar",
+        "la",
+        "cita",
+        "del",
+        "jueves."
+      ],
+      "answer": "Dígale que he llamado para confirmar la cita del jueves.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Dígale que he llamado para confirmar la cita del jueves."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "No puedes atender una llamada y necesitas que te contacten más tarde. ¿Qué respuesta es más adecuada?",
+      "options": [
+        "¿Podría pedirle que me devolviera la llamada después de las seis?",
+        "Que llame cuando quiera, me da igual.",
+        "No voy a hablar con nadie."
+      ],
+      "answer": "¿Podría pedirle que me devolviera la llamada después de las seis?"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase con una pregunta indirecta.",
+      "words": [
+        "Quería",
+        "saber",
+        "si",
+        "sería",
+        "posible",
+        "cambiar",
+        "la",
+        "hora",
+        "de",
+        "la",
+        "reunión."
+      ],
+      "answer": "Quería saber si sería posible cambiar la hora de la reunión.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Quería saber si sería posible cambiar la hora de la reunión."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué información no debería faltar en un recado telefónico profesional?",
+      "options": [
+        "Quién llama, para quién es el mensaje y cómo devolver la llamada",
+        "La opinión personal sobre la persona ausente",
+        "Detalles irrelevantes de otras conversaciones"
+      ],
+      "answer": "Quién llama, para quién es el mensaje y cómo devolver la llamada"
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta un recado telefónico profesional de 70–90 palabras. Indica quién ha llamado, el motivo, cuándo conviene devolver la llamada y un número o medio de contacto ficticio.",
+      "answer": "Respuesta libre: valorar claridad, cortesía, información completa y organización del mensaje."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la formulación correcta de una pregunta indirecta.",
+      "options": [
+        "Quisiera saber a qué hora termina la reunión.",
+        "Quisiera saber a qué hora termina la reunión?",
+        "Quisiera saber que hora termina la reunión."
+      ],
+      "answer": "Quisiera saber a qué hora termina la reunión."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -187,6 +262,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
