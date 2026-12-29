@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Cómo te has sentido esta semana?",
-        null
+        "Últimamente pareces agotada. ¿Tienes demasiado trabajo?",
+        ""
       ],
       [
-        "Un poco desbordado. Me preocupa que no esté descansando lo suficiente.",
-        null
+        "Sí, me siento desbordada y me cuesta desconectar al terminar la jornada.",
+        ""
       ],
       [
-        "¿Qué te ayudaría?",
-        null
+        "¿Has hablado con tu responsable?",
+        ""
       ],
       [
-        "Me vendría bien desconectar después del trabajo y organizar mejor las tareas.",
-        null
+        "Todavía no. Me preocupa que piense que no puedo organizarme.",
+        ""
+      ],
+      [
+        "Pedir ayuda no significa que no seas competente.",
+        ""
+      ],
+      [
+        "Lo sé, pero me cuesta reconocer que no llego a todo.",
+        ""
+      ],
+      [
+        "Quizá podrías explicar qué tareas requieren más tiempo y proponer prioridades.",
+        ""
+      ],
+      [
+        "También necesito que se respeten los horarios y no recibir mensajes por la noche.",
+        ""
+      ],
+      [
+        "Es una petición razonable. El descanso ayuda a recuperar la concentración.",
+        ""
+      ],
+      [
+        "Voy a pedir una reunión y plantearlo con calma.",
+        ""
+      ],
+      [
+        "¿Qué haces para desconectar mientras tanto?",
+        ""
+      ],
+      [
+        "Salgo a caminar y procuro no revisar el correo después del trabajo.",
+        ""
+      ]
+    ],
+    [
+      [
+        "¿Cómo te encuentras después de cambiar la organización del equipo?",
+        ""
+      ],
+      [
+        "Mucho mejor. Ahora sabemos qué tareas son urgentes y quién se encarga de cada una.",
+        ""
+      ],
+      [
+        "¿Ha disminuido el agobio?",
+        ""
+      ],
+      [
+        "Sí, aunque todavía hay semanas complicadas.",
+        ""
+      ],
+      [
+        "¿Habéis establecido alguna forma de pedir apoyo?",
+        ""
+      ],
+      [
+        "Sí, tenemos una reunión breve para revisar la carga de trabajo.",
+        ""
+      ],
+      [
+        "¿Y qué ocurre cuando alguien no puede terminar una tarea?",
+        ""
+      ],
+      [
+        "Lo comunica cuanto antes para que podamos reorganizarnos.",
+        ""
+      ],
+      [
+        "Me parece importante que nadie tenga que ocultar el agotamiento.",
+        ""
+      ],
+      [
+        "A mí también. Hablarlo a tiempo evita que el problema empeore.",
+        ""
+      ],
+      [
+        "¿Has conseguido desconectar mejor?",
+        ""
+      ],
+      [
+        "Sí. Intento descansar y dedicar tiempo a actividades que me ayudan a recuperar el ánimo.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Una amiga está pasando por una etapa difícil. ¿Cómo puedo apoyarla?",
+        ""
+      ],
+      [
+        "Empieza por escucharla y preguntarle qué necesita, sin dar consejos inmediatamente.",
+        ""
+      ],
+      [
+        "¿Y si no quiere hablar?",
+        ""
+      ],
+      [
+        "Respeta su espacio y hazle saber que estás disponible cuando quiera.",
+        ""
+      ],
+      [
+        "A veces intento animarla diciéndole que todo se solucionará.",
+        ""
+      ],
+      [
+        "Puede ayudar, pero quizá prefiera que reconozcas que lo está pasando mal.",
+        ""
+      ],
+      [
+        "¿Debería proponerle que busque ayuda profesional?",
+        ""
+      ],
+      [
+        "Si la situación le supera, puedes sugerirlo con delicadeza y sin presionarla.",
+        ""
+      ],
+      [
+        "No quiero que se sienta juzgada.",
+        ""
+      ],
+      [
+        "Entonces evita comparar su situación con la de otras personas.",
+        ""
+      ],
+      [
+        "Entiendo. Acompañar no significa tener una solución para todo.",
+        ""
+      ],
+      [
+        "Exacto. A veces estar presente y escuchar ya es una forma importante de apoyo.",
+        ""
       ]
     ]
   ],
