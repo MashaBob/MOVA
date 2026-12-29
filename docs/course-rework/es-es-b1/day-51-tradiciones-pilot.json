@@ -176,14 +176,93 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase sobre una tradición familiar.",
+      "words": [
+        "Cada",
+        "año",
+        "nos",
+        "reunimos",
+        "para",
+        "preparar",
+        "la",
+        "comida",
+        "típica",
+        "de",
+        "mi",
+        "abuela."
+      ],
+      "answer": "Cada año nos reunimos para preparar la comida típica de mi abuela.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cada año nos reunimos para preparar la comida típica de mi abuela."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresión sirve para comparar una tradición de antes con la de ahora?",
+      "options": [
+        "A diferencia de antes, ahora participan también los jóvenes.",
+        "En primer lugar, después y finalmente.",
+        "Por eso no tiene ninguna relación."
+      ],
+      "answer": "A diferencia de antes, ahora participan también los jóvenes."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: «En esta región se conserva una celebración ___ antigua como la propia ciudad».",
+      "options": [
+        "tan",
+        "tanto",
+        "tanta"
+      ],
+      "answer": "tan"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para explicar cómo cambia una costumbre.",
+      "words": [
+        "Aunque",
+        "la",
+        "celebración",
+        "ha",
+        "cambiado",
+        "con",
+        "los",
+        "años",
+        "sigue",
+        "reuniendo",
+        "a",
+        "las",
+        "familias."
+      ],
+      "answer": "Aunque la celebración ha cambiado con los años sigue reuniendo a las familias.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque la celebración ha cambiado con los años, sigue reuniendo a las familias."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–120 palabras sobre una tradición de tu familia o de tu comunidad. Explica cuándo se celebra, qué se hace, quién participa y cómo ha cambiado con el tiempo. Compárala con otra tradición que conozcas.",
+      "answer": "Respuesta libre: valorar descripción cultural, comparaciones correctas, conectores y organización."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué respuesta muestra respeto al hablar de una costumbre que te resulta extraña?",
+      "options": [
+        "No la conozco bien, pero me gustaría entender qué significado tiene para quienes la celebran.",
+        "Esa costumbre no tiene sentido y deberían abandonarla.",
+        "Todas las culturas deberían celebrar lo mismo."
+      ],
+      "answer": "No la conozco bien, pero me gustaría entender qué significado tiene para quienes la celebran."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -191,6 +270,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
