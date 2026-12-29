@@ -178,6 +178,61 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Describe una fotografía imaginaria de una plaza concurrida. Organiza la intervención, compara posibilidades y formula una hipótesis. También puedes escribirla.",
+      "answer": "Respuesta personal: valorar organización, descripción e hipótesis."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresión introduce una opinión matizada?",
+      "options": [
+        "Desde mi punto de vista, aunque hay excepciones...",
+        "Es así y no hay nada más que decir",
+        "No pienso explicar mis razones"
+      ],
+      "answer": "Desde mi punto de vista, aunque hay excepciones..."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye una frase para expresar acuerdo parcial.",
+      "words": [
+        "Estoy",
+        "de",
+        "acuerdo",
+        "en",
+        "parte",
+        "pero",
+        "añadiría",
+        "un",
+        "matiz"
+      ],
+      "answer": "Estoy de acuerdo en parte pero añadiría un matiz",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Estoy de acuerdo en parte, pero añadiría un matiz."
+      }
+    },
+    {
+      "kind": "speech",
+      "prompt": "Compara vivir en una ciudad grande y en una localidad pequeña. Justifica tu preferencia con ejemplos y una concesión.",
+      "answer": "Respuesta personal: valorar comparación y argumentación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Si no entiendes una pregunta del examinador, ¿qué estrategia es adecuada?",
+      "options": [
+        "Pedir que la reformule o aclare",
+        "Responder algo sin relación",
+        "Quedarte en silencio hasta terminar"
+      ],
+      "answer": "Pedir que la reformule o aclare"
+    },
+    {
+      "kind": "write",
+      "prompt": "Prepara una intervención de 150 palabras sobre una decisión importante. Incluye contexto, alternativas, razones y conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, conectores y desarrollo."
     }
   ],
   "layout": [
@@ -193,7 +248,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
