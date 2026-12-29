@@ -1,0 +1,197 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 39,
+  "title": "Incidencias de viaje",
+  "format": "mova-universal-v1",
+  "purpose": "Gestionar problemas durante un viaje.",
+  "goals": [
+    "Gestionar problemas durante un viaje.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Antes de que / después de que / en cuanto + subjuntivo cuando se refiere a una acción futura. Antes de + infinitivo si el sujeto es el mismo.",
+  "vocabulary": [
+    [
+      "facturar",
+      "сдавать багаж"
+    ],
+    [
+      "cancelación",
+      "отмена"
+    ],
+    [
+      "retraso",
+      "задержка"
+    ],
+    [
+      "mostrador",
+      "стойка"
+    ],
+    [
+      "reclamar",
+      "предъявлять претензию"
+    ],
+    [
+      "conexión",
+      "стыковка"
+    ],
+    [
+      "compensación",
+      "компенсация"
+    ],
+    [
+      "embarque",
+      "посадка"
+    ],
+    [
+      "demora",
+      "задержка"
+    ],
+    [
+      "reubicación",
+      "пересадка"
+    ]
+  ],
+  "reading": "El vuelo a Sevilla sufrió un retraso y varios pasajeros perdieron su conexión. La compañía ofreció plazas en el siguiente vuelo. Antes de que saliera, los viajeros tuvieron que confirmar la nueva reserva y preguntar dónde recogerían el equipaje. Algunos presentaron una reclamación por los gastos adicionales.",
+  "dialogues": [
+    [
+      [
+        "¿Qué harías si cancelaran tu vuelo?",
+        null
+      ],
+      [
+        "Preguntaría qué alternativas ofrecen antes de que cierre el mostrador.",
+        null
+      ],
+      [
+        "¿Y si pierdes la conexión?",
+        null
+      ],
+      [
+        "Solicitaría una reubicación y guardaría los justificantes.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Incidencias de viaje». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "harías",
+        "si",
+        "cancelaran",
+        "tu",
+        "vuelo"
+      ],
+      "answer": "Qué harías si cancelaran tu vuelo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué harías si cancelaran tu vuelo?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Preguntaría",
+        "qué",
+        "alternativas",
+        "ofrecen",
+        "antes",
+        "de",
+        "que",
+        "cierre",
+        "el",
+        "mostrador"
+      ],
+      "answer": "Preguntaría qué alternativas ofrecen antes de que cierre el mostrador",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Preguntaría qué alternativas ofrecen antes de que cierre el mostrador."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Gestionar problemas durante un viaje»?",
+      "options": [
+        "Antes de que / después de que / en cuanto + subjuntivo cuando se refiere a una acción futura",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Antes de que / después de que / en cuanto + subjuntivo cuando se refiere a una acción futura"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con incidencias de viaje",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con incidencias de viaje"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Solicitaría una reubicación y guardaría los justificantes.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Solicitaría una reubicación y guardaría los justificantes."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Incidencias de viaje». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Incidencias de viaje». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «сдавать багаж»?",
+      "options": [
+        "facturar",
+        "cancelación",
+        "retraso"
+      ],
+      "answer": "facturar"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
