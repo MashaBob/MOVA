@@ -167,14 +167,87 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase de una noticia.",
+      "words": [
+        "El",
+        "ayuntamiento",
+        "ha",
+        "anunciado",
+        "nuevas",
+        "medidas",
+        "para",
+        "reducir",
+        "el",
+        "tráfico."
+      ],
+      "answer": "El ayuntamiento ha anunciado nuevas medidas para reducir el tráfico.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El ayuntamiento ha anunciado nuevas medidas para reducir el tráfico."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Una noticia cita datos sin indicar de dónde proceden. ¿Qué pregunta crítica conviene plantearse?",
+      "options": [
+        "¿Cuál es la fuente y cómo se han obtenido esos datos?",
+        "¿Por qué el titular es tan largo?",
+        "¿Puedo compartirla sin leerla?"
+      ],
+      "answer": "¿Cuál es la fuente y cómo se han obtenido esos datos?"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase utilizando la voz pasiva.",
+      "words": [
+        "La",
+        "propuesta",
+        "fue",
+        "aprobada",
+        "por",
+        "la",
+        "mayoría",
+        "del",
+        "pleno."
+      ],
+      "answer": "La propuesta fue aprobada por la mayoría del pleno.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La propuesta fue aprobada por la mayoría del pleno."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué diferencia hay entre un hecho y una opinión en una noticia?",
+      "options": [
+        "El hecho puede comprobarse; la opinión expresa una valoración",
+        "Los dos siempre son datos objetivos",
+        "La opinión debe aparecer únicamente en el titular"
+      ],
+      "answer": "El hecho puede comprobarse; la opinión expresa una valoración"
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta un breve resumen informativo (80–100 palabras) de un acontecimiento local. Separa los hechos confirmados de las posibles interpretaciones y menciona la fuente.",
+      "answer": "Respuesta libre: valorar objetividad, selección de información, coherencia y distinción entre hechos y opiniones."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué titular es más neutral?",
+      "options": [
+        "El ayuntamiento anuncia cambios en el transporte público",
+        "¡El ayuntamiento vuelve a perjudicar a todos!",
+        "Una decisión absurda que nadie entiende"
+      ],
+      "answer": "El ayuntamiento anuncia cambios en el transporte público"
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -182,6 +255,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
