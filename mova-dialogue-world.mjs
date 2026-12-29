@@ -18,36 +18,41 @@ export function renderDialogueWorld(parent,{
    const feedback=e('p','',parent);
    feedback.setAttribute('role','status');
    const retry=b(parent,ru?'Повторить сохранение':'Reintentar guardar',finish);
+   let finishing=null;
    const restart=b(parent,ru?'Начать заново':'Volver a empezar',async()=>{
     if(!active(heading)||restart.disabled)return;
     restart.disabled=true;
-    const initial=createSceneState(dialogues);
     try{
+     if(finishing)await finishing;
+     const initial=createSceneState(dialogues);
      if(await save(initial.snapshot)===false)throw Error('Checkpoint not saved');
+     if(active(heading))draw(initial);
     }catch{
      feedback.textContent=error;
      restart.disabled=false;
-     return;
     }
-    if(active(heading))draw(initial);
    });
    retry.hidden=true;
    async function finish(){
-    if(!active(heading)||retry.disabled)return;
-    restart.disabled=retry.disabled=true;
-    try{
-     if(await record(state.scenes.length)===false)throw Error('Score not saved');
-     feedback.textContent='';
-     retry.hidden=true;
-    }catch{
-     feedback.textContent=error;
-     retry.hidden=false;
-    }finally{
-     retry.disabled=false;
-     restart.disabled=!retry.hidden;
-    }
+    if(!active(heading)||finishing)return finishing;
+    retry.disabled=true;
+    finishing=(async()=>{
+     try{
+      if(await record(state.scenes.length)===false)throw Error('Score not saved');
+      feedback.textContent='';
+      retry.hidden=true;
+      return true;
+     }catch{
+      feedback.textContent=error;
+      retry.hidden=false;
+      return false;
+     }finally{
+      retry.disabled=false;
+     }
+    })();
+    return finishing;
    }
-   if(!recorded)finish();
+   if(!recorded)void finish();
    return;
   }
   const {scene,turn,lines}=state.current;
