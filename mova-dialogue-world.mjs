@@ -36,6 +36,7 @@ export function renderDialogueWorld(parent,{
    async function finish(){
     if(!active(heading)||finishing)return finishing;
     retry.disabled=true;
+    restart.disabled=true;
     finishing=(async()=>{
      try{
       if(await record(state.scenes.length)===false)throw Error('Score not saved');
@@ -48,6 +49,7 @@ export function renderDialogueWorld(parent,{
       return false;
      }finally{
       retry.disabled=false;
+      restart.disabled=!retry.hidden;
      }
     })();
     return finishing;
