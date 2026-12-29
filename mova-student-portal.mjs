@@ -135,7 +135,7 @@ for(const u of a.data.filter(x=>![uid,'ca96ec25-cec1-46a8-81c0-079b16bfe5a4','40
     student:{user_id:u.user_id,language},
     courses:courseCatalog,enrollments:enrollmentRows,answers:answersQuery.data||[],
     blocks:blocksQuery.data||[],sections:sectionsQuery.data||[],lessons:lessonCatalog,
-    russianProgress:rows=>typeof movaCourseProgress==='function'?movaCourseProgress(k=>{const d=k.includes('nominative')?5:Number(k.match(/day(\\d+)/)?.[1]);return JSON.stringify(rows.filter(x=>x.day_number===d).map(x=>x.block_number))}):null,
+    russianProgress:rows=>typeof movaCourseProgress==='function'?movaCourseProgress(k=>{const d=k.includes('nominative')?5:Number(k.match(/day(\d+)/)?.[1]);return JSON.stringify(rows.filter(x=>x.day_number===d).map(x=>x.block_number))}):null,
     universalProgress:(rows,answers)=>window.MovaUniversalEngine?.progress(rows,answers)||null
    });
    const ru=results.find(x=>x.courseId===RUSSIAN_LEGACY_COURSE_ID),es=results.find(x=>x.courseId===SPANISH_LEGACY_COURSE_ID);
