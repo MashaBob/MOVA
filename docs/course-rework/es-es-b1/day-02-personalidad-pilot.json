@@ -73,20 +73,112 @@
   "dialogues": [
     [
       [
-        "¿Cómo describirías a Marta?",
-        "Как бы ты описал(а) Марту?"
+        "¿Cómo te ha ido con el nuevo equipo?",
+        "Как у тебя дела с новой командой?"
       ],
       [
-        "Diría que es responsable y comprensiva, aunque un poco despistada.",
-        "Я бы сказал(а), что она ответственная и понимающая, хотя немного рассеянная."
+        "Bastante bien, aunque al principio me costó adaptarme. Hay personas muy abiertas y otras más reservadas, así que tuve que aprender a acercarme a cada una de una manera distinta.",
+        "Довольно хорошо, хотя сначала мне было трудно адаптироваться. Есть очень открытые люди, а есть более сдержанные, поэтому мне пришлось научиться находить подход к каждому."
       ],
       [
-        "¿Y por qué está tan habladora hoy?",
-        "А почему сегодня она такая разговорчивая?"
+        "¿Quién te ha sorprendido más?",
+        "Кто удивил тебя больше всего?"
       ],
       [
-        "Porque ha venido una amiga suya y está de buen humor.",
-        "Потому что пришла её подруга, и она в хорошем настроении."
+        "Javier. A primera vista parece serio e incluso un poco distante, pero cuando lo conoces resulta muy generoso. El otro día se quedó después del trabajo para ayudarme con un informe que ni siquiera era responsabilidad suya.",
+        "Хавьер. На первый взгляд он кажется серьёзным и даже немного отстранённым, но когда узнаёшь его ближе, оказывается, что он очень отзывчивый. На днях он остался после работы, чтобы помочь мне с отчётом, который даже не входил в его обязанности."
+      ],
+      [
+        "¿Y hay alguien con quien te cueste trabajar?",
+        "А есть кто-то, с кем тебе трудно работать?"
+      ],
+      [
+        "No diría que me cueste trabajar con ella, pero Laura es bastante exigente. A veces corrige cada detalle y eso puede resultar agotador. Por otro lado, gracias a ella he aprendido a revisar mejor lo que entrego.",
+        "Я бы не сказала, что мне трудно с ней работать, но Лаура довольно требовательная. Иногда она исправляет каждую мелочь, и это может утомлять. С другой стороны, благодаря ей я научилась лучше проверять то, что сдаю."
+      ],
+      [
+        "¿Se lo has comentado alguna vez?",
+        "Ты когда-нибудь говорила ей об этом?"
+      ],
+      [
+        "Sí, con cuidado. Le expliqué que agradezco sus observaciones, pero que me ayuda más cuando distingue entre los errores importantes y las preferencias personales. Creo que lo entendió.",
+        "Да, осторожно. Я объяснила, что ценю её замечания, но мне больше помогает, когда она отличает серьёзные ошибки от личных предпочтений. Думаю, она меня поняла."
+      ],
+      [
+        "Entonces, ¿te llevas bien con todos?",
+        "Значит, ты со всеми хорошо ладишь?"
+      ],
+      [
+        "No necesariamente. No hace falta tener la misma personalidad para colaborar. Lo importante es respetar las diferencias, cumplir los compromisos y hablar de los problemas antes de que se hagan más grandes.",
+        "Не обязательно. Чтобы сотрудничать, не нужно иметь одинаковый характер. Главное — уважать различия, выполнять обязательства и обсуждать проблемы, пока они не стали серьёзнее."
+      ]
+    ],
+    [
+      [
+        "Siempre dices que tu hermano es muy tranquilo, pero ayer parecía bastante enfadado.",
+        "Ты всегда говоришь, что твой брат очень спокойный, но вчера он выглядел довольно злым."
+      ],
+      [
+        "Normalmente lo es. Lo que pasa es que lleva varias semanas durmiendo mal y ayer tuvo una discusión en el trabajo. No es que haya cambiado de carácter; simplemente está pasando una mala racha.",
+        "Обычно так и есть. Просто он уже несколько недель плохо спит, а вчера поссорился на работе. Не то чтобы у него изменился характер; просто у него сейчас непростой период."
+      ],
+      [
+        "¿Y suele reaccionar así cuando algo no sale como quiere?",
+        "Он обычно так реагирует, когда что-то идёт не так, как он хочет?"
+      ],
+      [
+        "Antes sí, era bastante terco y le costaba reconocer que se había equivocado. Con los años se ha vuelto más sensato, aunque todavía se toma algunas críticas como algo personal.",
+        "Раньше да, он был довольно упрямым, и ему было трудно признать ошибку. С годами он стал рассудительнее, хотя некоторые замечания до сих пор воспринимает на свой счёт."
+      ],
+      [
+        "¿Crees que las personas pueden cambiar de verdad?",
+        "Как думаешь, люди действительно могут измениться?"
+      ],
+      [
+        "Creo que pueden modificar ciertos comportamientos, sobre todo si son conscientes de cómo afectan a los demás. Pero no creo que una persona se transforme por completo de un día para otro.",
+        "Я думаю, люди могут изменить некоторые модели поведения, особенно если осознают, как влияют на окружающих. Но не думаю, что человек может полностью преобразиться за один день."
+      ],
+      [
+        "¿Y tú? ¿Qué rasgo tuyo te gustaría mejorar?",
+        "А ты? Какую свою черту ты хотела бы улучшить?"
+      ],
+      [
+        "A veces soy demasiado exigente conmigo misma. Me cuesta aceptar que algo esté suficientemente bien si no ha quedado perfecto. Estoy intentando ser más flexible y no confundir la responsabilidad con la necesidad de controlarlo todo.",
+        "Иногда я слишком требовательна к себе. Мне трудно принять, что что-то уже достаточно хорошо, если оно не идеально. Я стараюсь быть гибче и не путать ответственность с потребностью всё контролировать."
+      ]
+    ],
+    [
+      [
+        "¿Qué impresión te dio Ana cuando la conociste?",
+        "Какое впечатление произвела на тебя Ана, когда вы познакомились?"
+      ],
+      [
+        "Al principio pensé que era un poco borde porque apenas hablaba y contestaba de forma muy directa. Después coincidimos en un proyecto y me di cuenta de que no era antipática, sino bastante tímida.",
+        "Сначала я подумал, что она немного грубая, потому что почти не разговаривала и отвечала очень прямо. Потом мы вместе работали над проектом, и я понял, что она не недружелюбная, а довольно застенчивая."
+      ],
+      [
+        "¿Te lo explicó ella o lo dedujiste por tu cuenta?",
+        "Она сама тебе это объяснила или ты сделал такой вывод?"
+      ],
+      [
+        "Me lo contó más adelante. Dijo que en grupos grandes suele sentirse incómoda y que necesita tiempo para coger confianza. Cuando está con dos o tres amigos, en cambio, puede ser muy divertida y habladora.",
+        "Она рассказала мне позже. Сказала, что в больших компаниях обычно чувствует себя неловко и ей нужно время, чтобы освоиться. А когда она с двумя-тремя друзьями, то может быть очень весёлой и разговорчивой."
+      ],
+      [
+        "¿No te parece que a veces juzgamos demasiado rápido?",
+        "Тебе не кажется, что иногда мы слишком поспешно судим о людях?"
+      ],
+      [
+        "Sí. Confundimos estar callado con ser antipático, o estar nervioso con ser inseguro. Una reacción puntual no siempre refleja la personalidad de alguien.",
+        "Да. Мы путаем молчаливость с недружелюбием или волнение с неуверенностью. Разовая реакция не всегда отражает характер человека."
+      ],
+      [
+        "¿Y cómo evitas sacar conclusiones precipitadas?",
+        "А как ты избегаешь поспешных выводов?"
+      ],
+      [
+        "Intento observar cómo actúa en situaciones diferentes y, si algo me preocupa, prefiero preguntarle antes de inventarme una explicación. No siempre acierto, pero al menos doy a la otra persona la oportunidad de explicarse.",
+        "Я стараюсь наблюдать, как человек ведёт себя в разных ситуациях, и, если меня что-то беспокоит, предпочитаю спросить, а не придумывать объяснение. Я не всегда оказываюсь прав, но хотя бы даю другому человеку возможность объясниться."
       ]
     ]
   ],
@@ -211,6 +303,90 @@
       "kind": "speech",
       "prompt": "Describe a alguien con quien te llevas bien. ¿Qué carácter tiene? ¿En qué situaciones está de buen humor o se pone nervioso? Puedes hablar o escribir.",
       "answer": "Respuesta personal. Valorar matices, ser/estar y ejemplos."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el testimonio sobre Pablo. ¿Por qué cambió la opinión de la narradora?",
+      "options": [
+        "Porque observó que Pablo la ayudó y supo escuchar",
+        "Porque Pablo empezó a hablar más en las reuniones",
+        "Porque los compañeros le pidieron que confiara en él",
+        "Porque Pablo dejó el proyecto"
+      ],
+      "answer": "Porque observó que Pablo la ayudó y supo escuchar",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando empezamos a trabajar juntos, pensé que Pablo era una persona bastante fría. En las reuniones apenas intervenía y, cuando alguien le hacía una pregunta, respondía con frases muy breves. Algunos compañeros decían que era antipático, pero yo no estaba del todo de acuerdo: nunca había tenido un problema directamente con él. Un día nos tocó preparar una presentación con muy poco tiempo. Yo estaba bastante agobiada porque no conocía bien el tema y, además, teníamos que entregar el trabajo antes del viernes. Pablo se dio cuenta de que me costaba organizar la información y me propuso dividir las tareas. No solo preparó su parte, sino que también revisó la mía y me explicó algunos detalles sin hacerme sentir incómoda. A partir de entonces empecé a verlo de otra manera. Descubrí que era reservado, no distante, y que prefería escuchar antes de dar su opinión. También comprendí que podía ser muy exigente con el resultado sin ser desagradable con las personas. Desde entonces intento no juzgar a nadie únicamente por la primera impresión. Es verdad que la intuición puede servirnos como punto de partida, pero no debería convertirse en una conclusión definitiva. Para conocer el carácter de alguien hace falta observar cómo actúa en distintas circunstancias, especialmente cuando hay presión o cuando las cosas no salen como esperaba."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué diferencia descubre la narradora entre ser reservado y ser distante?",
+      "options": [
+        "Una persona reservada puede escuchar y colaborar aunque hable poco",
+        "Una persona distante siempre es tímida",
+        "Ser reservado significa no tener opiniones",
+        "No existe ninguna diferencia"
+      ],
+      "answer": "Una persona reservada puede escuchar y colaborar aunque hable poco",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando empezamos a trabajar juntos, pensé que Pablo era una persona bastante fría. En las reuniones apenas intervenía y, cuando alguien le hacía una pregunta, respondía con frases muy breves. Algunos compañeros decían que era antipático, pero yo no estaba del todo de acuerdo: nunca había tenido un problema directamente con él. Un día nos tocó preparar una presentación con muy poco tiempo. Yo estaba bastante agobiada porque no conocía bien el tema y, además, teníamos que entregar el trabajo antes del viernes. Pablo se dio cuenta de que me costaba organizar la información y me propuso dividir las tareas. No solo preparó su parte, sino que también revisó la mía y me explicó algunos detalles sin hacerme sentir incómoda. A partir de entonces empecé a verlo de otra manera. Descubrí que era reservado, no distante, y que prefería escuchar antes de dar su opinión. También comprendí que podía ser muy exigente con el resultado sin ser desagradable con las personas. Desde entonces intento no juzgar a nadie únicamente por la primera impresión. Es verdad que la intuición puede servirnos como punto de partida, pero no debería convertirse en una conclusión definitiva. Para conocer el carácter de alguien hace falta observar cómo actúa en distintas circunstancias, especialmente cuando hay presión o cuando las cosas no salen como esperaba."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo testimonio. ¿Por qué Elena estaba más distraída?",
+      "options": [
+        "Había asumido varias responsabilidades y estaba agotada",
+        "Había perdido el interés por su familia",
+        "Siempre había sido desorganizada",
+        "No quería participar en la mudanza"
+      ],
+      "answer": "Había asumido varias responsabilidades y estaba agotada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En mi familia siempre se ha dicho que mi hermana Elena es la persona más organizada de todos nosotros. Tiene una agenda para casi todo, llega puntual y suele recordar incluso los compromisos que los demás hemos olvidado. Sin embargo, últimamente está más distraída de lo habitual. Hace unas semanas aceptó coordinar un proyecto complicado en el trabajo y, al mismo tiempo, está ayudando a mi madre con una mudanza. Al principio insistía en que podía con todo, pero empezó a cancelar planes y a contestar los mensajes con mucho retraso. Un domingo nos sentamos a hablar y reconoció que estaba agotada. Me sorprendió porque normalmente es ella quien nos aconseja que no asumamos más responsabilidades de las que podemos llevar. Le pregunté por qué no había pedido ayuda y me dijo que le daba vergüenza parecer incapaz. Le recordé que ser responsable no significa hacerlo todo sin apoyo y que, a veces, lo más sensato es repartir las tareas. Al final organizamos un calendario entre todos. Elena sigue siendo una persona responsable, pero ahora está aprendiendo a poner límites. Esta experiencia me hizo pensar que no debemos confundir un estado temporal con un rasgo permanente: alguien puede estar despistado durante una temporada sin ser una persona desorganizada."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué idea aprende Elena al hablar con su familia?",
+      "options": [
+        "Ser responsable también implica saber pedir ayuda y poner límites",
+        "Debe organizarlo todo sin depender de nadie",
+        "Es mejor cancelar todos los compromisos",
+        "Pedir ayuda demuestra falta de capacidad"
+      ],
+      "answer": "Ser responsable también implica saber pedir ayuda y poner límites",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En mi familia siempre se ha dicho que mi hermana Elena es la persona más organizada de todos nosotros. Tiene una agenda para casi todo, llega puntual y suele recordar incluso los compromisos que los demás hemos olvidado. Sin embargo, últimamente está más distraída de lo habitual. Hace unas semanas aceptó coordinar un proyecto complicado en el trabajo y, al mismo tiempo, está ayudando a mi madre con una mudanza. Al principio insistía en que podía con todo, pero empezó a cancelar planes y a contestar los mensajes con mucho retraso. Un domingo nos sentamos a hablar y reconoció que estaba agotada. Me sorprendió porque normalmente es ella quien nos aconseja que no asumamos más responsabilidades de las que podemos llevar. Le pregunté por qué no había pedido ayuda y me dijo que le daba vergüenza parecer incapaz. Le recordé que ser responsable no significa hacerlo todo sin apoyo y que, a veces, lo más sensato es repartir las tareas. Al final organizamos un calendario entre todos. Elena sigue siendo una persona responsable, pero ahora está aprendiendo a poner límites. Esta experiencia me hizo pensar que no debemos confundir un estado temporal con un rasgo permanente: alguien puede estar despistado durante una temporada sin ser una persona desorganizada."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Explica con tus palabras por qué una primera impresión puede ser engañosa. Incluye un ejemplo del audio y otro propio.",
+      "options": [
+        "Respuesta desarrollada"
+      ],
+      "answer": "Respuesta libre: justificar la idea con ejemplos y conectores.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando empezamos a trabajar juntos, pensé que Pablo era una persona bastante fría. En las reuniones apenas intervenía y, cuando alguien le hacía una pregunta, respondía con frases muy breves. Algunos compañeros decían que era antipático, pero yo no estaba del todo de acuerdo: nunca había tenido un problema directamente con él. Un día nos tocó preparar una presentación con muy poco tiempo. Yo estaba bastante agobiada porque no conocía bien el tema y, además, teníamos que entregar el trabajo antes del viernes. Pablo se dio cuenta de que me costaba organizar la información y me propuso dividir las tareas. No solo preparó su parte, sino que también revisó la mía y me explicó algunos detalles sin hacerme sentir incómoda. A partir de entonces empecé a verlo de otra manera. Descubrí que era reservado, no distante, y que prefería escuchar antes de dar su opinión. También comprendí que podía ser muy exigente con el resultado sin ser desagradable con las personas. Desde entonces intento no juzgar a nadie únicamente por la primera impresión. Es verdad que la intuición puede servirnos como punto de partida, pero no debería convertirse en una conclusión definitiva. Para conocer el carácter de alguien hace falta observar cómo actúa en distintas circunstancias, especialmente cuando hay presión o cuando las cosas no salen como esperaba."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Resume el caso de Elena y distingue dos rasgos habituales de su estado temporal actual.",
+      "options": [
+        "Respuesta desarrollada"
+      ],
+      "answer": "Respuesta libre: identificar responsabilidad como rasgo y agotamiento/distracción como estado temporal.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En mi familia siempre se ha dicho que mi hermana Elena es la persona más organizada de todos nosotros. Tiene una agenda para casi todo, llega puntual y suele recordar incluso los compromisos que los demás hemos olvidado. Sin embargo, últimamente está más distraída de lo habitual. Hace unas semanas aceptó coordinar un proyecto complicado en el trabajo y, al mismo tiempo, está ayudando a mi madre con una mudanza. Al principio insistía en que podía con todo, pero empezó a cancelar planes y a contestar los mensajes con mucho retraso. Un domingo nos sentamos a hablar y reconoció que estaba agotada. Me sorprendió porque normalmente es ella quien nos aconseja que no asumamos más responsabilidades de las que podemos llevar. Le pregunté por qué no había pedido ayuda y me dijo que le daba vergüenza parecer incapaz. Le recordé que ser responsable no significa hacerlo todo sin apoyo y que, a veces, lo más sensato es repartir las tareas. Al final organizamos un calendario entre todos. Elena sigue siendo una persona responsable, pero ahora está aprendiendo a poner límites. Esta experiencia me hizo pensar que no debemos confundir un estado temporal con un rasgo permanente: alguien puede estar despistado durante una temporada sin ser una persona desorganizada."
+      }
     }
   ],
   "layout": [
@@ -226,7 +402,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not a complete 60-lesson package.",
