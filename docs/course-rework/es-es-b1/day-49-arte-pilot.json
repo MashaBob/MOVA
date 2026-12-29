@@ -171,14 +171,90 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la valoración de una obra.",
+      "words": [
+        "Me",
+        "llama",
+        "la",
+        "atención",
+        "cómo",
+        "la",
+        "artista",
+        "combina",
+        "luz",
+        "y",
+        "color."
+      ],
+      "answer": "Me llama la atención cómo la artista combina luz y color.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me llama la atención cómo la artista combina luz y color."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Quieres expresar una valoración personal de una escultura. ¿Cuál es la frase más adecuada?",
+      "options": [
+        "A mi juicio, la obra transmite una sensación de movimiento, aunque está hecha de piedra.",
+        "La obra es movimiento de piedra que transmite.",
+        "La escultura tiene que gustar obligatoriamente a todos."
+      ],
+      "answer": "A mi juicio, la obra transmite una sensación de movimiento, aunque está hecha de piedra."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: «Me parece admirable que la exposición ___ obras de artistas locales». ",
+      "options": [
+        "incluya",
+        "incluye",
+        "incluir"
+      ],
+      "answer": "incluya"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para explicar una interpretación.",
+      "words": [
+        "Aunque",
+        "no",
+        "entiendo",
+        "todas",
+        "las",
+        "referencias",
+        "históricas",
+        "la",
+        "obra",
+        "me",
+        "emociona."
+      ],
+      "answer": "Aunque no entiendo todas las referencias históricas la obra me emociona.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque no entiendo todas las referencias históricas, la obra me emociona."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una reseña de 100–120 palabras sobre una exposición, una obra o un artista que conozcas. Describe dos elementos concretos, explica qué sensación te produce y justifica tu valoración.",
+      "answer": "Respuesta libre: valorar descripción específica, vocabulario artístico, conectores y opinión justificada."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase expresa una valoración con subjuntivo?",
+      "options": [
+        "Es importante que los museos acerquen el arte a todos los públicos.",
+        "Los museos abren a las diez.",
+        "Ayer visitamos una exposición."
+      ],
+      "answer": "Es importante que los museos acerquen el arte a todos los públicos."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -186,6 +262,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
