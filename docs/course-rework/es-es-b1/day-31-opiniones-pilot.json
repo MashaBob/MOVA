@@ -58,98 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué opinas de la propuesta?",
-        null
+        "¿Qué opinas de la propuesta para limitar el tráfico en el centro?",
+        ""
       ],
       [
-        "Creo que tiene ventajas, aunque no creo que resuelva todos los problemas.",
-        null
+        "Creo que mejoraría la calidad del aire, aunque habría que ofrecer alternativas a quienes viven en las afueras.",
+        ""
       ],
       [
-        "¿Qué alternativa considerarías?",
-        null
+        "¿Qué medida te parecería más equilibrada?",
+        ""
       ],
       [
-        "Me parecería razonable mejorar primero el transporte público.",
-        null
-      ]
-    ],
-    [
-      [
-        "¿Qué opinas de limitar el tráfico en el centro?",
-        "Что ты думаешь об ограничении движения в центре?"
+        "Restringir el acceso algunos días y reforzar las líneas de autobús y metro.",
+        ""
       ],
       [
-        "Creo que mejoraría el aire, aunque habría que apoyar a los comercios.",
-        "Думаю, это улучшило бы воздух, хотя нужно поддержать магазины."
+        "¿No perjudicaría a los pequeños comercios?",
+        ""
       ],
       [
-        "¿Qué medida te parece más equilibrada?",
-        "Какая мера кажется тебе наиболее сбалансированной?"
+        "Podría afectarles al principio, por eso sería importante consultarles y estudiar ayudas.",
+        ""
       ],
       [
-        "Restringir los coches algunos días y mejorar el transporte público.",
-        "Ограничивать автомобили в некоторые дни и улучшить общественный транспорт."
+        "¿Y qué harías con las personas que necesitan el coche por motivos de movilidad?",
+        ""
       ],
       [
-        "¿No perjudicaría a quienes viven lejos?",
-        "Разве это не навредит тем, кто живёт далеко?"
+        "Habría que establecer excepciones y garantizar plazas accesibles.",
+        ""
       ],
       [
-        "Por eso habría que ofrecer alternativas accesibles.",
-        "Поэтому нужно предложить доступные альтернативы."
+        "Entonces no basta con prohibir la circulación.",
+        ""
+      ],
+      [
+        "Exacto. Una medida eficaz tiene que tener en cuenta distintas necesidades.",
+        ""
+      ],
+      [
+        "¿Apoyarías una prueba de tres meses?",
+        ""
+      ],
+      [
+        "Sí, siempre que se publiquen los resultados y se escuche a los vecinos.",
+        ""
       ]
     ],
     [
       [
         "¿Te parece buena idea estudiar en línea?",
-        "Тебе кажется хорошей идеей учиться онлайн?"
+        ""
       ],
       [
-        "Depende de la asignatura y de la autonomía del estudiante.",
-        "Зависит от предмета и самостоятельности ученика."
+        "Depende de la asignatura y de la autonomía del estudiante. Puede ser muy útil, pero no funciona igual para todo el mundo.",
+        ""
       ],
       [
         "¿Qué ventaja destacarías?",
-        "Какое преимущество ты бы выделил(а)?"
+        ""
       ],
       [
-        "Permite organizar mejor el horario y acceder a materiales.",
-        "Позволяет лучше организовать расписание и получать доступ к материалам."
+        "Permite organizar el horario y acceder a materiales desde distintos lugares.",
+        ""
       ],
       [
-        "¿Y el principal inconveniente?",
-        "А главный недостаток?"
+        "¿Y qué inconveniente te preocupa más?",
+        ""
       ],
       [
-        "Puede reducir el contacto directo si no se organizan actividades.",
-        "Может сократить живое общение, если не организовывать совместные занятия."
+        "La falta de contacto directo, sobre todo cuando hay que trabajar en equipo o resolver dudas complejas.",
+        ""
+      ],
+      [
+        "¿Se podría compensar con tutorías?",
+        ""
+      ],
+      [
+        "Sí, aunque habría que organizarlas para que no se conviertan en otra obligación difícil de encajar.",
+        ""
+      ],
+      [
+        "¿Tú elegirías una modalidad completamente virtual?",
+        ""
+      ],
+      [
+        "Solo si tuviera suficiente apoyo y actividades para mantener el contacto con otros estudiantes.",
+        ""
+      ],
+      [
+        "Entonces la tecnología no garantiza por sí sola un buen aprendizaje.",
+        ""
+      ],
+      [
+        "Eso es. Importan tanto los recursos como la forma de utilizarlos.",
+        ""
       ]
     ],
     [
       [
-        "No estoy de acuerdo con tu conclusión.",
-        "Я не согласен(на) с твоим выводом."
+        "No estoy del todo de acuerdo con tu conclusión.",
+        ""
       ],
       [
         "¿Qué parte cuestionas exactamente?",
-        "Какую именно часть ты ставишь под сомнение?"
+        ""
       ],
       [
-        "Creo que los datos no representan a todos los vecinos.",
-        "Думаю, данные не представляют всех жителей."
+        "Creo que los datos no representan a todos los vecinos, porque la encuesta se hizo en una sola zona.",
+        ""
       ],
       [
-        "Es una observación razonable; habría que ampliar la encuesta.",
-        "Это разумное замечание; нужно расширить опрос."
+        "Es una observación razonable. Habría que ampliar la muestra antes de generalizar.",
+        ""
       ],
       [
-        "Entonces podemos matizar la propuesta.",
-        "Тогда можем уточнить предложение."
+        "¿Cambiarías entonces la propuesta?",
+        ""
       ],
       [
-        "Sí, así nuestra postura será más precisa.",
-        "Да, так наша позиция будет точнее."
+        "La matizaría. Podemos decir que los resultados apuntan a una tendencia, no que reflejan la opinión de todo el municipio.",
+        ""
+      ],
+      [
+        "¿Y cómo presentarías la incertidumbre?",
+        ""
+      ],
+      [
+        "Explicaría las limitaciones de la encuesta y propondría recoger más respuestas.",
+        ""
+      ],
+      [
+        "Me parece más honesto que ocultar los puntos débiles.",
+        ""
+      ],
+      [
+        "Además, reconocerlos hace que el argumento sea más sólido.",
+        ""
+      ],
+      [
+        "Entonces podemos revisar el texto entre los dos.",
+        ""
+      ],
+      [
+        "De acuerdo. Así nuestra postura será más precisa y equilibrada.",
+        ""
       ]
     ]
   ],
