@@ -1,0 +1,20 @@
+node_modules/
+www/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Android local/build artifacts
+android/.gradle/
+android/local.properties
+android/**/build/
+android/captures/
+android/.cxx/
+
+# iOS local/build artifacts
+ios/Pods/
+ios/build/
+ios/DerivedData/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
