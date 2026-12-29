@@ -43,8 +43,8 @@ const tab=label=>{
  check(btn,'No tab '+label);btn.click();
 };
 function click(label,root=current()){
- const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.closest('[hidden]'));
- check(btn&&!btn.disabled,'Blocked button '+label);
+ const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.disabled&&!n.closest('[hidden]'));
+ check(btn,'Blocked or missing button '+label);
  btn.click();
 }
 const next=()=>click('Далее →',panel());
