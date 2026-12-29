@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿A quién va dirigido el aviso?",
-        null
+        "He leído el aviso de la biblioteca, pero no estoy seguro de qué ocurre con los préstamos.",
+        ""
       ],
       [
-        "A los usuarios de la biblioteca.",
-        null
+        "¿Qué parte te genera dudas?",
+        ""
       ],
       [
-        "¿Qué deben hacer quienes tengan que devolver un libro durante el cierre?",
-        null
+        "Dice que cerrará dos semanas y que los préstamos se ampliarán automáticamente.",
+        ""
       ],
       [
-        "No tienen que hacer nada: el plazo se ampliará automáticamente.",
-        null
+        "Entonces, si la fecha de devolución coincide con el cierre, no tienes que hacer nada.",
+        ""
+      ],
+      [
+        "¿Y si necesito consultar algo urgente durante ese periodo?",
+        ""
+      ],
+      [
+        "El texto indica que puedes escribir al servicio de atención.",
+        ""
+      ],
+      [
+        "¿Cómo responderías si el examen pregunta cuál es el propósito del aviso?",
+        ""
+      ],
+      [
+        "Diría que informa del cierre temporal y evita que los usuarios hagan desplazamientos innecesarios.",
+        ""
+      ],
+      [
+        "¿Añadirías que la biblioteca quiere renovar todos los libros?",
+        ""
+      ],
+      [
+        "No, porque eso no aparece en el fragmento. Hay que evitar inferencias que el texto no permite.",
+        ""
+      ],
+      [
+        "Entiendo. Primero debo localizar la información explícita y después interpretar el propósito.",
+        ""
+      ],
+      [
+        "Exactamente. Y siempre debes justificar la respuesta con elementos del texto.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Tengo que redactar un correo formal para pedir una prórroga en la entrega de un trabajo.",
+        ""
+      ],
+      [
+        "Empieza explicando qué trabajo es y por qué necesitas más tiempo.",
+        ""
+      ],
+      [
+        "¿Debería contar todos los detalles de mi situación?",
+        ""
+      ],
+      [
+        "No necesariamente. Incluye la información pertinente y evita detalles que no ayuden a comprender la petición.",
+        ""
+      ],
+      [
+        "¿Cómo puedo organizar el texto para que tenga coherencia?",
+        ""
+      ],
+      [
+        "Utiliza un párrafo para explicar el motivo y otro para formular la solicitud concreta.",
+        ""
+      ],
+      [
+        "¿Y qué cierre sería adecuado?",
+        ""
+      ],
+      [
+        "Puedes agradecer la atención y escribir «Atentamente» antes de tu nombre.",
+        ""
+      ],
+      [
+        "¿Tengo que proponer una nueva fecha?",
+        ""
+      ],
+      [
+        "Sí, siempre que puedas justificar que el plazo propuesto es realista.",
+        ""
+      ],
+      [
+        "Voy a revisar la estructura, la concordancia y la extensión antes de enviarlo.",
+        ""
+      ],
+      [
+        "Muy bien. La revisión final ayuda a que el mensaje sea claro y adecuado al destinatario.",
+        ""
+      ]
+    ],
+    [
+      [
+        "En el ejercicio he elegido una respuesta que parece lógica, pero no encuentro esa información en el texto.",
+        ""
+      ],
+      [
+        "Entonces quizá sea una inferencia demasiado amplia. ¿Qué dice exactamente el fragmento?",
+        ""
+      ],
+      [
+        "Solo explica que los préstamos se ampliarán durante el cierre.",
+        ""
+      ],
+      [
+        "En ese caso, no podemos afirmar que todos los servicios estarán disponibles por internet.",
+        ""
+      ],
+      [
+        "¿Cómo distingo una deducción válida de una suposición?",
+        ""
+      ],
+      [
+        "Una deducción válida se apoya en pistas del texto; una suposición añade información que no está justificada.",
+        ""
+      ],
+      [
+        "¿Debo copiar frases enteras para demostrarlo?",
+        ""
+      ],
+      [
+        "No hace falta. Puedes reformular la información con tus propias palabras, manteniendo el sentido.",
+        ""
+      ],
+      [
+        "¿Y si hay dos opciones que parecen correctas?",
+        ""
+      ],
+      [
+        "Compara cada una con el enunciado y descarta la que añada o contradiga información.",
+        ""
+      ],
+      [
+        "Voy a practicar identificando el propósito y el destinatario antes de responder.",
+        ""
+      ],
+      [
+        "Es una buena estrategia para mejorar la precisión en lectura y escritura.",
+        ""
       ]
     ]
   ],
