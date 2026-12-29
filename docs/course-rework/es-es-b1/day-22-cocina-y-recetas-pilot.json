@@ -1,0 +1,200 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 22,
+  "title": "Cocina y recetas",
+  "format": "mova-universal-v1",
+  "purpose": "Explicar una receta con orden, precisión y pronombres de objeto directo e indirecto.",
+  "goals": [
+    "Explicar una receta con orden, precisión y pronombres de objeto directo e indirecto.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Los pronombres de objeto directo son lo/la/los/las; el indirecto, le/les. Cuando aparecen juntos, el indirecto pasa a se: Se la he explicado. Con imperativo afirmativo se unen al verbo: córtalas, añadidlo; con negativo van delante: no las cortes, no lo añadáis. Usa primero el referente completo si hay riesgo de ambigüedad.",
+  "vocabulary": [
+    [
+      "trocear",
+      "нарезать"
+    ],
+    [
+      "hervir",
+      "варить"
+    ],
+    [
+      "escurrir",
+      "откидывать на дуршлаг"
+    ],
+    [
+      "saltear",
+      "обжаривать"
+    ],
+    [
+      "rehogar",
+      "тушить на слабом огне"
+    ],
+    [
+      "masa",
+      "тесто"
+    ],
+    [
+      "espesar",
+      "загущать"
+    ],
+    [
+      "aliñar",
+      "заправлять"
+    ],
+    [
+      "remover",
+      "помешивать"
+    ],
+    [
+      "añadir",
+      "добавлять"
+    ],
+    [
+      "reservar",
+      "откладывать"
+    ],
+    [
+      "quedar tierno",
+      "стать мягким"
+    ]
+  ],
+  "reading": "Para preparar una tortilla de patatas jugosa, primero pela las patatas y córtalas en rodajas finas. Después, échalas en una sartén con aceite a fuego medio y remuévelas de vez en cuando. Cuando estén tiernas, escúrrelas y reserva un poco de aceite. Bate los huevos, mézclalos con las patatas y deja reposar la mezcla unos minutos. Por último, cuaja la tortilla por ambos lados. Si la prefieres poco hecha, no la dejes demasiado tiempo al fuego.",
+  "dialogues": [
+    [
+      [
+        "¿Me explicas cómo haces la salsa?",
+        "Не объяснишь, как ты готовишь соус?"
+      ],
+      [
+        "Claro. Primero pico las verduras y luego las sofrío.",
+        "Конечно. Сначала нарезаю овощи, потом обжариваю."
+      ],
+      [
+        "¿Y cuándo añades las especias?",
+        "А когда добавляешь специи?"
+      ],
+      [
+        "Se las añado al final para que no pierdan aroma.",
+        "Добавляю их в конце, чтобы они не потеряли аромат."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Presenta una receta familiar o inventada. NIKA pregunta por cantidades, orden, tiempos y alternativas. Pide que sustituyas ingredientes y aclares a qué se refieren los pronombres.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "¿Me",
+        "explicas",
+        "cómo",
+        "haces",
+        "la",
+        "salsa?"
+      ],
+      "answer": "Me explicas cómo haces la salsa",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Me explicas cómo haces la salsa?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "¿Y",
+        "cuándo",
+        "añades",
+        "las",
+        "especias?"
+      ],
+      "answer": "Y cuándo añades las especias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Y cuándo añades las especias?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Presenta una receta familiar o inventada. NIKA pregunta por cantidades, orden, tiempos y alternativas. Pide que sustituyas ingredientes y aclares a qué se refieren los pronombres. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
