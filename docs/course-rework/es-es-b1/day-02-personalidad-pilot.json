@@ -154,25 +154,6 @@
       "kind": "order",
       "prompt": "Escucha y construye la frase.",
       "words": [
-        "Aunque",
-        "es",
-        "exigente",
-        "sabe",
-        "escuchar",
-        "a",
-        "los",
-        "demás"
-      ],
-      "answer": "Aunque es exigente sabe escuchar a los demás",
-      "stimulus": {
-        "kind": "tts",
-        "value": "Aunque es exigente, sabe escuchar a los demás."
-      }
-    },
-    {
-      "kind": "order",
-      "prompt": "Escucha y construye la frase.",
-      "words": [
         "No",
         "te",
         "fíes",
@@ -222,28 +203,6 @@
       "answer": "Ha venido una amiga suya"
     },
     {
-      "kind": "order",
-      "prompt": "Escucha y construye la frase.",
-      "words": [
-        "Aunque",
-        "parece",
-        "seria",
-        "al",
-        "principio",
-        "es",
-        "muy",
-        "amable",
-        "cuando",
-        "la",
-        "conoces"
-      ],
-      "answer": "Aunque parece seria al principio es muy amable cuando la conoces",
-      "stimulus": {
-        "kind": "tts",
-        "value": "Aunque parece seria al principio, es muy amable cuando la conoces."
-      }
-    },
-    {
       "kind": "write",
       "prompt": "Describe a una persona que conoces usando tres adjetivos y un ejemplo que justifique uno de ellos.",
       "answer": "Respuesta libre: tres adjetivos y un ejemplo coherente."
@@ -267,8 +226,6 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "exercises:9",
-    "exercises:10",
     "nika:0"
   ],
   "implementationNotes": [
