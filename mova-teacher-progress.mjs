@@ -104,3 +104,29 @@ export function teacherCourseProgressForStudent({
 
   return result.sort((a, b) => a.language.localeCompare(b.language) || a.title.localeCompare(b.title));
 }
+
+/**
+ * Read only one learner's progress rows for the teacher dashboard.
+ * All requests are explicitly scoped by user_id and paginated.
+ */
+export async function loadTeacherProgressRows(client, userId) {
+  if (!userId) throw new Error('A learner id is required');
+  const readAll = async (table, columns, orderBy) => {
+    const rows = [];
+    for (let offset = 0; ; offset += 500) {
+      let query = client.from(table).select(columns).eq('user_id', userId);
+      for (const column of orderBy) query = query.order(column);
+      query = query.range(offset, offset + 499);
+      const result = await query;
+      if (result.error) throw result.error;
+      rows.push(...(result.data || []));
+      if (!result.data || result.data.length < 500) return rows;
+    }
+  };
+  const [blocks, sections, answers] = await Promise.all([
+    readAll('mova_completed_blocks', 'user_id,day_number,block_number', ['day_number','block_number']),
+    readAll('mova_section_progress', 'user_id,course_id,day,section_key', ['course_id','day','section_key']),
+    readAll('mova_language_answers', 'user_id,course_id,day,task,correct', ['course_id','day','task'])
+  ]);
+  return { blocks, sections, answers };
+}
