@@ -67,97 +67,151 @@
     [
       [
         "¿Desde cuándo se encuentra así?",
-        "Как давно вы так себя чувствуете?"
+        ""
       ],
       [
         "Desde hace dos días. Ayer tuve fiebre y hoy sigo con tos.",
-        "Уже два дня. Вчера была температура, а сегодня всё ещё кашель."
+        ""
       ],
       [
-        "Descanse y beba suficiente agua. Si empeora, vuelva a pedir cita.",
-        "Отдыхайте и пейте достаточно воды. Если станет хуже, снова запишитесь."
+        "¿Ha notado algún cambio desde que empezaron los síntomas?",
+        ""
       ],
       [
-        "¿Podría explicarme cuándo debo volver?",
-        "Не могли бы вы объяснить, когда мне нужно прийти снова?"
+        "Estoy más cansada y me cuesta dormir, aunque la fiebre ha bajado.",
+        ""
+      ],
+      [
+        "¿Está tomando algún medicamento?",
+        ""
+      ],
+      [
+        "Solo he tomado lo que me recomendaron y he seguido las indicaciones del envase.",
+        ""
+      ],
+      [
+        "¿Tiene alguna alergia o toma otros tratamientos?",
+        ""
+      ],
+      [
+        "Sí, tengo una alergia y prefiero que la tengan en cuenta antes de recomendarme nada.",
+        ""
+      ],
+      [
+        "De acuerdo. Es importante revisar esa información y valorar los síntomas en conjunto.",
+        ""
+      ],
+      [
+        "¿Podría explicarme cuándo debería volver a pedir cita?",
+        ""
+      ],
+      [
+        "Si empeora, aparecen síntomas preocupantes o no mejora como se espera, solicite una nueva valoración.",
+        ""
+      ],
+      [
+        "Gracias. Quería asegurarme de entender bien las indicaciones.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué te gustaría conseguir este año?",
-        "Чего ты хотел(а) бы добиться в этом году?"
+        "Últimamente me cuesta dormir y me levanto sin energía.",
+        ""
       ],
       [
-        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
-        "Хочу продвинуть личный проект и лучше его организовать."
+        "¿Has cambiado tus horarios o estás pasando por una época de mucho estrés?",
+        ""
       ],
       [
-        "¿Ya has pensado cómo empezar?",
-        "Ты уже думал(а), с чего начать?"
+        "Tengo más trabajo y suelo mirar el móvil hasta bastante tarde.",
+        ""
       ],
       [
-        "Sí, voy a dividirlo en etapas y revisar los plazos.",
-        "Да, разделю его на этапы и буду проверять сроки."
+        "Quizá podrías establecer una rutina más tranquila antes de acostarte.",
+        ""
       ],
       [
-        "¿Y si surge un imprevisto?",
-        "А если возникнет непредвиденная ситуация?"
+        "¿Crees que debería dejar de hacer ejercicio por la tarde?",
+        ""
       ],
       [
-        "Tendré una alternativa y ajustaré el plan.",
-        "У меня будет запасной вариант, и я скорректирую план."
+        "No necesariamente. Observa cómo te afecta y evita las actividades muy intensas justo antes de dormir.",
+        ""
+      ],
+      [
+        "También tomo café después de cenar.",
+        ""
+      ],
+      [
+        "Podrías probar a reducirlo y comprobar si notas alguna diferencia.",
+        ""
+      ],
+      [
+        "¿Cuánto tiempo debería esperar para valorar el cambio?",
+        ""
+      ],
+      [
+        "Unas semanas pueden ayudarte a observar el patrón, pero si el problema continúa, consulta con un profesional.",
+        ""
+      ],
+      [
+        "Voy a anotar mis horarios y cómo descanso.",
+        ""
+      ],
+      [
+        "Buena idea. Así tendrás información concreta para valorar qué te ayuda.",
+        ""
       ]
     ],
     [
       [
-        "¿Crees que cambiará la situación el próximo año?",
-        "Думаешь, ситуация изменится в следующем году?"
+        "Me gustaría empezar a hacer ejercicio, pero llevo mucho tiempo sin practicar.",
+        ""
       ],
       [
-        "Es posible, aunque todavía faltan datos.",
-        "Возможно, хотя пока не хватает данных."
+        "Quizá podrías comenzar con actividades suaves y aumentar la intensidad poco a poco.",
+        ""
       ],
       [
-        "¿Qué podría ocurrir?",
-        "Что может произойти?"
+        "¿Sería mejor apuntarme directamente a un gimnasio?",
+        ""
       ],
       [
-        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
-        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+        "Depende de lo que te motive. También puedes caminar, nadar o hacer una actividad guiada.",
+        ""
       ],
       [
-        "Entonces no podemos darlo por seguro.",
-        "Значит, нельзя считать это гарантированным."
+        "Me preocupa no ser constante.",
+        ""
       ],
       [
-        "Exacto; conviene prepararse para más de un escenario.",
-        "Именно, стоит подготовиться к нескольким сценариям."
-      ]
-    ],
-    [
-      [
-        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
-        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+        "Fíjate un objetivo realista y elige un horario que puedas mantener.",
+        ""
       ],
       [
-        "Reservaría más tiempo para aprender y descansar.",
-        "Я бы выделил(а) больше времени на учёбу и отдых."
+        "¿Y si un día no tengo tiempo?",
+        ""
       ],
       [
-        "¿Y qué pasaría con tus obligaciones?",
-        "А что было бы с твоими обязанностями?"
+        "No pasa nada. Retoma la rutina al día siguiente sin intentar compensarlo todo de golpe.",
+        ""
       ],
       [
-        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
-        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+        "También quiero mejorar mi alimentación.",
+        ""
       ],
       [
-        "¿Lo probarías aunque no fuera fácil?",
-        "Ты бы попробовал(а), даже если это непросто?"
+        "Podrías empezar por organizar las comidas y consultar a un profesional si necesitas orientación específica.",
+        ""
       ],
       [
-        "Sí, empezaría con un cambio pequeño.",
-        "Да, начал(а) бы с небольшого изменения."
+        "Entonces voy a preparar un plan sencillo para las primeras semanas.",
+        ""
+      ],
+      [
+        "Perfecto. Lo importante es que sea sostenible y se adapte a tus necesidades.",
+        ""
       ]
     ]
   ],
