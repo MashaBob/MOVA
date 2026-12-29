@@ -12,6 +12,15 @@ function click(parent,label){
  assert(button&&!button.disabled,'Missing or disabled button '+label+'; controls: '+controls(parent,'button').map(x=>x.textContent.trim()+':'+x.disabled).join(' | '));
  button.click();
 }
+async function clickWhenReady(parent,label,attempts=100){
+ for(let i=0;i<attempts;i++){
+  const button=controls(parent,'button').find(b=>b.textContent===label&&!b.disabled&&!b.closest('[hidden]'));
+  if(button){button.click();return}
+  await tick();
+ }
+ const state=controls(parent,'button').map(b=>({text:b.textContent,disabled:b.disabled,hidden:!!b.closest('[hidden]')}));
+ assert(false,'Timed out waiting for '+label+'; controls='+JSON.stringify(state));
+}
 function enter(input,value){
  assert(input&&!input.readOnly,'Editable answer expected');
  input.value=value;
@@ -232,8 +241,10 @@ async function mexico(spanishCourseId){
  const current=()=>panel.querySelector('.mova-lesson-tabs [aria-current=step]')?.textContent;
  const task=n=>panel.querySelector('[data-mova-draft-task="'+n+'"]');
  assert(current()?.includes('Juegos'),'Mexican course failed '+panel.querySelector('p')?.textContent);
- const pairButtons=controls(panel,'button').filter(b=>b.textContent==='Parejas');assert(pairButtons.length===1,'Duplicate game menu ('+pairButtons.length+'): '+controls(panel,'button').map(b=>JSON.stringify(b.textContent)).join(' | '));
- click(panel,'Parejas');
+  const gameMenu=panel.querySelector('[data-mova-game-menu]');
+  const pairButtons=gameMenu?controls(gameMenu,'button').filter(b=>b.textContent.replace(/^[✓○]\s*/,'').trim()==='Parejas'):[];
+  assert(pairButtons.length===1,'Duplicate game menu ('+pairButtons.length+')');
+  pairButtons[0].click();
  assert(task(0).hidden&&!task(1).hidden,'First unfinished game');
  assert(context.progressService.read('qa','mx').block==='exercises:1','Game resume key');
  click(task(1),'uno');click(task(1),'two');click(task(1),'one');
@@ -242,7 +253,7 @@ async function mexico(spanishCourseId){
  await tick();
  click(task(1),'Reintentar guardar');
  await tick();
- click(task(1),'Volver a jugar');
+ await clickWhenReady(task(1),'Volver a jugar');
  click(task(1),'uno');click(task(1),'one');click(task(1),'dos');click(task(1),'two');
  await tick();
  assert(writes.filter(r=>r.table==='mova_language_answers'&&r.course_id==='mx'&&r.task===1).length===1,'Replay duplicated a completed result');
@@ -434,7 +445,7 @@ async function world(panel,course,writer){
   await tick();
   assert(choices(panel)===first&&!checkpoint().length,'Save failure skipped a scene');
   const correct=controls(first,'button').find(n=>n.textContent==='Adiós');
-  correct.click();correct.click();
+  assert(correct,'Correct answer should be retryable after a failed checkpoint'); correct.click();
   await tick();
   assert(checkpoint().length===1&&checkpoint()[0].payload.scene===1&&checkpoint()[0].payload.turn===0,'Checkpoint saved incorrectly');
   assert(checkpoint()[0].kind===(spanish?'game':'draft'),'Wrong storage contract');
@@ -443,7 +454,7 @@ async function world(panel,course,writer){
   click(choices(panel),'Agua');
   await tick();
   assert(writes.some(r=>r.course_id===course&&r.kind==='game'&&r.item==='world'&&r.payload.score===2),'World result missing');
-  click(panel,spanish?'Начать заново':'Volver a empezar');
+  await clickWhenReady(panel,'Reintentar guardar'); await clickWhenReady(panel,spanish?'Начать заново':'Volver a empezar');
   await tick();
   assert(checkpoint().at(-1)?.payload.scene===0&&choices(panel).parentElement.textContent.includes('Hola'),'World replay did not reset the stored position');
  }
