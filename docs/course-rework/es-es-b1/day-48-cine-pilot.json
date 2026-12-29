@@ -264,23 +264,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el primer testimonio. ¿En qué se centra la película comentada?",
       "options": [
-        "La película cuenta la historia de una mujer que encuentra unas cartas antiguas y descubre un secreto familiar.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "La película se centra en los recuerdos y las relaciones de la protagonista",
+        "La película explica una competición deportiva",
+        "La historia trata de una investigación policial"
       ],
-      "answer": "La película cuenta la historia de una mujer que encuentra unas cartas antiguas y descubre un secreto familiar."
+      "answer": "La película se centra en los recuerdos y las relaciones de la protagonista",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un cineclub de barrio, el grupo eligió una película que había recibido opiniones muy distintas. La historia seguía a una mujer que regresaba a su ciudad natal después de muchos años y encontraba una casa familiar a punto de ser vendida. Al principio parecía que la trama iba a centrarse en la búsqueda de unos documentos, pero poco a poco el relato daba más importancia a los recuerdos y a las relaciones entre los personajes. Después de la proyección, varias personas comentaron que el ritmo era lento. A una espectadora le había costado entrar en la historia porque esperaba más acción, mientras que otro participante consideró que las pausas permitían comprender mejor los silencios de la protagonista. También hablaron del final, que no resolvía todos los conflictos. Algunos lo interpretaron como una decisión realista; otros pensaron que faltaba información para entender qué había ocurrido con el hermano. La moderadora pidió que distinguieran entre resumir el argumento y expresar una valoración. Para resumir, bastaba con explicar el punto de partida, el conflicto principal y la evolución de la protagonista sin revelar cada detalle. Para valorar la película, en cambio, era necesario justificar la opinión con ejemplos: la interpretación, la fotografía, el montaje o la manera de construir los personajes. El grupo coincidió en que una crítica interesante no tenía por qué ser positiva. Lo importante era explicar qué funcionaba, qué resultaba menos convincente y para quién podía ser recomendable. Al final, decidieron preparar una breve reseña para la revista del barrio y recomendar la película a quienes disfrutaran de historias centradas en los personajes."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «trama»?",
+      "prompt": "Escucha la entrevista. ¿Cómo construyó el director la historia?",
       "options": [
-        "сюжет",
-        "актёрский состав",
-        "съёмки"
+        "El director utiliza recuerdos y escenas del presente para desarrollar el conflicto",
+        "El director decidió rodar solo en estudios",
+        "El director quería ofrecer una explicación única y cerrada"
       ],
-      "answer": "сюжет"
+      "answer": "El director utiliza recuerdos y escenas del presente para desarrollar el conflicto",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una periodista cultural entrevistó al director de una película independiente que había empezado a proyectarse en pequeñas salas. El director explicó que la idea surgió de una conversación con su abuelo, que recordaba cómo había cambiado el barrio donde creció. En lugar de reconstruir una época de manera exacta, el equipo quiso mostrar cómo los recuerdos pueden mezclar acontecimientos reales con detalles imaginados. La periodista preguntó por qué la película no seguía un orden cronológico. El director respondió que prefería alternar escenas del presente con recuerdos, para que el público descubriera poco a poco las razones del conflicto familiar. También reconoció que esa estructura podía resultar confusa al principio, aunque esperaba que las conexiones se entendieran al final. Cuando le preguntaron por el reparto, destacó que varios actores no eran conocidos y que habían aportado experiencias personales a sus personajes. La película se rodó en lugares reales, con la intención de conservar el ambiente del barrio sin convertirlo en un simple decorado. El director dijo que no buscaba ofrecer una respuesta cerrada, sino invitar a los espectadores a conversar sobre la memoria y la identidad. La periodista señaló que algunas críticas consideraban el ritmo demasiado pausado. Él aceptó que no era una película pensada para quienes prefirieran una sucesión constante de acontecimientos, pero defendió que cada escena tenía una función emocional. La entrevista terminó con una pregunta sobre el éxito. El director respondió que llenar las salas era importante, pero que también le parecía valioso que alguien saliera de la proyección con ganas de llamar a un familiar o de mirar su propia ciudad de otra manera."
+      }
     },
     {
       "kind": "write",
