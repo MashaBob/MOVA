@@ -19,7 +19,7 @@ test('Spanish B1 pilot has 60 lessons with exactly nine exercises each', async (
   for (const [file, lesson] of lessons) {
     assert.equal(lesson.exercises?.length, expectedCount, `${file}: exercise count differs from the pilot standard (${expectedCount})`);
     const refs = (lesson.layout || [])
-      .filter(item => /^exercises:\\d+$/.test(item))
+      .filter(item => /^exercises:\d+$/.test(item))
       .map(item => Number(item.split(':')[1]));
     assert.deepEqual(refs.sort((a, b) => a - b), Array.from({length: expectedCount}, (_, index) => index),
       `${file}: layout must reference every exercise exactly once`);
