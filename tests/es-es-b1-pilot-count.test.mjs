@@ -8,7 +8,7 @@ const directory = fileURLToPath(new URL('../docs/course-rework/es-es-b1/', impor
 
 test('Spanish B1 pilot has 60 lessons with exactly nine exercises each', async () => {
   const files = (await readdir(directory))
-    .filter(name => /^day-\\d{2}-.+-pilot\\.json$/.test(name))
+    .filter(name => /^day-\d{2}-.+-pilot\.json$/.test(name))
     .sort();
   assert.equal(files.length, 60, 'Expected one pilot JSON for each of the 60 days');
 
@@ -16,7 +16,7 @@ test('Spanish B1 pilot has 60 lessons with exactly nine exercises each', async (
     const lesson = JSON.parse(await readFile(path.join(directory, file), 'utf8'));
     assert.equal(lesson.exercises?.length, 9, `${file}: expected exactly nine exercises`);
     const refs = (lesson.layout || [])
-      .filter(item => /^exercises:\\d+$/.test(item))
+      .filter(item => /^exercises:\d+$/.test(item))
       .map(item => Number(item.split(':')[1]));
     assert.deepEqual(refs.sort((a, b) => a - b), [0,1,2,3,4,5,6,7,8],
       `${file}: layout must reference each of the nine exercises exactly once`);
