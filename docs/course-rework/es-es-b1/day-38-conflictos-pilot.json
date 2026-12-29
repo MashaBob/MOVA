@@ -73,6 +73,84 @@
         "Propondría una pausa y buscaría un mediador.",
         null
       ]
+    ],
+    [
+      [
+        "Me molestó que cambiaras el reparto sin avisar.",
+        "Меня задело, что ты изменил(а) распределение без предупреждения."
+      ],
+      [
+        "Lo siento; pensé que así terminaríamos antes.",
+        "Извини; я думал(а), так мы закончим быстрее."
+      ],
+      [
+        "Entiendo la intención, pero necesito que lo hablemos.",
+        "Понимаю намерение, но мне нужно, чтобы мы это обсуждали."
+      ],
+      [
+        "Tienes razón. ¿Cómo podemos repartirlo ahora?",
+        "Ты прав(а). Как мы можем распределить работу сейчас?"
+      ],
+      [
+        "Yo puedo encargarme de la parte más larga.",
+        "Я могу взять на себя самую объёмную часть."
+      ],
+      [
+        "Y yo revisaré el resultado antes de entregarlo.",
+        "А я проверю результат перед сдачей."
+      ]
+    ],
+    [
+      [
+        "No estoy de acuerdo con tu forma de responder.",
+        "Я не согласен(на) с тем, как ты ответил(а)."
+      ],
+      [
+        "Puede que tengas razón; estaba cansado y reaccioné mal.",
+        "Возможно, ты прав(а); я устал(а) и плохо отреагировал(а)."
+      ],
+      [
+        "Agradezco que lo reconozcas.",
+        "Спасибо, что признаёшь это."
+      ],
+      [
+        "Aunque seguimos teniendo opiniones distintas, podemos hablar con respeto.",
+        "Хотя наши мнения всё ещё различаются, мы можем говорить уважительно."
+      ],
+      [
+        "Propongo que hagamos una pausa y retomemos el tema.",
+        "Предлагаю сделать паузу и вернуться к теме."
+      ],
+      [
+        "De acuerdo, así podremos pensar con más calma.",
+        "Хорошо, так мы сможем спокойно подумать."
+      ]
+    ],
+    [
+      [
+        "¿Cómo podemos evitar que vuelva a ocurrir?",
+        "Как нам избежать повторения ситуации?"
+      ],
+      [
+        "Deberíamos aclarar las responsabilidades desde el principio.",
+        "Нам следует заранее прояснять обязанности."
+      ],
+      [
+        "Y avisar cuando no podamos cumplir una tarea.",
+        "И предупреждать, если не можем выполнить задачу."
+      ],
+      [
+        "Podemos revisar el reparto cada semana.",
+        "Можем пересматривать распределение каждую неделю."
+      ],
+      [
+        "Me parece una solución justa.",
+        "Мне кажется, это справедливое решение."
+      ],
+      [
+        "Entonces probamos el sistema y vemos si funciona.",
+        "Тогда попробуем эту систему и посмотрим, работает ли она."
+      ]
     ]
   ],
   "nika": {
@@ -178,6 +256,70 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Cómo conviene describir un desacuerdo?",
+      "options": [
+        "Describir lo ocurrido y escuchar la explicación",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Describir lo ocurrido y escuchar la explicación",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Los conflictos aparecen cuando las personas tienen necesidades, expectativas o formas de trabajar diferentes. No siempre indican que una relación esté dañada; a veces muestran que hay algo que necesita aclararse. El problema surge cuando las personas reaccionan sin escuchar o interpretan cualquier desacuerdo como un ataque personal. Para abordar una situación difícil, conviene describir lo ocurrido de manera concreta y explicar cómo nos ha afectado. Decir «me preocupó que cambiaras el horario sin avisar» ofrece más información que acusar a alguien de ser irresponsable. Después es importante escuchar la explicación de la otra parte, aunque no estemos de acuerdo con ella. Puede haber datos que desconocíamos o circunstancias que no habíamos considerado. Resolver un conflicto no significa que una persona tenga que aceptar todo lo que pide la otra. Se trata de identificar qué aspectos son negociables y cuáles necesitan mantenerse como límites. En ocasiones, hacer una pausa evita que la conversación empeore, siempre que exista la intención de retomarla. También ayuda proponer soluciones concretas: repartir tareas de otra manera, fijar una fecha de revisión o acordar cómo avisar ante un imprevisto. Si el problema se repite, quizá sea necesario revisar el sistema y no solo discutir cada incidente por separado. Reconocer un error y pedir disculpas puede facilitar el diálogo, pero también deben existir cambios en la conducta. Una solución duradera necesita compromisos claros y seguimiento. La comunicación respetuosa no elimina todas las diferencias, pero permite tratarlas sin humillar ni ignorar a nadie."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué debe acompañar a una disculpa para que sea útil?",
+      "options": [
+        "Distinguir los puntos negociables de los límites",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Distinguir los puntos negociables de los límites",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Los conflictos aparecen cuando las personas tienen necesidades, expectativas o formas de trabajar diferentes. No siempre indican que una relación esté dañada; a veces muestran que hay algo que necesita aclararse. El problema surge cuando las personas reaccionan sin escuchar o interpretan cualquier desacuerdo como un ataque personal. Para abordar una situación difícil, conviene describir lo ocurrido de manera concreta y explicar cómo nos ha afectado. Decir «me preocupó que cambiaras el horario sin avisar» ofrece más información que acusar a alguien de ser irresponsable. Después es importante escuchar la explicación de la otra parte, aunque no estemos de acuerdo con ella. Puede haber datos que desconocíamos o circunstancias que no habíamos considerado. Resolver un conflicto no significa que una persona tenga que aceptar todo lo que pide la otra. Se trata de identificar qué aspectos son negociables y cuáles necesitan mantenerse como límites. En ocasiones, hacer una pausa evita que la conversación empeore, siempre que exista la intención de retomarla. También ayuda proponer soluciones concretas: repartir tareas de otra manera, fijar una fecha de revisión o acordar cómo avisar ante un imprevisto. Si el problema se repite, quizá sea necesario revisar el sistema y no solo discutir cada incidente por separado. Reconocer un error y pedir disculpas puede facilitar el diálogo, pero también deben existir cambios en la conducta. Una solución duradera necesita compromisos claros y seguimiento. La comunicación respetuosa no elimina todas las diferencias, pero permite tratarlas sin humillar ni ignorar a nadie."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué descubrieron al poner las tareas por escrito?",
+      "options": [
+        "Repartir tareas y revisar el sistema",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Repartir tareas y revisar el sistema",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un proyecto compartido, dos compañeros empezaron a discutir porque uno consideraba que estaba haciendo más trabajo que el otro. Marta preparaba los documentos y atendía las consultas, mientras que Luis se encargaba de organizar las reuniones y revisar los resultados. Ambos estaban convencidos de que sus tareas requerían más tiempo. Durante varios días dejaron de comunicarse directamente y empezaron a enviar mensajes breves y molestos. Una compañera les propuso reunirse y describir las actividades que realizaba cada uno. Al ponerlas por escrito, descubrieron que algunas responsabilidades se repetían y que otras no tenían una persona asignada. También comprendieron que habían calculado el esfuerzo de manera diferente. Acordaron distribuir las tareas según la disponibilidad semanal y utilizar una lista compartida para registrar los avances. Decidieron revisar el reparto cada viernes y avisar con antelación si alguien no podía terminar una actividad. La primera semana todavía hubo pequeños problemas, pero pudieron corregirlos sin volver a discutir. La solución no consistió en decidir quién tenía razón, sino en crear un sistema más transparente. Ambos reconocieron que habían supuesto que el otro conocía sus dificultades, cuando en realidad nunca las habían explicado. La experiencia les enseñó que escuchar no significa aceptar cualquier crítica, sino intentar comprender qué información hay detrás de ella. También vieron que pedir disculpas resulta más útil cuando va acompañado de una acción concreta. El conflicto se convirtió en una oportunidad para mejorar la organización y la confianza dentro del equipo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué solución permitió reducir las discusiones?",
+      "options": [
+        "Crear compromisos claros y hacer seguimiento",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Crear compromisos claros y hacer seguimiento",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un proyecto compartido, dos compañeros empezaron a discutir porque uno consideraba que estaba haciendo más trabajo que el otro. Marta preparaba los documentos y atendía las consultas, mientras que Luis se encargaba de organizar las reuniones y revisar los resultados. Ambos estaban convencidos de que sus tareas requerían más tiempo. Durante varios días dejaron de comunicarse directamente y empezaron a enviar mensajes breves y molestos. Una compañera les propuso reunirse y describir las actividades que realizaba cada uno. Al ponerlas por escrito, descubrieron que algunas responsabilidades se repetían y que otras no tenían una persona asignada. También comprendieron que habían calculado el esfuerzo de manera diferente. Acordaron distribuir las tareas según la disponibilidad semanal y utilizar una lista compartida para registrar los avances. Decidieron revisar el reparto cada viernes y avisar con antelación si alguien no podía terminar una actividad. La primera semana todavía hubo pequeños problemas, pero pudieron corregirlos sin volver a discutir. La solución no consistió en decidir quién tenía razón, sino en crear un sistema más transparente. Ambos reconocieron que habían supuesto que el otro conocía sus dificultades, cuando en realidad nunca las habían explicado. La experiencia les enseñó que escuchar no significa aceptar cualquier crítica, sino intentar comprender qué información hay detrás de ella. También vieron que pedir disculpas resulta más útil cuando va acompañado de una acción concreta. El conflicto se convirtió en una oportunidad para mejorar la organización y la confianza dentro del equipo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre conflictos. Describe una situación, explica qué información necesitas y propone pasos concretos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre conflictos. Explica cómo actuarías, justifica tus decisiones y considera una posible dificultad."
     }
   ],
   "layout": [
@@ -193,11 +335,20 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
     "Preserve production lesson data and student progress.",
-    "Validate in isolated preview; browser QA required before release."
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
   ]
 }
