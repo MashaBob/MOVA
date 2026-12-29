@@ -92,12 +92,12 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "¿Sabéis",
+        "Sabéis",
         "qué",
         "línea",
         "tenemos",
         "que",
-        "coger?"
+        "coger"
       ],
       "answer": "Sabéis qué línea tenemos que coger",
       "stimulus": {
@@ -109,12 +109,12 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "¿Y",
+        "Y",
         "si",
         "llueve",
         "por",
         "la",
-        "mañana?"
+        "mañana"
       ],
       "answer": "Y si llueve por la mañana",
       "stimulus": {
