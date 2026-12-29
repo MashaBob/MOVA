@@ -165,6 +165,64 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "En una primera escucha, ¿qué conviene identificar antes que los detalles?",
+      "options": [
+        "La situación comunicativa y el tema general",
+        "Cada palabra desconocida",
+        "La ortografía exacta del mensaje"
+      ],
+      "answer": "La situación comunicativa y el tema general"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye el mensaje.",
+      "words": [
+        "La",
+        "reunión",
+        "se",
+        "ha",
+        "trasladado",
+        "al",
+        "jueves"
+      ],
+      "answer": "La reunión se ha trasladado al jueves",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La reunión se ha trasladado al jueves."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Si una persona dice «No estoy del todo convencida», ¿qué expresa?",
+      "options": [
+        "Una reserva o duda",
+        "Una confirmación absoluta",
+        "Una orden"
+      ],
+      "answer": "Una reserva o duda"
+    },
+    {
+      "kind": "write",
+      "prompt": "Después de escuchar un aviso sobre un cambio de horario, anota quién informa, qué cambia, desde cuándo y qué debe hacer el destinatario.",
+      "answer": "Respuesta libre: valorar identificación de datos explícitos."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cómo distinguir una opinión de un dato confirmado?",
+      "options": [
+        "Atender a marcadores de opinión y comprobar si se presenta como hecho",
+        "Suponer que toda afirmación es objetiva",
+        "Elegir la frase más larga"
+      ],
+      "answer": "Atender a marcadores de opinión y comprobar si se presenta como hecho"
+    },
+    {
+      "kind": "speech",
+      "prompt": "Resume un mensaje oral, señala dos detalles importantes y explica qué información necesitarías confirmar. Puedes hacerlo por escrito.",
+      "answer": "Respuesta personal: valorar síntesis, detalle e inferencia prudente."
     }
   ],
   "layout": [
@@ -180,7 +238,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
