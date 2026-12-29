@@ -318,7 +318,7 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
    if(!valid()||!results.isConnected)return;
    const state=core.renderLessonResult(summary,dayProgress(row));
    core.renderGameResults(scores,gameScores,day,games);
-   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.textContent=(names[kind]||kind);item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
+   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.dataset.completed=String(done);item.button.setAttribute('aria-label',item.button.textContent+(done?' · завершено':''));item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
    if(resume)resume.textContent=state.finished
     ?(russian?'Практиковаться снова':'Volver a practicar')
     :(russian?'К первому незавершённому заданию':'Ir a la primera actividad pendiente');
@@ -362,6 +362,7 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
  const gameKeys=visibleKeys.filter(k=>groupFor(k)==='games');
  if(gameKeys.length){
   const menu=e('div','',body);
+  menu.dataset.movaGameMenu='true';
   menu.style.cssText='display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0';
   const names={
    translation:russian?'Перевод':'Traducción',letters:russian?'Собери слово':'Forma la palabra',
