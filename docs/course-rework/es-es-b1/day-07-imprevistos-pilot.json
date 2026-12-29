@@ -1,0 +1,268 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 7,
+  "title": "Imprevistos",
+  "format": "mova-universal-v1",
+  "purpose": "Narrar incidentes y problemas cotidianos con precisión, explicando qué estaba ocurriendo cuando sucedió algo.",
+  "goals": [
+    "Describir el contexto de un incidente.",
+    "Combinar imperfecto e indefinido en una narración.",
+    "Explicar consecuencias y soluciones con conectores."
+  ],
+  "grammar": "Imperfecto = situación en desarrollo o contexto; indefinido = acontecimiento puntual que interrumpe o hace avanzar la historia. Mientras + imperfecto: Mientras esperaba, empezó a llover. Cuando + indefinido: Cuando llegué, ya no había nadie. Conectores: de repente, justo entonces, por suerte, así que, al final.",
+  "vocabulary": [
+    [
+      "avería",
+      "поломка"
+    ],
+    [
+      "retraso",
+      "задержка"
+    ],
+    [
+      "de repente",
+      "внезапно"
+    ],
+    [
+      "refugiarse",
+      "укрываться"
+    ],
+    [
+      "paraguas",
+      "зонт"
+    ],
+    [
+      "ocurrir",
+      "происходить"
+    ],
+    [
+      "solucionar",
+      "решать"
+    ],
+    [
+      "avisar",
+      "предупреждать"
+    ],
+    [
+      "por suerte",
+      "к счастью"
+    ],
+    [
+      "pinchazo",
+      "прокол шины"
+    ],
+    [
+      "estropearse",
+      "ломаться"
+    ],
+    [
+      "auxilio",
+      "помощь"
+    ],
+    [
+      "urgencia",
+      "срочность"
+    ],
+    [
+      "percance",
+      "неприятность"
+    ],
+    [
+      "quedarse tirado",
+      "застрять, остаться без помощи"
+    ]
+  ],
+  "reading": "Mientras esperaba el autobús, empezó a llover a cántaros. No llevaba paraguas, así que entré en una cafetería. Justo cuando estaba pidiendo un café, recibí una llamada: el autobús se había averiado y tardaría al menos una hora. Por suerte, una compañera pasaba por allí y me acercó al trabajo. Llegué tarde, pero pude avisar con tiempo.",
+  "dialogues": [
+    [
+      [
+        "¿Qué ocurrió mientras esperabas el autobús?",
+        "Что произошло, пока ты ждал(а) автобус?"
+      ],
+      [
+        "Empezó a llover muchísimo y no llevaba paraguas.",
+        "Начался сильный дождь, а у меня не было зонта."
+      ],
+      [
+        "¿Y cómo llegaste al trabajo?",
+        "И как ты добрался(ась) до работы?"
+      ],
+      [
+        "Una compañera me acercó porque el autobús se había averiado.",
+        "Коллега подвезла меня, потому что автобус сломался."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Cuéntame un imprevisto que te haya ocurrido y cómo reaccionaste.",
+    "instructions": "Guía una narración B1 de un imprevisto. Pregunta qué estaba pasando, qué ocurrió de repente y cómo se solucionó. Contrasta imperfecto e indefinido; correcciones breves en ruso y español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Mientras",
+        "esperaba",
+        "el",
+        "autobús",
+        "empezó",
+        "a",
+        "llover",
+        "a",
+        "cántaros"
+      ],
+      "answer": "Mientras esperaba el autobús empezó a llover a cántaros",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mientras esperaba el autobús empezó a llover a cántaros."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "No",
+        "llevaba",
+        "paraguas",
+        "así",
+        "que",
+        "entré",
+        "en",
+        "una",
+        "cafetería"
+      ],
+      "answer": "No llevaba paraguas así que entré en una cafetería",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No llevaba paraguas, así que entré en una cafetería."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Justo",
+        "cuando",
+        "pedía",
+        "un",
+        "café",
+        "recibí",
+        "una",
+        "llamada"
+      ],
+      "answer": "Justo cuando pedía un café recibí una llamada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Justo cuando pedía un café recibí una llamada."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "El",
+        "autobús",
+        "se",
+        "había",
+        "averiado",
+        "y",
+        "tardaría",
+        "una",
+        "hora"
+      ],
+      "answer": "El autobús se había averiado y tardaría una hora",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El autobús se había averiado y tardaría una hora."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Mientras ___ en la parada, empezó a nevar.",
+      "options": [
+        "esperaba",
+        "esperé",
+        "he esperado"
+      ],
+      "answer": "esperaba"
+    },
+    {
+      "kind": "choice",
+      "prompt": "De repente, el coche ___ en mitad de la carretera.",
+      "options": [
+        "se estropeaba",
+        "se estropeó",
+        "se ha estropeado"
+      ],
+      "answer": "se estropeó"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nMientras esperaba el autobús, empezó a llover a cántaros. No llevaba paraguas, así que entré en una cafetería. Justo cuando estaba pidiendo un café, recibí una llamada: el autobús se había averiado y tardaría al menos una hora. Por suerte, una compañera pasaba por allí y me acercó al trabajo.\n¿Cómo llegó finalmente al trabajo?",
+      "options": [
+        "Una compañera la llevó",
+        "Cogió un taxi",
+        "Esperó una hora",
+        "Volvió a casa"
+      ],
+      "answer": "Una compañera la llevó"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Por",
+        "suerte",
+        "una",
+        "compañera",
+        "pasaba",
+        "por",
+        "allí",
+        "y",
+        "me",
+        "acercó",
+        "al",
+        "trabajo"
+      ],
+      "answer": "Por suerte una compañera pasaba por allí y me acercó al trabajo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Por suerte una compañera pasaba por allí y me acercó al trabajo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Cuenta un imprevisto real o inventado en 7–9 frases. Usa mientras, de repente, por suerte y al final.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Narra un problema inesperado. NIKA te pedirá que aclares el contexto, las consecuencias y la solución. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "exercises:9",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
