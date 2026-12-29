@@ -175,6 +175,59 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué asunto es más claro para solicitar una modificación de matrícula?",
+      "options": [
+        "Solicitud de cambio de grupo — curso B1",
+        "Hola, una pregunta",
+        "Necesito algo"
+      ],
+      "answer": "Solicitud de cambio de grupo — curso B1"
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta el primer párrafo de un correo formal para pedir información sobre un programa de formación. Explica quién eres y por qué escribes.",
+      "answer": "Respuesta libre: valorar registro formal, propósito claro y cohesión."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: «Le agradecería que me ___ confirmación antes del viernes».",
+      "options": [
+        "enviara",
+        "envía",
+        "enviar"
+      ],
+      "answer": "enviara"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye una fórmula de cierre formal.",
+      "words": [
+        "Quedo",
+        "a",
+        "la",
+        "espera",
+        "de",
+        "su",
+        "respuesta"
+      ],
+      "answer": "Quedo a la espera de su respuesta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Quedo a la espera de su respuesta."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Has recibido un correo con información incompleta. Escribe una respuesta formal de 80–100 palabras solicitando dos aclaraciones y explicando por qué las necesitas.",
+      "answer": "Respuesta libre: valorar cortesía, precisión, estructura y conectores."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Simula una llamada posterior a un correo formal: resume tu petición, aclara un malentendido y acuerda el siguiente paso. Puedes responder por escrito si lo prefieres.",
+      "answer": "Respuesta personal: valorar interacción, reformulación, registro y claridad."
     }
   ],
   "layout": [
@@ -190,7 +243,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
