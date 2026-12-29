@@ -306,8 +306,8 @@
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
     },
     {
-      "kind": "order",
-      "prompt": "Escucha y reconstruye el recado.",
+      "kind": "choice",
+      "prompt": "Escucha la llamada a la clínica. ¿Qué hizo la recepcionista para evitar un malentendido?",
       "words": [
         "Dígale",
         "que",
@@ -320,11 +320,16 @@
         "del",
         "jueves."
       ],
-      "answer": "Dígale que he llamado para confirmar la cita del jueves.",
+      "answer": "Repitió los datos esenciales y explicó los pasos siguientes",
       "stimulus": {
         "kind": "tts",
-        "value": "Dígale que he llamado para confirmar la cita del jueves."
-      }
+        "value": "A primera hora de la mañana, la recepción de una clínica empezó a recibir llamadas de pacientes que querían cambiar sus citas. La persona encargada debía atender el teléfono, comprobar la agenda y dejar recados para los profesionales que estaban pasando consulta. Una mujer llamó para preguntar si podía adelantar la visita de su padre, porque le habían cambiado el horario de transporte. La recepcionista le pidió el nombre completo y la fecha de nacimiento del paciente antes de consultar la ficha. Después comprobó que había una cancelación para el día siguiente, pero no confirmó el cambio hasta verificar que el médico podía atenderle. La mujer preguntó si debía volver a llamar más tarde. La recepcionista le explicó que podía dejar constancia de la solicitud y que le devolverían la llamada cuando tuvieran una respuesta. Para asegurarse de que el recado quedaba claro, repitió el nombre, el motivo y el número de contacto. Más tarde, otro paciente llamó enfadado porque llevaba varios minutos esperando. La recepcionista mantuvo un tono tranquilo, pidió disculpas por la demora y explicó que algunas llamadas estaban tardando más de lo habitual. En lugar de prometer una solución inmediata, ofreció dos opciones: esperar a que quedara libre una persona del equipo o dejar un mensaje para que le llamaran. Al final de la mañana revisó los recados pendientes y comprobó que ninguno carecía de datos esenciales. La experiencia le recordó que una llamada profesional no consiste únicamente en hablar con cortesía. También exige escuchar, confirmar la información importante y explicar con claridad qué ocurrirá después. Cuando no se conoce una respuesta, es mejor decirlo y comprometerse a comprobarla que improvisar una explicación que pueda causar un problema."
+      },
+      "options": [
+        "Repitió los datos esenciales y explicó los pasos siguientes",
+        "Confirmó una cita sin comprobar la agenda",
+        "Prometió una solución sin consultar al equipo"
+      ]
     },
     {
       "kind": "choice",
@@ -337,8 +342,8 @@
       "answer": "¿Podría pedirle que me devolviera la llamada después de las seis?"
     },
     {
-      "kind": "order",
-      "prompt": "Ordena la frase con una pregunta indirecta.",
+      "kind": "choice",
+      "prompt": "Escucha la situación del proveedor. ¿Qué hizo Pablo al detectar una diferencia en la dirección?",
       "words": [
         "Quería",
         "saber",
@@ -352,11 +357,16 @@
         "la",
         "reunión."
       ],
-      "answer": "Quería saber si sería posible cambiar la hora de la reunión.",
+      "answer": "Volvió a llamar para confirmar la dirección correcta",
       "stimulus": {
         "kind": "tts",
-        "value": "Quería saber si sería posible cambiar la hora de la reunión."
-      }
+        "value": "Durante una reunión de trabajo, Pablo recibió una llamada de un proveedor que necesitaba confirmar la dirección de entrega de unos documentos. Como estaba con otras personas, no podía atender todos los detalles en ese momento. Contestó con educación, explicó que se encontraba en una reunión y preguntó si podía devolver la llamada al terminar. El proveedor le indicó que el envío saldría esa misma tarde y que necesitaba confirmar el código postal antes del mediodía. Pablo anotó el dato y pidió que le enviaran también la información por correo para evitar errores. Al colgar, comprobó el mensaje y vio que había una diferencia entre la dirección nueva y la que figuraba en el pedido. En vez de suponer cuál era correcta, llamó de nuevo y pidió que se la confirmaran. El proveedor revisó el expediente y reconoció que había utilizado una versión antigua. Ambos acordaron actualizar los datos antes de autorizar el envío. Más tarde, Pablo tuvo que dejar un recado para una compañera que estaba fuera de la oficina. Indicó quién había llamado, qué necesitaba y a qué hora convenía devolver la llamada. También explicó que el asunto era urgente, pero que no requería una respuesta inmediata si la compañera estaba atendiendo otra gestión. Al día siguiente, ella le agradeció que el mensaje fuera tan preciso. En el equipo decidieron utilizar una plantilla breve para los recados telefónicos: nombre, empresa, motivo, plazo y forma de contacto. Así reducían los malentendidos y evitaban que la información importante se perdiera entre notas incompletas. Pablo comprendió que una pregunta indirecta bien formulada y un recado claro pueden ahorrar varias llamadas y facilitar el trabajo de todos."
+      },
+      "options": [
+        "Volvió a llamar para confirmar la dirección correcta",
+        "Envió el pedido con los datos antiguos",
+        "Supuso que ambas direcciones eran válidas"
+      ]
     },
     {
       "kind": "choice",
