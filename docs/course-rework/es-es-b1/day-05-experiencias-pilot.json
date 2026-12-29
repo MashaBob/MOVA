@@ -1,0 +1,271 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 5,
+  "title": "Experiencias",
+  "format": "mova-universal-v1",
+  "purpose": "Relatar experiencias y viajes terminados con una secuencia clara, incluyendo dificultades y soluciones.",
+  "goals": [
+    "Narrar un viaje o experiencia terminada.",
+    "Usar el indefinido, incluidos verbos irregulares frecuentes.",
+    "Explicar un imprevisto y cómo se resolvió."
+  ],
+  "grammar": "El indefinido presenta acciones terminadas en un periodo cerrado: ayer, el año pasado, en 2024. Formas irregulares: tuve, estuve, hice, pude, puse, vine, dije, traje; ser/ir: fui. Atención a la secuencia: primero reservé, luego perdí el tren y finalmente encontré alojamiento.",
+  "vocabulary": [
+    [
+      "ruta",
+      "маршрут"
+    ],
+    [
+      "alojamiento",
+      "жильё"
+    ],
+    [
+      "perder el tren",
+      "опоздать на поезд"
+    ],
+    [
+      "encontrar",
+      "найти"
+    ],
+    [
+      "estación",
+      "вокзал"
+    ],
+    [
+      "trayecto",
+      "путь"
+    ],
+    [
+      "imprevisto",
+      "непредвиденное событие"
+    ],
+    [
+      "reservar",
+      "бронировать"
+    ],
+    [
+      "recorrer",
+      "объехать, пройти"
+    ],
+    [
+      "equipaje",
+      "багаж"
+    ],
+    [
+      "conseguir",
+      "добиться, получить"
+    ],
+    [
+      "extraviar",
+      "потерять"
+    ],
+    [
+      "regresar",
+      "возвращаться"
+    ],
+    [
+      "apuntarse a",
+      "записаться на"
+    ],
+    [
+      "quedarse sin",
+      "остаться без"
+    ]
+  ],
+  "reading": "El año pasado hice una ruta por Galicia con dos amigos. El segundo día perdimos el tren en Santiago porque nos confundimos de andén. Primero intentamos cambiar los billetes, pero ya no quedaban plazas. Al final encontramos alojamiento cerca de la estación y aprovechamos la tarde para recorrer el casco antiguo. El imprevisto nos obligó a cambiar los planes, aunque el viaje salió mejor de lo esperado.",
+  "dialogues": [
+    [
+      [
+        "¿Qué tal fue la ruta por Galicia?",
+        "Как прошёл маршрут по Галисии?"
+      ],
+      [
+        "Muy bien, aunque perdimos el tren en Santiago.",
+        "Очень хорошо, хотя мы опоздали на поезд в Сантьяго."
+      ],
+      [
+        "¿Y cómo solucionasteis el problema?",
+        "И как вы решили проблему?"
+      ],
+      [
+        "Encontramos alojamiento cerca de la estación y cambiamos el itinerario.",
+        "Мы нашли жильё рядом с вокзалом и изменили маршрут."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Cuéntame una experiencia de viaje en la que algo no salió como esperabas.",
+    "instructions": "Practica narración de experiencias terminadas. Pregunta por fechas, secuencia, decisiones y consecuencias. Reutiliza indefinido irregular; corrige en ruso cuando ayude. Español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "El",
+        "año",
+        "pasado",
+        "hice",
+        "una",
+        "ruta",
+        "por",
+        "Galicia",
+        "con",
+        "dos",
+        "amigos"
+      ],
+      "answer": "El año pasado hice una ruta por Galicia con dos amigos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El año pasado hice una ruta por Galicia con dos amigos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Perdimos",
+        "el",
+        "tren",
+        "porque",
+        "nos",
+        "confundimos",
+        "de",
+        "andén"
+      ],
+      "answer": "Perdimos el tren porque nos confundimos de andén",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Perdimos el tren porque nos confundimos de andén."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Intentamos",
+        "cambiar",
+        "los",
+        "billetes",
+        "pero",
+        "ya",
+        "no",
+        "quedaban",
+        "plazas"
+      ],
+      "answer": "Intentamos cambiar los billetes pero ya no quedaban plazas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Intentamos cambiar los billetes, pero ya no quedaban plazas."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Al",
+        "final",
+        "encontramos",
+        "alojamiento",
+        "cerca",
+        "de",
+        "la",
+        "estación"
+      ],
+      "answer": "Al final encontramos alojamiento cerca de la estación",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Al final encontramos alojamiento cerca de la estación."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Ayer no ___ llegar a tiempo porque hubo una avería.",
+      "options": [
+        "pude",
+        "podía",
+        "he podido"
+      ],
+      "answer": "pude",
+      "explanation": "Ayer delimita un periodo terminado; usamos indefinido."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué ___ vosotros durante el viaje?",
+      "options": [
+        "hicisteis",
+        "hacéis",
+        "habíais"
+      ],
+      "answer": "hicisteis"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEl año pasado hice una ruta por Galicia con dos amigos. El segundo día perdimos el tren en Santiago porque nos confundimos de andén. Primero intentamos cambiar los billetes, pero ya no quedaban plazas. Al final encontramos alojamiento cerca de la estación.\n¿Por qué perdieron el tren?",
+      "options": [
+        "Se confundieron de andén",
+        "El tren se averió",
+        "Llegaron a otra ciudad",
+        "No tenían billetes"
+      ],
+      "answer": "Se confundieron de andén"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "El",
+        "imprevisto",
+        "nos",
+        "obligó",
+        "a",
+        "cambiar",
+        "los",
+        "planes",
+        "aunque",
+        "el",
+        "viaje",
+        "salió",
+        "bien"
+      ],
+      "answer": "El imprevisto nos obligó a cambiar los planes aunque el viaje salió bien",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El imprevisto nos obligó a cambiar los planes, aunque el viaje salió bien."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Relata un viaje o una experiencia terminada. Incluye al menos tres verbos irregulares en indefinido y explica cómo resolviste un problema.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Narra una experiencia inesperada. NIKA te preguntará qué ocurrió primero, qué hiciste y qué aprendiste. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "exercises:9",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
