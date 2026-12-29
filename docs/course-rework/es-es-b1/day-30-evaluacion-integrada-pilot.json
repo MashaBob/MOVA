@@ -66,98 +66,152 @@
   "dialogues": [
     [
       [
-        "¿Qué salió mal al principio?",
-        "Что сначала пошло не так?"
+        "¿Qué salió mal al principio de la jornada?",
+        ""
       ],
       [
-        "La sala estaba ocupada, aunque la habíamos reservado.",
-        "Зал был занят, хотя мы его забронировали."
+        "La sala estaba ocupada, aunque la habíamos reservado con antelación.",
+        ""
+      ],
+      [
+        "¿Qué hicisteis cuando os disteis cuenta?",
+        ""
+      ],
+      [
+        "Hablamos con la organización y buscamos un espacio alternativo mientras comprobaban la reserva.",
+        ""
       ],
       [
         "¿Qué habríais hecho si hubiera llovido?",
-        "Что бы вы сделали, если бы пошёл дождь?"
+        ""
       ],
       [
-        "Habríamos trasladado la jornada a otro espacio, siempre que estuviera disponible.",
-        "Мы бы перенесли мероприятие в другое место, если бы оно было свободно."
+        "Habríamos trasladado las actividades al interior, siempre que hubiera sitio disponible.",
+        ""
+      ],
+      [
+        "¿Teníais un plan alternativo preparado?",
+        ""
+      ],
+      [
+        "Sí, pero tuvimos que adaptarlo porque el equipo técnico no cabía en la otra sala.",
+        ""
+      ],
+      [
+        "¿Cómo resolvisteis el problema?",
+        ""
+      ],
+      [
+        "Reorganizamos el programa y avisamos a los participantes por correo y mensaje.",
+        ""
+      ],
+      [
+        "¿Qué aprendisteis de la experiencia?",
+        ""
+      ],
+      [
+        "Que conviene confirmar los detalles y preparar alternativas realistas.",
+        ""
       ]
     ],
     [
       [
         "Tenemos que organizar la presentación del proyecto.",
-        "Нам нужно организовать презентацию проекта."
+        ""
       ],
       [
-        "Primero deberíamos confirmar el lugar y el horario.",
-        "Сначала нам следует подтвердить место и время."
+        "Primero deberíamos confirmar el lugar, el horario y el equipo que necesitamos.",
+        ""
       ],
       [
-        "He recibido dos propuestas, pero una no incluye el equipo técnico.",
-        "Я получил(а) два предложения, но в одном нет технического оборудования."
+        "He recibido dos propuestas, pero una no incluye el material técnico.",
+        ""
       ],
       [
         "Entonces comparemos las condiciones antes de elegir.",
-        "Тогда сравним условия, прежде чем выбирать."
+        ""
       ],
       [
-        "También conviene preparar una alternativa por si surge un problema.",
-        "Стоит также подготовить запасной вариант на случай проблемы."
+        "También conviene preparar una alternativa por si surge algún imprevisto.",
+        ""
       ],
       [
-        "De acuerdo, repartiré las tareas y enviaré un resumen.",
-        "Хорошо, распределю задачи и отправлю краткое резюме."
+        "De acuerdo. Repartiré las tareas y enviaré un resumen a todo el equipo.",
+        ""
+      ],
+      [
+        "¿Quién se encargará de contactar con los participantes?",
+        ""
+      ],
+      [
+        "Puedo hacerlo yo, siempre que me facilitéis la lista actualizada.",
+        ""
+      ],
+      [
+        "Te la enviaré esta tarde. ¿Necesitas algún dato más?",
+        ""
+      ],
+      [
+        "El correo de contacto y la confirmación de asistencia.",
+        ""
+      ],
+      [
+        "Perfecto. Revisaremos la lista antes de enviar los recordatorios.",
+        ""
+      ],
+      [
+        "Así evitaremos errores y podremos calcular mejor el espacio necesario.",
+        ""
       ]
     ],
     [
       [
         "No estoy seguro de que todos hayan entendido las instrucciones.",
-        "Я не уверен(а), что все поняли инструкции."
+        ""
       ],
       [
-        "Podemos explicarlas de otra manera y poner un ejemplo.",
-        "Можем объяснить их по-другому и привести пример."
+        "Podemos explicarlas de otra manera y poner un ejemplo práctico.",
+        ""
       ],
       [
-        "Me preocupa que no tengamos suficiente tiempo.",
-        "Я переживаю, что у нас недостаточно времени."
+        "Me preocupa que no tengamos suficiente tiempo para terminar.",
+        ""
       ],
       [
-        "Si priorizamos lo esencial, llegaremos a terminar.",
-        "Если расставим приоритеты, успеем закончить."
+        "Si priorizamos lo esencial, llegaremos a completar la actividad.",
+        ""
       ],
       [
         "¿Y si alguien necesita ayuda adicional?",
-        "А если кому-то понадобится дополнительная помощь?"
+        ""
       ],
       [
-        "Reservaremos unos minutos para resolver dudas.",
-        "Выделим несколько минут на вопросы."
-      ]
-    ],
-    [
-      [
-        "¿Cómo valorarías el resultado del trabajo?",
-        "Как бы ты оценил(а) результат работы?"
+        "Reservaremos unos minutos para resolver dudas y ofrecer apoyo individual.",
+        ""
       ],
       [
-        "En general ha sido positivo, aunque hubo algunos errores.",
-        "В целом результат положительный, хотя были ошибки."
+        "¿Cómo valoraremos el resultado?",
+        ""
       ],
       [
-        "¿Qué podríamos mejorar la próxima vez?",
-        "Что мы могли бы улучшить в следующий раз?"
+        "Compararemos los objetivos iniciales con lo que hayamos conseguido y recogeremos opiniones.",
+        ""
       ],
       [
-        "La comunicación y la comprobación de los datos.",
-        "Коммуникацию и проверку данных."
+        "¿Qué haríamos si los participantes señalan problemas que no habíamos previsto?",
+        ""
       ],
       [
-        "¿Y qué deberíamos mantener?",
-        "А что стоит сохранить?"
+        "Los anotaremos y veremos cuáles podemos corregir en la siguiente edición.",
+        ""
       ],
       [
-        "La colaboración y la flexibilidad ante los imprevistos.",
-        "Сотрудничество и гибкость в непредвиденных ситуациях."
+        "Entonces no basta con terminar la actividad; también hay que evaluar el proceso.",
+        ""
+      ],
+      [
+        "Exacto. Revisar los resultados nos permite mejorar y tomar decisiones con más criterio.",
+        ""
       ]
     ]
   ],
