@@ -92,6 +92,8 @@ async function run(){
  check(current().querySelector('h2').textContent==='ayer','Lost card position');
  rejectAnswer=true;next();await nextTick();
  click('Повторить сохранение');await nextTick();
+ await clickWhenReady('Повторить сохранение',panel());
+ await nextTick();
  await clickWhenReady('Повторить',panel());
  check(current().querySelector('h2').textContent==='hoy','Flashcard restart');
  next();next();await nextTick();
