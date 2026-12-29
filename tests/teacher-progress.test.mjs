@@ -84,7 +84,7 @@ test('Spanish legacy progress counts all rounds and the final single-round lesso
     {user_id:'learner-a',course_id:SPANISH_LEGACY_COURSE_ID,day:1,task:1001,correct:true},
     {user_id:'learner-a',course_id:SPANISH_LEGACY_COURSE_ID,day:30,task:37,correct:true}
   ];
-  const rows=teacherCourseProgressForStudent({student,courses,enrollments:[],answers,blocks:[],sections:[],lessons:[],russianProgress,universalProgress});
+  const rows=teacherCourseProgressForStudent({student,courses,enrollments:[],answers,blocks:[],sections:[],lessons:[{course_id:SPANISH_LEGACY_COURSE_ID,day:1},{course_id:SPANISH_LEGACY_COURSE_ID,day:30}],russianProgress,universalProgress});
   const spanish=rows.find(row=>row.courseId===SPANISH_LEGACY_COURSE_ID);
   assert.ok(spanish);
   assert.equal(spanish.done,3);
