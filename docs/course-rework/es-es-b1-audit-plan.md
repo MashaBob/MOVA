@@ -1,0 +1,66 @@
+# Español de España B1 — audit and rework plan
+
+## Scope and safety
+- Course: `Español de España B1`
+- Production course ID: `5b2d5958-a256-4751-86e6-bcafabd65f21`
+- Current published course: 60 lessons, `mova-universal-v1`
+- Work branch: `course/es-b1-rework-preview`
+- This document is planning only. Do not write to production Supabase or change published lesson rows as part of this work.
+
+## Preserve
+- All 60 lesson numbers and their existing thematic progression.
+- Spain Spanish, including `vosotros` forms and Spain-specific usage.
+- Existing universal lesson format and renderer.
+- Student answers, progress, resume state, and synchronization.
+- Optional spoken or typed responses wherever the task supports them.
+- Existing DELE-oriented work in lessons 57–60, improving its quality rather than removing it.
+
+## Audit findings (read-only production inspection)
+- Lessons 1–20 generally contain 94 exercises each.
+- Lessons 21–60 generally contain 26 exercises each.
+- Lesson 1 contains 62 multiple-choice items, 12 dictations, 7 writing items, 4 ordering items, 6 matching items, one flashcard set, one memory set, and one speech item.
+- Lessons 2–3 show the same high-volume pattern: over 60 multiple-choice items and 11–13 dictations each.
+- From lesson 21 onward, sampled lessons commonly contain 13–15 dictation items, one flashcard set, one memory set, one matching set, a small number of ordering/writing items, and only 3 multiple-choice items.
+- The sampled lesson records have no `dialogues` array content despite dialogue-first goals.
+- The lesson topics already form a useful progression: biography and habits; past narration; housing/work/study; future and advice; health and everyday services; subjunctive, opinions and debate; technology/ecology; agreements and conflict; administration, banking and news; relationships, culture, Spain-specific colloquialisms and vosotros; formal correspondence, complaints and DELE practice.
+
+## Pedagogical direction
+Replace volume-for-volume repetition with a smaller number of purposeful, varied tasks. Each lesson should normally include:
+1. A short communicative situation and a clear real-world outcome.
+2. Contextual vocabulary in useful chunks, not isolated word drilling.
+3. A natural dialogue or listening text with comprehension checks.
+4. One focused language point taught through examples and immediate use.
+5. Controlled practice with meaningful variation (not repeated copies of the same prompt).
+6. A reconstruction, response-selection, or information-gap task.
+7. A substantial speaking task with a typed alternative.
+8. A short written transfer task where appropriate.
+9. Brief feedback/explanations for likely errors and a retrieval/review task.
+
+Use games (memory, matching, word search/letter soup) selectively as reinforcement, not as the bulk of a lesson. Ensure tasks test different skills and do not merely repeat the same vocabulary-answer pairs.
+
+## Content quality checks
+- Natural contemporary Spanish from Spain; use `vosotros` consistently where the context calls for it.
+- Avoid accidentally introducing Latin-American-only forms or vocabulary into this course.
+- Check CEFR B1 appropriateness, progression, answer keys, distractors, accents, punctuation, and Russian translations.
+- Listening/speech tasks must have meaningful prompts and usable stimuli; do not label a text-only item as listening.
+- Accept reasonable variants in free responses where the renderer supports them.
+- Preserve stable exercise identities or provide an explicit migration strategy before changing task indices, so saved answers are not silently attached to different questions.
+
+## Safe implementation sequence
+1. Inspect the exact package schema and renderer validation rules.
+2. Export the current 60-lesson package read-only and retain it as a baseline.
+3. Map all lesson content and exercise identity before editing.
+4. Rework a small pilot block first (lessons 1–3), validate the package locally/against tests, and inspect the Preview deployment.
+5. Compare the pilot against the baseline for lesson numbering, task IDs, renderer compatibility, progress and resume behavior.
+6. Extend the same reviewed pattern to lessons 4–60 in thematic batches.
+7. Keep all database writes out of production. A future content import must target an isolated test database or remain a downloadable draft package until a safe target is available.
+8. Do not merge or deploy content changes to production without explicit approval.
+
+## Acceptance criteria
+- Exactly 60 lessons; day numbers remain 1–60.
+- Every lesson validates as `mova-universal-v1`.
+- No unintended change to course identity, language, level, or published status.
+- Meaningful balance of listening, reading, dialogue, speaking, writing, and focused practice.
+- No mechanical repetition masquerading as lesson length.
+- Student progress and saved work are not corrupted by changed task identities.
+- Preview build and relevant automated tests pass.
