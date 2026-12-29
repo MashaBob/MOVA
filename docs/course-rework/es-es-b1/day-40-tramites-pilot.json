@@ -59,97 +59,151 @@
     [
       [
         "¿Cómo se solicita el certificado?",
-        null
+        ""
       ],
       [
-        "Se pide cita previa y se presenta la documentación.",
-        null
+        "Primero hay que comprobar los requisitos, pedir cita previa si es necesaria y presentar la documentación.",
+        ""
       ],
       [
-        "¿Qué ocurre si falta un papel?",
-        null
+        "¿Qué ocurre si falta algún documento?",
+        ""
       ],
       [
-        "Se comunica al solicitante para que complete la solicitud.",
-        null
+        "Normalmente se comunica a la persona solicitante para que complete la solicitud dentro del plazo indicado.",
+        ""
+      ],
+      [
+        "¿Puedo presentar los documentos por internet?",
+        ""
+      ],
+      [
+        "Depende del trámite. La sede electrónica explica qué formatos y sistemas de identificación acepta.",
+        ""
+      ],
+      [
+        "¿Cómo sé si la solicitud se ha registrado correctamente?",
+        ""
+      ],
+      [
+        "Debes guardar el justificante, porque suele incluir la fecha y el número de expediente.",
+        ""
+      ],
+      [
+        "¿Y si no recibo ninguna confirmación?",
+        ""
+      ],
+      [
+        "Consulta el estado en el canal oficial o ponte en contacto con la oficina correspondiente.",
+        ""
+      ],
+      [
+        "Entonces es importante conservar cada notificación.",
+        ""
+      ],
+      [
+        "Sí. Así podrás demostrar cuándo presentaste la documentación y qué respuesta recibiste.",
+        ""
       ]
     ],
     [
       [
         "¿Necesito pedir cita para presentar la solicitud?",
-        "Мне нужно записаться, чтобы подать заявление?"
+        ""
       ],
       [
-        "Sí, debe solicitarla a través de la página oficial.",
-        "Да, вам нужно записаться через официальный сайт."
+        "Sí, en este caso debe solicitarla a través de la página oficial.",
+        ""
       ],
       [
         "¿Qué documentos tengo que llevar?",
-        "Какие документы нужно принести?"
+        ""
       ],
       [
-        "Un documento de identidad vigente y el formulario completo.",
-        "Действующий документ, удостоверяющий личность, и заполненную форму."
+        "Un documento de identidad vigente y el formulario completo, además de los justificantes indicados.",
+        ""
       ],
       [
-        "¿Me darán un justificante?",
-        "Мне выдадут подтверждение?"
+        "¿Me darán un comprobante al entregar todo?",
+        ""
       ],
       [
         "Sí, guárdelo porque incluye el número de expediente.",
-        "Да, сохраните его, потому что там указан номер дела."
+        ""
+      ],
+      [
+        "¿Cuánto tardarán en resolverlo?",
+        ""
+      ],
+      [
+        "El plazo depende del procedimiento y aparece en la información oficial.",
+        ""
+      ],
+      [
+        "¿Puedo consultar el estado por internet?",
+        ""
+      ],
+      [
+        "Sí, normalmente necesitará el número de expediente y un sistema de identificación válido.",
+        ""
+      ],
+      [
+        "¿Y si cambia mi dirección durante el proceso?",
+        ""
+      ],
+      [
+        "Debe comunicarlo por el canal indicado para recibir las notificaciones correctamente.",
+        ""
       ]
     ],
     [
       [
         "Me han enviado un correo diciendo que falta un documento.",
-        "Мне прислали письмо, что не хватает документа."
+        ""
       ],
       [
-        "¿Indica cómo puedes entregarlo?",
-        "Там указано, как его можно предоставить?"
+        "¿Indica cómo puedes entregarlo y cuál es el plazo?",
+        ""
       ],
       [
-        "Sí, puedo adjuntarlo en la sede electrónica.",
-        "Да, я могу приложить его на электронном портале."
+        "Sí, puedo adjuntarlo en la sede electrónica antes del viernes.",
+        ""
       ],
       [
-        "Comprueba el formato y el plazo antes de enviarlo.",
-        "Проверь формат и срок перед отправкой."
+        "Comprueba el formato y que el archivo se pueda abrir antes de enviarlo.",
+        ""
       ],
       [
         "¿Tengo que pedir otra cita?",
-        "Мне нужно записываться ещё раз?"
+        ""
       ],
       [
-        "Si el aviso no lo especifica, consulta con la oficina.",
-        "Если в уведомлении это не указано, уточни в учреждении."
-      ]
-    ],
-    [
-      [
-        "No entiendo esta parte del formulario.",
-        "Я не понимаю эту часть формы."
+        "Si el aviso no lo especifica, consulta con la oficina antes de desplazarte.",
+        ""
       ],
       [
-        "Podemos leer las instrucciones y buscar un ejemplo oficial.",
-        "Можем прочитать инструкции и найти официальный пример."
+        "No entiendo una parte del formulario. ¿Puedo dejarla en blanco?",
+        ""
       ],
       [
-        "¿Puedo dejar el apartado en blanco?",
-        "Можно оставить этот раздел пустым?"
+        "No lo hagas sin confirmarlo; podría retrasar el trámite o provocar que lo rechacen.",
+        ""
       ],
       [
-        "No lo hagas sin confirmarlo; podría retrasar el trámite.",
-        "Не делай этого без подтверждения; это может задержать процедуру."
+        "Voy a leer las instrucciones y buscar un ejemplo oficial.",
+        ""
       ],
       [
-        "Voy a preguntar antes de presentar la solicitud.",
-        "Я спрошу, прежде чем подавать заявление."
+        "Buena idea. Evita utilizar modelos antiguos o páginas que no sean oficiales.",
+        ""
       ],
       [
-        "Es lo mejor para evitar errores.",
-        "Это лучший способ избежать ошибок."
+        "Después guardaré el justificante de la presentación.",
+        ""
+      ],
+      [
+        "Exacto. Así tendrás constancia de que has respondido dentro del plazo.",
+        ""
       ]
     ]
   ],
