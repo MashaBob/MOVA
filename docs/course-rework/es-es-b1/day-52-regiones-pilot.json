@@ -271,23 +271,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el primer testimonio. ¿Qué tuvieron en cuenta los viajeros al describir las regiones?",
       "options": [
-        "España presenta paisajes muy variados.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Combinar paisaje, economía, servicios y experiencias locales",
+        "Describir únicamente los monumentos",
+        "Suponer que todos los pueblos de una región son iguales"
       ],
-      "answer": "España presenta paisajes muy variados."
+      "answer": "Combinar paisaje, economía, servicios y experiencias locales",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una pareja decidió recorrer varias regiones de España durante sus vacaciones para conocer algo más que los destinos turísticos más conocidos. Empezaron por una comarca del norte, donde visitaron pequeños pueblos, caminaron por senderos y probaron platos preparados con productos locales. Les llamó la atención que, aunque las distancias entre localidades eran cortas, el paisaje y algunas costumbres cambiaban bastante de un valle a otro. Después viajaron hacia el interior y descubrieron ciudades con un patrimonio histórico muy distinto, además de zonas rurales donde la vida cotidiana dependía mucho de la temporada agrícola. En cada lugar preguntaban a los habitantes qué sitios recomendaban y qué cambios habían observado en los últimos años. Una mujer les explicó que el turismo había creado oportunidades de empleo, pero también había aumentado el precio de algunos alquileres. En otra localidad, un guía comentó que muchas personas jóvenes se marchaban por falta de trabajo estable, aunque algunas regresaban para desarrollar proyectos relacionados con la naturaleza y la gastronomía. Los viajeros comprendieron que describir una región no consiste solo en enumerar monumentos o paisajes. También hay que tener en cuenta la economía, los servicios, las formas de vida y las experiencias de quienes viven allí. Al comparar los lugares visitados, observaron que dos regiones podían compartir tradiciones culinarias y, al mismo tiempo, presentar diferencias importantes en el clima, la organización territorial o las oportunidades laborales. Al final del viaje prepararon una pequeña guía con recomendaciones prácticas y testimonios locales. Decidieron evitar generalizaciones y señalar que cada comarca tenía características propias, incluso dentro de una misma comunidad autónoma."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «comarca»?",
+      "prompt": "Escucha la presentación. ¿Cómo comparó el grupo los territorios?",
       "options": [
-        "район",
-        "побережье",
-        "внутренняя часть"
+        "Comparar con datos y testimonios, evitando tópicos",
+        "Establecer qué región es mejor",
+        "Ignorar las dificultades de cada territorio"
       ],
-      "answer": "район"
+      "answer": "Comparar con datos y testimonios, evitando tópicos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una biblioteca, un grupo de estudiantes preparó una presentación sobre la diversidad geográfica y cultural de España. Al principio, dividieron el trabajo por comunidades autónomas, pero pronto descubrieron que esa organización no explicaba todas las diferencias. Una estudiante señaló que algunas comarcas compartían más características con territorios vecinos que con otras zonas de su propia comunidad. Otro compañero propuso comparar el clima, la actividad económica y las formas de transporte, además de las fiestas y la gastronomía. Para evitar una descripción demasiado superficial, buscaron testimonios de personas que vivían en distintas localidades. Una agricultora explicó cómo la disponibilidad de agua influía en los cultivos y en la organización del trabajo. Un trabajador del sector turístico habló de la importancia de adaptar los servicios a las temporadas de mayor demanda. También encontraron ejemplos de pueblos que habían recuperado edificios antiguos para abrir espacios culturales y atraer nuevas iniciativas. Durante la presentación, el grupo explicó que no todas las regiones afrontaban los mismos retos. En algunas zonas, la falta de conexiones de transporte dificultaba el acceso a determinados servicios; en otras, la presión turística exigía medidas para proteger el entorno. La profesora les pidió que compararan sin establecer jerarquías ni reducir cada lugar a un tópico. Los estudiantes concluyeron que la diversidad regional se entiende mejor cuando se combinan datos generales con experiencias concretas. También destacaron que una descripción equilibrada debe reconocer tanto los recursos como las dificultades de cada territorio. El trabajo les permitió utilizar expresiones de contraste y matización para explicar semejanzas, diferencias y excepciones."
+      }
     },
     {
       "kind": "write",
