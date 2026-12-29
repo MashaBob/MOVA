@@ -47,6 +47,14 @@ function click(label,root=current()){
  check(btn,'Blocked or missing button '+label);
  btn.click();
 }
+async function clickWhenReady(label,root=current(),attempts=100){
+ for(let i=0;i<attempts;i++){
+  const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.disabled&&!n.closest('[hidden]'));
+  if(btn){btn.click();return}
+  await new Promise(resolve=>setTimeout(resolve,10));
+ }
+ check(false,'Timed out waiting for enabled button '+label);
+}
 const next=()=>click('Далее →',panel());
 async function enter(value){
  const input=current().querySelector('input');
@@ -83,7 +91,7 @@ async function run(){
  check(current().querySelector('h2').textContent==='ayer','Lost card position');
  rejectAnswer=true;next();await nextTick();
  click('Повторить сохранение');await nextTick();
- click('Повторить');
+ await clickWhenReady('Повторить');
  check(current().querySelector('h2').textContent==='hoy','Flashcard restart');
  next();next();await nextTick();
  check(count(0)===1,'Replay duplicated completion');
