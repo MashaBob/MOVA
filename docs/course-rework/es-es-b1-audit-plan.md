@@ -298,3 +298,21 @@ Se añadió `tests/es-es-b1-dialogue-depth.test.mjs`, que comprueba en los días
 El repositorio contiene `mova-tts.js` y `mova-spanish-audio.mjs`. El primero solicita audio al endpoint autenticado `mova-tts` y puede reproducir un MP3 generado por el servicio; si el endpoint no está disponible para una lengua no rusa, el código actual contempla una alternativa de síntesis del navegador. `mova-spanish-audio.mjs` solicita español con locale `es-MX`, por lo que no debe reutilizarse sin revisar la selección de voz y locale para este curso de España.
 
 No se ha generado ni conectado todavía un paquete de MP3 específico para los 60 diálogos B1. Próximos pasos: verificar qué locales/voices admite el endpoint, seleccionar una voz de español peninsular, generar los audios en un lote controlado, revisar pronunciación y velocidad, y enlazarlos a los estímulos de escucha sin cambiar los identificadores de ejercicios. Hasta completar esas pruebas, no se debe presentar el audio existente como ya validado para España.
+
+
+## Escucha y voz peninsular: primera corrección técnica (29 de diciembre de 2026)
+
+Se ampliaron los dos textos largos de comprensión auditiva de los días 01–10. Los veinte textos únicos quedan aproximadamente entre 258 y 384 palabras, y las preguntas existentes siguen apuntando al mismo contenido porque las ampliaciones se añadieron al final de cada texto sin cambiar sus identificadores ni las respuestas. Se verificaron también los días 11–25: cada uno contiene dos estímulos largos de escucha de al menos 250 palabras; los días 12 y 19 tenían un segundo texto ligeramente corto y se ampliaron.
+
+Se inspeccionó la Edge Function activa `mova-tts`. El servicio usa OpenAI `gpt-4o-mini-tts`, guarda MP3 en Storage y actualmente instruye explícitamente al modelo para hablar con acento mexicano cuando recibe español. Por tanto, enviar simplemente `es-ES` desde el navegador no bastaba: la instrucción del servidor habría seguido solicitando español mexicano.
+
+Cambios preparados en la rama de código:
+- `supabase/functions/mova-tts/index.ts`: copia versionada de la función activa con selección explícita de `es-ES`, pronunciación peninsular y distinción /θ/; mantiene `es-MX` como comportamiento separado. La clave de caché incluye las instrucciones de voz y se evita reutilizar la caché antigua mexicana para `es-ES`.
+- `mova-spanish-b1-audio.mjs`: funciones específicas del B1 para reproducir, preparar y descargar audio con locale `es-ES`.
+- `mova-spanish-audio.mjs`: conserva `es-MX` como valor predeterminado para no cambiar los cursos de español de México; admite un locale explícito.
+- `mova-tts.js`: el fallback del navegador prioriza una voz cuyo locale coincida exactamente antes de elegir cualquier voz del mismo idioma.
+- `tests/es-es-b1-audio-locale.test.mjs`: comprueba la separación de locales y la selección de voz.
+
+**No se desplegó la Edge Function ni se generaron MP3 de producción.** La función activa sigue en su versión 17; el archivo versionado de la rama es una propuesta revisable, no un cambio en vivo. Antes de desplegar hay que revisar el diff, ejecutar pruebas de audio con una cuenta autorizada, comprobar que el proveedor produce realmente acento peninsular y verificar los MP3 resultantes. No se deben regenerar ni sobrescribir audios compartidos de los cursos mexicanos.
+
+La comprobación de longitud de escucha está completa para los días 01–25. Queda auditar 26–60, comprobar que cada texto tiene preguntas suficientes de comprensión global, detalle e inferencia, y validar reproducción real en navegador. Los textos largos y la generación TTS no se consideran audio funcional validado hasta escuchar los MP3.
