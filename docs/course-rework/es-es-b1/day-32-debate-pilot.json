@@ -73,6 +73,84 @@
         "Un modelo híbrido, siempre que las tareas lo permitan.",
         null
       ]
+    ],
+    [
+      [
+        "¿Defiendes el teletrabajo todos los días?",
+        "Ты выступаешь за удалённую работу каждый день?"
+      ],
+      [
+        "No del todo. Por un lado ahorra tiempo; por otro, puede aislar.",
+        "Не совсем. С одной стороны, экономит время, с другой — может изолировать."
+      ],
+      [
+        "¿Qué solución propones?",
+        "Какое решение ты предлагаешь?"
+      ],
+      [
+        "Un modelo híbrido, siempre que las tareas lo permitan.",
+        "Гибридную модель, если только задачи это позволяют."
+      ],
+      [
+        "¿Cómo responderías a quienes prefieren la oficina?",
+        "Что бы ты ответил(а) тем, кто предпочитает офис?"
+      ],
+      [
+        "Que la coordinación presencial también puede planificarse.",
+        "Что личное взаимодействие тоже можно планировать."
+      ]
+    ],
+    [
+      [
+        "Tu argumento no tiene en cuenta el coste.",
+        "Твой аргумент не учитывает стоимость."
+      ],
+      [
+        "Es verdad, pero podemos comparar el coste inicial con el ahorro posterior.",
+        "Верно, но можно сравнить первоначальные затраты с последующей экономией."
+      ],
+      [
+        "¿Tienes datos que lo confirmen?",
+        "У тебя есть данные, которые это подтверждают?"
+      ],
+      [
+        "He encontrado un informe, aunque habría que revisar su metodología.",
+        "Я нашёл(ла) отчёт, хотя нужно проверить его методологию."
+      ],
+      [
+        "Entonces no deberíamos presentarlo como una prueba definitiva.",
+        "Тогда не стоит представлять его как окончательное доказательство."
+      ],
+      [
+        "De acuerdo; lo mencionaré como una referencia.",
+        "Согласен(на); упомяну его как ориентир."
+      ]
+    ],
+    [
+      [
+        "¿Cuál es la conclusión de vuestro debate?",
+        "Каков вывод ваших дебатов?"
+      ],
+      [
+        "No hay una respuesta única para todos los casos.",
+        "Нет единого ответа для всех случаев."
+      ],
+      [
+        "¿Qué punto compartís?",
+        "С каким пунктом вы оба согласны?"
+      ],
+      [
+        "Que las decisiones deben basarse en necesidades y datos.",
+        "Что решения должны основываться на потребностях и данных."
+      ],
+      [
+        "¿Y qué sigue siendo discutible?",
+        "А что остаётся спорным?"
+      ],
+      [
+        "La proporción entre autonomía y trabajo presencial.",
+        "Соотношение самостоятельности и работы в офисе."
+      ]
     ]
   ],
   "nika": {
@@ -174,6 +252,70 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué caracteriza un debate útil?",
+      "options": [
+        "Escuchar, presentar razones y responder a objeciones",
+        "Tomar una decisión sin comprobar la información",
+        "Evitar explicar los motivos de la propuesta"
+      ],
+      "answer": "Escuchar, presentar razones y responder a objeciones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un debate no consiste simplemente en hablar por turnos ni en repetir opiniones con más energía. Para que sea útil, cada participante necesita presentar una postura, ofrecer argumentos y responder a las ideas de los demás. Antes de intervenir, conviene definir la cuestión principal y distinguir los argumentos a favor de los argumentos en contra. Un ejemplo concreto puede aclarar una idea, pero no siempre demuestra que una situación sea general. Por eso es importante valorar la calidad de las pruebas y reconocer sus límites. Durante el debate, escuchar permite responder al argumento real y no a una versión exagerada de lo que ha dicho otra persona. Si no estamos de acuerdo, podemos señalar el punto exacto y explicar por qué. También podemos matizar nuestra posición: quizá apoyamos una medida, pero solo si se cumplen determinadas condiciones. Las expresiones de contraste, causa y consecuencia ayudan a organizar el discurso. Por ejemplo, «aunque reconozco esa ventaja, considero que...» permite mostrar que hemos entendido la objeción. Una buena intervención no necesita ser muy larga; necesita ser clara y estar bien estructurada. Al final, el objetivo puede ser llegar a una conclusión compartida o identificar los aspectos en los que continúa el desacuerdo. En ambos casos, resumir los argumentos principales demuestra que hemos seguido la conversación. Un debate respetuoso no elimina las diferencias, pero ayuda a examinarlas con más precisión. Además, enseña a cambiar de opinión cuando las pruebas lo justifican, sin confundir flexibilidad con falta de criterio."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Por qué conviene valorar los límites de las pruebas?",
+      "options": [
+        "Escuchar, presentar razones y responder a objeciones",
+        "Tomar una decisión sin comprobar la información",
+        "Evitar explicar los motivos de la propuesta"
+      ],
+      "answer": "Escuchar, presentar razones y responder a objeciones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un debate no consiste simplemente en hablar por turnos ni en repetir opiniones con más energía. Para que sea útil, cada participante necesita presentar una postura, ofrecer argumentos y responder a las ideas de los demás. Antes de intervenir, conviene definir la cuestión principal y distinguir los argumentos a favor de los argumentos en contra. Un ejemplo concreto puede aclarar una idea, pero no siempre demuestra que una situación sea general. Por eso es importante valorar la calidad de las pruebas y reconocer sus límites. Durante el debate, escuchar permite responder al argumento real y no a una versión exagerada de lo que ha dicho otra persona. Si no estamos de acuerdo, podemos señalar el punto exacto y explicar por qué. También podemos matizar nuestra posición: quizá apoyamos una medida, pero solo si se cumplen determinadas condiciones. Las expresiones de contraste, causa y consecuencia ayudan a organizar el discurso. Por ejemplo, «aunque reconozco esa ventaja, considero que...» permite mostrar que hemos entendido la objeción. Una buena intervención no necesita ser muy larga; necesita ser clara y estar bien estructurada. Al final, el objetivo puede ser llegar a una conclusión compartida o identificar los aspectos en los que continúa el desacuerdo. En ambos casos, resumir los argumentos principales demuestra que hemos seguido la conversación. Un debate respetuoso no elimina las diferencias, pero ayuda a examinarlas con más precisión. Además, enseña a cambiar de opinión cuando las pruebas lo justifican, sin confundir flexibilidad con falta de criterio."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué pidió la profesora a los equipos?",
+      "options": [
+        "Escuchar, presentar razones y responder a objeciones",
+        "Tomar una decisión sin comprobar la información",
+        "Evitar explicar los motivos de la propuesta"
+      ],
+      "answer": "Escuchar, presentar razones y responder a objeciones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una clase se organizó un debate sobre si las universidades deberían ofrecer más asignaturas a distancia. Un grupo defendió que esta modalidad facilita el acceso a estudiantes que trabajan o viven lejos. Otro señaló que algunas materias necesitan laboratorios, prácticas y contacto frecuente con profesores. Al comienzo, cada equipo presentó ejemplos que apoyaban su postura, pero varias afirmaciones se basaban en experiencias personales. La profesora pidió que separaran los testimonios de los datos generales y que comprobaran las fuentes de sus cifras. Después, los participantes reformularon sus argumentos. Quienes apoyaban la enseñanza en línea reconocieron que no todas las asignaturas podían impartirse de la misma manera. Quienes preferían las clases presenciales admitieron que los recursos digitales podían ampliar las oportunidades de aprendizaje. La discusión se centró entonces en qué actividades requerían presencia física y cuáles podían realizarse a distancia sin perder calidad. Como conclusión provisional, propusieron un modelo flexible con prácticas presenciales, tutorías y materiales digitales. No todos estuvieron de acuerdo con la proporción exacta, pero sí con la necesidad de evaluar los resultados. La actividad permitió comprobar que un contraargumento no tiene por qué ser un ataque personal. Puede señalar una limitación importante y ayudar a mejorar una propuesta. También mostró que citar una fuente no basta: es necesario explicar qué demuestra y qué no demuestra. Al terminar, cada estudiante escribió una breve reflexión sobre el argumento que más le había hecho reconsiderar su postura. El ejercicio convirtió el desacuerdo en una forma de aprendizaje y no en una competición."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué aprendieron los estudiantes sobre los contraargumentos?",
+      "options": [
+        "Escuchar, presentar razones y responder a objeciones",
+        "Tomar una decisión sin comprobar la información",
+        "Evitar explicar los motivos de la propuesta"
+      ],
+      "answer": "Escuchar, presentar razones y responder a objeciones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una clase se organizó un debate sobre si las universidades deberían ofrecer más asignaturas a distancia. Un grupo defendió que esta modalidad facilita el acceso a estudiantes que trabajan o viven lejos. Otro señaló que algunas materias necesitan laboratorios, prácticas y contacto frecuente con profesores. Al comienzo, cada equipo presentó ejemplos que apoyaban su postura, pero varias afirmaciones se basaban en experiencias personales. La profesora pidió que separaran los testimonios de los datos generales y que comprobaran las fuentes de sus cifras. Después, los participantes reformularon sus argumentos. Quienes apoyaban la enseñanza en línea reconocieron que no todas las asignaturas podían impartirse de la misma manera. Quienes preferían las clases presenciales admitieron que los recursos digitales podían ampliar las oportunidades de aprendizaje. La discusión se centró entonces en qué actividades requerían presencia física y cuáles podían realizarse a distancia sin perder calidad. Como conclusión provisional, propusieron un modelo flexible con prácticas presenciales, tutorías y materiales digitales. No todos estuvieron de acuerdo con la proporción exacta, pero sí con la necesidad de evaluar los resultados. La actividad permitió comprobar que un contraargumento no tiene por qué ser un ataque personal. Puede señalar una limitación importante y ayudar a mejorar una propuesta. También mostró que citar una fuente no basta: es necesario explicar qué demuestra y qué no demuestra. Al terminar, cada estudiante escribió una breve reflexión sobre el argumento que más le había hecho reconsiderar su postura. El ejercicio convirtió el desacuerdo en una forma de aprendizaje y no en una competición."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre debate. Presenta tu postura, justifica tus ideas y considera al menos una perspectiva diferente."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre debate. Expón argumentos, responde a una posible objeción y formula una conclusión."
     }
   ],
   "layout": [
@@ -189,11 +331,20 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
     "Preserve production lesson data and student progress.",
-    "Validate in isolated preview; browser QA required before release."
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
   ]
 }
