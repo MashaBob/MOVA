@@ -66,98 +66,152 @@
   "dialogues": [
     [
       [
-        "¿Me explicas cómo haces la salsa?",
-        "Не объяснишь, как ты готовишь соус?"
+        "¿Me explicas cómo haces la salsa para la pasta?",
+        ""
       ],
       [
-        "Claro. Primero pico las verduras y luego las sofrío.",
-        "Конечно. Сначала нарезаю овощи, потом обжариваю."
+        "Claro. Primero pico las verduras y luego las sofrío a fuego medio.",
+        ""
       ],
       [
-        "¿Y cuándo añades las especias?",
-        "А когда добавляешь специи?"
+        "¿Cuándo añades las especias?",
+        ""
       ],
       [
-        "Se las añado al final para que no pierdan aroma.",
-        "Добавляю их в конце, чтобы они не потеряли аромат."
+        "Al final, para que conserven mejor el aroma.",
+        ""
+      ],
+      [
+        "¿Y cómo consigues que quede más espesa?",
+        ""
+      ],
+      [
+        "La dejo reducir unos minutos, sin subir demasiado el fuego.",
+        ""
+      ],
+      [
+        "¿Puedo utilizar verduras congeladas?",
+        ""
+      ],
+      [
+        "Sí, aunque quizá tengas que ajustar el tiempo para que se evapore el agua.",
+        ""
+      ],
+      [
+        "¿La preparas con antelación?",
+        ""
+      ],
+      [
+        "A veces. La guardo en un recipiente cerrado y la enfrío antes de meterla en la nevera.",
+        ""
+      ],
+      [
+        "Entonces puedo hacerla por la mañana.",
+        ""
+      ],
+      [
+        "Sí, pero comprueba que se haya conservado correctamente antes de servirla.",
+        ""
       ]
     ],
     [
       [
         "¿Cómo consigues que el arroz quede suelto?",
-        "Как сделать, чтобы рис получился рассыпчатым?"
+        ""
       ],
       [
-        "Primero lo enjuago y después respeto la proporción de agua indicada.",
-        "Сначала промываю его, а потом соблюдаю указанное количество воды."
+        "Primero lo enjuago y después respeto la proporción de agua indicada en la receta.",
+        ""
       ],
       [
         "¿Lo remueves mientras se cocina?",
-        "Ты перемешиваешь его во время приготовления?"
+        ""
       ],
       [
-        "No demasiado; lo dejo a fuego bajo y tapado.",
-        "Не слишком часто; оставляю на слабом огне под крышкой."
+        "No demasiado. Lo dejo a fuego bajo y tapado para que se haga de manera uniforme.",
+        ""
       ],
       [
-        "¿Y al final?",
-        "А в конце?"
+        "¿Y si se queda duro?",
+        ""
       ],
       [
-        "Lo dejo reposar unos minutos antes de servirlo.",
-        "Перед подачей даю ему постоять несколько минут."
+        "Compruebo si necesita un poco más de líquido y lo dejo unos minutos adicionales.",
+        ""
+      ],
+      [
+        "¿Lo dejas reposar antes de servirlo?",
+        ""
+      ],
+      [
+        "Sí, unos minutos. Así termina de asentarse la textura.",
+        ""
+      ],
+      [
+        "A mí siempre se me pega al fondo.",
+        ""
+      ],
+      [
+        "Quizá el fuego está demasiado alto o la cazuela no distribuye bien el calor.",
+        ""
+      ],
+      [
+        "Voy a probar con menos temperatura.",
+        ""
+      ],
+      [
+        "Buena idea. Toma nota de las cantidades para poder repetir el resultado.",
+        ""
       ]
     ],
     [
       [
-        "La receta dice que hay que hornear la masa.",
-        "В рецепте сказано, что тесто нужно выпекать."
+        "La receta dice que hay que hornear la masa a ciento ochenta grados.",
+        ""
       ],
       [
-        "¿A qué temperatura?",
-        "При какой температуре?"
+        "Mi horno calienta bastante, así que comprobaría el punto antes del tiempo indicado.",
+        ""
       ],
       [
-        "A ciento ochenta grados, pero mi horno calienta mucho.",
-        "При ста восьмидесяти градусах, но моя духовка сильно нагревается."
+        "¿Puedo sustituir la mantequilla por aceite?",
+        ""
       ],
       [
-        "Entonces comprueba el punto antes del tiempo indicado.",
-        "Тогда проверь готовность раньше указанного времени."
+        "Depende de la textura que quieras conseguir; el resultado puede cambiar.",
+        ""
       ],
       [
-        "¿Puedo sustituir la mantequilla?",
-        "Можно заменить сливочное масло?"
+        "¿Y si no tengo todos los ingredientes?",
+        ""
       ],
       [
-        "Depende de la textura que quieras conseguir; conviene probar una pequeña cantidad.",
-        "Зависит от желаемой текстуры; лучше сначала попробовать небольшое количество."
-      ]
-    ],
-    [
-      [
-        "¿Qué vamos a preparar para la cena?",
-        "Что будем готовить на ужин?"
+        "Podemos buscar una sustitución que cumpla una función parecida, pero no siempre sirve cualquier producto.",
+        ""
       ],
       [
-        "Una ensalada templada y una sopa de verduras.",
-        "Тёплый салат и овощной суп."
+        "La masa me ha quedado demasiado líquida.",
+        ""
       ],
       [
-        "¿Has comprobado si tenemos todos los ingredientes?",
-        "Ты проверил(а), все ли ингредиенты у нас есть?"
+        "Quizá has añadido más líquido del necesario. Incorpora el ingrediente seco poco a poco.",
+        ""
       ],
       [
-        "Nos falta caldo, así que podemos prepararlo con verduras.",
-        "Нам не хватает бульона, поэтому можем приготовить его из овощей."
+        "¿Cómo sé cuándo está lista?",
+        ""
       ],
       [
-        "¿Cuánto tardaremos?",
-        "Сколько времени это займёт?"
+        "Sigue las señales de la receta y comprueba el centro sin abrir el horno constantemente.",
+        ""
       ],
       [
-        "Si cortamos todo antes, terminaremos más rápido.",
-        "Если заранее всё нарежем, закончим быстрее."
+        "Voy a apuntar los cambios para la próxima vez.",
+        ""
+      ],
+      [
+        "Perfecto. Así podrás ajustar la receta con más precisión.",
+        ""
       ]
     ]
   ],
