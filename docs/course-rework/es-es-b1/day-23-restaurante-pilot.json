@@ -67,151 +67,151 @@
     [
       [
         "Buenas tardes, tenemos una reserva para dos personas a nombre de Elena.",
-        ""
+        "Добрый вечер, у нас забронирован столик на двоих на имя Елены."
       ],
       [
         "Perfecto. ¿Prefieren la terraza o el salón?",
-        ""
+        "Отлично. Вы предпочитаете террасу или зал?"
       ],
       [
         "El salón, si es posible, porque hace fresco.",
-        ""
+        "Зал, если возможно, потому что прохладно."
       ],
       [
         "Por supuesto. Les acompaño a la mesa. ¿Tienen alguna preferencia especial?",
-        ""
+        "Конечно. Я провожу вас к столику. Есть ли у вас особые пожелания?"
       ],
       [
         "Quisiéramos una mesa tranquila, si queda alguna disponible.",
-        ""
+        "Мы хотели бы сесть в тихом месте, если есть свободный столик."
       ],
       [
         "Voy a comprobarlo. Esta mesa está un poco apartada de la entrada.",
-        ""
+        "Сейчас проверю. Этот столик находится немного в стороне от входа."
       ],
       [
         "Nos viene muy bien, gracias.",
-        ""
+        "Нам отлично подходит, спасибо."
       ],
       [
         "Aquí tienen la carta. Enseguida vuelvo para tomar nota.",
-        ""
+        "Вот меню. Я скоро вернусь, чтобы принять заказ."
       ],
       [
         "¿Podría explicarnos qué platos son de temporada?",
-        ""
+        "Не могли бы вы объяснить, какие блюда сейчас сезонные?"
       ],
       [
         "Claro. Se lo indico y también puedo consultar cualquier ingrediente que les preocupe.",
-        ""
+        "Конечно. Я вам покажу, а также могу уточнить любые ингредиенты, которые вас беспокоят."
       ],
       [
         "Perfecto, queremos elegir con calma.",
-        ""
+        "Отлично, мы хотим спокойно выбрать."
       ],
       [
         "Por supuesto. Tómense el tiempo que necesiten.",
-        ""
+        "Разумеется. Не торопитесь."
       ]
     ],
     [
       [
         "Perdone, nos falta una ensalada y el segundo plato ha llegado frío.",
-        ""
+        "Извините, нам не принесли салат, а второе блюдо подали холодным."
       ],
       [
         "Lo siento mucho. Voy a comprobar qué ha ocurrido en cocina.",
-        ""
+        "Мне очень жаль. Я выясню на кухне, что произошло."
       ],
       [
         "Además, habíamos pedido el plato sin frutos secos. ¿Podrían confirmarlo?",
-        ""
+        "Кроме того, мы просили приготовить блюдо без орехов. Не могли бы вы это подтвердить?"
       ],
       [
         "Por supuesto. No lo consuman todavía; voy a verificar los ingredientes con el equipo de cocina.",
-        ""
+        "Конечно. Пока не ешьте его; я проверю ингредиенты вместе с кухонной командой."
       ],
       [
         "Preferimos que preparen otro si existe alguna duda.",
-        ""
+        "Мы предпочли бы, чтобы приготовили другое блюдо, если есть хоть какие-то сомнения."
       ],
       [
         "Lo entiendo. Consultaré la ficha del plato y les ofreceré una alternativa segura.",
-        ""
+        "Понимаю. Я уточню состав блюда и предложу вам безопасную альтернативу."
       ],
       [
         "¿Cuánto tardará?",
-        ""
+        "Сколько это займёт времени?"
       ],
       [
         "Le informaré en cuanto cocina confirme el tiempo de preparación.",
-        ""
+        "Я сообщу вам, как только кухня подтвердит время приготовления."
       ],
       [
         "Gracias por tomárselo en serio.",
-        ""
+        "Спасибо, что отнеслись к этому серьёзно."
       ],
       [
         "Por supuesto. Es importante comprobar cualquier posible alergia o intolerancia.",
-        ""
+        "Разумеется. Важно проверять любые возможные аллергии и непереносимости."
       ],
       [
         "¿Podría avisarnos cuando esté listo?",
-        ""
+        "Не могли бы вы сообщить нам, когда блюдо будет готово?"
       ],
       [
         "Claro. Mientras tanto, retiraré el plato y hablaré con el encargado.",
-        ""
+        "Конечно. А пока я уберу тарелку и поговорю с администратором."
       ]
     ],
     [
       [
         "¿Podría explicarme qué lleva este plato?",
-        ""
+        "Не могли бы вы объяснить, что входит в состав этого блюда?"
       ],
       [
         "Lleva verduras asadas, queso y una salsa de hierbas.",
-        ""
+        "Оно приготовлено из запечённых овощей, сыра и соуса с травами."
       ],
       [
         "¿Se puede servir sin queso?",
-        ""
+        "Можно подать его без сыра?"
       ],
       [
         "Sí, podemos adaptarlo. ¿Hay alguna alergia que debamos conocer?",
-        ""
+        "Да, мы можем изменить состав. Есть ли у вас аллергия, о которой нам следует знать?"
       ],
       [
         "Sí, prefiero que lo comprueben con cocina antes de confirmar el pedido.",
-        ""
+        "Да, я предпочитаю, чтобы вы проверили это с кухней, прежде чем подтверждать заказ."
       ],
       [
         "Claro. Consultaré los ingredientes y los posibles contactos entre alimentos.",
-        ""
+        "Конечно. Я уточню ингредиенты и возможные контакты между продуктами."
       ],
       [
         "¿La guarnición también se puede cambiar?",
-        ""
+        "Гарнир тоже можно заменить?"
       ],
       [
         "Podemos ofrecerle otra opción, según lo que haya disponible hoy.",
-        ""
+        "Мы можем предложить другой вариант в зависимости от того, что сегодня есть в наличии."
       ],
       [
         "Perfecto. ¿Podría recomendarme algo que no sea muy picante?",
-        ""
+        "Отлично. Не могли бы вы порекомендовать что-нибудь не очень острое?"
       ],
       [
         "Le sugeriría el pescado al horno; la salsa se sirve aparte.",
-        ""
+        "Я бы посоветовал запечённую рыбу; соус подаётся отдельно."
       ],
       [
         "Entonces me quedo con ese plato.",
-        ""
+        "Тогда я возьму это блюдо."
       ],
       [
         "Muy bien. Confirmo la comanda con cocina y vuelvo enseguida.",
-        ""
+        "Хорошо. Я подтвержу заказ с кухней и скоро вернусь."
       ]
     ]
   ],
