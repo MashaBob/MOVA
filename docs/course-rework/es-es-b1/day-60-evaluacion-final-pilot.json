@@ -267,23 +267,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el primer testimonio. ¿Qué hicieron los estudiantes para conocer las necesidades?",
       "options": [
-        "El año pasado me mudé a una ciudad nueva y al principio me costaba comunicarme.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Escuchar a los vecinos, seleccionar propuestas y explicar los resultados",
+        "Elegir una propuesta sin consultar a nadie",
+        "Afirmar que todos tenían la misma prioridad"
       ],
-      "answer": "El año pasado me mudé a una ciudad nueva y al principio me costaba comunicarme."
+      "answer": "Escuchar a los vecinos, seleccionar propuestas y explicar los resultados",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante el último trimestre, un grupo de estudiantes ha participado en un proyecto para mejorar la comunicación entre los vecinos de su distrito. Al principio, cada persona tenía una idea distinta sobre los problemas más importantes. Algunos querían organizar actividades culturales, mientras que otros consideraban prioritario mejorar la limpieza y el transporte. Para conocer mejor la situación, el grupo preparó una encuesta y habló con comerciantes, familias y personas mayores. Los resultados mostraron que no existía una única preocupación: en unas calles faltaban espacios de encuentro y en otras había dificultades para acceder a determinados servicios. Los estudiantes decidieron seleccionar dos propuestas que pudieran desarrollarse con los recursos disponibles. La primera consistía en organizar un encuentro mensual en la biblioteca; la segunda, en elaborar un documento con incidencias relacionadas con la movilidad y enviarlo al ayuntamiento. Durante el trabajo tuvieron que negociar horarios, repartir tareas y revisar varias veces los textos que iban a publicar. También aprendieron a distinguir entre una información confirmada y una opinión personal. Al presentar los resultados, explicaron qué medidas habían funcionado, cuáles necesitaban más tiempo y qué aspectos no habían podido resolver. La profesora destacó que el progreso no se medía únicamente por el número de actividades realizadas, sino también por la capacidad de escuchar, argumentar y colaborar. El grupo reconoció que algunas decisiones habían sido difíciles, pero consideró que el proyecto les había permitido comunicarse con más claridad y comprender mejor las necesidades de otras personas. La experiencia reunió varias competencias: leer información, redactar propuestas, escuchar opiniones, expresar desacuerdos y llegar a acuerdos."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «progreso»?",
+      "prompt": "Escucha la evaluación de la empresa. ¿Qué acordó el equipo?",
       "options": [
-        "прогресс",
-        "цель",
-        "самостоятельность"
+        "Combinar datos, experiencias y revisión de medidas",
+        "Mantener todas las medidas sin evaluar",
+        "Evitar comunicar los resultados al equipo"
       ],
-      "answer": "прогресс"
+      "answer": "Combinar datos, experiencias y revisión de medidas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una empresa pequeña revisa cada año sus formas de trabajo para decidir qué procesos conviene mantener y cuáles necesitan cambios. En la última evaluación, el equipo detectó que los clientes recibían respuestas rápidas a las consultas sencillas, pero tenían que esperar demasiado cuando presentaban una reclamación compleja. También observaron que algunas instrucciones internas no estaban redactadas con suficiente claridad y que cada departamento utilizaba expresiones diferentes para explicar el mismo procedimiento. La responsable propuso crear modelos de respuesta, ofrecer una breve formación y establecer un plazo para revisar las incidencias pendientes. Un compañero estuvo de acuerdo, aunque recordó que las plantillas no debían impedir que cada caso se analizara de manera individual. Otra persona sugirió recoger comentarios de los clientes después de resolver cada reclamación. El equipo decidió probar las medidas durante dos meses y comparar los tiempos de respuesta, la cantidad de consultas repetidas y la valoración de los usuarios. En la reunión final, la responsable explicó que algunos indicadores habían mejorado, pero que todavía quedaban problemas relacionados con la coordinación entre departamentos. Por eso, propuso mantener las medidas útiles y revisar las que no habían dado el resultado esperado. La conversación mostró que evaluar un proceso exige interpretar datos, escuchar experiencias y justificar las decisiones. También requiere formular propuestas realistas, expresar reservas con respeto y explicar qué cambios se harán a continuación. Al terminar, el equipo acordó comunicar los resultados a toda la plantilla para que cada persona entendiera qué se había decidido y por qué. La evaluación no cerró el trabajo: sirvió como punto de partida para la siguiente mejora."
+      }
     },
     {
       "kind": "write",
