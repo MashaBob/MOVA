@@ -1,0 +1,190 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 58,
+  "title": "DELE: comprensión auditiva",
+  "format": "mova-universal-v1",
+  "purpose": "Captar la idea general y los detalles de mensajes orales.",
+  "goals": [
+    "Captar la idea general y los detalles de mensajes orales.",
+    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
+    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Primera escucha: identifica situación y tema. Segunda escucha: anota datos concretos, cifras y motivos. Distingue información confirmada de opiniones.",
+  "vocabulary": [
+    [
+      "aviso",
+      "объявление"
+    ],
+    [
+      "destino",
+      "пункт назначения"
+    ],
+    [
+      "andén",
+      "платформа"
+    ],
+    [
+      "detalle",
+      "деталь"
+    ],
+    [
+      "retraso",
+      "задержка"
+    ],
+    [
+      "megafonía",
+      "громкая связь"
+    ],
+    [
+      "locutor",
+      "диктор"
+    ],
+    [
+      "acento",
+      "акцент"
+    ],
+    [
+      "entonación",
+      "интонация"
+    ],
+    [
+      "captar",
+      "улавливать"
+    ]
+  ],
+  "reading": "Aviso por megafonía: «El tren con destino a Zaragoza, previsto para las diez y veinte, saldrá finalmente del andén cuatro con veinte minutos de retraso. Rogamos a los viajeros que comprueben la información en los paneles». El mensaje comunica destino, andén y duración de la demora.",
+  "dialogues": [
+    [
+      [
+        "¿A qué ciudad se dirige el tren?",
+        null
+      ],
+      [
+        "A Zaragoza.",
+        null
+      ],
+      [
+        "¿Desde qué andén saldrá y cuánto se retrasa?",
+        null
+      ],
+      [
+        "Desde el andén cuatro, con veinte minutos de retraso.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «DELE: comprensión auditiva». Explica tus ideas, utiliza el vocabulario del tema y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback sobre coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y utiliza vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "A",
+        "qué",
+        "ciudad",
+        "se",
+        "dirige",
+        "el",
+        "tren"
+      ],
+      "answer": "A qué ciudad se dirige el tren",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿A qué ciudad se dirige el tren?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "A",
+        "Zaragoza"
+      ],
+      "answer": "A Zaragoza",
+      "stimulus": {
+        "kind": "tts",
+        "value": "A Zaragoza."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué opción refleja la estructura de «Captar la idea general y los detalles de mensajes orales»?",
+      "options": [
+        "Primera escucha: identifica situación y tema. Segunda escucha: anota datos concretos, cifras y motivos. Distingue información confirmada de opiniones.",
+        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
+        "Evitar conectores y marcadores discursivos"
+      ],
+      "answer": "Primera escucha: identifica situación y tema. Segunda escucha: anota datos concretos, cifras y motivos. Distingue información confirmada de opiniones."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "options": [
+        "Aviso por megafonía: «El tren con destino a Zaragoza, previsto para las diez y veinte, saldrá finalmente del andén cuatro con veinte minutos de retraso.",
+        "La lectura trata un asunto completamente distinto.",
+        "El texto afirma lo contrario de su idea principal."
+      ],
+      "answer": "Aviso por megafonía: «El tren con destino a Zaragoza, previsto para las diez y veinte, saldrá finalmente del andén cuatro con veinte minutos de retraso."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «aviso»?",
+      "options": [
+        "объявление",
+        "пункт назначения",
+        "платформа"
+      ],
+      "answer": "объявление"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 80–100 palabras sobre «DELE: comprensión auditiva». Incluye una situación concreta, dos detalles y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «DELE: comprensión auditiva». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
+      "options": [
+        "Reformular la idea con otras palabras",
+        "Dejar de hablar sin explicar nada",
+        "Cambiar al tema sin relación"
+      ],
+      "answer": "Reformular la idea con otras palabras"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
+      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
