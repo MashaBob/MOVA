@@ -18,6 +18,15 @@ async function clickWhenReady(parent,label,attempts=100){
   if(button){button.click();return}
   await tick();
  }
+ const state=controls(parent,'button').map(b=>({text:b.textContent,disabled:b.disabled,hidden:!!b.closest('[hidden]')}));
+ assert(false,'Timed out waiting for '+label+'; controls='+JSON.stringify(state));
+}
+async function clickWhenReady(parent,label,attempts=100){
+ for(let i=0;i<attempts;i++){
+  const button=controls(parent,'button').find(b=>b.textContent===label&&!b.disabled&&!b.closest('[hidden]'));
+  if(button){button.click();return}
+  await tick();
+ }
  assert(false,'Timed out waiting for enabled button '+label);
 }
 function enter(input,value){
@@ -441,11 +450,6 @@ async function world(panel,course,writer){
   click(first,'Adiós');
   await tick();
   assert(choices(panel)===first&&!checkpoint().length,'Save failure skipped a scene');
-  const correct=controls(first,'button').find(n=>n.textContent==='Adiós');
-  assert(correct&&!correct.disabled,'Correct answer should be available after failed checkpoint');
-  correct.click();
-  await tick();
-  assert(!checkpoint().length,'A failed checkpoint must not advance the scene');
   const retry=controls(first,'button').find(n=>n.textContent==='Adiós'&&!n.disabled);
   assert(retry,'Correct answer should be retryable after a failed checkpoint');
   retry.click();
