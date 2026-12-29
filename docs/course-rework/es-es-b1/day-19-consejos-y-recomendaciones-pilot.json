@@ -1,0 +1,207 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 19,
+  "title": "Consejos y recomendaciones",
+  "format": "mova-universal-v1",
+  "purpose": "Dar consejos adecuados al contexto, suavizar sugerencias y comparar alternativas.",
+  "goals": [
+    "Usar yo que tú + condicional y te recomiendo que + subjuntivo.",
+    "Distinguir consejo directo, sugerencia y obligación.",
+    "Justificar una recomendación teniendo en cuenta a la otra persona."
+  ],
+  "grammar": "Para aconsejar de forma cercana: Yo que tú, hablaría con ella. Para una recomendación explícita: Te recomiendo que hables con ella (subjuntivo porque se recomienda una acción). También usamos deberías + infinitivo, convendría + infinitivo y lo mejor sería + infinitivo. La fuerza cambia: tienes que suena más obligatorio; quizá podrías es más suave. Adapta la fórmula a la relación y a la situación.",
+  "vocabulary": [
+    [
+      "agobiarse",
+      "переживать, быть перегруженным"
+    ],
+    [
+      "poner límites",
+      "устанавливать границы"
+    ],
+    [
+      "pedir una prórroga",
+      "попросить отсрочку"
+    ],
+    [
+      "tomarse un descanso",
+      "отдохнуть"
+    ],
+    [
+      "priorizar",
+      "расставить приоритеты"
+    ],
+    [
+      "tener en cuenta",
+      "учитывать"
+    ],
+    [
+      "plantear una alternativa",
+      "предложить альтернативу"
+    ],
+    [
+      "dar margen",
+      "дать время"
+    ],
+    [
+      "ser razonable",
+      "быть разумным"
+    ],
+    [
+      "convendría",
+      "стоило бы"
+    ],
+    [
+      "apoyar",
+      "поддержать"
+    ],
+    [
+      "llegar a un compromiso",
+      "прийти к компромиссу"
+    ]
+  ],
+  "reading": "A Nuria le han ofrecido coordinar un proyecto, pero ya tiene demasiadas tareas. Su compañero le aconseja que hable con su responsable antes de aceptar. También le sugiere que prepare una lista de prioridades y que proponga un plazo realista. Nuria reconoce que le cuesta poner límites, aunque sabe que no podrá hacerlo todo. Al final decide pedir una reunión y explicar qué recursos necesitaría.",
+  "dialogues": [
+    [
+      [
+        "Me han ofrecido coordinar otro proyecto, pero voy saturada.",
+        "Мне предложили координировать ещё один проект, но я перегружена."
+      ],
+      [
+        "Yo que tú, hablaría con tu responsable antes de aceptar.",
+        "На твоём месте я бы поговорил с руководителем, прежде чем соглашаться."
+      ],
+      [
+        "¿Crees que debería pedir más recursos?",
+        "Думаешь, мне стоит попросить больше ресурсов?"
+      ],
+      [
+        "Sí. Te recomiendo que expliques qué necesitas y que propongas un plazo realista.",
+        "Да. Советую объяснить, что тебе нужно, и предложить реалистичный срок."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "NIKA предлагает три ситуации: exceso de trabajo, desacuerdo con un amigo y preparación de un examen. Da dos consejos por situación, uno directo y otro diplomático, y explica por qué.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye el consejo.",
+      "words": [
+        "Yo",
+        "que",
+        "tú",
+        "hablaría",
+        "con",
+        "tu",
+        "responsable"
+      ],
+      "answer": "Yo que tú hablaría con tu responsable",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Yo que tú, hablaría con tu responsable."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la recomendación.",
+      "words": [
+        "Te",
+        "recomiendo",
+        "que",
+        "pidas",
+        "una",
+        "reunión"
+      ],
+      "answer": "Te recomiendo que pidas una reunión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Te recomiendo que pidas una reunión."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Te aconsejo que ___ con calma antes de decidir.",
+      "options": [
+        "lo pienses",
+        "lo piensas",
+        "pensarlo"
+      ],
+      "answer": "lo pienses"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Yo que tú, no ___ ese compromiso sin revisar la agenda.",
+      "options": [
+        "aceptaría",
+        "acepte",
+        "acepto"
+      ],
+      "answer": "aceptaría"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la sugerencia más diplomática?",
+      "options": [
+        "Quizá podrías comentárselo mañana.",
+        "Tienes que hacerlo ahora mismo.",
+        "Lo haces y punto."
+      ],
+      "answer": "Quizá podrías comentárselo mañana."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto: ¿Qué decide hacer Nuria?",
+      "options": [
+        "Pedir una reunión y explicar qué recursos necesita",
+        "Aceptar todas las tareas sin preguntar",
+        "Dejar el proyecto sin avisar"
+      ],
+      "answer": "Pedir una reunión y explicar qué recursos necesita"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras a un amigo que está agobiado por los estudios. Incluye tres recomendaciones con distintos grados de intensidad.",
+      "answer": "Respuesta libre: valorar registro, subjuntivo y variedad de fórmulas."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Representa con NIKA una conversación en la que aconsejas a alguien que quiere cambiar de trabajo. Pregunta primero por sus circunstancias y ofrece alternativas razonadas.",
+      "answer": "Respuesta personal. Valorar empatía, precisión y adecuación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: Sería mejor que vosotros ___ el problema cuanto antes.",
+      "options": [
+        "hablarais",
+        "hablaríais",
+        "habláis"
+      ],
+      "answer": "hablarais"
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
+  ]
+}
