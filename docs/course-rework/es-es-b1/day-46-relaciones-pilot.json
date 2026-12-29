@@ -174,14 +174,90 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase con subjuntivo.",
+      "words": [
+        "Me",
+        "gustaría",
+        "conocer",
+        "a",
+        "alguien",
+        "que",
+        "supiera",
+        "escuchar",
+        "sin",
+        "juzgar."
+      ],
+      "answer": "Me gustaría conocer a alguien que supiera escuchar sin juzgar.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me gustaría conocer a alguien que supiera escuchar sin juzgar."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué respuesta expresa un límite personal de forma respetuosa?",
+      "options": [
+        "Prefiero hablarlo cuando los dos estemos tranquilos y podamos escucharnos.",
+        "No vuelvas a mencionar el tema nunca.",
+        "Haz lo que quieras, me da igual."
+      ],
+      "answer": "Prefiero hablarlo cuando los dos estemos tranquilos y podamos escucharnos."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para expresar una condición en una relación.",
+      "words": [
+        "Aunque",
+        "tengamos",
+        "opiniones",
+        "distintas,",
+        "podemos",
+        "llegar",
+        "a",
+        "un",
+        "acuerdo",
+        "si",
+        "nos",
+        "escuchamos."
+      ],
+      "answer": "Aunque tengamos opiniones distintas, podemos llegar a un acuerdo si nos escuchamos.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque tengamos opiniones distintas, podemos llegar a un acuerdo si nos escuchamos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Buscas a una persona con una cualidad que todavía no sabes si tiene. ¿Qué opción es correcta?",
+      "options": [
+        "Busco a alguien que sea capaz de dialogar.",
+        "Busco a alguien que es capaz de dialogar.",
+        "Busco alguien que ser capaz dialogar."
+      ],
+      "answer": "Busco a alguien que sea capaz de dialogar."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–120 palabras sobre cómo resolver un desacuerdo entre dos personas. Incluye una propuesta, una concesión y una condición para llegar a un acuerdo.",
+      "answer": "Respuesta libre: valorar argumentación, conectores, subjuntivo e indicativo según el contexto y tono respetuoso."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase muestra una reformulación para evitar un malentendido?",
+      "options": [
+        "Lo que quiero decir es que necesito más tiempo para pensarlo, no que quiera terminar la conversación.",
+        "Eso ya lo sabes, no voy a repetirlo.",
+        "No importa lo que hayas entendido."
+      ],
+      "answer": "Lo que quiero decir es que necesito más tiempo para pensarlo, no que quiera terminar la conversación."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -189,6 +265,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
