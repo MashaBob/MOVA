@@ -93,6 +93,84 @@
         "Sí. Mi compañera ha investigado el tema y yo he buscado bibliografía.",
         "Да. Моя одногруппница исследовала тему, а я искал(а) литературу."
       ]
+    ],
+    [
+      [
+        "¿Has decidido qué asignaturas vas a elegir?",
+        "Ты решил(а), какие предметы будешь выбирать?"
+      ],
+      [
+        "Casi. Quiero combinar las materias obligatorias con un seminario de investigación.",
+        "Почти. Хочу совместить обязательные предметы с исследовательским семинаром."
+      ],
+      [
+        "¿No será demasiada carga?",
+        "Не будет ли слишком большая нагрузка?"
+      ],
+      [
+        "He revisado los horarios y creo que puedo organizarme si empiezo a preparar los trabajos pronto.",
+        "Я проверил(а) расписание и думаю, что справлюсь, если начну готовить работы заранее."
+      ],
+      [
+        "¿Has hablado con tu tutor?",
+        "Ты поговорил(а) с научным руководителем?"
+      ],
+      [
+        "Sí, me recomendó elegir menos asignaturas optativas y dedicar tiempo al proyecto final.",
+        "Да, он посоветовал выбрать меньше факультативов и уделить время итоговому проекту."
+      ]
+    ],
+    [
+      [
+        "No entiendo bien los requisitos de la beca.",
+        "Я не совсем понимаю требования для стипендии."
+      ],
+      [
+        "¿Has consultado la página de la universidad?",
+        "Ты посмотрел(а) сайт университета?"
+      ],
+      [
+        "Sí, pero no sé si el certificado debe estar traducido.",
+        "Да, но не знаю, нужно ли переводить справку."
+      ],
+      [
+        "Podrías escribir a secretaría y pedir una confirmación.",
+        "Можно написать в деканат и попросить подтверждение."
+      ],
+      [
+        "Lo haré hoy para no entregar la solicitud incompleta.",
+        "Сделаю это сегодня, чтобы не подать неполную заявку."
+      ],
+      [
+        "Guarda también una copia de todos los documentos.",
+        "Сохрани также копии всех документов."
+      ]
+    ],
+    [
+      [
+        "¿Cómo llevas el trabajo en grupo?",
+        "Как продвигается групповая работа?"
+      ],
+      [
+        "Tenemos ideas interesantes, pero nos cuesta repartir las tareas.",
+        "У нас интересные идеи, но трудно распределить задания."
+      ],
+      [
+        "¿Habéis fijado una fecha para cada parte?",
+        "Вы установили сроки для каждой части?"
+      ],
+      [
+        "Todavía no. Voy a proponer un calendario y una reunión breve cada semana.",
+        "Пока нет. Предложу календарь и короткую встречу каждую неделю."
+      ],
+      [
+        "Así podréis detectar los retrasos a tiempo.",
+        "Так вы сможете вовремя заметить задержки."
+      ],
+      [
+        "Exacto, y dejar claro quién se encarga de cada sección.",
+        "Именно, и станет ясно, кто отвечает за каждый раздел."
+      ]
     ]
   ],
   "nika": {
@@ -213,6 +291,70 @@
       "kind": "speech",
       "prompt": "Organiza con NIKA un proyecto académico en grupo. Reparte tareas, fija plazos y resuelve un desacuerdo. Puedes hablar o escribir.",
       "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué aprendió la protagonista sobre la decisión principal?",
+      "options": [
+        "Que debía comprobar las condiciones y aclarar las dudas antes de comprometerse",
+        "Que era mejor decidir únicamente por la primera impresión",
+        "Que no hacía falta leer los documentos"
+      ],
+      "answer": "Que debía comprobar las condiciones y aclarar las dudas antes de comprometerse",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Diego empezó la universidad, creía que el éxito dependía principalmente de estudiar muchas horas. Durante el primer semestre asistía a todas las clases, tomaba apuntes detallados y pasaba gran parte de la tarde leyendo. A pesar de ese esfuerzo, los resultados no siempre eran buenos. En una asignatura, por ejemplo, entregó un trabajo muy completo, pero no respondió a la pregunta central porque había interpretado mal las instrucciones. Después de hablar con la profesora, comprendió que necesitaba organizar mejor su aprendizaje. Empezó a revisar los objetivos de cada materia, dividir los proyectos en etapas y consultar las dudas antes de la fecha de entrega. También se apuntó a un grupo de estudio donde cada estudiante explicaba un tema a los demás. Al principio le costaba hablar porque pensaba que sus compañeros sabían más, pero pronto descubrió que explicar una idea era una manera eficaz de comprobar si realmente la entendía. En el segundo semestre tuvo que preparar un proyecto en equipo. Los integrantes tenían horarios distintos y opiniones diferentes sobre el tema. Para evitar problemas, propuso un calendario compartido y repartió las responsabilidades según las fortalezas de cada persona. Acordaron revisar el avance cada semana y avisar con tiempo si alguien necesitaba ayuda. El proyecto no salió exactamente como lo habían imaginado, pero consiguieron entregar un trabajo coherente y defenderlo con seguridad. Diego también aprendió a utilizar los servicios de orientación académica y a preguntar por las becas disponibles. Al final del curso, sus notas mejoraron, aunque él consideró más importante haber desarrollado hábitos que podía mantener. Entendió que estudiar en la universidad no consiste únicamente en memorizar información, sino en aprender a investigar, colaborar, gestionar el tiempo y asumir la responsabilidad del propio proceso."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según el primer audio, ¿qué acción ayudó a evitar malentendidos?",
+      "options": [
+        "Dejar los acuerdos y responsabilidades claros por escrito",
+        "Evitar hacer preguntas",
+        "Esperar hasta el último día"
+      ],
+      "answer": "Dejar los acuerdos y responsabilidades claros por escrito",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Diego empezó la universidad, creía que el éxito dependía principalmente de estudiar muchas horas. Durante el primer semestre asistía a todas las clases, tomaba apuntes detallados y pasaba gran parte de la tarde leyendo. A pesar de ese esfuerzo, los resultados no siempre eran buenos. En una asignatura, por ejemplo, entregó un trabajo muy completo, pero no respondió a la pregunta central porque había interpretado mal las instrucciones. Después de hablar con la profesora, comprendió que necesitaba organizar mejor su aprendizaje. Empezó a revisar los objetivos de cada materia, dividir los proyectos en etapas y consultar las dudas antes de la fecha de entrega. También se apuntó a un grupo de estudio donde cada estudiante explicaba un tema a los demás. Al principio le costaba hablar porque pensaba que sus compañeros sabían más, pero pronto descubrió que explicar una idea era una manera eficaz de comprobar si realmente la entendía. En el segundo semestre tuvo que preparar un proyecto en equipo. Los integrantes tenían horarios distintos y opiniones diferentes sobre el tema. Para evitar problemas, propuso un calendario compartido y repartió las responsabilidades según las fortalezas de cada persona. Acordaron revisar el avance cada semana y avisar con tiempo si alguien necesitaba ayuda. El proyecto no salió exactamente como lo habían imaginado, pero consiguieron entregar un trabajo coherente y defenderlo con seguridad. Diego también aprendió a utilizar los servicios de orientación académica y a preguntar por las becas disponibles. Al final del curso, sus notas mejoraron, aunque él consideró más importante haber desarrollado hábitos que podía mantener. Entendió que estudiar en la universidad no consiste únicamente en memorizar información, sino en aprender a investigar, colaborar, gestionar el tiempo y asumir la responsabilidad del propio proceso."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Cuál fue el principal problema al comienzo?",
+      "options": [
+        "Faltaba organización y comunicación sobre las responsabilidades",
+        "No había suficientes personas interesadas",
+        "El proyecto ya estaba terminado"
+      ],
+      "answer": "Faltaba organización y comunicación sobre las responsabilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Elena estaba interesada en solicitar una beca para realizar un semestre de intercambio, pero el procedimiento le parecía complicado. La convocatoria incluía varios requisitos: una nota media mínima, un certificado de idioma, una carta de motivación y documentos que debían presentarse antes de una fecha concreta. Al leer la información por primera vez, Elena se centró en la carta y dejó para después los certificados. Una compañera le recordó que algunas universidades tardaban varias semanas en emitir documentos oficiales. Entonces preparó una lista con cada requisito, el lugar donde podía conseguirlo y el plazo aproximado. Escribió a la oficina internacional para confirmar si necesitaba una traducción jurada y pidió a un profesor que revisara su carta de motivación. En el texto explicó por qué quería estudiar en otro país, qué asignaturas le interesaban y cómo pensaba aprovechar la experiencia al regresar. También evitó presentar el intercambio como unas vacaciones: destacó su interés por conocer otros métodos de enseñanza y mejorar su capacidad para trabajar con personas de distintos contextos. Cuando recibió la respuesta de la oficina, descubrió que había entendido mal una de las condiciones. El certificado de idioma podía presentarse en formato digital, pero debía incluir un código de verificación. Como todavía tenía tiempo, solicitó una nueva copia y comprobó que todos los archivos se abrían correctamente. Finalmente envió la solicitud dos días antes del cierre y guardó el justificante. Aunque no sabía si conseguiría la beca, se sintió tranquila porque había seguido un plan y no había dejado los trámites para el último momento. La experiencia le enseñó que una oportunidad académica requiere motivación, pero también atención a los detalles y una buena organización."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué solución se adoptó en el segundo audio?",
+      "options": [
+        "Establecer un plan, repartir tareas y revisar los avances",
+        "Cancelar toda colaboración",
+        "Dejar que una sola persona hiciera todo"
+      ],
+      "answer": "Establecer un plan, repartir tareas y revisar los avances",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Elena estaba interesada en solicitar una beca para realizar un semestre de intercambio, pero el procedimiento le parecía complicado. La convocatoria incluía varios requisitos: una nota media mínima, un certificado de idioma, una carta de motivación y documentos que debían presentarse antes de una fecha concreta. Al leer la información por primera vez, Elena se centró en la carta y dejó para después los certificados. Una compañera le recordó que algunas universidades tardaban varias semanas en emitir documentos oficiales. Entonces preparó una lista con cada requisito, el lugar donde podía conseguirlo y el plazo aproximado. Escribió a la oficina internacional para confirmar si necesitaba una traducción jurada y pidió a un profesor que revisara su carta de motivación. En el texto explicó por qué quería estudiar en otro país, qué asignaturas le interesaban y cómo pensaba aprovechar la experiencia al regresar. También evitó presentar el intercambio como unas vacaciones: destacó su interés por conocer otros métodos de enseñanza y mejorar su capacidad para trabajar con personas de distintos contextos. Cuando recibió la respuesta de la oficina, descubrió que había entendido mal una de las condiciones. El certificado de idioma podía presentarse en formato digital, pero debía incluir un código de verificación. Como todavía tenía tiempo, solicitó una nueva copia y comprobó que todos los archivos se abrían correctamente. Finalmente envió la solicitud dos días antes del cierre y guardó el justificante. Aunque no sabía si conseguiría la beca, se sintió tranquila porque había seguido un plan y no había dejado los trámites para el último momento. La experiencia le enseñó que una oportunidad académica requiere motivación, pero también atención a los detalles y una buena organización."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–130 palabras sobre una experiencia relacionada con universidad. Explica el problema, las opciones que consideraste y la decisión final. Usa conectores como sin embargo, por eso y aunque."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos: describe una situación relacionada con universidad, explica qué harías y justifica tu opinión con al menos dos razones."
     }
   ],
   "layout": [
@@ -228,11 +370,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
-  "implementationNotes": [
-    "Pilot content only; not a complete 60-lesson package.",
-    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
-    "Run in an isolated test course after renderer and validator checks."
-  ]
+  "implementationNotes": "Pilot content only; not a complete 60-lesson package.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Run in an isolated test course after renderer and validator checks.\nAmpliación de revisión: se añadieron dos diálogos bilingües adicionales, dos audios TTS con comprensión auditiva y dos tareas de producción escrita/oral. El contenido queda en la rama de preview; requiere QA del renderizado y del audio."
 }
