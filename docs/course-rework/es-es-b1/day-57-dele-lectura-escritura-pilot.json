@@ -258,23 +258,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el aviso de la biblioteca. ¿Qué debe identificar la estudiante?",
       "options": [
-        "La biblioteca municipal informa de que permanecerá cerrada durante dos semanas por obras de mejora.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Identificar el propósito, el destinatario y los detalles que afectan a la consulta",
+        "Copiar todo el aviso sin seleccionar información",
+        "Responder sin comprobar las condiciones"
       ],
-      "answer": "La biblioteca municipal informa de que permanecerá cerrada durante dos semanas por obras de mejora."
+      "answer": "Identificar el propósito, el destinatario y los detalles que afectan a la consulta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una biblioteca municipal publica en su página web un aviso sobre la reorganización temporal de sus salas de estudio. El texto informa de que, durante tres semanas, la sala principal permanecerá cerrada por trabajos de mejora, aunque los usuarios podrán utilizar dos espacios alternativos en la planta baja. El aviso está dirigido principalmente a estudiantes y personas que necesitan un lugar tranquilo para trabajar. Además de explicar las fechas, indica el horario de apertura de las salas alternativas y recuerda que no se podrá reservar un puesto con antelación. Al final, ofrece una dirección de correo para resolver dudas y solicita que las consultas incluyan el número de usuario. Una estudiante lee el aviso porque prepara un examen y necesita saber si podrá estudiar por la tarde. Primero identifica el propósito general: informar de un cambio temporal en el servicio. Después localiza los detalles que afectan a su situación: las fechas, el horario y las condiciones de acceso. También distingue entre la información principal y los datos secundarios, como la explicación de las obras. Al redactar un correo, decide no repetir todo el aviso. Explica brevemente qué necesita y pregunta si las salas alternativas suelen tener disponibilidad a última hora. La respuesta que recibe confirma que no se puede garantizar un puesto, pero recomienda acudir antes de las cinco. El ejercicio demuestra que comprender un texto práctico implica reconocer quién lo escribe, a quién se dirige y qué pretende conseguir. Para responder adecuadamente, es importante seleccionar la información relevante y adaptar el registro al destinatario. Una solicitud formal debe ser clara, respetuosa y suficientemente concreta, sin incluir detalles que no ayuden a resolver la consulta."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «enunciado»?",
+      "prompt": "Escucha la situación de la asociación. ¿Cómo organizaron su propuesta?",
       "options": [
-        "условие задания",
-        "цель",
-        "выделять"
+        "Distinguir observaciones, propuestas y preguntas pendientes",
+        "Presentar todas las propuestas como decisiones aprobadas",
+        "Evitar justificar las medidas"
       ],
-      "answer": "условие задания"
+      "answer": "Distinguir observaciones, propuestas y preguntas pendientes",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una asociación de vecinos recibe un mensaje del ayuntamiento sobre una consulta pública relacionada con la movilidad del barrio. El documento explica que los residentes pueden presentar propuestas para mejorar los desplazamientos a pie, en bicicleta y en transporte público. La consulta estará abierta durante un mes y las aportaciones podrán enviarse mediante un formulario o entregarse en una oficina municipal. El texto incluye ejemplos de propuestas, pero aclara que no todas podrán ponerse en marcha porque dependerán del presupuesto y de los informes técnicos. La asociación decide preparar una respuesta conjunta. Primero identifica el objetivo del documento y comprueba quién puede participar. Después organiza las ideas recibidas de los vecinos: mejorar un paso de peatones, ampliar el horario de una línea de autobús y colocar aparcamientos para bicicletas cerca del mercado. Para redactar la propuesta, explica cada problema, indica a quién afecta y sugiere una medida concreta. También reconoce que algunas soluciones podrían requerir más tiempo y propone que se estudien por fases. Antes de enviar el texto, revisa que el tono sea constructivo y que las peticiones no se confundan con hechos ya aprobados. Una persona del grupo señala que sería útil incluir ejemplos de situaciones cotidianas, pero evitar afirmaciones generales sin datos. La versión final distingue entre observaciones, propuestas y preguntas pendientes. El ayuntamiento responde que las aportaciones se incorporarán al informe de la consulta y que publicará los resultados cuando termine el plazo. La experiencia muestra que leer y escribir en un contexto formal exige atender al propósito, al destinatario y al registro. También requiere resumir la información, justificar las propuestas y dejar claro qué se solicita."
+      }
     },
     {
       "kind": "write",
