@@ -180,3 +180,33 @@ Se añadió `tests/es-es-b1-pilot-count.test.mjs`, que verifica:
 - referencias de layout a los ejercicios 0–8, sin duplicados ni omisiones.
 
 Este estándar se aplica a los borradores de preview. No se ha escrito en Supabase de producción ni se ha cambiado el progreso de estudiantes. Los borradores siguen sin estar aprobados para importación; antes de importar se requiere validar renderizado, audio, puntuación, NIKA y persistencia en un entorno aislado.
+
+
+## Nuevo estándar de profundidad comunicativa B1 (29 de diciembre de 2026)
+
+Se sustituye el objetivo anterior de nueve ejercicios breves por un estándar de calidad comunicativa. La cantidad de actividades no será el criterio principal: cada lección debe ofrecer suficiente exposición y producción de español real.
+
+**Diálogos**
+- Tres diálogos sustanciales por lección, con aproximadamente 12–18 intervenciones cada uno.
+- Interacciones naturales con seguimiento, aclaraciones, matices, desacuerdo, justificaciones y cambios de tema.
+- Contextos realistas y variados, no intercambios mecánicos de pregunta-respuesta.
+- Traducción rusa de apoyo en el borrador, manteniendo el español como lengua principal de práctica.
+- Actividades posteriores de comprensión, expresiones útiles y continuación/role-play.
+
+**Comprensión auditiva**
+- Dos textos originales por lección, orientativamente 250–400 palabras cada uno.
+- Géneros variados: entrevista, experiencia personal, conversación, reportaje breve, explicación y opinión.
+- Cada audio debe tener varias preguntas que comprueben idea global, información concreta, intención, inferencias y postura del hablante.
+- El texto completo debe estar vinculado al estímulo de audio; no llamar «audición» a una pregunta que solo presenta texto escrito.
+- Incluir repetición y reconstrucción de fragmentos cuando la interfaz lo permita.
+
+**Producción y variedad**
+- La práctica oral debe exigir respuestas desarrolladas, explicar motivos, comparar opciones, narrar experiencias y reaccionar a otra persona.
+- Mantener alternativa escrita cuando el alumno no pueda o no quiera grabar audio.
+- Integrar lectura, vocabulario en contexto, gramática funcional y tareas de transferencia.
+- Evitar inflar el número con ejercicios repetidos o distractores triviales.
+
+**Primer ejemplo de aplicación**
+El borrador del día 1 se amplió con tres diálogos bilingües de mayor desarrollo y seis preguntas de comprensión vinculadas a dos textos de escucha originales (247 y 222 palabras en esta primera versión). El día 1 queda en 15 ejercicios. Esta ampliación es el primer ejemplo de trabajo, no la finalización del resto de las 60 lecciones. Los textos de escucha deben ampliarse y revisarse hasta el rango objetivo antes de dar por aprobado el contenido.
+
+Todo sigue en la rama de preview. No se ha modificado la base de datos de producción ni el progreso de estudiantes.
