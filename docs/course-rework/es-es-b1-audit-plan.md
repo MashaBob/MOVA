@@ -81,3 +81,6 @@ Pedagogical use:
 - Include distractors only when they test a clear listening distinction; avoid making the task a guessing puzzle.
 - Vary voices/speeds where audio assets support it, and offer replay.
 - Use this as one of several task types, not as another repetitive drill. Preserve the existing exercise identity/progress safeguards when editing tasks.
+
+## Replacement priority
+When an existing exercise is a low-value repetitive drill (for example, another isolated multiple-choice or simple vocabulary-recognition item that tests the same material again), prefer replacing it with the listen-and-reconstruct interaction above. The aim is not to convert every task into word tiles: retain varied reading, dialogue comprehension, meaningful choice, free response, speaking, and writing. Replace redundant items first, especially where several consecutive tasks test the same words or grammar point without adding a new skill. Keep the original lesson objective and difficulty, and protect saved-answer identity/progress before changing task order or indices.
