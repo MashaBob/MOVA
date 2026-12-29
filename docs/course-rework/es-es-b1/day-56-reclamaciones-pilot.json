@@ -262,23 +262,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la primera reclamación. ¿Qué hizo el cliente para resolver el problema?",
       "options": [
-        "El pedido llegó con varios días de retraso y uno de los artículos estaba defectuoso.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Describir el defecto, aportar datos y pedir una solución concreta",
+        "Enviar mensajes repetidos sin identificar el pedido",
+        "Exigir una solución sin explicar el problema"
       ],
-      "answer": "El pedido llegó con varios días de retraso y uno de los artículos estaba defectuoso."
+      "answer": "Describir el defecto, aportar datos y pedir una solución concreta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un cliente compra unos auriculares por internet y, al recibir el paquete, descubre que uno de los lados no funciona. Primero consulta las instrucciones para comprobar si el problema se debe a una configuración incorrecta. Después contacta con el servicio de atención al cliente y explica lo ocurrido con calma. Indica el número de pedido, la fecha de compra y las pruebas que ha realizado. La persona que atiende la consulta le pide que envíe una fotografía del producto y una breve descripción del fallo. El cliente pregunta si puede solicitar una sustitución en lugar de un reembolso, porque necesita los auriculares para trabajar. La empresa responde que revisará el caso y que le comunicará las opciones disponibles. Al día siguiente recibe un mensaje automático que confirma la apertura de la incidencia, pero no ofrece una solución. El cliente decide esperar el plazo indicado antes de volver a contactar. Cuando escribe de nuevo, resume los pasos anteriores y solicita una respuesta concreta. Finalmente, la empresa reconoce que el producto tiene un defecto y ofrece enviar otro sin coste adicional. El cliente acepta y pide que le confirmen cuándo se realizará el envío. La situación muestra que una reclamación eficaz debe describir los hechos de manera ordenada y distinguir entre lo que se solicita y lo que se puede demostrar. Es útil conservar facturas, mensajes y números de referencia, así como mantener un tono firme pero respetuoso. Si la primera respuesta no resuelve el problema, se puede insistir citando la información anterior y preguntando por el procedimiento de revisión. Una queja clara facilita que la empresa identifique el caso y proponga una solución."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «importe»?",
+      "prompt": "Escucha la segunda reclamación. ¿Cómo consiguió la vecina que revisaran la factura?",
       "options": [
-        "сумма",
-        "проблема",
-        "претензия"
+        "Aportar lecturas y documentos, y solicitar una revisión precisa",
+        "Ignorar los datos de la factura",
+        "Aceptar un cargo sin pedir aclaraciones"
       ],
-      "answer": "сумма"
+      "answer": "Aportar lecturas y documentos, y solicitar una revisión precisa",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una vecina presenta una reclamación a una compañía de suministros porque ha recibido una factura cuyo importe es mucho más alto de lo habitual. Antes de llamar, compara las lecturas del contador con los datos que aparecen en el recibo y comprueba que no ha cambiado de tarifa. Al contactar con la empresa, explica la diferencia y pregunta si se ha realizado una lectura estimada. El agente confirma que la factura se calculó a partir de una estimación porque no había sido posible acceder al contador. La vecina solicita que se revise el consumo con una lectura real y pregunta si el pago puede quedar pendiente mientras se comprueba el error. El agente le indica qué documentación debe enviar y le proporciona un número de incidencia. La vecina anota el nombre del departamento, la fecha y el plazo aproximado de respuesta. Una semana después recibe una factura corregida, pero observa que todavía aparece un cargo que no entiende. Vuelve a escribir, adjunta ambos documentos y pide que le expliquen de dónde procede esa cantidad. Esta vez recibe una respuesta detallada y la empresa confirma que eliminará el cargo. La vecina considera que el problema se resolvió de manera razonable, aunque reconoce que tuvo que insistir para obtener una explicación completa. Después comenta la experiencia con otros vecinos y les recomienda revisar las facturas y guardar los justificantes. El caso demuestra que reclamar no consiste en expresar enfado sin más. Es necesario aportar datos, formular preguntas precisas y pedir una solución concreta. También conviene comprobar que la respuesta final incluye todos los cambios acordados y que no quedan cantidades pendientes de aclarar."
+      }
     },
     {
       "kind": "write",
