@@ -265,23 +265,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la primera situación. ¿Qué elementos incluyó la estudiante en su correo?",
       "options": [
-        "Para solicitar información sobre un curso, conviene indicar el asunto con claridad, explicar brevemente el motivo del mensaje y formular una petición concreta.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Explicar el motivo, formular una petición concreta y facilitar los datos necesarios",
+        "Escribir un mensaje largo sin asunto",
+        "Incluir datos personales que no tienen relación con la solicitud"
       ],
-      "answer": "Para solicitar información sobre un curso, conviene indicar el asunto con claridad, explicar brevemente el motivo del mensaje y formular una petición concreta."
+      "answer": "Explicar el motivo, formular una petición concreta y facilitar los datos necesarios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una estudiante necesita solicitar información a una escuela de idiomas porque quiere cambiar de grupo. Antes de escribir, revisa la página web para localizar la dirección correcta y comprobar qué datos debe incluir. Decide utilizar un asunto breve y claro: «Solicitud de cambio de grupo». En el saludo escribe «Estimado equipo de coordinación» porque no conoce el nombre de la persona que recibirá el mensaje. Después explica que está matriculada en el curso de tarde, pero que un cambio en su horario laboral le impide asistir con regularidad. No exige que la cambien inmediatamente; pregunta si existe alguna plaza en el grupo de mañana y qué procedimiento debe seguir. Incluye su nombre, el nivel y un teléfono de contacto, pero evita añadir información personal que no resulta necesaria. Antes de enviar el correo, revisa el tono y sustituye una frase demasiado directa por una petición más cortés: «Les agradecería que me indicaran si sería posible realizar el cambio». También comprueba que el mensaje tenga una estructura fácil de seguir: motivo, solicitud concreta y datos para responder. Dos días después recibe una contestación en la que le explican las plazas disponibles y le piden que confirme su preferencia. La estudiante responde agradeciendo la información y confirma el grupo que le interesa. La experiencia le sirve para comprender que un correo formal no tiene que ser complicado ni excesivamente largo. Debe permitir que el destinatario entienda rápidamente quién escribe, por qué se pone en contacto y qué respuesta necesita. También es importante utilizar un registro coherente, revisar los datos y cerrar el mensaje de manera adecuada."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «destinatario»?",
+      "prompt": "Escucha la segunda situación. ¿Qué hizo eficaz la solicitud de la asociación?",
       "options": [
-        "адресат",
-        "прикреплять",
-        "запрашивать"
+        "Ordenar la solicitud y explicar las condiciones y los pasos pendientes",
+        "Evitar indicar la fecha y los recursos necesarios",
+        "Confirmar compromisos sin leer la respuesta"
       ],
-      "answer": "адресат"
+      "answer": "Ordenar la solicitud y explicar las condiciones y los pasos pendientes",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una asociación cultural quiere pedir permiso al ayuntamiento para utilizar una sala pública durante una jornada de intercambio de libros. La persona responsable prepara un correo dirigido al departamento correspondiente. En el asunto indica el motivo de la solicitud y, en el primer párrafo, presenta brevemente a la asociación y explica la actividad. Después especifica la fecha prevista, el horario, el número aproximado de participantes y los recursos que necesitarían. Para evitar confusiones, aclara que no habrá venta de libros y que la entrada será gratuita. También pregunta si es necesario presentar algún formulario adicional o contratar un seguro específico. Antes de enviar el mensaje, una compañera revisa el texto y observa que la petición aparece demasiado tarde. Le recomienda formularla con claridad al principio y dejar los detalles para el párrafo siguiente. Además, sugiere utilizar expresiones corteses sin repetir fórmulas innecesarias. La responsable modifica el correo y añade una frase final en la que solicita confirmación de recepción. Una semana después, el ayuntamiento responde que la sala está disponible, pero que deben completar un trámite y respetar determinadas normas de uso. La asociación agradece la respuesta y confirma que enviará la documentación dentro del plazo indicado. El intercambio demuestra que la correspondencia formal sirve para dejar constancia de acuerdos y facilitar gestiones. Un mensaje eficaz no necesita un vocabulario complicado: necesita información ordenada, un tono adecuado y una petición concreta. También conviene leer la respuesta con atención para identificar condiciones, fechas y pasos pendientes antes de confirmar cualquier compromiso."
+      }
     },
     {
       "kind": "write",
