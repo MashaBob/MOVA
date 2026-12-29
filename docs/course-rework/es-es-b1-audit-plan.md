@@ -84,3 +84,14 @@ Pedagogical use:
 
 ## Replacement priority
 When an existing exercise is a low-value repetitive drill (for example, another isolated multiple-choice or simple vocabulary-recognition item that tests the same material again), prefer replacing it with the listen-and-reconstruct interaction above. The aim is not to convert every task into word tiles: retain varied reading, dialogue comprehension, meaningful choice, free response, speaking, and writing. Replace redundant items first, especially where several consecutive tasks test the same words or grammar point without adding a new skill. Keep the original lesson objective and difficulty, and protect saved-answer identity/progress before changing task order or indices.
+
+
+## Pilot content prepared (draft branch only)
+Three lesson drafts are now prepared under `docs/course-rework/es-es-b1/`:
+- `day-01-biografia-pilot.json`: 12 varied tasks, including 6 listen-and-reconstruct sentence tasks, a dialogue, contextual comprehension, vocabulary, writing and NIKA speaking.
+- `day-02-personalidad-pilot.json`: 11 tasks focused on ser/estar in personality and temporary states, with a natural dialogue and several listening reconstructions.
+- `day-03-habitos-pilot.json`: 11 tasks focused on soler + infinitivo, frequency and routines, including `vosotros` practice and a natural dialogue.
+
+All three drafts passed structural checks against the inspected `mova-universal-engine.js` contract: allowed task kinds, required prompts/answers, layout references, choice answer membership, order token/answer alignment, vocabulary/dialogue pairs, and dictation audio stimulus. This is a schema-level check only; it does not yet prove visual rendering, audio playback, scoring, or progress behavior in the browser.
+
+The drafts are not imported and do not replace any published lesson. Existing production lessons and student progress remain untouched. Because the current progress key is based on lesson day and exercise index, replacing tasks in-place could attach old saved answers to different questions. A safe import requires a separate test course/database or a deliberate progress migration strategy.
