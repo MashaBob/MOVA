@@ -73,6 +73,84 @@
         "Conviene que los trabajadores aprendan a utilizar las nuevas herramientas.",
         null
       ]
+    ],
+    [
+      [
+        "¿Crees que la IA cambiará tu profesión?",
+        "Думаешь, ИИ изменит твою профессию?"
+      ],
+      [
+        "Es posible que automatice algunas tareas, pero también surgirán otras.",
+        "Возможно, он автоматизирует некоторые задачи, но появятся и другие."
+      ],
+      [
+        "¿Qué habría que hacer?",
+        "Что нужно было бы сделать?"
+      ],
+      [
+        "Conviene que los trabajadores aprendan a utilizar las nuevas herramientas.",
+        "Стоит работникам научиться пользоваться новыми инструментами."
+      ],
+      [
+        "¿Te preocupa que sustituya a las personas?",
+        "Ты переживаешь, что он заменит людей?"
+      ],
+      [
+        "Me preocupa más que se utilice sin supervisión ni formación.",
+        "Меня больше беспокоит его использование без контроля и обучения."
+      ]
+    ],
+    [
+      [
+        "La aplicación ha dejado de funcionar después de la actualización.",
+        "Приложение перестало работать после обновления."
+      ],
+      [
+        "¿Has comprobado si hay una versión nueva?",
+        "Ты проверил(а), есть ли новая версия?"
+      ],
+      [
+        "Sí, pero el problema continúa.",
+        "Да, но проблема сохраняется."
+      ],
+      [
+        "Quizá sea necesario reiniciar el dispositivo o contactar con soporte.",
+        "Возможно, нужно перезапустить устройство или обратиться в поддержку."
+      ],
+      [
+        "¿Perderé mis archivos?",
+        "Я потеряю свои файлы?"
+      ],
+      [
+        "Antes de hacer cambios, comprueba que exista una copia de seguridad.",
+        "Перед изменениями проверь, что есть резервная копия."
+      ]
+    ],
+    [
+      [
+        "¿Qué tecnología te gustaría aprender a utilizar?",
+        "Какую технологию ты хотел(а) бы освоить?"
+      ],
+      [
+        "Me interesa la edición de vídeo y la automatización.",
+        "Меня интересует видеомонтаж и автоматизация."
+      ],
+      [
+        "¿Para qué la utilizarías?",
+        "Для чего ты бы её использовал(а)?"
+      ],
+      [
+        "Para ahorrar tiempo en tareas repetitivas y crear materiales.",
+        "Чтобы экономить время на повторяющихся задачах и создавать материалы."
+      ],
+      [
+        "¿Cómo comprobarías la calidad del resultado?",
+        "Как бы ты проверил(а) качество результата?"
+      ],
+      [
+        "Compararía varias versiones y revisaría los posibles errores.",
+        "Я бы сравнил(а) несколько версий и проверил(а) возможные ошибки."
+      ]
     ]
   ],
   "nika": {
@@ -173,6 +251,70 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué se debe hacer con los resultados de la IA?",
+      "options": [
+        "Combinar automatización, formación y supervisión",
+        "Tomar una decisión sin comprobar la información",
+        "Evitar explicar los motivos de la propuesta"
+      ],
+      "answer": "Combinar automatización, formación y supervisión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La tecnología cambia la forma en que trabajamos, aprendemos y nos comunicamos. Algunas herramientas permiten realizar tareas en menos tiempo, mientras que otras crean actividades que antes no existían. La inteligencia artificial, por ejemplo, puede ayudar a resumir documentos, traducir textos o analizar grandes cantidades de información. Sin embargo, sus resultados no siempre son correctos y necesitan revisión. Una respuesta bien redactada puede contener datos inventados o una explicación incompleta. Por eso es importante comprobar la información con fuentes fiables y no compartir datos personales o confidenciales en servicios que no conocemos. La automatización también plantea preguntas sobre el empleo. Es posible que algunas tareas repetitivas desaparezcan o cambien, pero pueden surgir nuevas funciones relacionadas con la supervisión, el mantenimiento y el diseño de sistemas. Para adaptarse, los trabajadores necesitarán formación continua y capacidad para aprender herramientas nuevas. No se trata de aceptar cualquier innovación, sino de valorar qué problema resuelve y qué riesgos introduce. Antes de incorporar una aplicación a una empresa, conviene probarla con tareas concretas, revisar su seguridad y calcular los costes. También hay que considerar a las personas que utilizarán el sistema: una herramienta puede ser eficiente para un equipo y difícil de manejar para otro. La tecnología resulta más útil cuando complementa el criterio humano en lugar de sustituirlo sin reflexión. Mantener una actitud curiosa ayuda a descubrir oportunidades, pero el pensamiento crítico permite decidir cuándo conviene utilizar una solución y cuándo es mejor recurrir a otro método."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué necesitan los trabajadores para adaptarse a los cambios?",
+      "options": [
+        "Combinar automatización, formación y supervisión",
+        "Tomar una decisión sin comprobar la información",
+        "Evitar explicar los motivos de la propuesta"
+      ],
+      "answer": "Combinar automatización, formación y supervisión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La tecnología cambia la forma en que trabajamos, aprendemos y nos comunicamos. Algunas herramientas permiten realizar tareas en menos tiempo, mientras que otras crean actividades que antes no existían. La inteligencia artificial, por ejemplo, puede ayudar a resumir documentos, traducir textos o analizar grandes cantidades de información. Sin embargo, sus resultados no siempre son correctos y necesitan revisión. Una respuesta bien redactada puede contener datos inventados o una explicación incompleta. Por eso es importante comprobar la información con fuentes fiables y no compartir datos personales o confidenciales en servicios que no conocemos. La automatización también plantea preguntas sobre el empleo. Es posible que algunas tareas repetitivas desaparezcan o cambien, pero pueden surgir nuevas funciones relacionadas con la supervisión, el mantenimiento y el diseño de sistemas. Para adaptarse, los trabajadores necesitarán formación continua y capacidad para aprender herramientas nuevas. No se trata de aceptar cualquier innovación, sino de valorar qué problema resuelve y qué riesgos introduce. Antes de incorporar una aplicación a una empresa, conviene probarla con tareas concretas, revisar su seguridad y calcular los costes. También hay que considerar a las personas que utilizarán el sistema: una herramienta puede ser eficiente para un equipo y difícil de manejar para otro. La tecnología resulta más útil cuando complementa el criterio humano en lugar de sustituirlo sin reflexión. Mantener una actitud curiosa ayuda a descubrir oportunidades, pero el pensamiento crítico permite decidir cuándo conviene utilizar una solución y cuándo es mejor recurrir a otro método."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué descubrió la empresa al probar la herramienta?",
+      "options": [
+        "Combinar automatización, formación y supervisión",
+        "Tomar una decisión sin comprobar la información",
+        "Evitar explicar los motivos de la propuesta"
+      ],
+      "answer": "Combinar automatización, formación y supervisión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una pequeña empresa empezó a utilizar un sistema digital para organizar las solicitudes de sus clientes. Antes, los empleados copiaban los datos manualmente en varias hojas de cálculo y a menudo se producían duplicaciones. La nueva herramienta reunía la información en un solo lugar y enviaba avisos cuando una solicitud llevaba demasiado tiempo sin respuesta. Durante las primeras semanas, el equipo se mostró dividido. Algunas personas aprendieron rápidamente y valoraron el ahorro de tiempo. Otras tuvieron dificultades porque no estaban acostumbradas al programa y temían cometer errores. La dirección decidió organizar sesiones de formación y mantener el procedimiento anterior durante un periodo de transición. También pidió a los empleados que anotaran los problemas que encontraban. Descubrieron que el sistema funcionaba bien para las tareas habituales, pero necesitaba ajustes cuando una solicitud incluía varios servicios. Además, comprobaron que ciertos informes contenían errores si los datos iniciales estaban incompletos. La empresa modificó el formulario de entrada y asignó a una persona la revisión semanal de los resultados. Después de dos meses, el tiempo de gestión había disminuido, aunque seguía siendo necesario revisar manualmente algunos casos. La experiencia enseñó al equipo que instalar una herramienta no garantiza por sí solo una mejora. Es necesario definir el objetivo, formar a las personas, proteger la información y evaluar los resultados. También quedó claro que los empleados podían aportar observaciones que no aparecían en la documentación técnica. La innovación funcionó mejor cuando se combinó la automatización con la experiencia de quienes conocían el trabajo diario."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué hizo que la innovación funcionara mejor?",
+      "options": [
+        "Combinar automatización, formación y supervisión",
+        "Tomar una decisión sin comprobar la información",
+        "Evitar explicar los motivos de la propuesta"
+      ],
+      "answer": "Combinar automatización, formación y supervisión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una pequeña empresa empezó a utilizar un sistema digital para organizar las solicitudes de sus clientes. Antes, los empleados copiaban los datos manualmente en varias hojas de cálculo y a menudo se producían duplicaciones. La nueva herramienta reunía la información en un solo lugar y enviaba avisos cuando una solicitud llevaba demasiado tiempo sin respuesta. Durante las primeras semanas, el equipo se mostró dividido. Algunas personas aprendieron rápidamente y valoraron el ahorro de tiempo. Otras tuvieron dificultades porque no estaban acostumbradas al programa y temían cometer errores. La dirección decidió organizar sesiones de formación y mantener el procedimiento anterior durante un periodo de transición. También pidió a los empleados que anotaran los problemas que encontraban. Descubrieron que el sistema funcionaba bien para las tareas habituales, pero necesitaba ajustes cuando una solicitud incluía varios servicios. Además, comprobaron que ciertos informes contenían errores si los datos iniciales estaban incompletos. La empresa modificó el formulario de entrada y asignó a una persona la revisión semanal de los resultados. Después de dos meses, el tiempo de gestión había disminuido, aunque seguía siendo necesario revisar manualmente algunos casos. La experiencia enseñó al equipo que instalar una herramienta no garantiza por sí solo una mejora. Es necesario definir el objetivo, formar a las personas, proteger la información y evaluar los resultados. También quedó claro que los empleados podían aportar observaciones que no aparecían en la documentación técnica. La innovación funcionó mejor cuando se combinó la automatización con la experiencia de quienes conocían el trabajo diario."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre tecnología. Presenta tu postura, justifica tus ideas y considera al menos una perspectiva diferente."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre tecnología. Expón argumentos, responde a una posible objeción y formula una conclusión."
     }
   ],
   "layout": [
@@ -188,11 +330,20 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
     "Preserve production lesson data and student progress.",
-    "Validate in isolated preview; browser QA required before release."
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
   ]
 }
