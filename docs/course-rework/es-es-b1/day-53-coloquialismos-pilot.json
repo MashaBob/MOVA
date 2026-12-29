@@ -255,23 +255,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la primera historia. ¿Qué aprendió Elena sobre las expresiones coloquiales?",
       "options": [
-        "—¿Quedamos esta tarde? —Vale, me mola el plan.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "«Vale» puede expresar aceptación, confirmación o comprensión según el contexto",
+        "«Vale» solo se utiliza para hablar de dinero",
+        "«Venga» siempre indica enfado"
       ],
-      "answer": "—¿Quedamos esta tarde? —Vale, me mola el plan."
+      "answer": "«Vale» puede expresar aceptación, confirmación o comprensión según el contexto",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Elena llegó a España para estudiar, entendía bastante bien las conversaciones formales, pero le costaba seguir los intercambios rápidos entre sus compañeros. En la cafetería escuchaba expresiones como «vale», «venga», «qué guay» o «no pasa nada» y no siempre sabía si tenían un significado literal. Un día, una compañera le dijo que se vieran «sobre las ocho, más o menos». Elena llegó exactamente a esa hora y descubrió que el grupo todavía estaba terminando otras cosas. Su compañera le explicó que «sobre las ocho» indicaba una hora aproximada y que, en contextos informales, los planes podían ajustarse. Más tarde, alguien comentó que una película era «un rollo». Elena pensó que se refería a un objeto, hasta que entendió que quería decir que la película resultaba aburrida. En clase, la profesora propuso recopilar expresiones frecuentes y analizar en qué situaciones podían utilizarse. El grupo descubrió que «vale» servía para aceptar una propuesta, confirmar que se había entendido o cerrar un intercambio, dependiendo del tono. «Venga» podía animar a alguien, expresar acuerdo o indicar que era hora de marcharse. También hablaron de los límites del lenguaje coloquial: una expresión apropiada entre amigos podía sonar demasiado informal en un correo profesional. Elena empezó a prestar atención a quién hablaba, dónde y con qué intención. Cuando no entendía una frase, preguntaba por su significado en lugar de traducir palabra por palabra. Poco a poco consiguió participar con más naturalidad y reconoció que aprender expresiones coloquiales no consistía en memorizar una lista, sino en observar cómo se usan en situaciones reales."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «vale»?",
+      "prompt": "Escucha la conversación del equipo. ¿Qué conclusión sacaron sobre el lenguaje informal?",
       "options": [
-        "ладно",
-        "давай",
-        "нравиться"
+        "Elegir expresiones según el contexto y la relación entre interlocutores",
+        "Utilizar coloquialismos en todos los correos formales",
+        "Memorizar expresiones sin atender al tono"
       ],
-      "answer": "ладно"
+      "answer": "Elegir expresiones según el contexto y la relación entre interlocutores",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un equipo de trabajo, dos compañeros organizaron una comida para celebrar el final de un proyecto. En el chat, uno escribió «¡Menudo curro nos hemos pegado!» y otro respondió «Ya te digo». Una compañera que acababa de incorporarse preguntó si «curro» era el nombre de una tarea específica. Le explicaron que era una forma coloquial de decir trabajo y que «ya te digo» expresaba acuerdo o confirmación. Después, el grupo empezó a proponer lugares. Alguien dijo «me da igual», pero el tono hizo pensar a los demás que estaba molesto. La persona aclaró que no tenía una preferencia concreta y que cualquiera de las opciones le parecía bien. La conversación sirvió para comentar que el significado de una expresión depende tanto de las palabras como de la entonación y la relación entre interlocutores. También revisaron frases que podían resultar poco adecuadas en una situación formal. Por ejemplo, «pásame eso» podía funcionar entre compañeros cercanos, pero era preferible formular una petición más cortés al dirigirse a un cliente. Una persona propuso crear una lista compartida de expresiones que escucharan en la oficina, acompañadas de ejemplos y contextos. La idea no era utilizar todas las expresiones de inmediato, sino comprenderlas y decidir cuándo encajaban. Al final, acordaron que preguntar «¿qué quieres decir exactamente?» era una manera natural de resolver dudas. La compañera nueva comentó que ahora entendía mejor las bromas y las respuestas breves del grupo. Sus compañeros recordaron que hablar con naturalidad no significa usar muchas palabras coloquiales, sino elegir las que corresponden a cada situación."
+      }
     },
     {
       "kind": "write",
