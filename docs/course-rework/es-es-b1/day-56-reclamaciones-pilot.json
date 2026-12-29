@@ -59,151 +59,151 @@
     [
       [
         "Buenos días. Mi pedido llegó tarde y uno de los artículos está defectuoso.",
-        ""
+        "Добрый день. Мой заказ доставили с опозданием, и один из товаров оказался неисправным."
       ],
       [
         "Lo sentimos. ¿Podría indicarme el número de pedido?",
-        ""
+        "Приносим извинения. Не могли бы вы назвать номер заказа?"
       ],
       [
         "Es el 45821. He enviado fotografías y el justificante por correo.",
-        ""
+        "Это 45821. Я отправил фотографии и подтверждение покупки по электронной почте."
       ],
       [
         "¿El producto presenta algún daño visible o simplemente no funciona?",
-        ""
+        "У товара есть видимые повреждения или он просто не работает?"
       ],
       [
         "Tiene una grieta y no se enciende, aunque lo he cargado correctamente.",
-        ""
+        "На нём трещина, и он не включается, хотя я правильно его зарядил."
       ],
       [
         "¿Qué solución preferiría: un reemplazo o la devolución del importe?",
-        ""
+        "Какое решение вы предпочли бы: замену товара или возврат денег?"
       ],
       [
         "Preferiría que me devolvieran el importe, porque ya compré otro.",
-        ""
+        "Я бы предпочёл возврат денег, потому что уже купил другой товар."
       ],
       [
         "De acuerdo. Tendremos que revisar el artículo y tramitar la devolución.",
-        ""
+        "Хорошо. Нам нужно будет проверить товар и оформить возврат."
       ],
       [
         "¿Cuánto tardará el procedimiento?",
-        ""
+        "Сколько времени займёт эта процедура?"
       ],
       [
         "Le enviaremos una actualización en cinco días laborables.",
-        ""
+        "Мы отправим вам обновлённую информацию в течение пяти рабочих дней."
       ],
       [
         "¿Me facilita una referencia para consultar la reclamación?",
-        ""
+        "Вы можете дать мне номер обращения, чтобы я мог проверить его статус?"
       ],
       [
         "Por supuesto. Consérvela junto con el justificante de compra.",
-        ""
+        "Конечно. Сохраните его вместе с подтверждением покупки."
       ]
     ],
     [
       [
         "He recibido una respuesta, pero no estoy de acuerdo con la solución propuesta.",
-        ""
+        "Я получил ответ, но не согласен с предложенным решением."
       ],
       [
         "¿Qué parte considera que no se ha resuelto correctamente?",
-        ""
+        "С какой частью решения вы не согласны?"
       ],
       [
         "Me ofrecen reparar el artículo, pero solicité la devolución del importe.",
-        ""
+        "Мне предлагают отремонтировать товар, но я просил вернуть деньги."
       ],
       [
         "Voy a revisar las condiciones y la documentación que adjuntó.",
-        ""
+        "Я проверю условия и документы, которые вы приложили."
       ],
       [
         "¿Puedo aportar más fotografías?",
-        ""
+        "Могу я предоставить дополнительные фотографии?"
       ],
       [
         "Sí, responda al correo de confirmación y añádalas.",
-        ""
+        "Да, ответьте на письмо с подтверждением и прикрепите их."
       ],
       [
         "¿La reclamación quedará paralizada?",
-        ""
+        "Рассмотрение претензии приостановят?"
       ],
       [
         "No, seguirá abierta. Le comunicaremos cualquier cambio por escrito.",
-        ""
+        "Нет, она останется открытой. Мы письменно сообщим вам о любых изменениях."
       ],
       [
         "Quiero que conste mi disconformidad.",
-        ""
+        "Я хочу, чтобы моё несогласие было зафиксировано."
       ],
       [
         "Lo dejaré anotado y le enviaré una copia actualizada.",
-        ""
+        "Я внесу соответствующую отметку и отправлю вам обновлённую копию."
       ],
       [
         "¿Y si no llegamos a una solución?",
-        ""
+        "А если мы не придём к решению?"
       ],
       [
         "Le informaremos de los canales formales disponibles.",
-        ""
+        "Мы сообщим вам, какие официальные способы дальнейшего обращения доступны."
       ]
     ],
     [
       [
         "Me han pedido que subsane la solicitud porque falta un justificante.",
-        ""
+        "Меня попросили дополнить заявление, потому что не хватает подтверждающего документа."
       ],
       [
         "¿Te han explicado qué documento necesitas?",
-        ""
+        "Тебе объяснили, какой именно документ нужен?"
       ],
       [
         "No sé si quieren el recibo original o una copia digital.",
-        ""
+        "Я не знаю, им нужен оригинал квитанции или цифровая копия."
       ],
       [
         "Pide que te lo aclaren antes de enviar nada.",
-        ""
+        "Попроси уточнить это, прежде чем что-либо отправлять."
       ],
       [
         "¿Debería resumir otra vez toda la incidencia?",
-        ""
+        "Мне нужно ещё раз изложить всю ситуацию?"
       ],
       [
         "No hace falta. Indica la referencia y pregunta qué formato aceptan.",
-        ""
+        "Не нужно. Укажи номер обращения и спроси, какой формат они принимают."
       ],
       [
         "Quiero dejar constancia del perjuicio que me causó el retraso.",
-        ""
+        "Я хочу зафиксировать ущерб, который мне причинила задержка."
       ],
       [
         "Menciónalo objetivamente y adjunta pruebas.",
-        ""
+        "Упомяни об этом объективно и приложи доказательства."
       ],
       [
         "Así la reclamación estará más completa.",
-        ""
+        "Так претензия будет более полной."
       ],
       [
         "Y guarda una copia de cada mensaje.",
-        ""
+        "И сохраняй копию каждого сообщения."
       ],
       [
         "Gracias. Ahora sé cómo continuar sin perder la calma.",
-        ""
+        "Спасибо. Теперь я знаю, как продолжить, не теряя самообладания."
       ],
       [
         "Ser firme y preciso suele ayudar más que escribir con enfado.",
-        ""
+        "Спокойная настойчивость и точность обычно помогают больше, чем гневные письма."
       ]
     ]
   ],
