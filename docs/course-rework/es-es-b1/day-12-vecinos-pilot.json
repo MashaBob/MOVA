@@ -1,0 +1,254 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 12,
+  "title": "Vecinos",
+  "format": "mova-universal-v1",
+  "purpose": "Resolver conflictos cotidianos de convivencia mediante peticiones, obligaciones y acuerdos.",
+  "goals": [
+    "Expresar obligaciones y normas de convivencia.",
+    "Distinguir tener que, hay que y deber.",
+    "Formular una queja educada y proponer soluciones."
+  ],
+  "grammar": "Tener que + infinitivo expresa obligación personal: Tenemos que hablar con los vecinos. Hay que + infinitivo expresa norma general: Hay que respetar el descanso. Deber + infinitivo puede expresar obligación o consejo: Deberíamos acordar un horario. Para suavizar peticiones: ¿Os importaría bajar un poco la música? / ¿Podríais avisarnos?",
+  "vocabulary": [
+    [
+      "ruido",
+      "шум"
+    ],
+    [
+      "convivencia",
+      "совместное проживание"
+    ],
+    [
+      "queja",
+      "жалоба"
+    ],
+    [
+      "respetar",
+      "уважать"
+    ],
+    [
+      "acuerdo",
+      "соглашение"
+    ],
+    [
+      "molestar",
+      "мешать"
+    ],
+    [
+      "horas de descanso",
+      "часы тишины"
+    ],
+    [
+      "portal",
+      "подъезд"
+    ],
+    [
+      "turno",
+      "очередь"
+    ],
+    [
+      "molestias",
+      "неудобства"
+    ],
+    [
+      "avisar",
+      "предупреждать"
+    ],
+    [
+      "mediación",
+      "посредничество"
+    ],
+    [
+      "acordar",
+      "договариваться"
+    ],
+    [
+      "bajar el volumen",
+      "уменьшить громкость"
+    ],
+    [
+      "poner una reclamación",
+      "подать жалобу"
+    ]
+  ],
+  "reading": "Desde hace varias semanas, los vecinos del piso de arriba ponen música a última hora. Al principio intenté no darle importancia, pero ayer tuve que levantarme temprano y apenas pude dormir. Creo que hay que hablar con ellos antes de presentar una queja formal. Lo ideal sería acordar un horario y buscar una solución que respete el descanso de todos.",
+  "dialogues": [
+    [
+      [
+        "Perdonad, ¿podríais bajar un poco la música por la noche?",
+        "Извините, не могли бы вы сделать музыку потише вечером?"
+      ],
+      [
+        "Vaya, no nos habíamos dado cuenta de que se oía tanto.",
+        "Ой, мы не замечали, что так громко слышно."
+      ],
+      [
+        "Es que algunos tenemos que madrugar. ¿Podemos acordar una hora?",
+        "Просто некоторым рано вставать. Можем договориться о времени?"
+      ],
+      [
+        "Claro, a partir de las diez bajaremos el volumen.",
+        "Конечно, после десяти будем делать потише."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Un vecino hace ruido por la noche. Expón el problema sin crear un conflicto y busca un acuerdo.",
+    "instructions": "Role-play de convivencia entre vecinos. Anima a formular quejas educadas, explicar consecuencias y proponer acuerdos. Practica tener que/hay que/deber y peticiones condicionales. Español peninsular; correcciones breves en ruso."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Tenemos",
+        "que",
+        "hablar",
+        "con",
+        "los",
+        "vecinos",
+        "porque",
+        "el",
+        "ruido",
+        "no",
+        "nos",
+        "deja",
+        "dormir"
+      ],
+      "answer": "Tenemos que hablar con los vecinos porque el ruido no nos deja dormir",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Tenemos que hablar con los vecinos porque el ruido no nos deja dormir."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Hay",
+        "que",
+        "respetar",
+        "las",
+        "horas",
+        "de",
+        "descanso",
+        "de",
+        "los",
+        "demás"
+      ],
+      "answer": "Hay que respetar las horas de descanso de los demás",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Hay que respetar las horas de descanso de los demás."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Os",
+        "importaría",
+        "bajar",
+        "un",
+        "poco",
+        "la",
+        "música",
+        "por",
+        "la",
+        "noche"
+      ],
+      "answer": "Os importaría bajar un poco la música por la noche",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Os importaría bajar un poco la música por la noche?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Para expresar una norma general, ___ respetar las horas de descanso.",
+      "options": [
+        "hay que",
+        "tengo que",
+        "tienes que"
+      ],
+      "answer": "hay que"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Si queremos resolverlo amistosamente, ___ hablar con ellos primero.",
+      "options": [
+        "deberíamos",
+        "hay que",
+        "debemos que"
+      ],
+      "answer": "deberíamos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nDesde hace varias semanas, los vecinos del piso de arriba ponen música a última hora. Al principio intenté no darle importancia, pero ayer tuve que levantarme temprano y apenas pude dormir. Creo que hay que hablar con ellos antes de presentar una queja formal.\n¿Qué quiere hacer primero?",
+      "options": [
+        "Hablar con los vecinos",
+        "Presentar una queja formal",
+        "Llamar a la policía",
+        "Mudarse inmediatamente"
+      ],
+      "answer": "Hablar con los vecinos"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Lo",
+        "ideal",
+        "sería",
+        "acordar",
+        "un",
+        "horario",
+        "que",
+        "respete",
+        "el",
+        "descanso",
+        "de",
+        "todos"
+      ],
+      "answer": "Lo ideal sería acordar un horario que respete el descanso de todos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Lo ideal sería acordar un horario que respete el descanso de todos."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje educado a un vecino para explicar un problema y proponer dos soluciones.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Representa una conversación con un vecino. Explica el problema, escucha su punto de vista y negocia un acuerdo. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
