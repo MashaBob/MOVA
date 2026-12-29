@@ -92,12 +92,12 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "¿Me",
+        "Me",
         "explicas",
         "cómo",
         "haces",
         "la",
-        "salsa?"
+        "salsa"
       ],
       "answer": "Me explicas cómo haces la salsa",
       "stimulus": {
@@ -109,11 +109,11 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "¿Y",
+        "Y",
         "cuándo",
         "añades",
         "las",
-        "especias?"
+        "especias"
       ],
       "answer": "Y cuándo añades las especias",
       "stimulus": {
