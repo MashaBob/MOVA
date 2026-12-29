@@ -144,3 +144,13 @@ Nine additional drafts have been prepared on the isolated branch:
 Each draft contains 9 varied tasks, contextual vocabulary with Russian glosses, a reading, a four-turn bilingual dialogue, TTS reconstruction, written production, and a NIKA task with spoken or typed response. A structural audit checked format/day, required fields, vocabulary pairs, dialogue shape, answer membership, order-token alignment, TTS stimuli and layout references. A malformed dialogue split in lesson 28 was corrected.
 
 Current inventory: 30 of 60 lessons drafted on `course/es-b1-rework-preview`. No production lesson rows have been changed. Browser QA and isolated-course testing remain outstanding.
+
+
+## Progreso 31–45 (29 de diciembre de 2026)
+
+Se añadены 15 borradores piloto para los días 31–45:
+31 Opiniones; 32 Debate; 33 Redes sociales; 34 Tecnología; 35 Ecología; 36 Eventos; 37 Acuerdos; 38 Conflictos; 39 Incidencias de viaje; 40 Trámites; 41 Banco; 42 Noticias; 43 Rumores; 44 Teléfono; 45 Evaluación intermedia.
+
+Cada lección incluye 9 actividades, vocabulario ES–RU, lectura contextual, diálogo de cuatro turnos, reconstrucción TTS, producción escrita/oral y guía de NIKA. Auditoría estructural ejecutada sobre los 15 archivos: formato y día, cantidad de actividades, pares de vocabulario, estructura del diálogo, correspondencia de respuestas, orden de palabras/TTS y referencias de layout. Resultado: 15/15 sin errores estructurales detectados.
+
+Estado acumulado: 45 de 60 lecciones preparadas en la rama `course/es-b1-rework-preview`. Todos los archivos siguen marcados `PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT`. No se modificó producción ni progreso de estudiantes. Pendiente: días 46–60, pruebas de navegador/audio/NIKA/puntuación/persistencia y revisión pedagógica final. La auditoría estructural no equivale a QA funcional.
