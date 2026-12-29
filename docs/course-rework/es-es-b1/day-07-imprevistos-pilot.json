@@ -211,29 +211,6 @@
       "answer": "Una compañera la llevó"
     },
     {
-      "kind": "order",
-      "prompt": "Escucha y reconstruye la frase.",
-      "words": [
-        "Por",
-        "suerte",
-        "una",
-        "compañera",
-        "pasaba",
-        "por",
-        "allí",
-        "y",
-        "me",
-        "acercó",
-        "al",
-        "trabajo"
-      ],
-      "answer": "Por suerte una compañera pasaba por allí y me acercó al trabajo",
-      "stimulus": {
-        "kind": "tts",
-        "value": "Por suerte una compañera pasaba por allí y me acercó al trabajo."
-      }
-    },
-    {
       "kind": "write",
       "prompt": "Cuenta un imprevisto real o inventado en 7–9 frases. Usa mientras, de repente, por suerte y al final.",
       "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
@@ -257,7 +234,6 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "exercises:9",
     "nika:0"
   ],
   "implementationNotes": [
