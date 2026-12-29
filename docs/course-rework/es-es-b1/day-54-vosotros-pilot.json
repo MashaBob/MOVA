@@ -1,0 +1,192 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 54,
+  "title": "Vosotros",
+  "format": "mova-universal-v1",
+  "purpose": "Usar vosotros, os y los posesivos en España.",
+  "goals": [
+    "Usar vosotros, os y los posesivos en España.",
+    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
+    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Vosotros: habláis, coméis, vivís; reflexivo os levantáis; posesivo vuestro/a/os/as; imperativo venid, traed. Distingue os (objeto/reflexivo) de vuestro (posesivo).",
+  "vocabulary": [
+    [
+      "apetecer",
+      "хотеться"
+    ],
+    [
+      "traer",
+      "приносить"
+    ],
+    [
+      "quedar",
+      "встречаться"
+    ],
+    [
+      "vosotros",
+      "вы"
+    ],
+    [
+      "vuestro",
+      "ваш"
+    ],
+    [
+      "enterarse de",
+      "узнавать"
+    ],
+    [
+      "apuntarse",
+      "записываться"
+    ],
+    [
+      "daros prisa",
+      "поторопиться"
+    ],
+    [
+      "animarse",
+      "решаться"
+    ],
+    [
+      "avisaros",
+      "предупредить вас"
+    ]
+  ],
+  "reading": "El sábado hemos organizado una cena. ¿Os apetece venir? Traed algo de beber si podéis. Si no sabéis llegar, llamadnos y os explicaremos cómo llegar. También podéis apuntaros a la actividad del domingo. ¡Daos prisa, que quedan pocas plazas!",
+  "dialogues": [
+    [
+      [
+        "¿Os apetece venir a cenar el sábado?",
+        null
+      ],
+      [
+        "¡Claro! ¿Qué podemos traer?",
+        null
+      ],
+      [
+        "Traed algo de beber y avisadnos si llegáis tarde.",
+        null
+      ],
+      [
+        "Perfecto, nos apuntamos los dos.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Vosotros». Explica tus ideas, utiliza el vocabulario del tema y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback sobre coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y utiliza vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Os",
+        "apetece",
+        "venir",
+        "a",
+        "cenar",
+        "el",
+        "sábado"
+      ],
+      "answer": "Os apetece venir a cenar el sábado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Os apetece venir a cenar el sábado?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Claro",
+        "Qué",
+        "podemos",
+        "traer"
+      ],
+      "answer": "Claro Qué podemos traer",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¡Claro! ¿Qué podemos traer?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué opción refleja la estructura de «Usar vosotros, os y los posesivos en España»?",
+      "options": [
+        "Vosotros: habláis, coméis, vivís; reflexivo os levantáis; posesivo vuestro/a/os/as; imperativo venid, traed. Distingue os (objeto/reflexivo) de vuestro (posesivo).",
+        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
+        "Evitar conectores y marcadores discursivos"
+      ],
+      "answer": "Vosotros: habláis, coméis, vivís; reflexivo os levantáis; posesivo vuestro/a/os/as; imperativo venid, traed. Distingue os (objeto/reflexivo) de vuestro (posesivo)."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "options": [
+        "El sábado hemos organizado una cena.",
+        "La lectura trata un asunto completamente distinto.",
+        "El texto afirma lo contrario de su idea principal."
+      ],
+      "answer": "El sábado hemos organizado una cena."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «apetecer»?",
+      "options": [
+        "хотеться",
+        "приносить",
+        "встречаться"
+      ],
+      "answer": "хотеться"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 80–100 palabras sobre «Vosotros». Incluye una situación concreta, dos detalles y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Vosotros». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
+      "options": [
+        "Reformular la idea con otras palabras",
+        "Dejar de hablar sin explicar nada",
+        "Cambiar al tema sin relación"
+      ],
+      "answer": "Reformular la idea con otras palabras"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
+      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
