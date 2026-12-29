@@ -263,23 +263,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la primera intervención. ¿Qué cambio acordó el equipo?",
       "options": [
-        "Últimamente, varias personas del equipo se sienten desbordadas por la cantidad de tareas.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Reorganizar tareas, aclarar prioridades y respetar descansos",
+        "Aumentar las horas sin cambiar la organización",
+        "Evitar hablar de la carga laboral"
       ],
-      "answer": "Últimamente, varias personas del equipo se sienten desbordadas por la cantidad de tareas."
+      "answer": "Reorganizar tareas, aclarar prioridades y respetar descansos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una pequeña empresa de diseño, varias personas empezaron a sentirse agotadas después de aceptar más proyectos de los que podían atender con normalidad. Al principio, el equipo intentó resolver la situación trabajando más horas, pero pronto aparecieron errores, retrasos y discusiones por tareas que nadie había asumido claramente. La coordinadora observó que algunas personas respondían a los mensajes durante la noche y que casi nadie se tomaba el descanso completo. En una reunión propuso hablar de la carga de trabajo sin buscar culpables. Cada miembro explicó qué tareas le resultaban más difíciles de organizar y qué plazos consideraba poco realistas. Una diseñadora comentó que le preocupaba que los cambios de última hora se convirtieran en una costumbre. Otro compañero dijo que se sentía desbordado porque recibía instrucciones de varias personas y no sabía qué debía priorizar. El equipo decidió elaborar una lista común de tareas, asignar responsables y distinguir entre lo urgente y lo importante. También acordó que cualquier cambio de plazo debía comunicarse con una explicación y que las reuniones terminarían a una hora fija. Durante las semanas siguientes, la coordinadora revisó la distribución del trabajo y preguntó si las medidas estaban ayudando. No todos los problemas desaparecieron, pero el ambiente mejoró porque las expectativas eran más claras. La experiencia mostró que el bienestar no depende únicamente de la actitud individual. También está relacionado con la organización, la comunicación y la posibilidad de descansar. Cuando una persona expresa que necesita apoyo, escucharla y revisar las condiciones puede ser más útil que recomendarle simplemente que se esfuerce más."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «bienestar»?",
+      "prompt": "Escucha la segunda intervención. ¿Qué objetivo tenía el centro comunitario?",
       "options": [
-        "благополучие",
-        "стресс",
-        "перегруженный"
+        "Proponer hábitos realistas y adaptables",
+        "Imponer una rutina idéntica a todos",
+        "Añadir obligaciones y objetivos rígidos"
       ],
-      "answer": "благополучие"
+      "answer": "Proponer hábitos realistas y adaptables",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un centro comunitario organizó una serie de actividades para promover hábitos saludables entre personas con horarios y necesidades diferentes. En la primera sesión, la responsable explicó que el objetivo no era imponer una rutina perfecta, sino ofrecer ideas realistas que cada participante pudiera adaptar. Algunas personas dijeron que les costaba desconectar del trabajo; otras señalaron que tenían poco tiempo para cocinar o hacer ejercicio. Un hombre comentó que se sentía culpable cuando no conseguía cumplir todos los objetivos que se había marcado. La responsable le respondió que era preferible empezar con cambios pequeños y sostenibles, en lugar de intentar modificarlo todo de golpe. El grupo propuso caminar juntos dos tardes por semana, compartir recetas sencillas y reservar unos minutos para descansar sin consultar el teléfono. También hablaron de la importancia de pedir ayuda cuando el cansancio o la preocupación se mantienen durante mucho tiempo. Una participante explicó que le había resultado útil conversar con una profesional para organizar mejor sus prioridades. Nadie presentó esa experiencia como una solución universal; simplemente reconocieron que cada persona puede necesitar recursos distintos. Al terminar el encuentro, acordaron evaluar las actividades al cabo de un mes y preguntar a los asistentes qué les había servido y qué habría que cambiar. La responsable insistió en que el bienestar no debe convertirse en otra obligación que genere presión. La finalidad era crear oportunidades para cuidarse, compartir experiencias y construir hábitos posibles. El grupo concluyó que descansar, establecer límites y mantener relaciones de apoyo son aspectos importantes, aunque cada persona deba encontrar la combinación que mejor encaje con su situación."
+      }
     },
     {
       "kind": "write",
