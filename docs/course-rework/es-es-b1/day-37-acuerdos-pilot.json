@@ -1,0 +1,196 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 37,
+  "title": "Acuerdos",
+  "format": "mova-universal-v1",
+  "purpose": "Negociar condiciones y acuerdos.",
+  "goals": [
+    "Negociar condiciones y acuerdos.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Si + presente, presente / futuro / imperativo: si reservamos hoy, ahorraremos. Expresiones: siempre que, con tal de que + subjuntivo.",
+  "vocabulary": [
+    [
+      "acordar",
+      "договариваться"
+    ],
+    [
+      "condición",
+      "условие"
+    ],
+    [
+      "compromiso",
+      "обязательство"
+    ],
+    [
+      "descuento",
+      "скидка"
+    ],
+    [
+      "negociar",
+      "вести переговоры"
+    ],
+    [
+      "cláusula",
+      "пункт договора"
+    ],
+    [
+      "propuesta",
+      "предложение"
+    ],
+    [
+      "contrapartida",
+      "встречное условие"
+    ],
+    [
+      "pactar",
+      "заключать соглашение"
+    ],
+    [
+      "concesión",
+      "уступка"
+    ]
+  ],
+  "reading": "Una asociación quiere alquilar una sala para sus actividades. La administración ofrece un descuento si se reserva durante tres meses. La asociación acepta, siempre que pueda cancelar una fecha con antelación. Ambas partes acuerdan revisar las condiciones al finalizar el periodo inicial.",
+  "dialogues": [
+    [
+      [
+        "¿Aceptarías reservar tres meses?",
+        null
+      ],
+      [
+        "Sí, si nos hacen un descuento y podemos cambiar una fecha.",
+        null
+      ],
+      [
+        "¿Qué condición añadirías?",
+        null
+      ],
+      [
+        "Siempre que avisemos con una semana de antelación, podremos modificar la reserva.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Acuerdos». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Aceptarías",
+        "reservar",
+        "tres",
+        "meses"
+      ],
+      "answer": "Aceptarías reservar tres meses",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Aceptarías reservar tres meses?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Sí",
+        "si",
+        "nos",
+        "hacen",
+        "un",
+        "descuento",
+        "y",
+        "podemos",
+        "cambiar",
+        "una",
+        "fecha"
+      ],
+      "answer": "Sí si nos hacen un descuento y podemos cambiar una fecha",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Sí, si nos hacen un descuento y podemos cambiar una fecha."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Negociar condiciones y acuerdos»?",
+      "options": [
+        "Si + presente, presente / futuro / imperativo: si reservamos hoy, ahorraremos",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Si + presente, presente / futuro / imperativo: si reservamos hoy, ahorraremos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con acuerdos",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con acuerdos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Siempre que avisemos con una semana de antelación, podremos modificar la reserva.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Siempre que avisemos con una semana de antelación, podremos modificar la reserva."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Acuerdos». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Acuerdos». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «договариваться»?",
+      "options": [
+        "acordar",
+        "condición",
+        "compromiso"
+      ],
+      "answer": "acordar"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
