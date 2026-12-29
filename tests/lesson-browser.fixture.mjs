@@ -21,14 +21,6 @@ async function clickWhenReady(parent,label,attempts=100){
  const state=controls(parent,'button').map(b=>({text:b.textContent,disabled:b.disabled,hidden:!!b.closest('[hidden]')}));
  assert(false,'Timed out waiting for '+label+'; controls='+JSON.stringify(state));
 }
-async function clickWhenReady(parent,label,attempts=100){
- for(let i=0;i<attempts;i++){
-  const button=controls(parent,'button').find(b=>b.textContent===label&&!b.disabled&&!b.closest('[hidden]'));
-  if(button){button.click();return}
-  await tick();
- }
- assert(false,'Timed out waiting for enabled button '+label);
-}
 function enter(input,value){
  assert(input&&!input.readOnly,'Editable answer expected');
  input.value=value;
@@ -259,7 +251,7 @@ async function mexico(spanishCourseId){
  await tick();
  click(task(1),'Reintentar guardar');
  await tick();
- click(task(1),'Volver a jugar');
+ await clickWhenReady(task(1),'Volver a jugar');
  click(task(1),'uno');click(task(1),'one');click(task(1),'dos');click(task(1),'two');
  await tick();
  assert(writes.filter(r=>r.table==='mova_language_answers'&&r.course_id==='mx'&&r.task===1).length===1,'Replay duplicated a completed result');
