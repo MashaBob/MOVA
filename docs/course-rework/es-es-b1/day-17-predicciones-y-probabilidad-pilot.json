@@ -67,97 +67,151 @@
     [
       [
         "Pablo no contesta. ¿Qué le habrá pasado?",
-        "Пабло не отвечает. Что могло случиться?"
+        ""
       ],
       [
-        "Estará hablando con el cliente; dijo que tenía una llamada.",
-        "Наверное, он разговаривает с клиентом: он говорил, что у него звонок."
+        "Estará hablando con el cliente; dijo que tenía una llamada a esta hora.",
+        ""
       ],
       [
         "¿Y si ha perdido el autobús?",
-        "А если он опоздал на автобус?"
+        ""
       ],
       [
-        "Puede ser. Esperaremos un poco y, si no llega, empezaremos.",
-        "Возможно. Немного подождём, а если не придёт, начнём."
+        "Puede ser, aunque normalmente nos avisa si llega tarde.",
+        ""
+      ],
+      [
+        "¿Crees que empezamos sin él?",
+        ""
+      ],
+      [
+        "Esperaremos cinco minutos y, si no llega, comenzaremos con la primera parte.",
+        ""
+      ],
+      [
+        "¿Habrá visto el mensaje del grupo?",
+        ""
+      ],
+      [
+        "Seguramente sí, pero quizá tenga el móvil en silencio.",
+        ""
+      ],
+      [
+        "¿Qué hacemos si no puede venir?",
+        ""
+      ],
+      [
+        "Repartimos sus tareas y le enviamos después un resumen de lo que hayamos decidido.",
+        ""
+      ],
+      [
+        "Entonces no hace falta cancelar la reunión.",
+        ""
+      ],
+      [
+        "No, podemos adaptarnos y dejar los puntos que requieren su opinión para el final.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué te gustaría conseguir este año?",
-        "Чего ты хотел(а) бы добиться в этом году?"
+        "¿Crees que este verano hará tanto calor como el anterior?",
+        ""
       ],
       [
-        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
-        "Хочу продвинуть личный проект и лучше его организовать."
+        "Es probable que sí, aunque todavía es pronto para saber cómo evolucionará el tiempo.",
+        ""
       ],
       [
-        "¿Ya has pensado cómo empezar?",
-        "Ты уже думал(а), с чего начать?"
+        "¿Deberíamos reservar las vacaciones ya?",
+        ""
       ],
       [
-        "Sí, voy a dividirlo en etapas y revisar los plazos.",
-        "Да, разделю его на этапы и буду проверять сроки."
+        "Si encontramos una oferta con buenas condiciones de cancelación, podría merecer la pena.",
+        ""
       ],
       [
-        "¿Y si surge un imprevisto?",
-        "А если возникнет непредвиденная ситуация?"
+        "¿Y si cambian nuestros planes?",
+        ""
       ],
       [
-        "Tendré una alternativa y ajustaré el plan.",
-        "У меня будет запасной вариант, и я скорректирую план."
+        "Por eso conviene leer las condiciones antes de pagar.",
+        ""
+      ],
+      [
+        "He visto que algunos alojamientos ya están casi completos.",
+        ""
+      ],
+      [
+        "Será porque muchas personas han reservado con antelación.",
+        ""
+      ],
+      [
+        "¿Crees que encontraremos algo cerca de la playa?",
+        ""
+      ],
+      [
+        "Quizá, pero seguramente será más caro que una opción en el interior.",
+        ""
+      ],
+      [
+        "Voy a comparar varias zonas antes de decidir.",
+        ""
+      ],
+      [
+        "Me parece lo más razonable. No hay que elegir solo por las fotografías.",
+        ""
       ]
     ],
     [
       [
-        "¿Crees que cambiará la situación el próximo año?",
-        "Думаешь, ситуация изменится в следующем году?"
+        "La empresa podría abrir una oficina en otra ciudad.",
+        ""
       ],
       [
-        "Es posible, aunque todavía faltan datos.",
-        "Возможно, хотя пока не хватает данных."
+        "¿Es una decisión definitiva o todavía están estudiando la posibilidad?",
+        ""
       ],
       [
-        "¿Qué podría ocurrir?",
-        "Что может произойти?"
+        "Por lo que han explicado, dependerá de los resultados del próximo trimestre.",
+        ""
       ],
       [
-        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
-        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+        "Entonces quizá necesiten trasladar a parte del equipo.",
+        ""
       ],
       [
-        "Entonces no podemos darlo por seguro.",
-        "Значит, нельзя считать это гарантированным."
+        "Es posible, aunque también podrían contratar personal local.",
+        ""
       ],
       [
-        "Exacto; conviene prepararse para más de un escenario.",
-        "Именно, стоит подготовиться к нескольким сценариям."
-      ]
-    ],
-    [
-      [
-        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
-        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+        "¿Y cómo afectaría eso a nuestro trabajo?",
+        ""
       ],
       [
-        "Reservaría más tiempo para aprender y descansar.",
-        "Я бы выделил(а) больше времени на учёбу и отдых."
+        "Tendríamos que coordinarnos a distancia y quizá cambiar algunos procedimientos.",
+        ""
       ],
       [
-        "¿Y qué pasaría con tus obligaciones?",
-        "А что было бы с твоими обязанностями?"
+        "¿Crees que nos informarán con tiempo?",
+        ""
       ],
       [
-        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
-        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+        "Espero que sí. De momento solo han pedido que propongamos mejoras.",
+        ""
       ],
       [
-        "¿Lo probarías aunque no fuera fácil?",
-        "Ты бы попробовал(а), даже если это непросто?"
+        "Podríamos preparar una lista de necesidades y posibles dificultades.",
+        ""
       ],
       [
-        "Sí, empezaría con un cambio pequeño.",
-        "Да, начал(а) бы с небольшого изменения."
+        "Así tendremos algo concreto que presentar si el proyecto sigue adelante.",
+        ""
+      ],
+      [
+        "Exacto. Es mejor prepararse sin dar por hecho que ya se ha aprobado.",
+        ""
       ]
     ]
   ],
