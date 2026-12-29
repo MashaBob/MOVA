@@ -111,44 +111,6 @@
     },
     {
       "kind": "order",
-      "prompt": "Escucha y construye la frase.",
-      "words": [
-        "Los",
-        "fines",
-        "de",
-        "semana",
-        "suelo",
-        "quedar",
-        "con",
-        "mis",
-        "amigos"
-      ],
-      "answer": "Los fines de semana suelo quedar con mis amigos",
-      "stimulus": {
-        "kind": "tts",
-        "value": "Los fines de semana suelo quedar con mis amigos."
-      }
-    },
-    {
-      "kind": "order",
-      "prompt": "Escucha y construye la frase.",
-      "words": [
-        "Aunque",
-        "tengo",
-        "poco",
-        "tiempo",
-        "intento",
-        "seguir",
-        "formándome"
-      ],
-      "answer": "Aunque tengo poco tiempo intento seguir formándome",
-      "stimulus": {
-        "kind": "tts",
-        "value": "Aunque tengo poco tiempo, intento seguir formándome."
-      }
-    },
-    {
-      "kind": "order",
       "prompt": "Escucha el texto y reconstruye la idea principal.",
       "words": [
         "Lucía",
@@ -212,18 +174,6 @@
       }
     },
     {
-      "kind": "dictation",
-      "prompt": "Escucha la expresión y escríbela.",
-      "stimulus": {
-        "kind": "tts",
-        "value": "ganarse la vida"
-      },
-      "answer": "ganarse la vida",
-      "acceptedAnswers": [
-        "ganarse la vida"
-      ]
-    },
-    {
       "kind": "write",
       "prompt": "Escribe dos frases sobre tu trayectoria. Incluye «actualmente» y «desde hace».",
       "answer": "Respuesta libre: comprobar que se usan correctamente «actualmente» y «desde hace»."
@@ -245,12 +195,9 @@
     "exercises:4",
     "exercises:5",
     "exercises:6",
-    "exercises:7",
-    "exercises:8",
-    "exercises:9",
     "nika:0",
-    "exercises:10",
-    "exercises:11"
+    "exercises:7",
+    "exercises:8"
   ],
   "implementationNotes": [
     "This is a content pilot, not a complete 60-lesson import package.",
