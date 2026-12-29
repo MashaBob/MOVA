@@ -64,3 +64,20 @@ Use games (memory, matching, word search/letter soup) selectively as reinforceme
 - No mechanical repetition masquerading as lesson length.
 - Student progress and saved work are not corrupted by changed task identities.
 - Preview build and relevant automated tests pass.
+
+## Preferred interaction pattern: listen and reconstruct
+A demonstrated exercise pattern worth retaining and expanding:
+- Play a short spoken sentence or dictation.
+- Present its words as separate, shuffled, tappable tiles.
+- Let the learner assemble the sentence in the intended order.
+- Provide clear `Reiniciar` and `Comprobar` actions.
+- Show concise feedback after checking; allow another attempt.
+- Keep the interaction compact and mobile-friendly.
+
+Pedagogical use:
+- Trains listening comprehension, phrase-level understanding, syntax, and word order together.
+- Prefer natural B1 utterances in context (short exchanges, reactions, explanations, requests), not isolated artificial sentences.
+- Gradually increase difficulty: shorter clauses first; then connectors, pronouns, subordinate clauses, past narration, and Spain-specific `vosotros` forms.
+- Include distractors only when they test a clear listening distinction; avoid making the task a guessing puzzle.
+- Vary voices/speeds where audio assets support it, and offer replay.
+- Use this as one of several task types, not as another repetitive drill. Preserve the existing exercise identity/progress safeguards when editing tasks.
