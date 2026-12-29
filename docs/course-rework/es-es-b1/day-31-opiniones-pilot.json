@@ -256,11 +256,11 @@
       "kind": "choice",
       "prompt": "Escucha el primer audio. ¿Qué ayuda a construir una opinión convincente?",
       "options": [
-        "Distinguir criterios y justificar una postura",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Separar hechos y valoraciones y justificar la idea",
+        "Defender una postura sin escuchar objeciones",
+        "Basarse únicamente en impresiones"
       ],
-      "answer": "Distinguir criterios y justificar una postura",
+      "answer": "Separar hechos y valoraciones y justificar la idea",
       "stimulus": {
         "kind": "tts",
         "value": "Expresar una opinión parece una actividad sencilla, pero hacerlo de manera convincente requiere algo más que decir si estamos de acuerdo o no. Primero conviene identificar el tema y aclarar qué aspecto estamos valorando. Una propuesta puede tener ventajas económicas y, al mismo tiempo, presentar inconvenientes sociales o ambientales. Por eso es útil separar los distintos criterios antes de llegar a una conclusión. También debemos distinguir entre hechos y valoraciones personales. Si afirmamos que una medida ha reducido el tráfico, necesitamos datos que lo demuestren. Si decimos que nos parece injusta, estamos expresando una opinión que podemos justificar con razones. En una conversación, no siempre es necesario defender una postura de forma absoluta. Podemos reconocer que la otra persona tiene un argumento válido y explicar en qué punto seguimos pensando de otra manera. Expresiones como «desde mi punto de vista», «hasta cierto punto» o «entiendo lo que dices, pero...» ayudan a mostrar matices. Escuchar con atención es tan importante como hablar. A veces descubrimos que el desacuerdo se debe a que cada persona entiende el problema de forma distinta. Hacer preguntas concretas permite aclararlo. Por ejemplo, antes de discutir sobre el transporte, conviene saber si hablamos de desplazamientos diarios, de turismo o de acceso a los comercios. Una opinión bien construida incluye una idea principal, una explicación y, cuando es posible, un ejemplo. También puede mencionar una limitación o una condición. De esta manera, el diálogo no se convierte en una competición para ver quién tiene razón, sino en una oportunidad para comprender mejor el tema y buscar soluciones razonables."
@@ -270,11 +270,11 @@
       "kind": "choice",
       "prompt": "¿Qué permite avanzar en una conversación con desacuerdo?",
       "options": [
-        "Distinguir criterios y justificar una postura",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Preguntar y aclarar qué problema se está discutiendo",
+        "Basarse únicamente en impresiones",
+        "Elegir la primera solución disponible"
       ],
-      "answer": "Distinguir criterios y justificar una postura",
+      "answer": "Preguntar y aclarar qué problema se está discutiendo",
       "stimulus": {
         "kind": "tts",
         "value": "Expresar una opinión parece una actividad sencilla, pero hacerlo de manera convincente requiere algo más que decir si estamos de acuerdo o no. Primero conviene identificar el tema y aclarar qué aspecto estamos valorando. Una propuesta puede tener ventajas económicas y, al mismo tiempo, presentar inconvenientes sociales o ambientales. Por eso es útil separar los distintos criterios antes de llegar a una conclusión. También debemos distinguir entre hechos y valoraciones personales. Si afirmamos que una medida ha reducido el tráfico, necesitamos datos que lo demuestren. Si decimos que nos parece injusta, estamos expresando una opinión que podemos justificar con razones. En una conversación, no siempre es necesario defender una postura de forma absoluta. Podemos reconocer que la otra persona tiene un argumento válido y explicar en qué punto seguimos pensando de otra manera. Expresiones como «desde mi punto de vista», «hasta cierto punto» o «entiendo lo que dices, pero...» ayudan a mostrar matices. Escuchar con atención es tan importante como hablar. A veces descubrimos que el desacuerdo se debe a que cada persona entiende el problema de forma distinta. Hacer preguntas concretas permite aclararlo. Por ejemplo, antes de discutir sobre el transporte, conviene saber si hablamos de desplazamientos diarios, de turismo o de acceso a los comercios. Una opinión bien construida incluye una idea principal, una explicación y, cuando es posible, un ejemplo. También puede mencionar una limitación o una condición. De esta manera, el diálogo no se convierte en una competición para ver quién tiene razón, sino en una oportunidad para comprender mejor el tema y buscar soluciones razonables."
@@ -284,11 +284,11 @@
       "kind": "choice",
       "prompt": "Escucha el segundo audio. ¿Qué pidió la moderadora a los vecinos?",
       "options": [
-        "Distinguir criterios y justificar una postura",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Consultar datos de accidentes y entrevistar a comerciantes",
+        "Elegir la primera solución disponible",
+        "Defender una postura sin escuchar objeciones"
       ],
-      "answer": "Distinguir criterios y justificar una postura",
+      "answer": "Consultar datos de accidentes y entrevistar a comerciantes",
       "stimulus": {
         "kind": "tts",
         "value": "En una reunión vecinal se debatió una propuesta para transformar una calle con mucho tráfico en una zona con más espacio peatonal. Elena apoyaba el cambio porque, según ella, los coches producían ruido y dificultaban que los niños caminaran con seguridad. Javier estaba preocupado por las personas mayores y por los clientes que llegaban en coche a los comercios. Al principio, ambos defendieron sus posturas sin escuchar demasiado al otro. La moderadora les pidió que explicaran qué problema querían resolver y qué información necesitaban. Elena propuso consultar los datos de accidentes y medir la contaminación. Javier sugirió entrevistar a los comerciantes y estudiar las plazas de aparcamiento disponibles en las calles cercanas. Después de comparar las propuestas, el grupo consideró una solución gradual: ampliar las aceras, crear zonas de carga y descarga y probar la restricción de tráfico durante determinados fines de semana. No todos quedaron completamente satisfechos, pero la conversación avanzó porque dejaron de presentar el asunto como una elección entre dos extremos. También acordaron evaluar los resultados después de unos meses. La experiencia mostró que una opinión puede cambiar cuando aparecen datos nuevos o cuando comprendemos mejor las necesidades de otras personas. No significa que debamos renunciar a nuestros principios. Significa que una postura razonada puede incorporar condiciones, reconocer dificultades y mejorar con el diálogo. Al final, la comunidad decidió que la propuesta debía incluir medidas para los residentes, los comercios y quienes visitaban la zona. La solución no era perfecta, pero respondía a más perspectivas que la idea inicial."
@@ -298,11 +298,11 @@
       "kind": "choice",
       "prompt": "¿Qué conclusión se puede sacar de la reunión?",
       "options": [
-        "Distinguir criterios y justificar una postura",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Buscar una solución que tenga en cuenta varias perspectivas",
+        "Defender una postura sin escuchar objeciones",
+        "Basarse únicamente en impresiones"
       ],
-      "answer": "Distinguir criterios y justificar una postura",
+      "answer": "Buscar una solución que tenga en cuenta varias perspectivas",
       "stimulus": {
         "kind": "tts",
         "value": "En una reunión vecinal se debatió una propuesta para transformar una calle con mucho tráfico en una zona con más espacio peatonal. Elena apoyaba el cambio porque, según ella, los coches producían ruido y dificultaban que los niños caminaran con seguridad. Javier estaba preocupado por las personas mayores y por los clientes que llegaban en coche a los comercios. Al principio, ambos defendieron sus posturas sin escuchar demasiado al otro. La moderadora les pidió que explicaran qué problema querían resolver y qué información necesitaban. Elena propuso consultar los datos de accidentes y medir la contaminación. Javier sugirió entrevistar a los comerciantes y estudiar las plazas de aparcamiento disponibles en las calles cercanas. Después de comparar las propuestas, el grupo consideró una solución gradual: ampliar las aceras, crear zonas de carga y descarga y probar la restricción de tráfico durante determinados fines de semana. No todos quedaron completamente satisfechos, pero la conversación avanzó porque dejaron de presentar el asunto como una elección entre dos extremos. También acordaron evaluar los resultados después de unos meses. La experiencia mostró que una opinión puede cambiar cuando aparecen datos nuevos o cuando comprendemos mejor las necesidades de otras personas. No significa que debamos renunciar a nuestros principios. Significa que una postura razonada puede incorporar condiciones, reconocer dificultades y mejorar con el diálogo. Al final, la comunidad decidió que la propuesta debía incluir medidas para los residentes, los comercios y quienes visitaban la zona. La solución no era perfecta, pero respondía a más perspectivas que la idea inicial."
