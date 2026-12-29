@@ -1,0 +1,200 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 30,
+  "title": "Evaluación integrada: comunicar y resolver",
+  "format": "mova-universal-v1",
+  "purpose": "Integrar tiempos pasados, futuro, condicional, subjuntivo, pronombres y estrategias comunicativas en una tarea final.",
+  "goals": [
+    "Integrar tiempos pasados, futuro, condicional, subjuntivo, pronombres y estrategias comunicativas en una tarea final.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "No hay una única estructura objetivo: elige el tiempo y modo según la intención. Relata hechos terminados (indefinido), experiencias conectadas con el presente (perfecto), contexto (imperfecto) y anterioridad (pluscuamperfecto). Formula planes con futuro, hipótesis con condicional, deseos/dudas/valoraciones con subjuntivo. Integra pronombres de objeto y fórmulas de cortesía. Prioriza claridad y coherencia sobre la acumulación artificial de formas.",
+  "vocabulary": [
+    [
+      "resumir",
+      "резюмировать"
+    ],
+    [
+      "argumentar",
+      "аргументировать"
+    ],
+    [
+      "matizar",
+      "уточнять оттенки"
+    ],
+    [
+      "reformular",
+      "переформулировать"
+    ],
+    [
+      "aclarar",
+      "прояснять"
+    ],
+    [
+      "resolver",
+      "решать"
+    ],
+    [
+      "negociar",
+      "вести переговоры"
+    ],
+    [
+      "justificar",
+      "обосновывать"
+    ],
+    [
+      "proponer",
+      "предлагать"
+    ],
+    [
+      "valorar",
+      "оценивать"
+    ],
+    [
+      "coherencia",
+      "связность"
+    ],
+    [
+      "autocorregirse",
+      "исправлять себя"
+    ]
+  ],
+  "reading": "El viernes pasado, un grupo de compañeros organizó una jornada cultural. Al principio todo salió según lo previsto, pero a media mañana descubrieron que la sala reservada estaba ocupada. Como ya habían invitado a varias personas, tuvieron que buscar una alternativa. Una compañera propuso trasladar las actividades al patio, siempre que no lloviera. Finalmente reorganizaron el programa, avisaron a los asistentes y consiguieron celebrar el encuentro. Hoy han compartido una valoración y han decidido qué mejorarían la próxima vez.",
+  "dialogues": [
+    [
+      [
+        "¿Qué salió mal al principio?",
+        "Что сначала пошло не так?"
+      ],
+      [
+        "La sala estaba ocupada, aunque la habíamos reservado.",
+        "Зал был занят, хотя мы его забронировали."
+      ],
+      [
+        "¿Qué habríais hecho si hubiera llovido?",
+        "Что бы вы сделали, если бы пошёл дождь?"
+      ],
+      [
+        "Habríamos trasladado la jornada a otro espacio, siempre que estuviera disponible.",
+        "Мы бы перенесли мероприятие в другое место, если бы оно было свободно."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Evaluación oral integrada: presenta una experiencia, explica un problema, propone dos soluciones, negocia una decisión y reflexiona sobre el resultado. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "¿Qué",
+        "salió",
+        "mal",
+        "al",
+        "principio?"
+      ],
+      "answer": "Qué salió mal al principio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué salió mal al principio?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "¿Qué",
+        "habríais",
+        "hecho",
+        "si",
+        "hubiera",
+        "llovido?"
+      ],
+      "answer": "Qué habríais hecho si hubiera llovido",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué habríais hecho si hubiera llovido?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Evaluación oral integrada: presenta una experiencia, explica un problema, propone dos soluciones, negocia una decisión y reflexiona sobre el resultado. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
