@@ -79,97 +79,151 @@
     [
       [
         "¿Cuánto llevas estudiando ingeniería?",
-        "Как давно ты изучаешь инженерное дело?"
+        ""
       ],
       [
-        "Llevo dos años, y este trimestre estoy preparando un proyecto importante.",
-        "Уже два года, а в этом семестре готовлю важный проект."
+        "Llevo dos años y este trimestre estoy preparando un proyecto bastante exigente.",
+        ""
       ],
       [
-        "¿Habéis repartido las tareas?",
-        "Вы распределили задачи?"
+        "¿Habéis repartido ya las tareas?",
+        ""
       ],
       [
-        "Sí. Mi compañera ha investigado el tema y yo he buscado bibliografía.",
-        "Да. Моя одногруппница исследовала тему, а я искал(а) литературу."
+        "Sí. Mi compañera ha investigado el tema y yo he buscado bibliografía y datos.",
+        ""
+      ],
+      [
+        "¿Cómo vais a presentar los resultados?",
+        ""
+      ],
+      [
+        "Queremos combinar una explicación breve con ejemplos prácticos.",
+        ""
+      ],
+      [
+        "¿Os queda mucho trabajo?",
+        ""
+      ],
+      [
+        "Tenemos que revisar las fuentes y comprobar que las conclusiones estén bien justificadas.",
+        ""
+      ],
+      [
+        "¿Y si no termináis a tiempo?",
+        ""
+      ],
+      [
+        "Hablaremos con el tutor y propondremos una entrega parcial, aunque esperamos cumplir el plazo.",
+        ""
+      ],
+      [
+        "Parece que habéis organizado bien el proyecto.",
+        ""
+      ],
+      [
+        "Sí, pero necesitamos revisar el calendario para no acumularlo todo al final.",
+        ""
       ]
     ],
     [
       [
-        "¿Has decidido qué asignaturas vas a elegir?",
-        "Ты решил(а), какие предметы будешь выбирать?"
+        "No sé si matricularme en otra asignatura optativa.",
+        ""
       ],
       [
-        "Casi. Quiero combinar las materias obligatorias con un seminario de investigación.",
-        "Почти. Хочу совместить обязательные предметы с исследовательским семинаром."
+        "¿Qué te hace dudar?",
+        ""
       ],
       [
-        "¿No será demasiada carga?",
-        "Не будет ли слишком большая нагрузка?"
+        "Me interesa, pero coincide con las prácticas y no quiero sobrecargarme.",
+        ""
       ],
       [
-        "He revisado los horarios y creo que puedo organizarme si empiezo a preparar los trabajos pronto.",
-        "Я проверил(а) расписание и думаю, что справлюсь, если начну готовить работы заранее."
+        "Podrías consultar el programa y calcular cuánto trabajo semanal exige.",
+        ""
       ],
       [
-        "¿Has hablado con tu tutor?",
-        "Ты поговорил(а) с научным руководителем?"
+        "También me preocupa que sea difícil compaginar los horarios.",
+        ""
       ],
       [
-        "Sí, me recomendó elegir menos asignaturas optativas y dedicar tiempo al proyecto final.",
-        "Да, он посоветовал выбрать меньше факультативов и уделить время итоговому проекту."
+        "Pregunta si hay grupos alternativos o materiales disponibles en línea.",
+        ""
+      ],
+      [
+        "¿Crees que debería hablar con la coordinación?",
+        ""
+      ],
+      [
+        "Sí, podrán explicarte las opciones y las fechas para hacer cambios.",
+        ""
+      ],
+      [
+        "No quiero elegir solo porque la asignatura parece interesante.",
+        ""
+      ],
+      [
+        "Es mejor valorar el contenido, la carga de trabajo y cómo encaja con tus objetivos.",
+        ""
+      ],
+      [
+        "Voy a comparar las opciones antes de matricularme.",
+        ""
+      ],
+      [
+        "Buena idea. Así tomarás una decisión más informada.",
+        ""
       ]
     ],
     [
       [
-        "No entiendo bien los requisitos de la beca.",
-        "Я не совсем понимаю требования для стипендии."
+        "¿Has pensado en hacer un intercambio el próximo curso?",
+        ""
       ],
       [
-        "¿Has consultado la página de la universidad?",
-        "Ты посмотрел(а) сайт университета?"
+        "Sí, pero me preocupa no tener suficiente nivel de idioma para seguir las clases.",
+        ""
       ],
       [
-        "Sí, pero no sé si el certificado debe estar traducido.",
-        "Да, но не знаю, нужно ли переводить справку."
+        "¿Has consultado los requisitos de la universidad?",
+        ""
       ],
       [
-        "Podrías escribir a secretaría y pedir una confirmación.",
-        "Можно написать в деканат и попросить подтверждение."
+        "Sí. Piden una acreditación y una carta de motivación.",
+        ""
       ],
       [
-        "Lo haré hoy para no entregar la solicitud incompleta.",
-        "Сделаю это сегодня, чтобы не подать неполную заявку."
+        "¿Qué explicarás en la carta?",
+        ""
       ],
       [
-        "Guarda también una copia de todos los documentos.",
-        "Сохрани также копии всех документов."
-      ]
-    ],
-    [
-      [
-        "¿Cómo llevas el trabajo en grupo?",
-        "Как продвигается групповая работа?"
+        "Por qué me interesa el programa, qué espero aprender y cómo se relaciona con mis estudios.",
+        ""
       ],
       [
-        "Tenemos ideas interesantes, pero nos cuesta repartir las tareas.",
-        "У нас интересные идеи, но трудно распределить задания."
+        "¿Has hablado con alguien que haya participado?",
+        ""
       ],
       [
-        "¿Habéis fijado una fecha para cada parte?",
-        "Вы установили сроки для каждой части?"
+        "Con una estudiante que estuvo allí el año pasado. Me explicó cómo se organizaban las asignaturas.",
+        ""
       ],
       [
-        "Todavía no. Voy a proponer un calendario y una reunión breve cada semana.",
-        "Пока нет. Предложу календарь и короткую встречу каждую неделю."
+        "¿Te ha ayudado a decidir?",
+        ""
       ],
       [
-        "Así podréis detectar los retrasos a tiempo.",
-        "Так вы сможете вовремя заметить задержки."
+        "Sí, aunque todavía tengo que calcular los gastos y comprobar las becas disponibles.",
+        ""
       ],
       [
-        "Exacto, y dejar claro quién se encarga de cada sección.",
-        "Именно, и станет ясно, кто отвечает за каждый раздел."
+        "Entonces ya tienes una lista de pasos concretos.",
+        ""
+      ],
+      [
+        "Exacto. Voy a reunir la documentación antes de que termine el plazo.",
+        ""
       ]
     ]
   ],
