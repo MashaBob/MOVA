@@ -127,3 +127,20 @@ Each lesson contains 9–10 varied exercises, contextual vocabulary with Russian
 A structural audit was run on all seven JSON files: format/day, exercise count, required fields, vocabulary pairs, dialogue structure, choice answer membership, order-task token alignment and TTS stimulus, plus layout references. One accent/token mismatch in lesson 18 was corrected and rechecked. This remains a structural audit only; browser rendering, audio playback, scoring, NIKA behavior and progress persistence still require isolated browser QA.
 
 Current inventory: 21 of 60 lessons drafted on `course/es-b1-rework-preview`. No production lesson rows have been changed.
+
+
+## Expanded B1 pilot: lessons 22–30
+Nine additional drafts have been prepared on the isolated branch:
+- 22: Cocina y recetas — sequencing instructions and direct/indirect object pronouns.
+- 23: En un restaurante — polite requests, corrections to an order and combined object pronouns.
+- 24: Cambios y devoluciones — passive-reflexive notices and consumer complaints.
+- 25: Amistad y relaciones — present subjunctive after evaluation and requests; boundaries and reconciliation.
+- 26: Deseos y celebraciones — infinitive vs subjunctive according to subject, invitations and wishes.
+- 27: Emociones y reacciones — emotional reactions and perfect subjunctive for prior events.
+- 28: Dudas y fiabilidad — indicative/subjunctive contrast and source verification.
+- 29: Madrid y la vida urbana — integrated city navigation, plans, requests and vosotros instructions.
+- 30: Evaluación integrada — integrated narration, proposals, negotiation and reflection.
+
+Each draft contains 9 varied tasks, contextual vocabulary with Russian glosses, a reading, a four-turn bilingual dialogue, TTS reconstruction, written production, and a NIKA task with spoken or typed response. A structural audit checked format/day, required fields, vocabulary pairs, dialogue shape, answer membership, order-token alignment, TTS stimuli and layout references. A malformed dialogue split in lesson 28 was corrected.
+
+Current inventory: 30 of 60 lessons drafted on `course/es-b1-rework-preview`. No production lesson rows have been changed. Browser QA and isolated-course testing remain outstanding.
