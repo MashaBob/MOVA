@@ -1,0 +1,253 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 13,
+  "title": "Empleo",
+  "format": "mova-universal-v1",
+  "purpose": "Presentarse a una entrevista, describir competencias y justificar decisiones profesionales.",
+  "goals": [
+    "Hablar de experiencia, habilidades y objetivos profesionales.",
+    "Distinguir por y para en contextos laborales.",
+    "Responder preguntas de entrevista con ejemplos concretos."
+  ],
+  "grammar": "Para expresa finalidad, destinatario o plazo: Estudio para mejorar; el informe es para la directora; lo necesito para el lunes. Por expresa causa, medio, intercambio o duración aproximada: lo hice por necesidad; te lo envío por correo; trabajo por las mañanas. En entrevistas, estructura respuestas con situación, acción y resultado.",
+  "vocabulary": [
+    [
+      "puesto",
+      "должность"
+    ],
+    [
+      "currículum",
+      "резюме"
+    ],
+    [
+      "entrevista",
+      "собеседование"
+    ],
+    [
+      "salario",
+      "зарплата"
+    ],
+    [
+      "jornada",
+      "рабочий день"
+    ],
+    [
+      "contratar",
+      "нанимать"
+    ],
+    [
+      "despedir",
+      "увольнять"
+    ],
+    [
+      "requisito",
+      "требование"
+    ],
+    [
+      "habilidad",
+      "навык"
+    ],
+    [
+      "vacante",
+      "вакансия"
+    ],
+    [
+      "ascenso",
+      "повышение"
+    ],
+    [
+      "prestación",
+      "пособие"
+    ],
+    [
+      "incorporarse",
+      "приступать к работе"
+    ],
+    [
+      "selección",
+      "отбор"
+    ],
+    [
+      "tener experiencia en",
+      "иметь опыт в"
+    ]
+  ],
+  "reading": "Me presento a una entrevista para conseguir un puesto de coordinadora. He enviado el currículum por correo y me he preparado para hablar de mi experiencia. En mi último empleo organicé el calendario del equipo y conseguimos reducir los retrasos. Busco una empresa donde pueda asumir nuevas responsabilidades y seguir formándome.",
+  "dialogues": [
+    [
+      [
+        "¿Por qué te interesa este puesto?",
+        "Почему тебя интересует эта должность?"
+      ],
+      [
+        "Me interesa porque puedo aportar mi experiencia y aprender nuevas herramientas.",
+        "Потому что могу применить свой опыт и освоить новые инструменты."
+      ],
+      [
+        "¿Qué destacarías de tu último empleo?",
+        "Что бы ты отметил(а) на предыдущей работе?"
+      ],
+      [
+        "Organicé el trabajo del equipo y mejoramos los plazos de entrega.",
+        "Я организовал(а) работу команды, и мы улучшили сроки сдачи."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Estás en una entrevista para un puesto que te interesa. Preséntate y explica por qué eres una buena candidata o un buen candidato.",
+    "instructions": "Simula una entrevista B1. Pregunta por experiencia, logros, fortalezas, expectativas y disponibilidad. Pide ejemplos concretos, corrige por/para y ayuda a estructurar respuestas. Español peninsular; explicaciones breves en ruso."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "presento",
+        "a",
+        "una",
+        "entrevista",
+        "para",
+        "conseguir",
+        "un",
+        "puesto",
+        "de",
+        "coordinadora"
+      ],
+      "answer": "Me presento a una entrevista para conseguir un puesto de coordinadora",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me presento a una entrevista para conseguir un puesto de coordinadora."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "He",
+        "enviado",
+        "el",
+        "currículum",
+        "por",
+        "correo",
+        "y",
+        "me",
+        "he",
+        "preparado",
+        "para",
+        "hablar",
+        "de",
+        "mi",
+        "experiencia"
+      ],
+      "answer": "He enviado el currículum por correo y me he preparado para hablar de mi experiencia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "He enviado el currículum por correo y me he preparado para hablar de mi experiencia."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Busco",
+        "una",
+        "empresa",
+        "donde",
+        "pueda",
+        "asumir",
+        "nuevas",
+        "responsabilidades"
+      ],
+      "answer": "Busco una empresa donde pueda asumir nuevas responsabilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Busco una empresa donde pueda asumir nuevas responsabilidades."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "He hecho un curso ___ mejorar mis competencias digitales.",
+      "options": [
+        "para",
+        "por"
+      ],
+      "answer": "para"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Te envío el currículum ___ correo electrónico.",
+      "options": [
+        "por",
+        "para"
+      ],
+      "answer": "por"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEn mi último empleo organicé el calendario del equipo y conseguimos reducir los retrasos. Busco una empresa donde pueda asumir nuevas responsabilidades y seguir formándome.\n¿Qué resultado consiguió en su último empleo?",
+      "options": [
+        "Reducir los retrasos",
+        "Aumentar el presupuesto",
+        "Contratar a diez personas",
+        "Cambiar de oficina"
+      ],
+      "answer": "Reducir los retrasos"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "interesa",
+        "este",
+        "puesto",
+        "porque",
+        "puedo",
+        "aportar",
+        "mi",
+        "experiencia",
+        "y",
+        "seguir",
+        "aprendiendo"
+      ],
+      "answer": "Me interesa este puesto porque puedo aportar mi experiencia y seguir aprendiendo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me interesa este puesto porque puedo aportar mi experiencia y seguir aprendiendo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Prepara una respuesta de entrevista a la pregunta: «Háblame de un logro profesional». Explica la situación, qué hiciste y el resultado.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "NIKA será la entrevistadora. Responde a preguntas sobre tu experiencia, tus puntos fuertes y tus objetivos. Pide aclaraciones si las necesitas. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
