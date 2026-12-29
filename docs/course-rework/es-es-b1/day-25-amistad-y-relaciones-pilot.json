@@ -66,98 +66,152 @@
   "dialogues": [
     [
       [
-        "Me molestó que cancelaras sin avisar.",
-        "Меня задело, что ты отменила планы, не предупредив."
+        "Hace tiempo que no hablamos con calma. ¿Te pasa algo?",
+        ""
       ],
       [
-        "No quería que pensaras que no me importaba.",
-        "Я не хотела, чтобы ты подумала, будто мне всё равно."
-      ],
-      [
-        "Creo que necesitamos hablar antes de sacar conclusiones.",
-        "Думаю, нам нужно поговорить, прежде чем делать выводы."
-      ],
-      [
-        "Estoy de acuerdo. Es importante que nos digamos las cosas con sinceridad.",
-        "Согласна. Важно, чтобы мы говорили друг другу всё искренне."
-      ]
-    ],
-    [
-      [
-        "Hace tiempo que no hablamos con calma.",
-        "Мы давно спокойно не разговаривали."
-      ],
-      [
-        "Es verdad. Últimamente hemos tenido horarios muy distintos.",
-        "Это правда. В последнее время у нас совсем разные графики."
+        "No es nada concreto. Últimamente tenemos horarios distintos y apenas coincidimos.",
+        ""
       ],
       [
         "No quiero que pensemos que la amistad se ha enfriado.",
-        "Не хочу, чтобы мы думали, будто наша дружба остыла."
+        ""
       ],
       [
-        "Yo tampoco. Podríamos reservar una tarde al mes para vernos.",
-        "Я тоже. Можем выделить один вечер в месяц, чтобы встречаться."
+        "Yo tampoco. Podríamos reservar una tarde al mes para vernos sin prisas.",
+        ""
       ],
       [
-        "Me gustaría que habláramos también de las cosas difíciles.",
-        "Мне бы хотелось, чтобы мы говорили и о сложных вещах."
+        "Me gustaría que habláramos también de las cosas difíciles, no solo de lo que va bien.",
+        ""
       ],
       [
         "Claro, siempre que podamos escucharnos sin juzgar.",
-        "Конечно, если мы сможем слушать друг друга без осуждения."
+        ""
+      ],
+      [
+        "A veces no sé cómo sacar un tema que me preocupa.",
+        ""
+      ],
+      [
+        "Puedes empezar explicando cómo te sientes, sin dar por hecho lo que piensa la otra persona.",
+        ""
+      ],
+      [
+        "¿Y si no estamos de acuerdo?",
+        ""
+      ],
+      [
+        "No pasa nada. Podemos tener opiniones distintas y seguir respetándonos.",
+        ""
+      ],
+      [
+        "Me alegra que podamos hablarlo con sinceridad.",
+        ""
+      ],
+      [
+        "A mí también. Prefiero cuidar la amistad antes que acumular malentendidos.",
+        ""
       ]
     ],
     [
       [
         "Me molestó que cancelaras a última hora.",
-        "Меня задело, что ты отменил(а) встречу в последний момент."
+        ""
       ],
       [
-        "Lo entiendo. Debí avisarte antes; surgió un problema familiar.",
-        "Понимаю. Мне следовало предупредить раньше; возникла семейная проблема."
+        "Lo entiendo. Debí avisarte antes; surgió un problema familiar y no sabía cómo explicarlo.",
+        ""
       ],
       [
-        "No me importa que cambies los planes, pero necesito que me lo digas.",
-        "Я не против, если планы меняются, но мне нужно, чтобы ты сообщал(а) об этом."
+        "No me importa que cambies los planes, pero necesito que me lo digas cuando puedas.",
+        ""
       ],
       [
         "Tienes razón. La próxima vez te escribiré en cuanto lo sepa.",
-        "Ты прав(а). В следующий раз напишу, как только узнаю."
+        ""
       ],
       [
-        "Gracias por explicarlo.",
-        "Спасибо, что объяснил(а)."
+        "Gracias por explicarlo. Me había hecho una idea equivocada.",
+        ""
       ],
       [
-        "Prefiero que hablemos directamente antes de acumular enfado.",
-        "Я предпочитаю, чтобы мы говорили прямо, прежде чем копить обиду."
+        "Yo también podría haber preguntado antes de enfadarme.",
+        ""
+      ],
+      [
+        "¿Cómo podemos evitar que vuelva a pasar?",
+        ""
+      ],
+      [
+        "Si surge algo, avisamos en cuanto tengamos información, aunque todavía no sepamos qué hacer.",
+        ""
+      ],
+      [
+        "Me parece un acuerdo sencillo y razonable.",
+        ""
+      ],
+      [
+        "Y si alguna vez no podemos hablar en ese momento, lo retomamos después.",
+        ""
+      ],
+      [
+        "Prefiero que resolvamos las cosas directamente.",
+        ""
+      ],
+      [
+        "Yo también. Así evitamos que una pequeña confusión se convierta en un problema mayor.",
+        ""
       ]
     ],
     [
       [
         "¿Cómo sabes que puedes confiar en alguien?",
-        "Как понять, что человеку можно доверять?"
+        ""
       ],
       [
-        "Creo que se nota cuando sus palabras coinciden con sus acciones.",
-        "Думаю, это видно, когда слова совпадают с поступками."
+        "Creo que se nota cuando sus palabras coinciden con sus acciones y respeta lo que le cuentas.",
+        ""
       ],
       [
         "¿Y si comete un error?",
-        "А если он ошибается?"
+        ""
       ],
       [
         "Todos podemos equivocarnos; lo importante es reconocerlo y reparar el daño.",
-        "Все могут ошибаться; важно признать это и исправить последствия."
+        ""
       ],
       [
-        "¿También hay que poner límites?",
-        "Нужно ли также устанавливать границы?"
+        "¿También hay que poner límites en una amistad?",
+        ""
       ],
       [
-        "Sí, una relación sana permite expresar necesidades y respetar las del otro.",
-        "Да, здоровые отношения позволяют выражать свои потребности и уважать чужие."
+        "Sí. Una relación sana permite expresar necesidades y respetar las del otro.",
+        ""
+      ],
+      [
+        "¿Qué harías si una persona te pide que guardes un secreto que te preocupa?",
+        ""
+      ],
+      [
+        "Primero intentaría entender la situación y, si hay riesgo para alguien, buscaría ayuda responsable.",
+        ""
+      ],
+      [
+        "Entonces la lealtad no significa aceptar cualquier cosa.",
+        ""
+      ],
+      [
+        "Exacto. También implica actuar con honestidad y cuidado.",
+        ""
+      ],
+      [
+        "Me parece importante poder decir que no sin sentir culpa.",
+        ""
+      ],
+      [
+        "Sí. El respeto mutuo incluye aceptar los límites de cada persona.",
+        ""
       ]
     ]
   ],
