@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué diferencias hay entre la costa y el interior?",
-        null
+        "Estoy pensando en recorrer el norte de España este verano.",
+        ""
       ],
       [
-        "En la costa suele haber más humedad, mientras que algunas zonas del interior son más secas.",
-        null
+        "¿Te apetece más la costa o el interior?",
+        ""
       ],
       [
-        "¿Y qué paisaje prefieres?",
-        null
+        "Quiero combinar los dos. Me gustaría conocer pueblos marineros y también zonas de montaña.",
+        ""
       ],
       [
-        "Me gusta la montaña, aunque también disfruto de los pueblos del litoral.",
-        null
+        "Entonces tendrás que tener en cuenta que el tiempo puede cambiar bastante, sobre todo en las áreas húmedas.",
+        ""
+      ],
+      [
+        "¿Crees que debería llevar ropa de abrigo aunque sea verano?",
+        ""
+      ],
+      [
+        "Sí, especialmente si vas a subir a alguna cordillera o visitar lugares con mucha altitud.",
+        ""
+      ],
+      [
+        "¿Y qué diferencias encontraré en la arquitectura?",
+        ""
+      ],
+      [
+        "En algunas zonas verás casas de piedra y tejados inclinados, mientras que en otras predominan construcciones adaptadas a un clima más seco.",
+        ""
+      ],
+      [
+        "Me interesa también conocer la gastronomía de cada comarca.",
+        ""
+      ],
+      [
+        "Buena idea. Los productos locales suelen reflejar la agricultura, la pesca y las tradiciones de cada territorio.",
+        ""
+      ],
+      [
+        "Parece que tendré que organizar el viaje por etapas.",
+        ""
+      ],
+      [
+        "Sí, así podrás disfrutar de cada paisaje sin pasar todo el día desplazándote.",
+        ""
+      ]
+    ],
+    [
+      [
+        "¿Por qué hay tanta diferencia entre el paisaje del norte y el sureste?",
+        ""
+      ],
+      [
+        "Principalmente por el clima, el relieve y la distribución de las precipitaciones.",
+        ""
+      ],
+      [
+        "¿Eso influye también en la forma de vida?",
+        ""
+      ],
+      [
+        "Claro. En zonas con menos agua, por ejemplo, la agricultura necesita adaptarse y se utilizan sistemas de riego específicos.",
+        ""
+      ],
+      [
+        "¿Y en las regiones del interior?",
+        ""
+      ],
+      [
+        "Hay grandes mesetas y áreas montañosas. Algunas localidades están bastante alejadas de las ciudades más pobladas.",
+        ""
+      ],
+      [
+        "He oído que algunas comunidades tienen más de una lengua oficial.",
+        ""
+      ],
+      [
+        "Así es. En determinadas comunidades, además del castellano, se utilizan otras lenguas cooficiales en la administración y la educación.",
+        ""
+      ],
+      [
+        "¿Eso significa que todo el mundo las habla?",
+        ""
+      ],
+      [
+        "No necesariamente. El uso varía según la zona, la generación y la situación comunicativa.",
+        ""
+      ],
+      [
+        "Entonces, no debería generalizar sobre una región entera.",
+        ""
+      ],
+      [
+        "Exacto. La diversidad regional es mucho mayor de lo que muestran los estereotipos turísticos.",
+        ""
+      ]
+    ],
+    [
+      [
+        "¿Dónde te gustaría vivir: en la costa o en el interior?",
+        ""
+      ],
+      [
+        "Dependería del trabajo y de los servicios disponibles. Me gusta la costa, pero también valoro la tranquilidad de algunos pueblos del interior.",
+        ""
+      ],
+      [
+        "¿No te preocuparía vivir en un entorno rural?",
+        ""
+      ],
+      [
+        "Un poco, porque tendría que comprobar si hay transporte público y servicios sanitarios cerca.",
+        ""
+      ],
+      [
+        "Yo creo que la calidad de vida no depende solo del paisaje.",
+        ""
+      ],
+      [
+        "Estoy de acuerdo. También influyen las oportunidades laborales, la vivienda y las relaciones sociales.",
+        ""
+      ],
+      [
+        "¿Has visitado alguna comarca que te haya sorprendido?",
+        ""
+      ],
+      [
+        "Sí, una zona de montaña donde los pueblos conservan mucha arquitectura tradicional y organizan mercados locales.",
+        ""
+      ],
+      [
+        "¿Te gustaría volver?",
+        ""
+      ],
+      [
+        "Claro. Me quedé con ganas de hacer una ruta a pie y conocer mejor el patrimonio de la zona.",
+        ""
+      ],
+      [
+        "Quizá podríamos organizar una escapada en otoño.",
+        ""
+      ],
+      [
+        "Me parece bien; así podremos comparar el paisaje en otra estación del año.",
+        ""
       ]
     ]
   ],
