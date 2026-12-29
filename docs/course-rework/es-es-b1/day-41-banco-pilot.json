@@ -170,14 +170,89 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase para solicitar una aclaración.",
+      "words": [
+        "¿Podría",
+        "confirmarme",
+        "si",
+        "la",
+        "cuenta",
+        "tiene",
+        "algún",
+        "coste",
+        "adicional?"
+      ],
+      "answer": "¿Podría confirmarme si la cuenta tiene algún coste adicional?",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Podría confirmarme si la cuenta tiene algún coste adicional?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "El banco ofrece una cuenta sin comisión de mantenimiento, pero cobra por algunas transferencias internacionales. ¿Qué conviene preguntar antes de contratarla?",
+      "options": [
+        "Si existen límites, condiciones y tarifas para cada operación",
+        "Si el banco puede eliminar todas las normas",
+        "Si la tarjeta funciona como documento de identidad"
+      ],
+      "answer": "Si existen límites, condiciones y tarifas para cada operación"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para explicar una condición.",
+      "words": [
+        "Aunque",
+        "la",
+        "cuenta",
+        "no",
+        "tiene",
+        "cuota",
+        "mensual,",
+        "algunas",
+        "operaciones",
+        "se",
+        "cobran",
+        "aparte."
+      ],
+      "answer": "Aunque la cuenta no tiene cuota mensual, algunas operaciones se cobran aparte.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque la cuenta no tiene cuota mensual, algunas operaciones se cobran aparte."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee la situación: una clienta descubre un cargo que no reconoce. ¿Cuál sería el primer paso más razonable?",
+      "options": [
+        "Solicitar que revisen el movimiento y pedir una explicación detallada",
+        "Cancelar todos sus documentos inmediatamente",
+        "Ignorar el cargo aunque vuelva a aparecer"
+      ],
+      "answer": "Solicitar que revisen el movimiento y pedir una explicación detallada"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una reclamación breve al banco (80–100 palabras). Explica qué cargo no reconoces, indica cuándo apareció y solicita que investiguen el movimiento.",
+      "answer": "Respuesta libre: valorar claridad, registro formal, datos relevantes y petición concreta."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresión mantiene un tono formal al pedir que revisen un movimiento?",
+      "options": [
+        "Les agradecería que comprobaran el origen del cargo.",
+        "Mirad esto ahora mismo.",
+        "No pienso explicar nada."
+      ],
+      "answer": "Les agradecería que comprobaran el origen del cargo."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -185,6 +260,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
