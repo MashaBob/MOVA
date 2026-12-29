@@ -2,7 +2,7 @@ import {createProgressService} from './mova-progress-service.mjs?v=2';
 import {installKidsAdmin} from './mova-kids-admin.mjs?v=3';
 import {adaptRussianLessons} from './mova-russian-data-adapter.mjs';
 import {installSpanishCourse} from './mova-spanish-course.mjs?v=49';
-import {installUniversalCourses} from './mova-universal-courses.mjs?v=57';
+import {installUniversalCourses} from './mova-universal-courses.mjs?v=58';
 
 import {installLearningSync} from './mova-learning-sync.mjs?v=16';
 
