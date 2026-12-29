@@ -16,7 +16,9 @@ function fakeSupabase(fixtures) {
             range(start, end) { query.range = [start, end]; return chain; },
             then(resolve, reject) {
               calls.push({ ...query, filters: [...query.filters], orders: [...query.orders] });
-              const rows = fixtures[table] || [];
+              const rows = (fixtures[table] || []).filter(row =>
+                query.filters.every(([column, value]) => row[column] === value)
+              );
               const [start, end] = query.range;
               return Promise.resolve({ data: rows.slice(start, end + 1), error: null }).then(resolve, reject);
             }
