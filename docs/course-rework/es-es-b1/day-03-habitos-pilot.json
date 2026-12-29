@@ -187,28 +187,6 @@
       "kind": "order",
       "prompt": "Escucha y construye la frase.",
       "words": [
-        "De",
-        "vez",
-        "en",
-        "cuando",
-        "me",
-        "echo",
-        "una",
-        "siesta",
-        "después",
-        "de",
-        "comer"
-      ],
-      "answer": "De vez en cuando me echo una siesta después de comer",
-      "stimulus": {
-        "kind": "tts",
-        "value": "De vez en cuando me echo una siesta después de comer."
-      }
-    },
-    {
-      "kind": "order",
-      "prompt": "Escucha y construye la frase.",
-      "words": [
         "Antes",
         "trasnochaba",
         "mucho",
@@ -256,26 +234,6 @@
       "answer": "Ahora se acuesta antes"
     },
     {
-      "kind": "order",
-      "prompt": "Escucha y construye la frase.",
-      "words": [
-        "Intento",
-        "organizarme",
-        "para",
-        "no",
-        "dejarlo",
-        "todo",
-        "para",
-        "última",
-        "hora"
-      ],
-      "answer": "Intento organizarme para no dejarlo todo para última hora",
-      "stimulus": {
-        "kind": "tts",
-        "value": "Intento organizarme para no dejarlo todo para última hora."
-      }
-    },
-    {
       "kind": "write",
       "prompt": "Escribe cinco frases sobre tus hábitos. Incluye soler + infinitivo y dos expresiones de frecuencia.",
       "answer": "Respuesta libre: cinco frases con soler y expresiones de frecuencia."
@@ -299,8 +257,6 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "exercises:9",
-    "exercises:10",
     "nika:0"
   ],
   "implementationNotes": [
