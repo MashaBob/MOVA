@@ -154,3 +154,15 @@ Se añadены 15 borradores piloto para los días 31–45:
 Cada lección incluye 9 actividades, vocabulario ES–RU, lectura contextual, diálogo de cuatro turnos, reconstrucción TTS, producción escrita/oral y guía de NIKA. Auditoría estructural ejecutada sobre los 15 archivos: formato y día, cantidad de actividades, pares de vocabulario, estructura del diálogo, correspondencia de respuestas, orden de palabras/TTS y referencias de layout. Resultado: 15/15 sin errores estructurales detectados.
 
 Estado acumulado: 45 de 60 lecciones preparadas en la rama `course/es-b1-rework-preview`. Todos los archivos siguen marcados `PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT`. No se modificó producción ni progreso de estudiantes. Pendiente: días 46–60, pruebas de navegador/audio/NIKA/puntuación/persistencia y revisión pedagógica final. La auditoría estructural no equivale a QA funcional.
+
+
+## Progreso 46–60: curso completo en borrador (29 de diciembre de 2026)
+
+Se añadieron los últimos 15 borradores:
+46 Relaciones; 47 Bienestar; 48 Cine; 49 Arte; 50 Humor; 51 Tradiciones; 52 Regiones; 53 Coloquialismos; 54 Vosotros; 55 Correspondencia; 56 Reclamaciones; 57 DELE: lectura y escritura; 58 DELE: comprensión auditiva; 59 DELE: expresión oral; 60 Evaluación final.
+
+Cada lección contiene 9 actividades, vocabulario ES–RU, lectura contextual, diálogo de cuatro turnos, reconstrucción TTS, producción escrita/oral y guía de NIKA. Se mantuvo el foco en español peninsular, incluyendo formas de vosotros y expresiones coloquiales de España. Auditoría estructural ejecutada en los 15 archivos: formato/día, número de ejercicios, vocabulario, diálogo, respuestas de opción múltiple, orden de palabras/TTS y referencias de layout. Resultado: 15/15 sin errores estructurales detectados.
+
+**Estado acumulado: 60 de 60 lecciones preparadas** en `course/es-b1-rework-preview`. Todos los materiales siguen marcados `PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT`. No se modificó producción ni el progreso de estudiantes.
+
+Pendiente antes de cualquier importación: revisión pedagógica y lingüística humana, pruebas de navegador, audio/TTS, NIKA, puntuación y persistencia en un curso de prueba aislado. La auditoría estructural no demuestra que esas funciones se ejecuten correctamente.
