@@ -168,6 +168,51 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué dato ayuda más a identificar el destinatario de un texto?",
+      "options": [
+        "El tratamiento, el vocabulario y la información que presupone",
+        "Solo la longitud del texto",
+        "El número de párrafos"
+      ],
+      "answer": "El tratamiento, el vocabulario y la información que presupone"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia permite inferir una intención que no aparece expresada directamente?",
+      "options": [
+        "Relacionar el contexto con las palabras y el tono del autor",
+        "Copiar una frase aislada",
+        "Ignorar el título y el contexto"
+      ],
+      "answer": "Relacionar el contexto con las palabras y el tono del autor"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un correo formal de 120–150 palabras para solicitar información sobre una actividad cultural. Incluye motivo, dos preguntas y cierre adecuado.",
+      "answer": "Respuesta libre: valorar registro, organización, conectores y precisión."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conector introduce una concesión?",
+      "options": [
+        "A pesar de que",
+        "Por lo tanto",
+        "En primer lugar"
+      ],
+      "answer": "A pesar de que"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume dos posturas contrapuestas sobre el teletrabajo y termina con una opinión justificada.",
+      "answer": "Respuesta libre: valorar síntesis equilibrada y argumentación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Explica cómo adaptarías el mismo mensaje a un amigo y a una institución. Da ejemplos concretos; también puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar adecuación del registro y ejemplos."
     }
   ],
   "layout": [
@@ -183,7 +228,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
