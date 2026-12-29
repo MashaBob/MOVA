@@ -220,7 +220,9 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
    return;
   }
   feedback.textContent=ru?'✓ Верно':'✓ Correcto';
-  const replay=b(stage,ru?'Повторить':'Volver a jugar',()=>{
+  const replayLabel=ru?'Повторить':'Volver a jugar';
+  for(const stale of block.querySelectorAll('button'))if(stale.textContent.trim()===replayLabel)stale.remove();
+  const replay=b(stage,replayLabel,()=>{
    if(!active()||!finished)return;
    finished=false;
    feedback.textContent='';
@@ -384,7 +386,7 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
     activateGroup('games',key);
    });
    const plainLabel=(names[kind]||kind).trim();
-   for(const duplicate of body.querySelectorAll('button')){
+   for(const duplicate of panel.querySelectorAll('button')){
     if(duplicate!==button&&duplicate.textContent.replace(/^[✓○]\s*/,'').trim()===plainLabel)duplicate.remove();
    }
    button.style.cssText='min-height:48px;white-space:normal';
