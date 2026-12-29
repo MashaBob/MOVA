@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué harías si recibieras un producto defectuoso?",
-        null
+        "Buenos días. Llamo porque mi pedido llegó con varios días de retraso y uno de los artículos está defectuoso.",
+        ""
       ],
       [
-        "Contactaría con atención al cliente y explicaría la incidencia.",
-        null
+        "Lo sentimos. ¿Podría indicarme el número de pedido para localizar la incidencia?",
+        ""
       ],
       [
-        "¿Qué pedirías?",
-        null
+        "Sí, es el 45821. Además, he enviado fotografías y el justificante de compra por correo.",
+        ""
       ],
       [
-        "Solicitaría que me devolvieran el importe y adjuntaría el justificante.",
-        null
+        "Ya veo el expediente. ¿El producto presenta algún daño visible o simplemente no funciona?",
+        ""
+      ],
+      [
+        "Tiene una grieta en un lateral y no se enciende, aunque lo he cargado siguiendo las instrucciones.",
+        ""
+      ],
+      [
+        "Entiendo. ¿Qué solución preferiría: un reemplazo o la devolución del importe?",
+        ""
+      ],
+      [
+        "Preferiría que me devolvieran el importe, porque ya he comprado otro producto.",
+        ""
+      ],
+      [
+        "De acuerdo. Tendremos que revisar el artículo y tramitar la devolución.",
+        ""
+      ],
+      [
+        "¿Podrían indicarme cuánto tardará el procedimiento y confirmarlo por escrito?",
+        ""
+      ],
+      [
+        "Normalmente le enviaremos una actualización en un plazo de cinco días laborables.",
+        ""
+      ],
+      [
+        "¿Me facilita un número de referencia para consultar el estado de la reclamación?",
+        ""
+      ],
+      [
+        "Por supuesto. Anote este número y consérvelo junto con el justificante de compra.",
+        ""
+      ]
+    ],
+    [
+      [
+        "He recibido una respuesta a mi reclamación, pero no estoy de acuerdo con la solución propuesta.",
+        ""
+      ],
+      [
+        "¿Podría explicarme qué parte considera que no se ha resuelto correctamente?",
+        ""
+      ],
+      [
+        "Me ofrecen reparar el artículo, pero desde el principio solicité la devolución del importe.",
+        ""
+      ],
+      [
+        "Comprendo. Voy a revisar las condiciones de compra y la documentación que adjuntó.",
+        ""
+      ],
+      [
+        "También me gustaría saber si puedo aportar más fotografías.",
+        ""
+      ],
+      [
+        "Sí, puede enviarlas respondiendo al correo de confirmación del expediente.",
+        ""
+      ],
+      [
+        "¿La reclamación quedará paralizada mientras revisan esos documentos?",
+        ""
+      ],
+      [
+        "No, seguirá abierta. Le comunicaremos cualquier cambio por escrito.",
+        ""
+      ],
+      [
+        "Gracias. Quiero asegurarme de que conste mi disconformidad con la propuesta.",
+        ""
+      ],
+      [
+        "Lo dejaré anotado y le enviaré una copia de la actualización.",
+        ""
+      ],
+      [
+        "¿Y si finalmente no llegamos a una solución?",
+        ""
+      ],
+      [
+        "Le informaremos de los canales formales disponibles para continuar el procedimiento.",
+        ""
+      ]
+    ],
+    [
+      [
+        "La empresa me ha pedido que subsane la solicitud porque falta un justificante.",
+        ""
+      ],
+      [
+        "¿Te han explicado qué documento necesitas presentar?",
+        ""
+      ],
+      [
+        "Sí, pero no entiendo si quieren el recibo original o una copia digital.",
+        ""
+      ],
+      [
+        "Lo mejor es responder y pedir que te lo aclaren antes de enviar nada.",
+        ""
+      ],
+      [
+        "¿Crees que debería resumir otra vez toda la incidencia?",
+        ""
+      ],
+      [
+        "No hace falta repetirlo todo. Indica el número de referencia y pregunta exactamente qué formato aceptan.",
+        ""
+      ],
+      [
+        "También quiero dejar constancia de que el retraso me causó un perjuicio.",
+        ""
+      ],
+      [
+        "Puedes mencionarlo de forma objetiva y adjuntar los documentos que lo demuestren.",
+        ""
+      ],
+      [
+        "De acuerdo. Así la reclamación estará más completa.",
+        ""
+      ],
+      [
+        "Sí, y guarda una copia de cada mensaje que envíes.",
+        ""
+      ],
+      [
+        "Gracias. Ahora sé cómo continuar sin perder la calma.",
+        ""
+      ],
+      [
+        "Eso es importante: ser firme y preciso suele ayudar más que escribir con enfado.",
+        ""
       ]
     ]
   ],
