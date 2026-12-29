@@ -166,3 +166,17 @@ Cada lección contiene 9 actividades, vocabulario ES–RU, lectura contextual, d
 **Estado acumulado: 60 de 60 lecciones preparadas** en `course/es-b1-rework-preview`. Todos los materiales siguen marcados `PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT`. No se modificó producción ni el progreso de estudiantes.
 
 Pendiente antes de cualquier importación: revisión pedagógica y lingüística humana, pruebas de navegador, audio/TTS, NIKA, puntuación y persistencia en un curso de prueba aislado. La auditoría estructural no demuestra que esas funciones se ejecuten correctamente.
+
+
+## Standardización de cantidad de ejercicios (29 de diciembre de 2026)
+
+Se fija un único estándar para el piloto completo: **9 ejercicios por lección × 60 lecciones = 540 ejercicios**. Se ajustaron los borradores de los días 1–7 y 15, que tenían entre 10 y 12 ejercicios o referencias de layout desalineadas. Los días 8–14 y 16–60 ya seguían el objetivo de nueve.
+
+Al reducir el número no se recortaron bloques de contenido por longitud: se priorizaron actividades distintas y útiles. Se conservaron ejercicios de reconstrucción auditiva, comprensión contextual, práctica gramatical, producción escrita y respuesta oral/tecleada. Se actualizó el índice de layout para que cada ejercicio restante aparezca exactamente una vez. Los diálogos, el vocabulario y la interacción con NIKA permanecen como bloques propios del formato.
+
+Se añadió `tests/es-es-b1-pilot-count.test.mjs`, que verifica:
+- 60 archivos piloto, uno por día;
+- exactamente 9 ejercicios por archivo;
+- referencias de layout a los ejercicios 0–8, sin duplicados ni omisiones.
+
+Este estándar se aplica a los borradores de preview. No se ha escrito en Supabase de producción ni se ha cambiado el progreso de estudiantes. Los borradores siguen sin estar aprobados para importación; antes de importar se requiere validar renderizado, audio, puntuación, NIKA y persistencia en un entorno aislado.
