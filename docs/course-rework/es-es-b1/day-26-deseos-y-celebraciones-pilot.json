@@ -67,97 +67,151 @@
     [
       [
         "¿Te apetece venir a comer el sábado?",
-        "Хочешь прийти на обед в субботу?"
+        ""
       ],
       [
-        "¡Claro! Ojalá pueda quedarme toda la tarde.",
-        "Конечно! Надеюсь, смогу остаться на весь день."
+        "¡Claro! Ojalá pueda quedarme toda la tarde, aunque todavía no sé a qué hora termino.",
+        ""
       ],
       [
         "Me gustaría que trajeras algo para compartir, si te viene bien.",
-        "Мне бы хотелось, чтобы ты принёс что-нибудь к общему столу, если тебе удобно."
+        ""
       ],
       [
-        "Perfecto. Confirmaré cuando sepa el horario.",
-        "Отлично. Подтвержу, когда узнаю время."
+        "Perfecto. ¿Hay algo que prefiráis que prepare?",
+        ""
+      ],
+      [
+        "Podrías traer una ensalada o un postre, lo que te resulte más cómodo.",
+        ""
+      ],
+      [
+        "Entonces haré un postre y confirmaré cuando sepa el horario.",
+        ""
+      ],
+      [
+        "Ojalá haga buen tiempo para comer en la terraza.",
+        ""
+      ],
+      [
+        "Si llueve, podemos preparar la mesa dentro.",
+        ""
+      ],
+      [
+        "¿Quieres que lleve también algo para beber?",
+        ""
+      ],
+      [
+        "Sí, pero no hace falta que compres demasiado; ya tenemos algunas cosas.",
+        ""
+      ],
+      [
+        "Genial. Te escribiré el viernes para confirmar.",
+        ""
+      ],
+      [
+        "Estupendo. Así organizamos todo sin dejarlo para el último momento.",
+        ""
       ]
     ],
     [
       [
         "¿Qué te gustaría hacer para tu cumpleaños?",
-        "Что бы ты хотела сделать на день рождения?"
+        ""
       ],
       [
-        "Me gustaría organizar una comida tranquila con la familia.",
-        "Мне бы хотелось устроить спокойный обед с семьёй."
+        "Me gustaría organizar una comida tranquila con la familia, sin preparar una fiesta demasiado grande.",
+        ""
       ],
       [
         "Ojalá haga buen tiempo para comer en la terraza.",
-        "Надеюсь, будет хорошая погода, чтобы поесть на террасе."
+        ""
       ],
       [
-        "Podríamos preparar algo entre todos.",
-        "Мы могли бы приготовить что-нибудь все вместе."
+        "Podríamos preparar algo entre todos, así nadie tendría que encargarse de todo.",
+        ""
       ],
       [
-        "Me parece bien, siempre que repartamos las tareas.",
-        "Хорошо, если только мы распределим обязанности."
+        "Me parece bien, siempre que repartamos las tareas con antelación.",
+        ""
       ],
       [
         "Entonces mañana confirmamos quién trae cada cosa.",
-        "Тогда завтра подтвердим, кто что принесёт."
+        ""
+      ],
+      [
+        "¿Te gustaría recibir algún regalo en particular?",
+        ""
+      ],
+      [
+        "Preferiría que viniéramos todos. No necesito nada especial.",
+        ""
+      ],
+      [
+        "Podríamos preparar una sorpresa pequeña.",
+        ""
+      ],
+      [
+        "Me encantaría, pero no quiero que gastéis demasiado dinero.",
+        ""
+      ],
+      [
+        "No te preocupes. Será algo sencillo y hecho con cariño.",
+        ""
+      ],
+      [
+        "Entonces me hace mucha ilusión. ¡Gracias por organizarlo!",
+        ""
       ]
     ],
     [
       [
         "¿Has pensado qué regalarle a Paula?",
-        "Ты подумал(а), что подарить Пауле?"
+        ""
       ],
       [
         "Quería comprarle algo especial, pero no sé qué necesita.",
-        "Я хотел(а) купить что-то особенное, но не знаю, что ей нужно."
+        ""
       ],
       [
-        "¿Y si le regalamos una experiencia?",
-        "А если подарим ей впечатление?"
+        "¿Y si le regalamos una experiencia en lugar de un objeto?",
+        ""
       ],
       [
-        "Me encantaría que pudiéramos ir todos al concierto.",
-        "Мне бы очень хотелось, чтобы мы все сходили на концерт."
+        "Me encantaría que pudiéramos ir todos al concierto que lleva tiempo esperando.",
+        ""
       ],
       [
         "Voy a consultar las fechas antes de reservar.",
-        "Я уточню даты перед бронированием."
+        ""
       ],
       [
-        "Perfecto, así evitamos cambiar los planes después.",
-        "Отлично, так избежим изменения планов потом."
-      ]
-    ],
-    [
-      [
-        "¿Vas a venir a la celebración del sábado?",
-        "Ты придёшь на празднование в субботу?"
+        "Perfecto. También deberíamos comprobar si puede ese día.",
+        ""
       ],
       [
-        "Sí, aunque llegaré un poco más tarde.",
-        "Да, хотя приеду немного позже."
+        "¿Le preguntamos directamente o intentamos que sea una sorpresa?",
+        ""
       ],
       [
-        "No pasa nada; ojalá puedas quedarte hasta el final.",
-        "Ничего страшного; надеюсь, ты сможешь остаться до конца."
+        "Podemos preguntarle de manera discreta qué planes tiene para ese fin de semana.",
+        ""
       ],
       [
-        "Me gustaría ayudar con la decoración.",
-        "Мне хотелось бы помочь с украшением."
+        "Si no puede venir, podríamos elegir otra actividad.",
+        ""
       ],
       [
-        "Estupendo, necesitamos preparar la sala antes de las seis.",
-        "Отлично, нам нужно подготовить зал до шести."
+        "Sí, lo importante es que disfrute y no se sienta obligada.",
+        ""
       ],
       [
-        "Cuenta conmigo; te escribiré cuando salga de casa.",
-        "Рассчитывай на меня; напишу, когда выйду из дома."
+        "Entonces compararé las opciones y os enviaré los precios.",
+        ""
+      ],
+      [
+        "De acuerdo. Decidimos entre todos antes de hacer la reserva.",
+        ""
       ]
     ]
   ],
