@@ -98,7 +98,7 @@
         "auriculares",
         "y",
         "no",
-        "funcionan."
+        "funcionan"
       ],
       "answer": "He comprado estos auriculares y no funcionan",
       "stimulus": {
@@ -110,16 +110,16 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "Sí.",
+        "Sí",
         "Preferiría",
         "que",
         "me",
         "devolvieran",
         "el",
-        "importe,",
+        "importe",
         "si",
         "es",
-        "posible."
+        "posible"
       ],
       "answer": "Sí Preferiría que me devolvieran el importe si es posible",
       "stimulus": {
