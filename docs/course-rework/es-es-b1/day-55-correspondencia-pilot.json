@@ -59,151 +59,151 @@
     [
       [
         "Buenos días. Quería solicitar información sobre el curso de preparación para el examen B1.",
-        ""
+        "Добрый день. Я хотел бы запросить информацию о подготовительном курсе к экзамену B1."
       ],
       [
         "Por supuesto. ¿Qué aspectos le interesa conocer?",
-        ""
+        "Разумеется. Какие именно сведения вас интересуют?"
       ],
       [
         "Me gustaría saber si quedan plazas y cuál es el horario.",
-        ""
+        "Я хотел бы узнать, остались ли места и какое расписание."
       ],
       [
         "Hay plazas en el grupo de tarde. Las sesiones son martes y jueves.",
-        ""
+        "В вечерней группе есть свободные места. Занятия проходят по вторникам и четвергам."
       ],
       [
         "¿Podría indicarme el precio y si el material está incluido?",
-        ""
+        "Не могли бы вы сообщить стоимость и включены ли учебные материалы?"
       ],
       [
         "El material digital está incluido; los libros impresos se pagan aparte.",
-        ""
+        "Цифровые материалы включены; за печатные книги нужно платить отдельно."
       ],
       [
         "¿Sería posible recibir esa información por correo?",
-        ""
+        "Можно ли получить эту информацию по электронной почте?"
       ],
       [
         "Naturalmente. Le enviaré también el formulario de matrícula.",
-        ""
+        "Конечно. Я также отправлю вам форму записи."
       ],
       [
         "¿Qué documentación debo adjuntar?",
-        ""
+        "Какие документы мне нужно приложить?"
       ],
       [
         "La lista aparece al final del formulario.",
-        ""
+        "Список указан в конце формы."
       ],
       [
         "Muchas gracias. Quedo a la espera de su mensaje.",
-        ""
+        "Большое спасибо. Буду ждать вашего сообщения."
       ],
       [
         "Ha sido un placer atenderle. Reciba un cordial saludo.",
-        ""
+        "Было приятно вам помочь. Всего доброго."
       ]
     ],
     [
       [
         "He recibido su correo, pero no encuentro el archivo adjunto que menciona.",
-        ""
+        "Я получил ваше письмо, но не могу найти упомянутый вами прикреплённый файл."
       ],
       [
         "Disculpe las molestias. Es posible que olvidara incluirlo.",
-        ""
+        "Приносим извинения за неудобство. Возможно, я забыл его прикрепить."
       ],
       [
         "¿Podría remitirlo de nuevo, por favor?",
-        ""
+        "Не могли бы вы отправить его ещё раз, пожалуйста?"
       ],
       [
         "Por supuesto. Se lo enviaré con el asunto «Documentación solicitada».",
-        ""
+        "Конечно. Я отправлю его с темой «Запрошенные документы»."
       ],
       [
         "¿Podría confirmar también si ha recibido mi solicitud?",
-        ""
+        "Не могли бы вы также подтвердить, что получили мою заявку?"
       ],
       [
         "Sí, consta en nuestro sistema desde ayer por la tarde.",
-        ""
+        "Да, она зарегистрирована в нашей системе со вчерашнего вечера."
       ],
       [
         "¿Me enviarán un acuse de recibo?",
-        ""
+        "Мне пришлют подтверждение получения?"
       ],
       [
         "Sí, recibirá una notificación cuando se registre la documentación.",
-        ""
+        "Да, вы получите уведомление, когда документы будут зарегистрированы."
       ],
       [
         "¿Debo hacer algo más por el momento?",
-        ""
+        "Мне пока нужно что-нибудь ещё сделать?"
       ],
       [
         "De momento no. Si falta algún dato, contactaremos con usted.",
-        ""
+        "Пока нет. Если каких-либо данных будет не хватать, мы с вами свяжемся."
       ],
       [
         "Le agradezco la aclaración.",
-        ""
+        "Благодарю за разъяснение."
       ],
       [
         "No hay de qué. Quedamos a su disposición.",
-        ""
+        "Не за что. Мы всегда готовы вам помочь."
       ]
     ],
     [
       [
         "Estoy preparando un correo para solicitar un cambio de fecha en una entrevista.",
-        ""
+        "Я готовлю письмо с просьбой перенести дату собеседования."
       ],
       [
         "Explique el motivo brevemente y proponga otra fecha.",
-        ""
+        "Кратко объясните причину и предложите другую дату."
       ],
       [
         "¿Debería ofrecer dos opciones?",
-        ""
+        "Стоит предложить два варианта?"
       ],
       [
         "Sí, así el destinatario puede elegir la que le resulte más conveniente.",
-        ""
+        "Да, так адресат сможет выбрать наиболее удобный для него."
       ],
       [
         "¿Puedo empezar con «Hola»?",
-        ""
+        "Можно начать со слова «Привет»?"
       ],
       [
         "Si no conoce al destinatario, es preferible «Estimado señor» o «Estimada señora».",
-        ""
+        "Если вы не знаете адресата, лучше написать «Уважаемый господин» или «Уважаемая госпожа»."
       ],
       [
         "¿Cómo cierro el mensaje?",
-        ""
+        "Как закончить письмо?"
       ],
       [
         "Puede agradecer la comprensión y terminar con «Atentamente».",
-        ""
+        "Можно поблагодарить за понимание и завершить словами «С уважением»."
       ],
       [
         "¿Tengo que adjuntar un justificante?",
-        ""
+        "Нужно приложить подтверждающий документ?"
       ],
       [
         "Solo si se lo han solicitado o resulta necesario.",
-        ""
+        "Только если его у вас запросили или если он необходим."
       ],
       [
         "Revisaré el asunto, las fechas y los archivos antes de enviarlo.",
-        ""
+        "Перед отправкой я проверю тему, даты и вложения."
       ],
       [
         "Buena idea. La claridad facilita una respuesta precisa.",
-        ""
+        "Хорошая идея. Ясность помогает получить точный ответ."
       ]
     ]
   ],
