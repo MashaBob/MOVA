@@ -282,23 +282,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "En «Os guardaremos sitio», ¿qué función tiene os?",
+      "prompt": "Escucha la conversación del grupo. ¿Qué formas utilizan para dirigirse a varias personas?",
       "options": [
-        "Pronombre de complemento indirecto: guardaremos sitio para vosotros.",
-        "Posesivo que acompaña a un sustantivo.",
-        "Forma verbal de vosotros."
+        "Utilizar vosotros, os y el imperativo plural para organizarse entre amigos",
+        "Utilizar siempre ustedes en cualquier situación",
+        "Evitar los pronombres al hablar con varias personas"
       ],
-      "answer": "Pronombre de complemento indirecto: guardaremos sitio para vosotros."
+      "answer": "Utilizar vosotros, os y el imperativo plural para organizarse entre amigos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un grupo de amigos está organizando una escapada de fin de semana y utiliza un chat para ponerse de acuerdo. Lucía escribe: «¿Os viene bien salir el sábado por la mañana?». Marcos responde que sí, pero pregunta si pueden recogerle cerca de la estación. Otra amiga propone que cada uno lleve algo para comer y añade: «Traed también una chaqueta, que por la tarde refresca». En pocos mensajes aparecen varias formas habituales del español peninsular: vosotros para dirigirse al grupo, os como pronombre y vuestro para hablar de algo que pertenece a los interlocutores. Una persona que acaba de llegar de otro país pregunta si puede decir «ustedes» en esa conversación. Le explican que se entendería perfectamente, pero que entre amigos en gran parte de España lo habitual es utilizar vosotros. También comentan que el uso cambia según la región y la situación, por lo que no conviene presentar una sola forma como universal. Antes de cerrar el plan, alguien pregunta: «¿Os acordáis de dónde dejamos las mochilas la última vez?». Otro responde: «Sí, las guardé en el maletero de vuestro coche». El grupo confirma la hora, reparte las tareas y acuerda avisar si surge algún cambio. La conversación demuestra que estas formas no son un tema aislado de gramática: aparecen constantemente al invitar, preguntar, dar instrucciones y organizar actividades. Para utilizarlas con naturalidad, es importante identificar a quién se habla y distinguir entre el pronombre sujeto, los pronombres de objeto y los posesivos. También conviene prestar atención al imperativo plural: «venid», «decid», «poned» o «traed». En un contexto informal, estas formas ayudan a que la interacción suene natural y cercana."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué opción utiliza correctamente el posesivo vuestro?",
+      "prompt": "Escucha las instrucciones del equipo. ¿Para qué se utiliza el imperativo plural?",
       "options": [
-        "¿Habéis traído vuestra propuesta?",
-        "¿Habéis traído vuestro propuesta?",
-        "¿Habéis traído vuestros propuesta?"
+        "El imperativo plural sirve para dar instrucciones y organizar tareas",
+        "Vosotros solo se utiliza en textos escritos",
+        "El pronombre os expresa posesión"
       ],
-      "answer": "¿Habéis traído vuestra propuesta?"
+      "answer": "El imperativo plural sirve para dar instrucciones y organizar tareas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una asociación deportiva, la entrenadora explica al equipo cómo prepararse para un torneo fuera de la ciudad. Al comienzo del entrenamiento dice: «Chicos, escuchad un momento: mañana salimos temprano, así que no os olvidéis de traer la documentación». Después pregunta si todos tienen claro el punto de encuentro y añade: «Si tenéis alguna duda, preguntadme antes de iros». Dos jugadores comentan que sus familias llegarán más tarde y la entrenadora les responde que les guardarán sitio en el autobús. Durante la conversación aparecen diferentes formas de dirigirse a varias personas: «vosotros» como sujeto, «os» como pronombre y «vuestro» para expresar posesión. Una jugadora pregunta si debe llevar también la camiseta de repuesto. La entrenadora contesta: «Sí, metedla en la mochila y comprobad que lleváis las zapatillas». Más tarde, el equipo revisa el horario y uno de los jugadores resume las instrucciones para asegurarse de que nadie ha entendido algo mal. La entrenadora aprovecha para explicar que el imperativo plural se forma de manera regular en muchos verbos, aunque algunos presentan formas que conviene aprender como unidades frecuentes. También señala que en el habla cotidiana se pueden escuchar formas unidas a pronombres, como «sentaos» o «preparaos», y que la pronunciación debe mantenerse clara. Al terminar, pide a los jugadores que se organicen entre ellos y que se comuniquen si alguien necesita ayuda. La situación muestra que vosotros no aparece únicamente en conversaciones entre amigos: también se utiliza en grupos deportivos, actividades educativas y otros contextos informales o de confianza. Lo importante es elegir el tratamiento adecuado según la relación y el grado de formalidad."
+      }
     },
     {
       "kind": "write",
