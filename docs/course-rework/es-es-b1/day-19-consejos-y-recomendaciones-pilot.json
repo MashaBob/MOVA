@@ -81,6 +81,84 @@
         "Sí. Te recomiendo que expliques qué necesitas y que propongas un plazo realista.",
         "Да. Советую объяснить, что тебе нужно, и предложить реалистичный срок."
       ]
+    ],
+    [
+      [
+        "¿Qué te gustaría conseguir este año?",
+        "Чего ты хотел(а) бы добиться в этом году?"
+      ],
+      [
+        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
+        "Хочу продвинуть личный проект и лучше его организовать."
+      ],
+      [
+        "¿Ya has pensado cómo empezar?",
+        "Ты уже думал(а), с чего начать?"
+      ],
+      [
+        "Sí, voy a dividirlo en etapas y revisar los plazos.",
+        "Да, разделю его на этапы и буду проверять сроки."
+      ],
+      [
+        "¿Y si surge un imprevisto?",
+        "А если возникнет непредвиденная ситуация?"
+      ],
+      [
+        "Tendré una alternativa y ajustaré el plan.",
+        "У меня будет запасной вариант, и я скорректирую план."
+      ]
+    ],
+    [
+      [
+        "¿Crees que cambiará la situación el próximo año?",
+        "Думаешь, ситуация изменится в следующем году?"
+      ],
+      [
+        "Es posible, aunque todavía faltan datos.",
+        "Возможно, хотя пока не хватает данных."
+      ],
+      [
+        "¿Qué podría ocurrir?",
+        "Что может произойти?"
+      ],
+      [
+        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
+        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+      ],
+      [
+        "Entonces no podemos darlo por seguro.",
+        "Значит, нельзя считать это гарантированным."
+      ],
+      [
+        "Exacto; conviene prepararse para más de un escenario.",
+        "Именно, стоит подготовиться к нескольким сценариям."
+      ]
+    ],
+    [
+      [
+        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
+        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+      ],
+      [
+        "Reservaría más tiempo para aprender y descansar.",
+        "Я бы выделил(а) больше времени на учёбу и отдых."
+      ],
+      [
+        "¿Y qué pasaría con tus obligaciones?",
+        "А что было бы с твоими обязанностями?"
+      ],
+      [
+        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
+        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+      ],
+      [
+        "¿Lo probarías aunque no fuera fácil?",
+        "Ты бы попробовал(а), даже если это непросто?"
+      ],
+      [
+        "Sí, empezaría con un cambio pequeño.",
+        "Да, начал(а) бы с небольшого изменения."
+      ]
     ]
   ],
   "nika": {
@@ -182,6 +260,70 @@
         "habláis"
       ],
       "answer": "hablarais"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué ayudó a tomar una decisión?",
+      "options": [
+        "Analizar las opciones y establecer prioridades",
+        "Actuar sin revisar la información",
+        "Ignorar las necesidades del grupo"
+      ],
+      "answer": "Analizar las opciones y establecer prioridades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando alguien pide consejo, no siempre necesita que otra persona tome la decisión por él. A veces solo quiere ordenar sus ideas, conocer otras perspectivas o comprobar si ha pasado por alto algún detalle. Por eso, antes de recomendar algo, conviene escuchar con atención y preguntar qué espera la persona. No es lo mismo pedir ayuda para elegir un curso que buscar apoyo ante un conflicto laboral. En el primer caso, puede ser útil comparar horarios, contenidos y precios. En el segundo, quizá sea más importante entender qué ocurrió, qué opciones existen y qué consecuencias tendría cada una. Dar consejos también requiere cuidado con el tono. Expresiones como yo que tú, podrías, te recomiendo que o sería conveniente que permiten presentar una sugerencia sin imponerla. Sin embargo, una frase amable no garantiza que el consejo sea adecuado. Es importante reconocer los límites de nuestra experiencia y evitar hablar con seguridad sobre asuntos que no conocemos. Una amiga puede contar cómo organizó una mudanza, pero eso no significa que su método funcione para todas las personas. También hay que respetar que quien recibe el consejo puede elegir otra opción. En una conversación útil, las recomendaciones se acompañan de razones y se dejan abiertas a preguntas. Por ejemplo, en lugar de decir simplemente «deberías cambiar de trabajo», se puede explicar qué aspectos parecen problemáticos y proponer que la persona investigue otras oportunidades antes de decidir. Al final, aconsejar bien consiste en ayudar a pensar, no en controlar el resultado. La responsabilidad de elegir sigue siendo de quien vivirá con las consecuencias."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud se considera importante en el primer audio?",
+      "options": [
+        "Adaptar el plan según las circunstancias",
+        "Mantener cualquier plan aunque no funcione",
+        "Evitar escuchar otras opiniones"
+      ],
+      "answer": "Adaptar el plan según las circunstancias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando alguien pide consejo, no siempre necesita que otra persona tome la decisión por él. A veces solo quiere ordenar sus ideas, conocer otras perspectivas o comprobar si ha pasado por alto algún detalle. Por eso, antes de recomendar algo, conviene escuchar con atención y preguntar qué espera la persona. No es lo mismo pedir ayuda para elegir un curso que buscar apoyo ante un conflicto laboral. En el primer caso, puede ser útil comparar horarios, contenidos y precios. En el segundo, quizá sea más importante entender qué ocurrió, qué opciones existen y qué consecuencias tendría cada una. Dar consejos también requiere cuidado con el tono. Expresiones como yo que tú, podrías, te recomiendo que o sería conveniente que permiten presentar una sugerencia sin imponerla. Sin embargo, una frase amable no garantiza que el consejo sea adecuado. Es importante reconocer los límites de nuestra experiencia y evitar hablar con seguridad sobre asuntos que no conocemos. Una amiga puede contar cómo organizó una mudanza, pero eso no significa que su método funcione para todas las personas. También hay que respetar que quien recibe el consejo puede elegir otra opción. En una conversación útil, las recomendaciones se acompañan de razones y se dejan abiertas a preguntas. Por ejemplo, en lugar de decir simplemente «deberías cambiar de trabajo», se puede explicar qué aspectos parecen problemáticos y proponer que la persona investigue otras oportunidades antes de decidir. Al final, aconsejar bien consiste en ayudar a pensar, no en controlar el resultado. La responsabilidad de elegir sigue siendo de quien vivirá con las consecuencias."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué dificultad se describe?",
+      "options": [
+        "La necesidad de organizarse y revisar distintas posibilidades",
+        "La falta absoluta de objetivos",
+        "La ausencia de cualquier alternativa"
+      ],
+      "answer": "La necesidad de organizarse y revisar distintas posibilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un centro comunitario organizaron una sesión para compartir estrategias que ayudaran a reducir el estrés cotidiano. Los participantes tenían experiencias muy diferentes: algunos trabajaban muchas horas, otros cuidaban de familiares y varios estudiaban mientras mantenían un empleo. La coordinadora comenzó preguntando qué situaciones les resultaban más difíciles. Una persona explicó que aceptaba todas las peticiones porque le daba miedo decepcionar a los demás. Otra dijo que intentaba resolver los problemas inmediatamente y terminaba agotada. En vez de ofrecer una receta única, la coordinadora pidió al grupo que propusiera alternativas realistas. Alguien recomendó aprender a decir que no con educación y explicar cuándo sí podría ayudar. Otra participante sugirió dividir las tareas grandes en pasos pequeños y reservar momentos de descanso. También hablaron de pedir apoyo cuando una situación supera los recursos personales. La coordinadora recordó que los consejos generales no sustituyen la ayuda profesional cuando existe un problema de salud o una dificultad persistente. Después, cada persona eligió una acción concreta para probar durante la semana. Unos decidieron apagar las notificaciones durante una hora de trabajo; otros prepararían las comidas con antelación o caminarían después de comer. En la siguiente reunión compartirían qué había funcionado y qué necesitaba cambiar. La actividad mostró que una recomendación resulta más útil cuando tiene en cuenta la vida real de quien la recibe. No se trata de seguir todas las sugerencias, sino de encontrar una estrategia posible, observar sus efectos y ajustarla sin sentirse culpable por necesitar tiempo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión presenta el segundo audio?",
+      "options": [
+        "Los cambios realistas requieren revisar los resultados",
+        "Una única solución sirve para todo el mundo",
+        "No hace falta ajustar las decisiones"
+      ],
+      "answer": "Los cambios realistas requieren revisar los resultados",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un centro comunitario organizaron una sesión para compartir estrategias que ayudaran a reducir el estrés cotidiano. Los participantes tenían experiencias muy diferentes: algunos trabajaban muchas horas, otros cuidaban de familiares y varios estudiaban mientras mantenían un empleo. La coordinadora comenzó preguntando qué situaciones les resultaban más difíciles. Una persona explicó que aceptaba todas las peticiones porque le daba miedo decepcionar a los demás. Otra dijo que intentaba resolver los problemas inmediatamente y terminaba agotada. En vez de ofrecer una receta única, la coordinadora pidió al grupo que propusiera alternativas realistas. Alguien recomendó aprender a decir que no con educación y explicar cuándo sí podría ayudar. Otra participante sugirió dividir las tareas grandes en pasos pequeños y reservar momentos de descanso. También hablaron de pedir apoyo cuando una situación supera los recursos personales. La coordinadora recordó que los consejos generales no sustituyen la ayuda profesional cuando existe un problema de salud o una dificultad persistente. Después, cada persona eligió una acción concreta para probar durante la semana. Unos decidieron apagar las notificaciones durante una hora de trabajo; otros prepararían las comidas con antelación o caminarían después de comer. En la siguiente reunión compartirían qué había funcionado y qué necesitaba cambiar. La actividad mostró que una recomendación resulta más útil cuando tiene en cuenta la vida real de quien la recibe. No se trata de seguir todas las sugerencias, sino de encontrar una estrategia posible, observar sus efectos y ajustarla sin sentirse culpable por necesitar tiempo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre consejos y recomendaciones. Presenta una situación, compara dos opciones y explica tu decisión o recomendación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre consejos y recomendaciones. Explica tu opinión, incluye una hipótesis o recomendación y justifica tu respuesta."
     }
   ],
   "layout": [
@@ -197,11 +339,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
-  "implementationNotes": [
-    "Pilot content only; not approved for production import.",
-    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
-    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
-  ]
+  "implementationNotes": "Pilot content only; not approved for production import.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Validate in an isolated test course and test browser rendering, audio, scoring and persistence.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
 }
