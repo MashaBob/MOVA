@@ -81,6 +81,84 @@
         "Por supuesto. Se lo cambio y le explico el suplemento.",
         "Конечно. Я заменю его и объясню доплату."
       ]
+    ],
+    [
+      [
+        "Buenas tardes, tenemos una reserva para dos personas.",
+        "Добрый вечер, у нас бронь на двоих."
+      ],
+      [
+        "¿A nombre de quién está?",
+        "На чьё имя?"
+      ],
+      [
+        "A nombre de Elena, para las ocho y media.",
+        "На имя Елены, на половину девятого."
+      ],
+      [
+        "Perfecto. ¿Prefieren la terraza o el salón?",
+        "Отлично. Предпочитаете террасу или зал?"
+      ],
+      [
+        "El salón, si es posible, porque hace fresco.",
+        "Зал, если можно, потому что прохладно."
+      ],
+      [
+        "Por supuesto, les acompaño a la mesa.",
+        "Конечно, провожу вас к столику."
+      ]
+    ],
+    [
+      [
+        "¿Podría explicarme qué lleva este plato?",
+        "Не могли бы вы объяснить, что входит в это блюдо?"
+      ],
+      [
+        "Lleva verduras asadas, queso y una salsa de hierbas.",
+        "В нём запечённые овощи, сыр и соус с травами."
+      ],
+      [
+        "¿Se puede servir sin queso?",
+        "Можно подать без сыра?"
+      ],
+      [
+        "Sí, podemos adaptarlo. ¿Tiene alguna alergia que debamos conocer?",
+        "Да, можем изменить состав. Есть ли аллергия, о которой нам нужно знать?"
+      ],
+      [
+        "Sí, prefiero que lo comprueben con cocina.",
+        "Да, я предпочитаю, чтобы вы уточнили это на кухне."
+      ],
+      [
+        "Claro, lo confirmaré antes de tomar nota.",
+        "Конечно, уточню перед тем, как принять заказ."
+      ]
+    ],
+    [
+      [
+        "La cuenta, por favor.",
+        "Счёт, пожалуйста."
+      ],
+      [
+        "Enseguida. ¿Todo ha estado bien?",
+        "Сейчас. Всё было хорошо?"
+      ],
+      [
+        "Sí, aunque el segundo plato llegó un poco frío.",
+        "Да, хотя второе блюдо принесли немного остывшим."
+      ],
+      [
+        "Lo siento. ¿Le gustaría que lo comentara con el encargado?",
+        "Извините. Хотите, я сообщу менеджеру?"
+      ],
+      [
+        "No hace falta, solo quería mencionarlo.",
+        "Не нужно, я просто хотел(а) сказать."
+      ],
+      [
+        "Gracias por avisarnos; tendremos en cuenta su comentario.",
+        "Спасибо, что сообщили; мы учтём ваше замечание."
+      ]
     ]
   ],
   "nika": {
@@ -179,6 +257,70 @@
       "kind": "write",
       "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué se recomienda hacer antes de tomar una decisión?",
+      "options": [
+        "Comprobar la información y aclarar las dudas",
+        "Actuar basándose en suposiciones",
+        "Ignorar las instrucciones"
+      ],
+      "answer": "Comprobar la información y aclarar las dudas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Ir a un restaurante implica mucho más que elegir un plato de una carta. Para que la experiencia sea agradable, la comunicación entre el cliente y el personal debe ser clara y respetuosa. Al hacer una reserva, conviene indicar el número de personas, la hora y cualquier necesidad especial. Si se llega tarde o cambia el tamaño del grupo, es recomendable avisar cuanto antes. Una vez en la mesa, el cliente puede preguntar por los ingredientes, las guarniciones y la forma de preparación. Esta información resulta especialmente importante cuando existen alergias o restricciones alimentarias. No basta con pedir que retiren un ingrediente al final: el personal necesita comprobar cómo se prepara el plato y si hay riesgo de contacto con otros productos. También es normal pedir una explicación cuando el nombre de un plato no resulta familiar. En ocasiones, una descripción breve permite descubrir una opción que se ajusta mejor a las preferencias personales. Si algo no está bien, como una bebida equivocada o un plato que llega frío, lo más útil es comunicarlo con calma y explicar exactamente qué ha ocurrido. El equipo del restaurante puede así comprobar la situación y proponer una solución. Por otro lado, el personal debe escuchar sin interpretar cada comentario como una crítica personal. La atención al cliente exige coordinación entre sala y cocina, información precisa y capacidad para resolver imprevistos. Al final, una experiencia satisfactoria depende tanto de la calidad de la comida como del trato y de la claridad de las expectativas. Hablar con educación no significa renunciar a expresar una necesidad; significa hacerlo de una manera que facilite una solución."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud ayuda a evitar malentendidos?",
+      "options": [
+        "Explicar la situación con claridad y verificar los datos",
+        "Dar por hecho que todos conocen los detalles",
+        "Evitar hacer preguntas"
+      ],
+      "answer": "Explicar la situación con claridad y verificar los datos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Ir a un restaurante implica mucho más que elegir un plato de una carta. Para que la experiencia sea agradable, la comunicación entre el cliente y el personal debe ser clara y respetuosa. Al hacer una reserva, conviene indicar el número de personas, la hora y cualquier necesidad especial. Si se llega tarde o cambia el tamaño del grupo, es recomendable avisar cuanto antes. Una vez en la mesa, el cliente puede preguntar por los ingredientes, las guarniciones y la forma de preparación. Esta información resulta especialmente importante cuando existen alergias o restricciones alimentarias. No basta con pedir que retiren un ingrediente al final: el personal necesita comprobar cómo se prepara el plato y si hay riesgo de contacto con otros productos. También es normal pedir una explicación cuando el nombre de un plato no resulta familiar. En ocasiones, una descripción breve permite descubrir una opción que se ajusta mejor a las preferencias personales. Si algo no está bien, como una bebida equivocada o un plato que llega frío, lo más útil es comunicarlo con calma y explicar exactamente qué ha ocurrido. El equipo del restaurante puede así comprobar la situación y proponer una solución. Por otro lado, el personal debe escuchar sin interpretar cada comentario como una crítica personal. La atención al cliente exige coordinación entre sala y cocina, información precisa y capacidad para resolver imprevistos. Al final, una experiencia satisfactoria depende tanto de la calidad de la comida como del trato y de la claridad de las expectativas. Hablar con educación no significa renunciar a expresar una necesidad; significa hacerlo de una manera que facilite una solución."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué permitió resolver el problema?",
+      "options": [
+        "Una comunicación ordenada y la revisión de la información",
+        "Una discusión sin datos",
+        "Esperar sin contactar con nadie"
+      ],
+      "answer": "Una comunicación ordenada y la revisión de la información",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un restaurante familiar, el equipo decidió revisar el modo en que atendía las reservas y las peticiones especiales. Habían recibido comentarios positivos sobre la comida, pero algunas personas señalaban que no siempre se confirmaban los cambios de mesa o las necesidades alimentarias. La encargada observó que la información se transmitía de palabra y, durante los momentos de más trabajo, podía perderse. Propuso registrar las reservas en un sistema compartido y anotar las peticiones importantes con una descripción clara. También organizó una breve reunión entre el personal de sala y la cocina antes de abrir. Durante una cena, una pareja avisó de que uno de sus integrantes tenía una alergia alimentaria. La camarera no quiso asegurar que un plato era adecuado sin comprobarlo. Consultó al responsable de cocina, quien revisó los ingredientes y explicó qué opciones podían prepararse evitando ciertos productos. La pareja agradeció que no se improvisara una respuesta. Más tarde, una mesa recibió un pedido distinto del que había solicitado. El equipo pidió disculpas, confirmó el error y preparó el plato correcto. La encargada comprendió que los problemas no siempre se pueden evitar, pero sí se puede mejorar la forma de responder. Desde entonces, el restaurante confirma las peticiones importantes y anima a los clientes a preguntar si algo no queda claro. El personal también aprendió a comunicar los tiempos de espera con honestidad, en lugar de prometer una solución inmediata. La experiencia mostró que un buen servicio depende de escuchar, verificar la información y coordinar el trabajo. La cortesía es importante, pero debe ir acompañada de procedimientos que ayuden a cumplir lo prometido."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del segundo audio?",
+      "options": [
+        "Escuchar, comprobar y explicar los siguientes pasos",
+        "Prometer una solución sin confirmarla",
+        "No conservar documentos"
+      ],
+      "answer": "Escuchar, comprobar y explicar los siguientes pasos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un restaurante familiar, el equipo decidió revisar el modo en que atendía las reservas y las peticiones especiales. Habían recibido comentarios positivos sobre la comida, pero algunas personas señalaban que no siempre se confirmaban los cambios de mesa o las necesidades alimentarias. La encargada observó que la información se transmitía de palabra y, durante los momentos de más trabajo, podía perderse. Propuso registrar las reservas en un sistema compartido y anotar las peticiones importantes con una descripción clara. También organizó una breve reunión entre el personal de sala y la cocina antes de abrir. Durante una cena, una pareja avisó de que uno de sus integrantes tenía una alergia alimentaria. La camarera no quiso asegurar que un plato era adecuado sin comprobarlo. Consultó al responsable de cocina, quien revisó los ingredientes y explicó qué opciones podían prepararse evitando ciertos productos. La pareja agradeció que no se improvisara una respuesta. Más tarde, una mesa recibió un pedido distinto del que había solicitado. El equipo pidió disculpas, confirmó el error y preparó el plato correcto. La encargada comprendió que los problemas no siempre se pueden evitar, pero sí se puede mejorar la forma de responder. Desde entonces, el restaurante confirma las peticiones importantes y anima a los clientes a preguntar si algo no queda claro. El personal también aprendió a comunicar los tiempos de espera con honestidad, en lugar de prometer una solución inmediata. La experiencia mostró que un buen servicio depende de escuchar, verificar la información y coordinar el trabajo. La cortesía es importante, pero debe ir acompañada de procedimientos que ayuden a cumplir lo prometido."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre restaurante y atención al cliente. Describe una situación, explica qué información necesitas y propone una solución clara."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre restaurante y atención al cliente. Explica una experiencia o situación posible, expresa tus preferencias y justifica tu opinión."
     }
   ],
   "layout": [
@@ -194,11 +336,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
-  "implementationNotes": [
-    "Pilot content only; not approved for production import.",
-    "Preserve production lesson data and student progress.",
-    "Validate in isolated preview; browser QA required before release."
-  ]
+  "implementationNotes": "Pilot content only; not approved for production import.,Preserve production lesson data and student progress.,Validate in isolated preview; browser QA required before release.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
 }
