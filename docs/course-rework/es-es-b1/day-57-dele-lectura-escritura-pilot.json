@@ -59,151 +59,151 @@
     [
       [
         "He leído el aviso de la biblioteca, pero no entiendo qué ocurre con los préstamos.",
-        ""
+        "Я прочитал объявление библиотеки, но не понимаю, что происходит с выдачей книг."
       ],
       [
         "¿Qué parte te genera dudas?",
-        ""
+        "Какая часть вызывает у тебя вопросы?"
       ],
       [
         "Dice que cerrará dos semanas y que los préstamos se ampliarán automáticamente.",
-        ""
+        "Там сказано, что библиотека закроется на две недели, а сроки возврата автоматически продлятся."
       ],
       [
         "Entonces, si la devolución coincide con el cierre, no tienes que hacer nada.",
-        ""
+        "Значит, если срок возврата приходится на период закрытия, тебе ничего не нужно делать."
       ],
       [
         "¿Y si necesito consultar algo urgente?",
-        ""
+        "А если мне срочно понадобится что-то уточнить?"
       ],
       [
         "El texto indica que puedes escribir al servicio de atención.",
-        ""
+        "В тексте говорится, что можно написать в службу поддержки."
       ],
       [
         "¿Cuál es el propósito principal del aviso?",
-        ""
+        "Какова основная цель объявления?"
       ],
       [
         "Informar del cierre temporal y evitar desplazamientos innecesarios.",
-        ""
+        "Сообщить о временном закрытии и помочь людям избежать ненужных поездок."
       ],
       [
         "¿Añadirías que todos los servicios estarán disponibles por internet?",
-        ""
+        "Ты бы добавил, что все услуги будут доступны через интернет?"
       ],
       [
         "No, porque esa información no aparece en el fragmento.",
-        ""
+        "Нет, потому что в отрывке такой информации нет."
       ],
       [
         "Primero localizo la información explícita y después interpreto el propósito.",
-        ""
+        "Сначала я нахожу информацию, прямо указанную в тексте, а потом определяю его цель."
       ],
       [
         "Exacto. Justifica siempre la respuesta con elementos del texto.",
-        ""
+        "Именно. Всегда обосновывай ответ конкретными элементами текста."
       ]
     ],
     [
       [
         "Tengo que redactar un correo formal para pedir una prórroga.",
-        ""
+        "Мне нужно написать официальное письмо с просьбой продлить срок."
       ],
       [
         "Explica qué trabajo es y por qué necesitas más tiempo.",
-        ""
+        "Объясни, о какой работе идёт речь и почему тебе нужно больше времени."
       ],
       [
         "¿Debería contar todos los detalles personales?",
-        ""
+        "Нужно рассказывать обо всех личных подробностях?"
       ],
       [
         "No. Incluye solo la información pertinente para comprender la petición.",
-        ""
+        "Нет. Включай только ту информацию, которая нужна для понимания просьбы."
       ],
       [
         "¿Cómo organizo el texto para que tenga coherencia?",
-        ""
+        "Как организовать текст, чтобы он был связным?"
       ],
       [
         "Dedica un párrafo al motivo y otro a la solicitud concreta.",
-        ""
+        "Посвяти один абзац причине, а другой — конкретной просьбе."
       ],
       [
         "¿Qué cierre sería adecuado?",
-        ""
+        "Как лучше закончить письмо?"
       ],
       [
         "Puedes agradecer la atención y escribir «Atentamente».",
-        ""
+        "Можно поблагодарить за внимание и написать «С уважением»."
       ],
       [
         "¿Tengo que proponer una nueva fecha?",
-        ""
+        "Нужно предложить новую дату?"
       ],
       [
         "Sí, si puedes justificar que el plazo es realista.",
-        ""
+        "Да, если можешь обосновать, что этот срок реалистичен."
       ],
       [
         "Revisaré la concordancia, la puntuación y la extensión.",
-        ""
+        "Я проверю согласование, пунктуацию и объём текста."
       ],
       [
         "Muy bien. La revisión mejora la claridad y la adecuación al destinatario.",
-        ""
+        "Отлично. Редактирование улучшает ясность и соответствие адресату."
       ]
     ],
     [
       [
         "He elegido una respuesta lógica, pero no encuentro esa información en el texto.",
-        ""
+        "Я выбрал логичный ответ, но не могу найти эту информацию в тексте."
       ],
       [
         "¿Qué dice exactamente el fragmento?",
-        ""
+        "Что именно говорится в отрывке?"
       ],
       [
         "Solo explica que los préstamos se ampliarán durante el cierre.",
-        ""
+        "Там только объясняется, что сроки выдачи продлятся на время закрытия."
       ],
       [
         "Entonces no podemos afirmar que todos los servicios funcionarán por internet.",
-        ""
+        "Значит, мы не можем утверждать, что все услуги будут работать через интернет."
       ],
       [
         "¿Cómo distingo una deducción de una suposición?",
-        ""
+        "Как отличить вывод от предположения?"
       ],
       [
         "Una deducción se apoya en pistas; una suposición añade datos no justificados.",
-        ""
+        "Вывод опирается на подсказки в тексте; предположение добавляет данные, которые ничем не обоснованы."
       ],
       [
         "¿Debo copiar frases enteras?",
-        ""
+        "Нужно копировать целые предложения?"
       ],
       [
         "No. Puedes reformular la información manteniendo el sentido.",
-        ""
+        "Нет. Можно переформулировать информацию, сохранив её смысл."
       ],
       [
         "¿Y si dos opciones parecen correctas?",
-        ""
+        "А если два варианта кажутся правильными?"
       ],
       [
         "Compáralas con el enunciado y descarta la que añada o contradiga información.",
-        ""
+        "Сравни их с формулировкой задания и исключи тот, который добавляет или противоречит информации."
       ],
       [
         "Voy a identificar el propósito y el destinatario antes de responder.",
-        ""
+        "Перед ответом я определю цель текста и его адресата."
       ],
       [
         "Es una buena estrategia para ganar precisión.",
-        ""
+        "Это хорошая стратегия, которая помогает отвечать точнее."
       ]
     ]
   ],
