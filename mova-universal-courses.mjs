@@ -315,7 +315,7 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
    if(!valid()||!results.isConnected)return;
    const state=core.renderLessonResult(summary,dayProgress(row));
    core.renderGameResults(scores,gameScores,day,games);
-   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.textContent=(done?'✓ ':'○ ')+(names[kind]||kind);item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
+   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.dataset.completed=String(done);item.button.setAttribute('aria-label',(names[kind]||kind)+(done?' · завершено':''));item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
    if(resume)resume.textContent=state.finished
     ?(russian?'Практиковаться снова':'Volver a practicar')
     :(russian?'К первому незавершённому заданию':'Ir a la primera actividad pendiente');
@@ -377,15 +377,16 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
    gameTypes.get(kind).push(key);
   }
   for(const [kind,keys] of gameTypes){
-   const button=b(menu,(keys.every(k=>gameScores.has(day+':game:'+kind))?'✓ ':'○ ')+(names[kind]||kind),()=>{
+   const button=b(menu,names[kind]||kind,()=>{
     const key=keys.find(k=>k.startsWith('exercises:')&&!answers.get(universalTaskIdentity(day,Number(k.split(':')[1])))?.correct)||keys[0];
     activateGroup('games',key);
    });
    button.style.cssText='min-height:48px;white-space:normal';
+   button.dataset.completed=String(keys.every(k=>gameScores.has(day+':game:'+kind)));
    gameMenuButtons.set(kind,{button,keys});
   }
   const refreshMenu=()=>{
-   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.textContent=(done?'✓ ':'○ ')+(names[kind]||kind);item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
+   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.dataset.completed=String(done);item.button.setAttribute('aria-label',(names[kind]||kind)+(done?' · завершено':''));item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
    menu.style.display=currentGroup==='games'?'grid':'none';
    if(currentGroup==='games'&&currentKey)orderedNodes.get(currentKey).before(menu);
   };
