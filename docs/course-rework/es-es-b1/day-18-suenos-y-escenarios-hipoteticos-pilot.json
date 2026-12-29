@@ -81,6 +81,84 @@
         "Quizá, pero solo si encontrara un trabajo estable allí.",
         "Возможно, но только если бы нашёл там стабильную работу."
       ]
+    ],
+    [
+      [
+        "¿Qué te gustaría conseguir este año?",
+        "Чего ты хотел(а) бы добиться в этом году?"
+      ],
+      [
+        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
+        "Хочу продвинуть личный проект и лучше его организовать."
+      ],
+      [
+        "¿Ya has pensado cómo empezar?",
+        "Ты уже думал(а), с чего начать?"
+      ],
+      [
+        "Sí, voy a dividirlo en etapas y revisar los plazos.",
+        "Да, разделю его на этапы и буду проверять сроки."
+      ],
+      [
+        "¿Y si surge un imprevisto?",
+        "А если возникнет непредвиденная ситуация?"
+      ],
+      [
+        "Tendré una alternativa y ajustaré el plan.",
+        "У меня будет запасной вариант, и я скорректирую план."
+      ]
+    ],
+    [
+      [
+        "¿Crees que cambiará la situación el próximo año?",
+        "Думаешь, ситуация изменится в следующем году?"
+      ],
+      [
+        "Es posible, aunque todavía faltan datos.",
+        "Возможно, хотя пока не хватает данных."
+      ],
+      [
+        "¿Qué podría ocurrir?",
+        "Что может произойти?"
+      ],
+      [
+        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
+        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+      ],
+      [
+        "Entonces no podemos darlo por seguro.",
+        "Значит, нельзя считать это гарантированным."
+      ],
+      [
+        "Exacto; conviene prepararse para más de un escenario.",
+        "Именно, стоит подготовиться к нескольким сценариям."
+      ]
+    ],
+    [
+      [
+        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
+        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+      ],
+      [
+        "Reservaría más tiempo para aprender y descansar.",
+        "Я бы выделил(а) больше времени на учёбу и отдых."
+      ],
+      [
+        "¿Y qué pasaría con tus obligaciones?",
+        "А что было бы с твоими обязанностями?"
+      ],
+      [
+        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
+        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+      ],
+      [
+        "¿Lo probarías aunque no fuera fácil?",
+        "Ты бы попробовал(а), даже если это непросто?"
+      ],
+      [
+        "Sí, empezaría con un cambio pequeño.",
+        "Да, начал(а) бы с небольшого изменения."
+      ]
     ]
   ],
   "nika": {
@@ -184,6 +262,70 @@
         "tengo"
       ],
       "answer": "tuviera"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué ayudó a tomar una decisión?",
+      "options": [
+        "Analizar las opciones y establecer prioridades",
+        "Actuar sin revisar la información",
+        "Ignorar las necesidades del grupo"
+      ],
+      "answer": "Analizar las opciones y establecer prioridades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un taller de creatividad, la profesora pidió a los participantes que imaginaran cómo sería su vida si pudieran cambiar una sola condición. Algunos hablaron de vivir en otro país, otros de trabajar menos horas y varios imaginaron que tendrían tiempo para aprender una habilidad nueva. La actividad parecía sencilla, pero pronto aparecieron preguntas difíciles. ¿Qué harían si tuvieran que empezar de cero? ¿A quién pedirían ayuda? ¿Qué estarían dispuestos a dejar atrás? Una participante explicó que, si pudiera trabajar desde cualquier lugar, se mudaría a una ciudad pequeña cerca del mar. Sin embargo, reconoció que echaría de menos a sus amigos y que necesitaría organizar sus ingresos antes de marcharse. Otro alumno dijo que abriría una cafetería cultural si consiguiera financiación. La profesora le preguntó qué haría si el negocio no funcionara durante los primeros meses. Él respondió que prepararía un presupuesto conservador y buscaría asesoramiento antes de invertir todos sus ahorros. Después, los grupos compararon sus respuestas y observaron que un deseo puede convertirse en un proyecto cuando se identifican los pasos necesarios. También descubrieron que imaginar situaciones hipotéticas permite explorar valores y prioridades. No todos elegirían la misma opción, porque las decisiones dependen de las circunstancias y de lo que cada persona considera importante. Al final, la profesora pidió que cada participante escribiera una posibilidad que le gustaría explorar durante el próximo año. No era necesario prometer que la cumpliría; bastaba con describir el primer paso. La actividad terminó con una idea compartida: soñar no significa ignorar las dificultades, sino permitirnos pensar en alternativas y decidir cuáles merecen un esfuerzo real."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud se considera importante en el primer audio?",
+      "options": [
+        "Adaptar el plan según las circunstancias",
+        "Mantener cualquier plan aunque no funcione",
+        "Evitar escuchar otras opiniones"
+      ],
+      "answer": "Adaptar el plan según las circunstancias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un taller de creatividad, la profesora pidió a los participantes que imaginaran cómo sería su vida si pudieran cambiar una sola condición. Algunos hablaron de vivir en otro país, otros de trabajar menos horas y varios imaginaron que tendrían tiempo para aprender una habilidad nueva. La actividad parecía sencilla, pero pronto aparecieron preguntas difíciles. ¿Qué harían si tuvieran que empezar de cero? ¿A quién pedirían ayuda? ¿Qué estarían dispuestos a dejar atrás? Una participante explicó que, si pudiera trabajar desde cualquier lugar, se mudaría a una ciudad pequeña cerca del mar. Sin embargo, reconoció que echaría de menos a sus amigos y que necesitaría organizar sus ingresos antes de marcharse. Otro alumno dijo que abriría una cafetería cultural si consiguiera financiación. La profesora le preguntó qué haría si el negocio no funcionara durante los primeros meses. Él respondió que prepararía un presupuesto conservador y buscaría asesoramiento antes de invertir todos sus ahorros. Después, los grupos compararon sus respuestas y observaron que un deseo puede convertirse en un proyecto cuando se identifican los pasos necesarios. También descubrieron que imaginar situaciones hipotéticas permite explorar valores y prioridades. No todos elegirían la misma opción, porque las decisiones dependen de las circunstancias y de lo que cada persona considera importante. Al final, la profesora pidió que cada participante escribiera una posibilidad que le gustaría explorar durante el próximo año. No era necesario prometer que la cumpliría; bastaba con describir el primer paso. La actividad terminó con una idea compartida: soñar no significa ignorar las dificultades, sino permitirnos pensar en alternativas y decidir cuáles merecen un esfuerzo real."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué dificultad se describe?",
+      "options": [
+        "La necesidad de organizarse y revisar distintas posibilidades",
+        "La falta absoluta de objetivos",
+        "La ausencia de cualquier alternativa"
+      ],
+      "answer": "La necesidad de organizarse y revisar distintas posibilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Si una ciudad ofreciera a sus habitantes la posibilidad de diseñar un barrio desde cero, tendría que tomar decisiones que afectarían a la vida cotidiana de miles de personas. En un ejercicio universitario, varios grupos recibieron esa tarea. Un equipo propuso construir viviendas alrededor de parques y reservar espacios para pequeños comercios. Otro daría prioridad al transporte público y limitaría el tráfico en las calles principales. Un tercer grupo imaginó un barrio con edificios de bajo consumo energético y zonas donde los vecinos pudieran cultivar alimentos. Al comparar las propuestas, surgieron desacuerdos. Algunos estudiantes pensaban que las viviendas serían demasiado caras si se aplicaban todas las medidas ecológicas. Otros sostenían que, si se planificara desde el principio, los costes podrían reducirse con el tiempo. La profesora pidió que no defendieran sus ideas como si fueran perfectas. Les propuso imaginar qué ocurriría si la población creciera más de lo previsto, si el presupuesto disminuyera o si una parte de los residentes no utilizara el transporte compartido. Cada grupo tuvo que modificar su propuesta y explicar qué elementos mantendría. El resultado fue menos espectacular, pero más realista. Los estudiantes comprendieron que un escenario hipotético sirve para probar decisiones antes de aplicarlas. También aprendieron que una buena solución debe considerar a quienes podrían verse afectados, incluso si no participan directamente en la conversación. Al terminar, concluyeron que diseñar el futuro exige creatividad, datos y capacidad para revisar las propias ideas. No existe un barrio perfecto para todo el mundo, pero sí es posible construir espacios más accesibles si se escuchan necesidades diferentes."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión presenta el segundo audio?",
+      "options": [
+        "Los cambios realistas requieren revisar los resultados",
+        "Una única solución sirve para todo el mundo",
+        "No hace falta ajustar las decisiones"
+      ],
+      "answer": "Los cambios realistas requieren revisar los resultados",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Si una ciudad ofreciera a sus habitantes la posibilidad de diseñar un barrio desde cero, tendría que tomar decisiones que afectarían a la vida cotidiana de miles de personas. En un ejercicio universitario, varios grupos recibieron esa tarea. Un equipo propuso construir viviendas alrededor de parques y reservar espacios para pequeños comercios. Otro daría prioridad al transporte público y limitaría el tráfico en las calles principales. Un tercer grupo imaginó un barrio con edificios de bajo consumo energético y zonas donde los vecinos pudieran cultivar alimentos. Al comparar las propuestas, surgieron desacuerdos. Algunos estudiantes pensaban que las viviendas serían demasiado caras si se aplicaban todas las medidas ecológicas. Otros sostenían que, si se planificara desde el principio, los costes podrían reducirse con el tiempo. La profesora pidió que no defendieran sus ideas como si fueran perfectas. Les propuso imaginar qué ocurriría si la población creciera más de lo previsto, si el presupuesto disminuyera o si una parte de los residentes no utilizara el transporte compartido. Cada grupo tuvo que modificar su propuesta y explicar qué elementos mantendría. El resultado fue menos espectacular, pero más realista. Los estudiantes comprendieron que un escenario hipotético sirve para probar decisiones antes de aplicarlas. También aprendieron que una buena solución debe considerar a quienes podrían verse afectados, incluso si no participan directamente en la conversación. Al terminar, concluyeron que diseñar el futuro exige creatividad, datos y capacidad para revisar las propias ideas. No existe un barrio perfecto para todo el mundo, pero sí es posible construir espacios más accesibles si se escuchan necesidades diferentes."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre sueños y escenarios hipotéticos. Presenta una situación, compara dos opciones y explica tu decisión o recomendación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre sueños y escenarios hipotéticos. Explica tu opinión, incluye una hipótesis o recomendación y justifica tu respuesta."
     }
   ],
   "layout": [
@@ -199,11 +341,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
-  "implementationNotes": [
-    "Pilot content only; not approved for production import.",
-    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
-    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
-  ]
+  "implementationNotes": "Pilot content only; not approved for production import.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Validate in an isolated test course and test browser rendering, audio, scoring and persistence.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
 }
