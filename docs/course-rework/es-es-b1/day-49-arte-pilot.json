@@ -261,23 +261,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la primera intervención. ¿Qué pretendía mostrar la exposición?",
       "options": [
-        "El museo ha inaugurado una exposición dedicada a artistas jóvenes.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Reunir testimonios y objetos para mostrar distintas experiencias del barrio",
+        "Presentar únicamente obras de artistas famosos",
+        "Demostrar que todos recuerdan el pasado de la misma manera"
       ],
-      "answer": "El museo ha inaugurado una exposición dedicada a artistas jóvenes."
+      "answer": "Reunir testimonios y objetos para mostrar distintas experiencias del barrio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una exposición dedicada a la vida cotidiana de varias generaciones abrió sus puertas en un museo municipal. En lugar de presentar únicamente pinturas conocidas, la muestra reunía fotografías, cartas, objetos domésticos y grabaciones de voz. La comisaria explicó que quería mostrar cómo los cambios sociales se reflejan en los espacios privados: una cocina, una habitación compartida o una mesa donde se reúnen varias personas. Al entrar, los visitantes encontraban una serie de fotografías de calles que habían cambiado mucho con el paso del tiempo. Algunas imágenes estaban acompañadas por testimonios de vecinos que describían los comercios, las fiestas y las costumbres que recordaban. Una visitante comentó que le sorprendía reconocer lugares que había visto de niña, aunque apenas quedaran edificios de aquella época. Otro visitante consideró que la exposición idealizaba el pasado y que faltaban relatos sobre las dificultades de quienes vivían allí. La comisaria respondió que esa observación era importante y que precisamente por eso habían incluido testimonios diferentes, no siempre coincidentes. En una sala, una instalación sonora mezclaba conversaciones grabadas con sonidos de mercado y transporte público. A algunas personas les pareció una experiencia muy emotiva; otras preferían contemplar las obras en silencio. Durante la visita guiada, el educador invitó al grupo a explicar qué elemento le había llamado más la atención y por qué. Así, las valoraciones no se limitaban a decir que algo era bonito o aburrido, sino que incluían detalles sobre la composición, el contexto y la intención artística. Al terminar, muchos visitantes se quedaron hablando de sus propios recuerdos. La exposición demostró que una obra puede provocar interpretaciones distintas y que escuchar otras miradas ayuda a observar aspectos que quizá habían pasado desapercibidos."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «exposición»?",
+      "prompt": "Escucha la segunda intervención. ¿Qué aprendieron los participantes?",
       "options": [
-        "выставка",
-        "холст",
-        "произведение"
+        "Observar, describir y justificar una interpretación propia",
+        "Encontrar una única respuesta correcta para cada obra",
+        "Evitar comentar las obras que no gustan"
       ],
-      "answer": "выставка"
+      "answer": "Observar, describir y justificar una interpretación propia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un centro cultural organizó una jornada para acercar el arte contemporáneo a personas que no solían visitar galerías. La actividad comenzó con una breve explicación sobre tres obras que utilizaban materiales poco habituales: tela reciclada, piezas metálicas y fotografías intervenidas. El guía advirtió que no era necesario encontrar un significado único para cada obra. En su opinión, resultaba más útil observar los elementos, describir las sensaciones y formular hipótesis sobre las decisiones del artista. Una participante preguntó si cualquier objeto podía convertirse en arte. El guía respondió que el contexto, la intención y la manera de presentar un objeto influían en cómo se interpretaba, aunque no todas las propuestas convencieran a todo el mundo. Después, los asistentes trabajaron en grupos y prepararon una valoración breve de una instalación. Un grupo destacó la combinación de luces y sombras, que hacía que el espacio pareciera más pequeño. Otro valoró el uso de materiales reutilizados, pero consideró que la explicación escrita era demasiado complicada. Durante la puesta en común, el guía pidió que justificaran sus opiniones y evitaran descalificar una obra simplemente porque no les gustaba. También recordó que una crítica puede ser exigente y respetuosa al mismo tiempo. Al final de la jornada, varias personas reconocieron que habían cambiado de opinión sobre alguna pieza después de escuchar a sus compañeros. La actividad no pretendía convertir a todos en especialistas, sino ofrecer herramientas para mirar con atención y expresar una valoración propia. El centro decidió repetir la experiencia con exposiciones de fotografía y escultura, incorporando más tiempo para conversar y comparar interpretaciones."
+      }
     },
     {
       "kind": "write",
