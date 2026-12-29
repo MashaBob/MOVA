@@ -172,6 +172,64 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué información permite tramitar mejor una reclamación?",
+      "options": [
+        "Número de pedido, fecha, descripción del problema y justificantes",
+        "Solo una opinión general sin datos",
+        "Un mensaje sin identificar la compra"
+      ],
+      "answer": "Número de pedido, fecha, descripción del problema y justificantes"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye una petición formal.",
+      "words": [
+        "Solicito",
+        "que",
+        "se",
+        "revise",
+        "el",
+        "importe",
+        "cobrado"
+      ],
+      "answer": "Solicito que se revise el importe cobrado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Solicito que se revise el importe cobrado."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: «Agradecería que me ___ una respuesta por escrito».",
+      "options": [
+        "dieran",
+        "dan",
+        "dar"
+      ],
+      "answer": "dieran"
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta una reclamación breve por un producto defectuoso. Incluye fecha de compra, descripción del defecto y solución que solicitas.",
+      "answer": "Respuesta libre: valorar hechos verificables, petición concreta y tono respetuoso."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conector introduce mejor la consecuencia del problema?",
+      "options": [
+        "Como consecuencia, no pude utilizar el producto",
+        "Por ejemplo, aunque",
+        "En primer lugar, sin embargo"
+      ],
+      "answer": "Como consecuencia, no pude utilizar el producto"
+    },
+    {
+      "kind": "speech",
+      "prompt": "Explica oralmente una reclamación compleja: presenta los hechos, responde a una objeción de atención al cliente y negocia una solución. Puedes hacerlo por escrito.",
+      "answer": "Respuesta personal: valorar argumentación, cortesía, reformulación y negociación."
     }
   ],
   "layout": [
@@ -187,7 +245,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
