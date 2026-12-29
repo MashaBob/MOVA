@@ -1,0 +1,203 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 38,
+  "title": "Conflictos",
+  "format": "mova-universal-v1",
+  "purpose": "Resolver desacuerdos y expresar concesión.",
+  "goals": [
+    "Resolver desacuerdos y expresar concesión.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Aunque + indicativo para hechos conocidos; subjuntivo para hipótesis o hechos no confirmados. A pesar de que; aun así; en cualquier caso.",
+  "vocabulary": [
+    [
+      "ceder",
+      "уступать"
+    ],
+    [
+      "malentendido",
+      "недопонимание"
+    ],
+    [
+      "resolver",
+      "решать"
+    ],
+    [
+      "disputa",
+      "спор"
+    ],
+    [
+      "consenso",
+      "согласие"
+    ],
+    [
+      "tensión",
+      "напряжение"
+    ],
+    [
+      "mediador",
+      "посредник"
+    ],
+    [
+      "reproche",
+      "упрёк"
+    ],
+    [
+      "conciliar",
+      "примирять"
+    ],
+    [
+      "desacuerdo",
+      "разногласие"
+    ]
+  ],
+  "reading": "Dos compañeros discutieron por el reparto de tareas. Aunque ambos tenían razones, ninguno escuchaba al otro. Una tercera persona les pidió que explicaran qué necesitaban y propuso repartir el trabajo según la disponibilidad de cada uno. Al final llegaron a un acuerdo y fijaron una fecha para revisar cómo funcionaba.",
+  "dialogues": [
+    [
+      [
+        "¿Qué harías si surgiera un conflicto en el equipo?",
+        null
+      ],
+      [
+        "Intentaría escuchar a las dos partes, aunque no estuviera de acuerdo con ambas.",
+        null
+      ],
+      [
+        "¿Y si nadie quiere ceder?",
+        null
+      ],
+      [
+        "Propondría una pausa y buscaría un mediador.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Conflictos». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "harías",
+        "si",
+        "surgiera",
+        "un",
+        "conflicto",
+        "en",
+        "el",
+        "equipo"
+      ],
+      "answer": "Qué harías si surgiera un conflicto en el equipo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué harías si surgiera un conflicto en el equipo?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Intentaría",
+        "escuchar",
+        "a",
+        "las",
+        "dos",
+        "partes",
+        "aunque",
+        "no",
+        "estuviera",
+        "de",
+        "acuerdo",
+        "con",
+        "ambas"
+      ],
+      "answer": "Intentaría escuchar a las dos partes aunque no estuviera de acuerdo con ambas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Intentaría escuchar a las dos partes, aunque no estuviera de acuerdo con ambas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Resolver desacuerdos y expresar concesión»?",
+      "options": [
+        "Aunque + indicativo para hechos conocidos; subjuntivo para hipótesis o hechos no confirmados",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Aunque + indicativo para hechos conocidos; subjuntivo para hipótesis o hechos no confirmados"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con conflictos",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con conflictos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Propondría una pausa y buscaría un mediador.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Propondría una pausa y buscaría un mediador."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Conflictos». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Conflictos». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «уступать»?",
+      "options": [
+        "ceder",
+        "malentendido",
+        "resolver"
+      ],
+      "answer": "ceder"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
