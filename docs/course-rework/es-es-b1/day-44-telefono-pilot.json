@@ -59,151 +59,151 @@
     [
       [
         "Buenos días, ¿podría ponerme en contacto con la doctora Ruiz?",
-        ""
+        "Доброе утро. Не могли бы вы соединить меня с доктором Руис?"
       ],
       [
         "Ahora mismo está pasando consulta. ¿Desea dejarle un recado?",
-        ""
+        "Сейчас она принимает пациентов. Хотите оставить ей сообщение?"
       ],
       [
         "Sí, quería cambiar la cita que tengo mañana por la tarde.",
-        ""
+        "Да, я хотел бы перенести завтрашний приём на другое время."
       ],
       [
         "De acuerdo. ¿Me indica su nombre y un número de teléfono?",
-        ""
+        "Хорошо. Назовите, пожалуйста, ваше имя и номер телефона."
       ],
       [
         "Soy Daniel Martín y mi número termina en 482.",
-        ""
+        "Я Даниэль Мартин, последние цифры моего номера — 482."
       ],
       [
         "Gracias. ¿En qué horario estaría disponible para devolverle la llamada?",
-        ""
+        "Спасибо. В какое время вам удобно, чтобы вам перезвонили?"
       ],
       [
         "A partir de las cuatro, por favor.",
-        ""
+        "После четырёх, пожалуйста."
       ],
       [
         "Se lo comunicaré y le llamaremos cuando la doctora termine.",
-        ""
+        "Я передам ей информацию, и мы вам позвоним, когда доктор освободится."
       ],
       [
         "¿Podría confirmar si la cita sigue reservada mientras tanto?",
-        ""
+        "Не могли бы вы подтвердить, что запись пока остаётся в силе?"
       ],
       [
         "Sí, de momento no la hemos modificado.",
-        ""
+        "Да, пока мы её не меняли."
       ],
       [
         "Perfecto. Quedo pendiente de su llamada.",
-        ""
+        "Отлично. Буду ждать вашего звонка."
       ],
       [
         "Gracias por avisar. Que tenga buen día.",
-        ""
+        "Спасибо, что предупредили. Хорошего дня."
       ]
     ],
     [
       [
         "He llamado dos veces, pero siempre comunica.",
-        ""
+        "Я звонил уже два раза, но линия всё время занята."
       ],
       [
         "Puede que la línea esté ocupada. ¿Ha probado con la extensión de administración?",
-        ""
+        "Возможно, линия занята. Вы пробовали позвонить по внутреннему номеру администрации?"
       ],
       [
         "No, solo tengo el número general de la centralita.",
-        ""
+        "Нет, у меня есть только общий номер коммутатора."
       ],
       [
         "Le facilito la extensión. Marque el número y después el 204.",
-        ""
+        "Я подскажу внутренний номер. Наберите основной номер, а затем 204."
       ],
       [
         "¿Me atenderá una persona directamente?",
-        ""
+        "Мне сразу ответит сотрудник?"
       ],
       [
         "Sí, aunque si no hay nadie disponible podrá dejar un recado.",
-        ""
+        "Да, хотя, если никого не будет на месте, вы сможете оставить сообщение."
       ],
       [
         "¿Puedo pedir que me devuelvan la llamada?",
-        ""
+        "Можно попросить, чтобы мне перезвонили?"
       ],
       [
         "Por supuesto. Indique su nombre, el motivo y cuándo le viene bien.",
-        ""
+        "Конечно. Назовите своё имя, причину звонка и удобное для вас время."
       ],
       [
         "¿Y si se corta la comunicación?",
-        ""
+        "А если связь прервётся?"
       ],
       [
         "Vuelva a llamar o espere a que podamos devolverle la llamada si tenemos sus datos.",
-        ""
+        "Позвоните ещё раз или дождитесь нашего звонка, если у нас будут ваши данные."
       ],
       [
         "De acuerdo, lo intentaré de nuevo dentro de unos minutos.",
-        ""
+        "Хорошо, попробую ещё раз через несколько минут."
       ],
       [
         "Muy bien. Gracias por su paciencia.",
-        ""
+        "Отлично. Спасибо за терпение."
       ]
     ],
     [
       [
         "Perdona, ayer me llamaste, pero no pude contestar.",
-        ""
+        "Извини, ты вчера звонил, но я не смог ответить."
       ],
       [
         "Sí, quería confirmar si puedes venir a la reunión del viernes.",
-        ""
+        "Да, я хотел уточнить, сможешь ли ты прийти на собрание в пятницу."
       ],
       [
         "Claro. ¿A qué hora habéis quedado?",
-        ""
+        "Конечно. Во сколько вы договорились встретиться?"
       ],
       [
         "A las diez, aunque todavía tenemos que confirmar la sala.",
-        ""
+        "В десять, хотя нам ещё нужно подтвердить, в каком кабинете."
       ],
       [
         "¿Me puedes devolver la llamada cuando tengas la dirección?",
-        ""
+        "Можешь перезвонить мне, когда узнаешь адрес?"
       ],
       [
         "Por supuesto. Te la enviaré también por mensaje.",
-        ""
+        "Конечно. Я ещё и отправлю его тебе сообщением."
       ],
       [
         "Si no te localizo, ¿puedo dejarte un recado?",
-        ""
+        "Если я не смогу до тебя дозвониться, могу оставить сообщение?"
       ],
       [
         "Sí, estaré pendiente del móvil después de comer.",
-        ""
+        "Да, после обеда я буду следить за телефоном."
       ],
       [
         "Perfecto. No quiero que se nos pase ningún detalle.",
-        ""
+        "Отлично. Не хочу, чтобы мы упустили какую-нибудь деталь."
       ],
       [
         "No te preocupes. Te aviso en cuanto tenga la confirmación.",
-        ""
+        "Не переживай. Я сообщу тебе, как только получу подтверждение."
       ],
       [
         "Gracias. Entonces hablamos más tarde.",
-        ""
+        "Спасибо. Тогда поговорим позже."
       ],
       [
         "Hasta luego. Que vaya bien la mañana.",
-        ""
+        "До встречи. Хорошего утра."
       ]
     ]
   ],
