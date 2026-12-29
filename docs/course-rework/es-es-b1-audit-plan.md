@@ -266,3 +266,18 @@ Propuesta inicial de agrupación temática:
 
 Esta agrupación es la estructura visible propuesta; los registros internos existentes se mantienen intactos hasta validar la correspondencia módulo–contenido y la navegación en preview.
 
+## Mapa temático de navegación B1 (29 de diciembre de 2026)
+
+Se creó `docs/course-rework/es-es-b1-course-map.json` con siete módulos visibles y una correspondencia uno a uno con los 60 identificadores internos:
+- Identidad y experiencias.
+- Vida cotidiana y decisiones.
+- Planes, hipótesis y deseos.
+- Comunicación y pensamiento crítico.
+- Relaciones y vida social.
+- España en contexto.
+- Comunicación formal y DELE B1.
+
+Se añadió `tests/es-es-b1-course-map.test.mjs` para comprobar que la navegación declarada es por módulos, que los 60 identificadores internos aparecen exactamente una vez y que el mapa sigue marcado como preview. La prueba protege la numeración técnica y no modifica claves de progreso.
+
+**Límite importante:** el mapa y la prueba ya están en la rama de trabajo, pero todavía no están conectados al componente de navegación de alumnos. No se cambia la navegación del curso publicado ni se escribe en producción. El siguiente paso técnico es crear una vista previa de módulos que lea este mapa y abra el registro interno correspondiente, y después comprobar restauración de progreso y navegación móvil.
+
