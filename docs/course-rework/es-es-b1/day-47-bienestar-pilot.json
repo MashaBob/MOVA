@@ -173,14 +173,88 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase para expresar preocupación.",
+      "words": [
+        "Me",
+        "preocupa",
+        "que",
+        "el",
+        "equipo",
+        "no",
+        "tenga",
+        "tiempo",
+        "para",
+        "descansar."
+      ],
+      "answer": "Me preocupa que el equipo no tenga tiempo para descansar.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me preocupa que el equipo no tenga tiempo para descansar."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Una compañera parece agotada y te cuenta que tiene demasiadas tareas. ¿Qué respuesta muestra apoyo sin minimizar lo que siente?",
+      "options": [
+        "Entiendo que estés desbordada. ¿Quieres que veamos qué tareas podemos reorganizar?",
+        "No es para tanto, todo el mundo tiene problemas.",
+        "Deberías dejar de quejarte y trabajar más."
+      ],
+      "answer": "Entiendo que estés desbordada. ¿Quieres que veamos qué tareas podemos reorganizar?"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase con una expresión de emoción y subjuntivo.",
+      "words": [
+        "Me",
+        "alegra",
+        "que",
+        "hayas",
+        "podido",
+        "reservar",
+        "un",
+        "rato",
+        "para",
+        "ti."
+      ],
+      "answer": "Me alegra que hayas podido reservar un rato para ti.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me alegra que hayas podido reservar un rato para ti."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué medida puede contribuir al bienestar en un equipo con exceso de trabajo?",
+      "options": [
+        "Priorizar tareas, acordar plazos realistas y revisar la carga de trabajo",
+        "Mantener todas las tareas urgentes sin establecer prioridades",
+        "Evitar hablar de los problemas para no incomodar"
+      ],
+      "answer": "Priorizar tareas, acordar plazos realistas y revisar la carga de trabajo"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–120 palabras sobre una situación de estrés en el trabajo o los estudios. Explica qué la provoca, cómo afecta al equipo y qué cambios propondrías para mejorar el bienestar.",
+      "answer": "Respuesta libre: valorar vocabulario emocional, conectores, propuestas concretas y uso de subjuntivo."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la frase que expresa correctamente una preocupación.",
+      "options": [
+        "Me preocupa que no estemos respetando los descansos.",
+        "Me preocupa que no respetamos los descansos.",
+        "Me preocupa que no estar respetando los descansos."
+      ],
+      "answer": "Me preocupa que no estemos respetando los descansos."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -188,6 +262,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
