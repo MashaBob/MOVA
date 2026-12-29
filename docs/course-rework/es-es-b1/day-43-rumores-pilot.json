@@ -169,14 +169,87 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase en estilo indirecto.",
+      "words": [
+        "Marta",
+        "comentó",
+        "que",
+        "no",
+        "había",
+        "confirmado",
+        "la",
+        "información."
+      ],
+      "answer": "Marta comentó que no había confirmado la información.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Marta comentó que no había confirmado la información."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Un compañero afirma que van a cerrar una oficina, pero no aporta pruebas. ¿Cómo transmitirías esa información con prudencia?",
+      "options": [
+        "Dijo que había oído que quizá cerrarían la oficina, aunque no estaba confirmado.",
+        "Confirmó que la oficina cerraría sin ninguna duda.",
+        "La oficina cerrará porque lo dice todo el mundo."
+      ],
+      "answer": "Dijo que había oído que quizá cerrarían la oficina, aunque no estaba confirmado."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para expresar que una información no está verificada.",
+      "words": [
+        "Según",
+        "me",
+        "contaron,",
+        "el",
+        "cambio",
+        "podría",
+        "producirse",
+        "el",
+        "mes",
+        "que",
+        "viene."
+      ],
+      "answer": "Según me contaron, el cambio podría producirse el mes que viene.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Según me contaron, el cambio podría producirse el mes que viene."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué respuesta ayuda a comprobar un rumor sin difundirlo como un hecho?",
+      "options": [
+        "¿Sabes si hay alguna fuente fiable que lo confirme?",
+        "Todo el mundo lo comenta, así que será verdad.",
+        "Voy a reenviarlo para que se enteren."
+      ],
+      "answer": "¿Sabes si hay alguna fuente fiable que lo confirme?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras para responder a un rumor laboral. Explica qué has oído, deja claro qué parte no está confirmada y propone verificarlo con una fuente directa.",
+      "answer": "Respuesta libre: valorar estilo indirecto, cautela lingüística, coherencia y registro adecuado."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué verbo introduce correctamente una información que otra persona no ha confirmado?",
+      "options": [
+        "Afirmó que, según lo que había oído, quizá cambiarían el horario.",
+        "Demostró que, según un rumor, el horario ya había cambiado.",
+        "Garantizó que alguien decía que quizá."
+      ],
+      "answer": "Afirmó que, según lo que había oído, quizá cambiarían el horario."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -184,6 +257,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
