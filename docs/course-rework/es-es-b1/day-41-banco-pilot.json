@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Podría explicarme las comisiones?",
-        null
+        "Quería abrir una cuenta sin comisiones. ¿Qué opciones tienen?",
+        ""
       ],
       [
-        "Por supuesto. ¿Se refiere a las transferencias o al mantenimiento?",
-        null
+        "Tenemos varias, pero algunas exigen domiciliar la nómina o mantener un saldo mínimo.",
+        ""
       ],
       [
-        "A ambas cosas, por favor.",
-        null
+        "¿Las transferencias nacionales tienen algún coste?",
+        ""
       ],
       [
-        "Querría saber también si es obligatorio domiciliar la nómina.",
-        null
+        "Depende del tipo de cuenta y de si las realiza por internet o en oficina.",
+        ""
+      ],
+      [
+        "¿Podría consultar el extracto desde el móvil?",
+        ""
+      ],
+      [
+        "Sí, la aplicación permite revisar los movimientos y descargar los justificantes.",
+        ""
+      ],
+      [
+        "¿Y qué ocurre si necesito retirar efectivo en otro banco?",
+        ""
+      ],
+      [
+        "En ese caso podría aplicarse una comisión, que aparece detallada en el contrato.",
+        ""
+      ],
+      [
+        "No quiero llevarme sorpresas al final del mes.",
+        ""
+      ],
+      [
+        "Entonces conviene comparar la cuota de mantenimiento y las condiciones para evitarla.",
+        ""
+      ],
+      [
+        "¿Puedo llevarme la documentación para leerla antes de firmar?",
+        ""
+      ],
+      [
+        "Por supuesto. Es importante que revise todas las condiciones con calma.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Estoy revisando el extracto y hay un cargo que no reconozco.",
+        ""
+      ],
+      [
+        "¿Puede indicarme la fecha y el importe de la operación?",
+        ""
+      ],
+      [
+        "Aparece ayer por la tarde y no recuerdo haber realizado esa compra.",
+        ""
+      ],
+      [
+        "Podría ser una operación pendiente o un pago con tarjeta. Vamos a comprobarlo.",
+        ""
+      ],
+      [
+        "¿Debería bloquear la tarjeta mientras tanto?",
+        ""
+      ],
+      [
+        "Si sospecha que alguien la ha utilizado sin permiso, podemos bloquearla preventivamente.",
+        ""
+      ],
+      [
+        "¿Y cómo se inicia una reclamación?",
+        ""
+      ],
+      [
+        "Registramos la incidencia y le facilitamos un número de referencia.",
+        ""
+      ],
+      [
+        "¿Me enviarán la confirmación por escrito?",
+        ""
+      ],
+      [
+        "Sí, recibirá una notificación con los pasos que debe seguir.",
+        ""
+      ],
+      [
+        "De acuerdo. Prefiero comprobarlo ahora antes de que aparezcan más cargos.",
+        ""
+      ],
+      [
+        "Es razonable. Revise también los movimientos recientes y conserve la documentación.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Estoy pensando en solicitar un préstamo para cambiar de coche.",
+        ""
+      ],
+      [
+        "Antes de decidir, conviene comparar el coste total y no solo la cuota mensual.",
+        ""
+      ],
+      [
+        "¿Por qué? Si la cuota es baja, parece más fácil pagarlo.",
+        ""
+      ],
+      [
+        "Puede que el plazo sea más largo y que al final pague más intereses.",
+        ""
+      ],
+      [
+        "¿Qué datos debería revisar?",
+        ""
+      ],
+      [
+        "El tipo de interés, las comisiones, el plazo y las condiciones de amortización.",
+        ""
+      ],
+      [
+        "¿La entidad puede garantizarme que me lo concederá?",
+        ""
+      ],
+      [
+        "No antes de estudiar su situación y comprobar los requisitos.",
+        ""
+      ],
+      [
+        "Entonces pediré una simulación por escrito.",
+        ""
+      ],
+      [
+        "Buena idea. Así podrá comparar varias ofertas sin comprometerse todavía.",
+        ""
+      ],
+      [
+        "También quiero saber si puedo devolverlo antes de tiempo.",
+        ""
+      ],
+      [
+        "Pregunte por las posibles comisiones de amortización anticipada.",
+        ""
       ]
     ]
   ],
