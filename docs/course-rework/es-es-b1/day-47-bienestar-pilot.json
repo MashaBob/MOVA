@@ -59,151 +59,151 @@
     [
       [
         "Últimamente pareces agotada. ¿Tienes demasiado trabajo?",
-        ""
+        "В последнее время ты выглядишь уставшей. У тебя слишком много работы?"
       ],
       [
         "Sí, me siento desbordada y me cuesta desconectar al terminar la jornada.",
-        ""
+        "Да, я чувствую себя перегруженной, и мне трудно отключиться после окончания рабочего дня."
       ],
       [
         "¿Has hablado con tu responsable?",
-        ""
+        "Ты говорила об этом с руководителем?"
       ],
       [
         "Todavía no. Me preocupa que piense que no puedo organizarme.",
-        ""
+        "Пока нет. Боюсь, он подумает, что я не умею организовывать свою работу."
       ],
       [
         "Pedir ayuda no significa que no seas competente.",
-        ""
+        "Просить о помощи не значит быть некомпетентной."
       ],
       [
         "Lo sé, pero me cuesta reconocer que no llego a todo.",
-        ""
+        "Я знаю, но мне трудно признать, что я не всё успеваю."
       ],
       [
         "Quizá podrías explicar qué tareas requieren más tiempo y proponer prioridades.",
-        ""
+        "Может быть, стоит объяснить, какие задачи требуют больше времени, и предложить расставить приоритеты."
       ],
       [
         "También necesito que se respeten los horarios y no recibir mensajes por la noche.",
-        ""
+        "Мне ещё важно, чтобы соблюдалось рабочее время и чтобы мне не писали по ночам."
       ],
       [
         "Es una petición razonable. El descanso ayuda a recuperar la concentración.",
-        ""
+        "Это вполне разумная просьба. Отдых помогает восстановить концентрацию."
       ],
       [
         "Voy a pedir una reunión y plantearlo con calma.",
-        ""
+        "Я попрошу о встрече и спокойно всё объясню."
       ],
       [
         "¿Qué haces para desconectar mientras tanto?",
-        ""
+        "А пока что ты делаешь, чтобы отвлечься?"
       ],
       [
         "Salgo a caminar y procuro no revisar el correo después del trabajo.",
-        ""
+        "Выхожу гулять и стараюсь не проверять почту после работы."
       ]
     ],
     [
       [
         "¿Cómo te encuentras después de cambiar la organización del equipo?",
-        ""
+        "Как ты себя чувствуешь после того, как команда изменила организацию работы?"
       ],
       [
         "Mucho mejor. Ahora sabemos qué tareas son urgentes y quién se encarga de cada una.",
-        ""
+        "Намного лучше. Теперь мы знаем, какие задачи срочные и кто за что отвечает."
       ],
       [
         "¿Ha disminuido el agobio?",
-        ""
+        "Стало меньше напряжения?"
       ],
       [
         "Sí, aunque todavía hay semanas complicadas.",
-        ""
+        "Да, хотя сложные недели всё ещё бывают."
       ],
       [
         "¿Habéis establecido alguna forma de pedir apoyo?",
-        ""
+        "Вы договорились, как просить о помощи?"
       ],
       [
         "Sí, tenemos una reunión breve para revisar la carga de trabajo.",
-        ""
+        "Да, у нас есть короткое собрание, на котором мы проверяем рабочую нагрузку."
       ],
       [
         "¿Y qué ocurre cuando alguien no puede terminar una tarea?",
-        ""
+        "А что происходит, если кто-то не успевает выполнить задачу?"
       ],
       [
         "Lo comunica cuanto antes para que podamos reorganizarnos.",
-        ""
+        "Он сообщает об этом как можно раньше, чтобы мы могли перераспределить работу."
       ],
       [
         "Me parece importante que nadie tenga que ocultar el agotamiento.",
-        ""
+        "Мне кажется важным, чтобы никому не приходилось скрывать усталость."
       ],
       [
         "A mí también. Hablarlo a tiempo evita que el problema empeore.",
-        ""
+        "Мне тоже. Если говорить об этом вовремя, проблема не усугубится."
       ],
       [
         "¿Has conseguido desconectar mejor?",
-        ""
+        "Тебе удалось лучше отключаться от работы?"
       ],
       [
         "Sí. Intento descansar y dedicar tiempo a actividades que me ayudan a recuperar el ánimo.",
-        ""
+        "Да. Я стараюсь отдыхать и уделять время занятиям, которые помогают мне восстановить силы."
       ]
     ],
     [
       [
         "Una amiga está pasando por una etapa difícil. ¿Cómo puedo apoyarla?",
-        ""
+        "У моей подруги сейчас сложный период. Как я могу её поддержать?"
       ],
       [
         "Empieza por escucharla y preguntarle qué necesita, sin dar consejos inmediatamente.",
-        ""
+        "Для начала выслушай её и спроси, что ей нужно, не давая советов сразу."
       ],
       [
         "¿Y si no quiere hablar?",
-        ""
+        "А если она не захочет разговаривать?"
       ],
       [
         "Respeta su espacio y hazle saber que estás disponible cuando quiera.",
-        ""
+        "Уважай её личное пространство и дай понять, что ты рядом, когда она будет готова."
       ],
       [
         "A veces intento animarla diciéndole que todo se solucionará.",
-        ""
+        "Иногда я пытаюсь её подбодрить, говоря, что всё наладится."
       ],
       [
         "Puede ayudar, pero quizá prefiera que reconozcas que lo está pasando mal.",
-        ""
+        "Это может помочь, но, возможно, ей важнее, чтобы ты признала, что ей сейчас тяжело."
       ],
       [
         "¿Debería proponerle que busque ayuda profesional?",
-        ""
+        "Стоит ли предложить ей обратиться за профессиональной помощью?"
       ],
       [
         "Si la situación le supera, puedes sugerirlo con delicadeza y sin presionarla.",
-        ""
+        "Если ситуация ей не по силам, можешь деликатно предложить это, не оказывая давления."
       ],
       [
         "No quiero que se sienta juzgada.",
-        ""
+        "Я не хочу, чтобы она чувствовала себя осуждённой."
       ],
       [
         "Entonces evita comparar su situación con la de otras personas.",
-        ""
+        "Тогда не сравнивай её ситуацию с ситуациями других людей."
       ],
       [
         "Entiendo. Acompañar no significa tener una solución para todo.",
-        ""
+        "Понимаю. Поддерживать — не значит иметь решение для всего."
       ],
       [
         "Exacto. A veces estar presente y escuchar ya es una forma importante de apoyo.",
-        ""
+        "Именно. Иногда просто быть рядом и выслушать — уже очень важная поддержка."
       ]
     ]
   ],
