@@ -53,7 +53,8 @@ async function clickWhenReady(label,root=current(),attempts=100){
   if(btn){btn.click();return}
   await new Promise(resolve=>setTimeout(resolve,10));
  }
- check(false,'Timed out waiting for enabled button '+label);
+ const state=[...root.querySelectorAll('button')].map(n=>({text:n.textContent,disabled:n.disabled,hidden:!!n.closest('[hidden]')}));
+ check(false,'Timed out waiting for enabled button '+label+'; controls='+JSON.stringify(state));
 }
 const next=()=>click('Далее →',panel());
 async function enter(value){
