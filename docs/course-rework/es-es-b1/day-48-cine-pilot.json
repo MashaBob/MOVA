@@ -174,14 +174,88 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la valoración de la película.",
+      "words": [
+        "Aunque",
+        "el",
+        "ritmo",
+        "es",
+        "lento",
+        "la",
+        "historia",
+        "mantiene",
+        "el",
+        "interés."
+      ],
+      "answer": "Aunque el ritmo es lento la historia mantiene el interés.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque el ritmo es lento, la historia mantiene el interés."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Quieres recomendar una película sin revelar el final. ¿Qué expresión es más adecuada?",
+      "options": [
+        "No te cuento el desenlace para no estropearte la sorpresa.",
+        "Al final, el personaje principal muere y se descubre todo.",
+        "Te voy a explicar cada escena en orden."
+      ],
+      "answer": "No te cuento el desenlace para no estropearte la sorpresa."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conector introduce un contraste en una crítica cinematográfica?",
+      "options": [
+        "Sin embargo",
+        "Por lo tanto",
+        "En primer lugar"
+      ],
+      "answer": "Sin embargo"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para describir una interpretación de los actores.",
+      "words": [
+        "La",
+        "actriz",
+        "consigue",
+        "transmitir",
+        "la",
+        "inseguridad",
+        "del",
+        "personaje",
+        "sin",
+        "exagerar."
+      ],
+      "answer": "La actriz consigue transmitir la inseguridad del personaje sin exagerar.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La actriz consigue transmitir la inseguridad del personaje sin exagerar."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una crítica de 100–120 palabras sobre una película que hayas visto. Resume la trama sin revelar el final, comenta la interpretación, el ritmo y la banda sonora, y termina recomendándola o no con razones.",
+      "answer": "Respuesta libre: valorar síntesis sin spoilers, vocabulario cinematográfico, conectores y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "En una crítica, ¿qué frase distingue mejor entre hecho y opinión?",
+      "options": [
+        "La película dura dos horas; en mi opinión, el ritmo resulta demasiado lento.",
+        "La película es objetivamente aburrida para todo el mundo.",
+        "Todo el mundo sabe que es la mejor película de la historia."
+      ],
+      "answer": "La película dura dos horas; en mi opinión, el ritmo resulta demasiado lento."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -189,6 +263,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
