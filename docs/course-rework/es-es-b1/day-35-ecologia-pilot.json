@@ -257,11 +257,11 @@
       "kind": "choice",
       "prompt": "Escucha el primer audio. ¿Qué necesitan las medidas de reciclaje?",
       "options": [
-        "Combinar medidas prácticas con evaluación de resultados",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Contar con recogida adecuada y normas claras",
+        "Pedir a los vecinos que resuelvan todo solos",
+        "Aplicar medidas sin revisar su efecto"
       ],
-      "answer": "Combinar medidas prácticas con evaluación de resultados",
+      "answer": "Contar con recogida adecuada y normas claras",
       "stimulus": {
         "kind": "tts",
         "value": "Los problemas ambientales están relacionados con muchas decisiones de la vida cotidiana, pero también con la planificación de las ciudades, las empresas y los servicios públicos. Separar los residuos, reutilizar objetos y reducir los envases puede disminuir la cantidad de basura que termina en los vertederos. Sin embargo, estas acciones necesitan sistemas de recogida adecuados y normas fáciles de entender. Si los contenedores están lejos o no se explica qué materiales aceptan, muchas personas tendrán dificultades para participar. El consumo de agua es otro asunto importante. Reparar una fuga, utilizar electrodomésticos eficientes y evitar desperdiciar agua al limpiar son medidas sencillas. En épocas de sequía, las comunidades también deben revisar cómo se utiliza el agua en la agricultura, la industria y los espacios públicos. Ahorrar energía puede reducir tanto los gastos como las emisiones contaminantes. Mejorar el aislamiento de los edificios, aprovechar la luz natural y utilizar transporte público son algunas posibilidades. No obstante, no todas las familias tienen los mismos recursos para realizar cambios costosos. Por eso las políticas ambientales deben considerar la accesibilidad y ofrecer apoyo cuando sea necesario. También es fundamental evaluar los resultados. Una campaña puede parecer exitosa porque muchas personas participan, pero conviene comprobar si realmente disminuyen los residuos o el consumo. Los datos ayudan a decidir qué medidas funcionan y cuáles necesitan modificaciones. Cuidar el medio ambiente no depende de una acción aislada ni de responsabilizar únicamente a los ciudadanos. Requiere cooperación entre instituciones, empresas y vecinos. Los cambios duraderos suelen comenzar con objetivos realistas, información clara y seguimiento constante."
@@ -271,11 +271,11 @@
       "kind": "choice",
       "prompt": "¿Por qué las políticas ambientales deben considerar la accesibilidad?",
       "options": [
-        "Combinar medidas prácticas con evaluación de resultados",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Ofrecer apoyo y considerar los recursos de las familias",
+        "Aplicar medidas sin revisar su efecto",
+        "Culpar a un solo grupo sin investigar"
       ],
-      "answer": "Combinar medidas prácticas con evaluación de resultados",
+      "answer": "Ofrecer apoyo y considerar los recursos de las familias",
       "stimulus": {
         "kind": "tts",
         "value": "Los problemas ambientales están relacionados con muchas decisiones de la vida cotidiana, pero también con la planificación de las ciudades, las empresas y los servicios públicos. Separar los residuos, reutilizar objetos y reducir los envases puede disminuir la cantidad de basura que termina en los vertederos. Sin embargo, estas acciones necesitan sistemas de recogida adecuados y normas fáciles de entender. Si los contenedores están lejos o no se explica qué materiales aceptan, muchas personas tendrán dificultades para participar. El consumo de agua es otro asunto importante. Reparar una fuga, utilizar electrodomésticos eficientes y evitar desperdiciar agua al limpiar son medidas sencillas. En épocas de sequía, las comunidades también deben revisar cómo se utiliza el agua en la agricultura, la industria y los espacios públicos. Ahorrar energía puede reducir tanto los gastos como las emisiones contaminantes. Mejorar el aislamiento de los edificios, aprovechar la luz natural y utilizar transporte público son algunas posibilidades. No obstante, no todas las familias tienen los mismos recursos para realizar cambios costosos. Por eso las políticas ambientales deben considerar la accesibilidad y ofrecer apoyo cuando sea necesario. También es fundamental evaluar los resultados. Una campaña puede parecer exitosa porque muchas personas participan, pero conviene comprobar si realmente disminuyen los residuos o el consumo. Los datos ayudan a decidir qué medidas funcionan y cuáles necesitan modificaciones. Cuidar el medio ambiente no depende de una acción aislada ni de responsabilizar únicamente a los ciudadanos. Requiere cooperación entre instituciones, empresas y vecinos. Los cambios duraderos suelen comenzar con objetivos realistas, información clara y seguimiento constante."
@@ -285,11 +285,11 @@
       "kind": "choice",
       "prompt": "Escucha el segundo audio. ¿Cómo investigaron los vecinos el problema?",
       "options": [
-        "Combinar medidas prácticas con evaluación de resultados",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Registrar los lugares y hablar con comercios y servicios",
+        "Culpar a un solo grupo sin investigar",
+        "Pedir a los vecinos que resuelvan todo solos"
       ],
-      "answer": "Combinar medidas prácticas con evaluación de resultados",
+      "answer": "Registrar los lugares y hablar con comercios y servicios",
       "stimulus": {
         "kind": "tts",
         "value": "En un barrio cercano a un río, los vecinos empezaron a observar más residuos en las orillas después de los fines de semana. Al principio, algunas personas pensaron que el problema se debía únicamente a quienes visitaban la zona. Sin embargo, un grupo decidió investigar antes de proponer soluciones. Durante varias semanas registraron los lugares donde se acumulaba más basura y hablaron con los comercios y los servicios de limpieza. Descubrieron que había pocas papeleras, que algunos contenedores se llenaban demasiado pronto y que no existían señales claras sobre la recogida de residuos especiales. El ayuntamiento organizó una reunión y presentó un plan con varias medidas. Se instalarían contenedores adicionales, se modificarían los horarios de recogida y se colocarían carteles para explicar cómo separar los materiales. Los comercios podrían solicitar recipientes reutilizables para reducir los envases de un solo uso. Además, los voluntarios organizarían jornadas de limpieza, aunque se aclaró que esa actividad no sustituiría el trabajo de los servicios municipales. Después de tres meses, el grupo comparó los registros con los datos iniciales. La cantidad de residuos visibles había disminuido en algunos puntos, pero seguían apareciendo problemas cerca de una zona de aparcamiento. Los vecinos propusieron mejorar la iluminación y revisar la frecuencia de recogida. La experiencia mostró que una solución ambiental necesita observación, colaboración y evaluación. También enseñó que culpar a un solo grupo no ayuda a comprender todas las causas. Cuando las personas comparten información y participan en decisiones concretas, resulta más fácil mantener los cambios. El objetivo no era conseguir un barrio perfecto de inmediato, sino avanzar con medidas que pudieran mantenerse a largo plazo."
@@ -299,11 +299,11 @@
       "kind": "choice",
       "prompt": "¿Qué demostró la experiencia del barrio?",
       "options": [
-        "Combinar medidas prácticas con evaluación de resultados",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Investigar las causas y evaluar las medidas con colaboración",
+        "Pedir a los vecinos que resuelvan todo solos",
+        "Aplicar medidas sin revisar su efecto"
       ],
-      "answer": "Combinar medidas prácticas con evaluación de resultados",
+      "answer": "Investigar las causas y evaluar las medidas con colaboración",
       "stimulus": {
         "kind": "tts",
         "value": "En un barrio cercano a un río, los vecinos empezaron a observar más residuos en las orillas después de los fines de semana. Al principio, algunas personas pensaron que el problema se debía únicamente a quienes visitaban la zona. Sin embargo, un grupo decidió investigar antes de proponer soluciones. Durante varias semanas registraron los lugares donde se acumulaba más basura y hablaron con los comercios y los servicios de limpieza. Descubrieron que había pocas papeleras, que algunos contenedores se llenaban demasiado pronto y que no existían señales claras sobre la recogida de residuos especiales. El ayuntamiento organizó una reunión y presentó un plan con varias medidas. Se instalarían contenedores adicionales, se modificarían los horarios de recogida y se colocarían carteles para explicar cómo separar los materiales. Los comercios podrían solicitar recipientes reutilizables para reducir los envases de un solo uso. Además, los voluntarios organizarían jornadas de limpieza, aunque se aclaró que esa actividad no sustituiría el trabajo de los servicios municipales. Después de tres meses, el grupo comparó los registros con los datos iniciales. La cantidad de residuos visibles había disminuido en algunos puntos, pero seguían apareciendo problemas cerca de una zona de aparcamiento. Los vecinos propusieron mejorar la iluminación y revisar la frecuencia de recogida. La experiencia mostró que una solución ambiental necesita observación, colaboración y evaluación. También enseñó que culpar a un solo grupo no ayuda a comprender todas las causas. Cuando las personas comparten información y participan en decisiones concretas, resulta más fácil mantener los cambios. El objetivo no era conseguir un barrio perfecto de inmediato, sino avanzar con medidas que pudieran mantenerse a largo plazo."
