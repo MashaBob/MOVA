@@ -1,0 +1,198 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 34,
+  "title": "Tecnología",
+  "format": "mova-universal-v1",
+  "purpose": "Expresar probabilidad y hacer predicciones.",
+  "goals": [
+    "Expresar probabilidad y hacer predicciones.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Es posible que / puede que + subjuntivo. Quizá y probablemente admiten indicativo o subjuntivo según el grado de certeza y el contexto.",
+  "vocabulary": [
+    [
+      "avance",
+      "прогресс"
+    ],
+    [
+      "herramienta",
+      "инструмент"
+    ],
+    [
+      "automatizar",
+      "автоматизировать"
+    ],
+    [
+      "riesgo",
+      "риск"
+    ],
+    [
+      "desarrollar",
+      "разрабатывать"
+    ],
+    [
+      "innovación",
+      "инновация"
+    ],
+    [
+      "algoritmo",
+      "алгоритм"
+    ],
+    [
+      "adaptarse",
+      "адаптироваться"
+    ],
+    [
+      "dispositivo",
+      "устройство"
+    ],
+    [
+      "automatización",
+      "автоматизация"
+    ]
+  ],
+  "reading": "La inteligencia artificial ya se utiliza para traducir, analizar datos y automatizar tareas repetitivas. Es posible que transforme algunos puestos de trabajo, aunque también puede crear nuevas especialidades. Las empresas tendrán que formar a sus equipos para que sepan utilizar estas herramientas y evaluar sus resultados.",
+  "dialogues": [
+    [
+      [
+        "¿Crees que la IA cambiará tu profesión?",
+        null
+      ],
+      [
+        "Es posible que automatice algunas tareas, pero también surgirán otras.",
+        null
+      ],
+      [
+        "¿Qué habría que hacer?",
+        null
+      ],
+      [
+        "Conviene que los trabajadores aprendan a utilizar las nuevas herramientas.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Tecnología». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Crees",
+        "que",
+        "la",
+        "IA",
+        "cambiará",
+        "tu",
+        "profesión"
+      ],
+      "answer": "Crees que la IA cambiará tu profesión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Crees que la IA cambiará tu profesión?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Es",
+        "posible",
+        "que",
+        "automatice",
+        "algunas",
+        "tareas",
+        "pero",
+        "también",
+        "surgirán",
+        "otras"
+      ],
+      "answer": "Es posible que automatice algunas tareas pero también surgirán otras",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Es posible que automatice algunas tareas, pero también surgirán otras."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Expresar probabilidad y hacer predicciones»?",
+      "options": [
+        "Es posible que / puede que + subjuntivo",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Es posible que / puede que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con tecnología",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con tecnología"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Conviene que los trabajadores aprendan a utilizar las nuevas herramientas.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Conviene que los trabajadores aprendan a utilizar las nuevas herramientas."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Tecnología». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Tecnología». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «прогресс»?",
+      "options": [
+        "avance",
+        "herramienta",
+        "automatizar"
+      ],
+      "answer": "avance"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
