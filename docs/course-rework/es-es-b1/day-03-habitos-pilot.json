@@ -1,0 +1,311 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 3,
+  "title": "Hábitos",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de rutinas, frecuencia y hábitos que ayudan a organizar el día.",
+  "goals": [
+    "Describir una rutina entre semana y durante el fin de semana.",
+    "Usar soler + infinitivo y expresiones de frecuencia.",
+    "Comparar hábitos actuales con hábitos anteriores."
+  ],
+  "grammar": "Soler + infinitivo expresa una acción habitual: suelo, sueles, suele, solemos, soléis, suelen. Para indicar frecuencia: a menudo, con frecuencia, de vez en cuando, casi nunca. Ejemplo: Entre semana suelo madrugar, pero los domingos me echo una siesta.",
+  "vocabulary": [
+    [
+      "madrugar",
+      "рано вставать"
+    ],
+    [
+      "desconectar",
+      "отключаться"
+    ],
+    [
+      "procurar",
+      "стараться"
+    ],
+    [
+      "rutina",
+      "распорядок"
+    ],
+    [
+      "entre semana",
+      "в будни"
+    ],
+    [
+      "dar un paseo",
+      "гулять"
+    ],
+    [
+      "aprovechar el tiempo",
+      "использовать время"
+    ],
+    [
+      "costumbre",
+      "привычка"
+    ],
+    [
+      "descanso",
+      "отдых"
+    ],
+    [
+      "a menudo",
+      "часто"
+    ],
+    [
+      "trasnochar",
+      "поздно ложиться"
+    ],
+    [
+      "organizarse",
+      "организовываться"
+    ],
+    [
+      "mantener una rutina",
+      "поддерживать распорядок"
+    ],
+    [
+      "de vez en cuando",
+      "время от времени"
+    ],
+    [
+      "acostarse temprano",
+      "рано ложиться спать"
+    ],
+    [
+      "levantarse",
+      "вставать"
+    ],
+    [
+      "echarse una siesta",
+      "вздремнуть"
+    ],
+    [
+      "hacer ejercicio",
+      "заниматься спортом"
+    ],
+    [
+      "llevar una vida sana",
+      "вести здоровый образ жизни"
+    ],
+    [
+      "dejar algo para mañana",
+      "откладывать на завтра"
+    ],
+    [
+      "cumplir un horario",
+      "соблюдать расписание"
+    ],
+    [
+      "tomarse un descanso",
+      "делать перерыв"
+    ]
+  ],
+  "dialogues": [
+    [
+      [
+        "¿Qué sueles hacer antes de trabajar?",
+        "Что ты обычно делаешь перед работой?"
+      ],
+      [
+        "Suelo dar un paseo y después desayuno.",
+        "Обычно я гуляю, а потом завтракаю."
+      ],
+      [
+        "¿Y qué haces para desconectar?",
+        "А что ты делаешь, чтобы отвлечься?"
+      ],
+      [
+        "Los domingos intento dejar el móvil y descansar un rato.",
+        "По воскресеньям стараюсь отложить телефон и немного отдохнуть."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "¿Cómo es un día normal entre semana para ti?",
+    "instructions": "Habla con un estudiante B1 sobre rutinas. Pregunta por frecuencia, horarios y cambios de hábitos. Practica soler + infinitivo y vosotros cuando corresponda. Corrige con explicaciones breves en ruso."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Entre",
+        "semana",
+        "suelo",
+        "madrugar",
+        "para",
+        "aprovechar",
+        "la",
+        "mañana"
+      ],
+      "answer": "Entre semana suelo madrugar para aprovechar la mañana",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Entre semana suelo madrugar para aprovechar la mañana."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Antes",
+        "de",
+        "trabajar",
+        "doy",
+        "un",
+        "paseo",
+        "y",
+        "desayuno",
+        "tranquilamente"
+      ],
+      "answer": "Antes de trabajar doy un paseo y desayuno tranquilamente",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Antes de trabajar doy un paseo y desayuno tranquilamente."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Los",
+        "domingos",
+        "procuro",
+        "desconectar",
+        "del",
+        "móvil"
+      ],
+      "answer": "Los domingos procuro desconectar del móvil",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Los domingos procuro desconectar del móvil."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "De",
+        "vez",
+        "en",
+        "cuando",
+        "me",
+        "echo",
+        "una",
+        "siesta",
+        "después",
+        "de",
+        "comer"
+      ],
+      "answer": "De vez en cuando me echo una siesta después de comer",
+      "stimulus": {
+        "kind": "tts",
+        "value": "De vez en cuando me echo una siesta después de comer."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Antes",
+        "trasnochaba",
+        "mucho",
+        "pero",
+        "ahora",
+        "me",
+        "acuesto",
+        "temprano"
+      ],
+      "answer": "Antes trasnochaba mucho pero ahora me acuesto temprano",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Antes trasnochaba mucho, pero ahora me acuesto temprano."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Nosotros ___ hacer ejercicio tres veces por semana.",
+      "options": [
+        "solemos",
+        "soléis",
+        "suelen"
+      ],
+      "answer": "solemos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Vosotros ___ acostaros tarde los fines de semana?",
+      "options": [
+        "sueles",
+        "soléis",
+        "suelen"
+      ],
+      "answer": "soléis"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEntre semana suelo madrugar. Antes de empezar a trabajar doy un paseo y después desayuno tranquilamente. Intento organizarme para no dejarlo todo para última hora. Los domingos procuro desconectar del móvil y, de vez en cuando, me echo una siesta. Antes trasnochaba mucho más, pero ahora prefiero acostarme temprano.\n¿Qué ha cambiado en sus hábitos?",
+      "options": [
+        "Ahora se acuesta antes",
+        "Ahora trabaja los domingos",
+        "Ha dejado de pasear",
+        "Desayuna más tarde"
+      ],
+      "answer": "Ahora se acuesta antes"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Intento",
+        "organizarme",
+        "para",
+        "no",
+        "dejarlo",
+        "todo",
+        "para",
+        "última",
+        "hora"
+      ],
+      "answer": "Intento organizarme para no dejarlo todo para última hora",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Intento organizarme para no dejarlo todo para última hora."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe cinco frases sobre tus hábitos. Incluye soler + infinitivo y dos expresiones de frecuencia.",
+      "answer": "Respuesta libre: cinco frases con soler y expresiones de frecuencia."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuéntale a NIKA cómo es tu rutina ideal. Compara tus hábitos entre semana y los fines de semana. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar soler + infinitivo, frecuencia y coherencia."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
