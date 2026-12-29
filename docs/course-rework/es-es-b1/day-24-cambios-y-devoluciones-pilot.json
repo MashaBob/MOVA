@@ -1,0 +1,206 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 24,
+  "title": "Cambios y devoluciones",
+  "format": "mova-universal-v1",
+  "purpose": "Explicar un problema de consumo, negociar una solución y comprender avisos impersonales.",
+  "goals": [
+    "Explicar un problema de consumo, negociar una solución y comprender avisos impersonales.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "La pasiva refleja se forma con se + verbo en tercera persona y concuerda con el sujeto: Se admite el cambio; Se aceptan devoluciones. Se impersonal no concuerda y suele llevar complemento de persona con a: Se atiende a los clientes. Para reclamar, combina hechos, pruebas y petición concreta: El producto llegó dañado; solicito que lo sustituyan.",
+  "vocabulary": [
+    [
+      "tique",
+      "чек"
+    ],
+    [
+      "reembolso",
+      "возврат денег"
+    ],
+    [
+      "defectuoso",
+      "неисправный"
+    ],
+    [
+      "garantía",
+      "гарантия"
+    ],
+    [
+      "embalaje",
+      "упаковка"
+    ],
+    [
+      "plazo",
+      "срок"
+    ],
+    [
+      "reclamación",
+      "жалоба"
+    ],
+    [
+      "hoja de reclamaciones",
+      "бланк жалобы"
+    ],
+    [
+      "abonar",
+      "возмещать"
+    ],
+    [
+      "comprobante",
+      "подтверждение"
+    ],
+    [
+      "desperfecto",
+      "повреждение"
+    ],
+    [
+      "tramitar",
+      "оформлять"
+    ]
+  ],
+  "reading": "En la tienda se admiten devoluciones durante treinta días, siempre que se presente el tique y el artículo conserve su embalaje. Sin embargo, una clienta ha recibido unos auriculares que no funcionan. En atención al cliente le explican que se revisará el producto y que, si se confirma el defecto, se ofrecerá un reemplazo o un reembolso. La clienta prefiere un reembolso porque ya ha comprado otro modelo. Solicita que le indiquen el plazo y que le entreguen un justificante.",
+  "dialogues": [
+    [
+      [
+        "He comprado estos auriculares y no funcionan.",
+        "Я купила эти наушники, и они не работают."
+      ],
+      [
+        "¿Conserva el tique y el embalaje?",
+        "У вас сохранились чек и упаковка?"
+      ],
+      [
+        "Sí. Preferiría que me devolvieran el importe, si es posible.",
+        "Да. Я бы предпочла возврат денег, если это возможно."
+      ],
+      [
+        "De acuerdo. Se tramitará la devolución y se le enviará un comprobante.",
+        "Хорошо. Возврат оформят, и вам отправят подтверждение."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Simula una reclamación por un producto defectuoso. Presenta pruebas, explica qué solución prefieres y responde a una alternativa de la tienda. NIKA comprueba que argumentas sin perder la cortesía.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "He",
+        "comprado",
+        "estos",
+        "auriculares",
+        "y",
+        "no",
+        "funcionan."
+      ],
+      "answer": "He comprado estos auriculares y no funcionan",
+      "stimulus": {
+        "kind": "tts",
+        "value": "He comprado estos auriculares y no funcionan."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Sí.",
+        "Preferiría",
+        "que",
+        "me",
+        "devolvieran",
+        "el",
+        "importe,",
+        "si",
+        "es",
+        "posible."
+      ],
+      "answer": "Sí Preferiría que me devolvieran el importe si es posible",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Sí. Preferiría que me devolvieran el importe, si es posible."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Simula una reclamación por un producto defectuoso. Presenta pruebas, explica qué solución prefieres y responde a una alternativa de la tienda. NIKA comprueba que argumentas sin perder la cortesía. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
