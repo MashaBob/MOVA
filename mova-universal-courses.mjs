@@ -90,7 +90,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
   if(!valid()||review||!Number.isFinite(score)||!Number.isFinite(total)||total<=0)return;
   const payload={score,total,saved_at:new Date().toISOString()};
   if(personal&&!await persist(day,'game',name,payload))return false;
-  if(!valid())return false;
+  if(!valid())return true;
   const key=day+':game:'+name;
   if(!(gameScores.get(key)?.saved_at>payload.saved_at))gameScores.set(key,payload);
   updateResults();
@@ -215,7 +215,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
   if(!active())return;
   if(result.status!=='saved'){
    finished=false;
-   feedback.textContent=ru?'Не удалось сохранить.':'No se pudo guardar.';
+   feedback.textContent=(ru?'Не удалось сохранить.':'No se pudo guardar.')+' '+(result.error?.message||result.status||'');
    b(stage,ru?'Повторить сохранение':'Reintentar guardar',complete);
    return;
   }
@@ -393,7 +393,7 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
    gameMenuButtons.set(kind,{button,keys});
   }
   const refreshMenu=()=>{
-   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.textContent=(done?'✓ ':'○ ')+(names[kind]||kind);item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
+   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.textContent=(names[kind]||kind);item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
    menu.style.display=currentGroup==='games'?'grid':'none';
    if(currentGroup==='games'&&currentKey)orderedNodes.get(currentKey).before(menu);
   };
