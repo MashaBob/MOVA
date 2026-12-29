@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué cualidades buscas en una amistad o pareja?",
-        null
+        "Lleváis unos meses juntos. ¿Habéis pensado en vivir en el mismo piso?",
+        ""
       ],
       [
-        "Busco a alguien que sea sincero y respete mi independencia.",
-        null
+        "Lo hemos hablado, pero todavía no estamos de acuerdo con el momento.",
+        ""
       ],
       [
-        "¿Te parece importante compartir aficiones?",
-        null
+        "¿Qué le preocupa a cada uno?",
+        ""
       ],
       [
-        "Sí, aunque no creo que tengamos que hacerlo todo juntos.",
-        null
+        "A mí me gustaría dar el paso, pero mi pareja prefiere esperar hasta tener más estabilidad laboral.",
+        ""
+      ],
+      [
+        "¿Lo interpretas como falta de compromiso?",
+        ""
+      ],
+      [
+        "Al principio sí, aunque después entendí que tenía otras preocupaciones.",
+        ""
+      ],
+      [
+        "¿Habéis hablado de los gastos y las tareas?",
+        ""
+      ],
+      [
+        "Todavía no. Queremos aclarar esas cuestiones antes de tomar una decisión.",
+        ""
+      ],
+      [
+        "Me parece sensato. La convivencia requiere acuerdos concretos.",
+        ""
+      ],
+      [
+        "Sí, y también respetar los espacios individuales.",
+        ""
+      ],
+      [
+        "¿Crees que llegaréis a un acuerdo?",
+        ""
+      ],
+      [
+        "Eso espero. Lo importante es que ninguno se sienta presionado.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Últimamente noto que estamos más distantes.",
+        ""
+      ],
+      [
+        "¿Ha ocurrido algo concreto o es una sensación que llevas tiempo teniendo?",
+        ""
+      ],
+      [
+        "Desde que cambiamos de trabajo apenas coincidimos y hablamos menos.",
+        ""
+      ],
+      [
+        "¿Se lo has comentado?",
+        ""
+      ],
+      [
+        "No quería que pensara que le estoy reprochando nada.",
+        ""
+      ],
+      [
+        "Puedes explicar cómo te sientes sin acusarle de no dedicarte tiempo.",
+        ""
+      ],
+      [
+        "¿Y si no lo ve de la misma manera?",
+        ""
+      ],
+      [
+        "Escucha su perspectiva. Quizá también esté intentando adaptarse a la nueva situación.",
+        ""
+      ],
+      [
+        "Supongo que necesito hablarlo antes de sacar conclusiones.",
+        ""
+      ],
+      [
+        "Exactamente. La comunicación ayuda a evitar malentendidos.",
+        ""
+      ],
+      [
+        "Me gustaría recuperar algunos momentos juntos.",
+        ""
+      ],
+      [
+        "Podríais acordar una actividad semanal que os apetezca a ambos.",
+        ""
+      ]
+    ],
+    [
+      [
+        "¿Qué significa para ti tener una relación equilibrada?",
+        ""
+      ],
+      [
+        "Que exista confianza, reciprocidad y libertad para mantener intereses propios.",
+        ""
+      ],
+      [
+        "¿Crees que una pareja debe compartirlo todo?",
+        ""
+      ],
+      [
+        "No. Es positivo compartir proyectos, pero también respetar el espacio individual.",
+        ""
+      ],
+      [
+        "¿Y cómo se resuelven las diferencias?",
+        ""
+      ],
+      [
+        "Hablando con sinceridad y buscando acuerdos, sin recurrir constantemente a reproches.",
+        ""
+      ],
+      [
+        "¿Qué pasa si una persona siempre cede?",
+        ""
+      ],
+      [
+        "A largo plazo puede sentirse frustrada. Las decisiones deberían tener en cuenta a ambas partes.",
+        ""
+      ],
+      [
+        "¿Dirías que el compromiso implica renunciar a ciertas cosas?",
+        ""
+      ],
+      [
+        "A veces implica negociar, pero no perder la propia identidad.",
+        ""
+      ],
+      [
+        "Me parece importante distinguir entre apoyar y controlar.",
+        ""
+      ],
+      [
+        "Sí. El respeto es fundamental para que el vínculo sea sano y duradero.",
+        ""
       ]
     ]
   ],
