@@ -58,98 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué aconsejarías a alguien que publica demasiado?",
-        null
+        "¿Qué aconsejarías a alguien que publica demasiado en redes?",
+        ""
       ],
       [
-        "Le recomendaría que revisara quién puede ver sus publicaciones.",
-        null
+        "Le recomendaría que revisara quién puede ver sus publicaciones y qué información comparte.",
+        ""
       ],
       [
-        "¿Y si aparece otra persona en una foto?",
-        null
+        "¿Y si aparece otra persona en una fotografía?",
+        ""
       ],
       [
-        "Es importante que le pidamos permiso antes de compartirla.",
-        null
-      ]
-    ],
-    [
-      [
-        "¿Qué aconsejarías a alguien que publica demasiado?",
-        "Что бы ты посоветовал(а) тому, кто слишком много публикует?"
-      ],
-      [
-        "Le recomendaría que revisara quién puede ver sus publicaciones.",
-        "Я бы посоветовал(а) проверить, кто видит его публикации."
-      ],
-      [
-        "¿Y si aparece otra persona en una foto?",
-        "А если на фотографии есть другой человек?"
-      ],
-      [
-        "Es importante que le pidamos permiso antes de compartirla.",
-        "Важно попросить у него разрешение, прежде чем делиться."
+        "Es importante pedirle permiso antes de publicarla, sobre todo si la imagen revela dónde está o qué está haciendo.",
+        ""
       ],
       [
         "¿Borrarías una publicación antigua?",
-        "Ты бы удалил(а) старую публикацию?"
+        ""
       ],
       [
-        "Depende de la información que contenga y de quién pueda verla.",
-        "Зависит от информации в ней и от того, кто может её видеть."
+        "Depende de la información que contenga y de si todavía quiero que sea pública.",
+        ""
+      ],
+      [
+        "¿Crees que la gente piensa en las consecuencias antes de compartir algo?",
+        ""
+      ],
+      [
+        "No siempre. A veces publica por impulso y después descubre que el contenido se ha difundido mucho.",
+        ""
+      ],
+      [
+        "¿Qué harías si alguien compartiera una foto tuya sin permiso?",
+        ""
+      ],
+      [
+        "Le pediría que la retirara y, si no lo hiciera, utilizaría las opciones de denuncia de la plataforma.",
+        ""
+      ],
+      [
+        "Entonces la privacidad también depende de cómo actuamos con los demás.",
+        ""
+      ],
+      [
+        "Claro. No basta con proteger nuestros datos; también hay que respetar los de otras personas.",
+        ""
       ]
     ],
     [
       [
-        "Me ha llegado un mensaje que pide mi contraseña.",
-        "Мне пришло сообщение с просьбой сообщить пароль."
+        "Me ha llegado un mensaje que pide mi contraseña para evitar que cierren mi cuenta.",
+        ""
       ],
       [
-        "No lo abras ni respondas; podría ser un intento de fraude.",
-        "Не открывай и не отвечай; это может быть попытка мошенничества."
+        "No respondas ni abras el enlace. Podría ser un intento de fraude.",
+        ""
       ],
       [
         "Pero parece enviado por una empresa conocida.",
-        "Но кажется, что его отправила известная компания."
+        ""
       ],
       [
-        "Comprueba la dirección y entra en la web oficial por tu cuenta.",
-        "Проверь адрес и самостоятельно зайди на официальный сайт."
+        "Comprueba la dirección y entra en la página oficial escribiéndola tú mismo.",
+        ""
       ],
       [
         "¿Y si ya he pulsado el enlace?",
-        "А если я уже нажал(а) на ссылку?"
+        ""
       ],
       [
-        "Cambia la contraseña y revisa la actividad de tu cuenta.",
-        "Смени пароль и проверь активность аккаунта."
+        "Cambia la contraseña desde la web oficial y revisa la actividad de la cuenta.",
+        ""
+      ],
+      [
+        "¿Debería avisar a mis contactos?",
+        ""
+      ],
+      [
+        "Si crees que alguien ha accedido a tu perfil, sí. Así podrán desconfiar de mensajes sospechosos.",
+        ""
+      ],
+      [
+        "También me pide un código que acaba de llegar al móvil.",
+        ""
+      ],
+      [
+        "No lo compartas. Los códigos de verificación sirven para proteger el acceso.",
+        ""
+      ],
+      [
+        "Voy a revisar las sesiones abiertas y cerrar las que no reconozca.",
+        ""
+      ],
+      [
+        "Buena idea. Después activa medidas adicionales de seguridad si están disponibles.",
+        ""
       ]
     ],
     [
       [
         "¿Crees que las redes acercan a las personas?",
-        "Думаешь, соцсети сближают людей?"
+        ""
       ],
       [
-        "Pueden facilitar el contacto, aunque no sustituyen todas las conversaciones.",
-        "Они могут облегчить общение, хотя не заменяют все разговоры."
+        "Pueden facilitar el contacto, aunque no sustituyen todas las conversaciones ni la presencia física.",
+        ""
       ],
       [
-        "¿Qué límite pondrías?",
-        "Какую границу ты бы установил(а)?"
+        "¿Qué límite pondrías al uso diario?",
+        ""
       ],
       [
-        "Evitaría compartir datos personales y discutir impulsivamente.",
-        "Я бы избегал(а) публикации личных данных и импульсивных споров."
+        "Intentaría que no interfiriera con el descanso, el trabajo ni las actividades que hago fuera de la pantalla.",
+        ""
       ],
       [
-        "¿También limitarías el tiempo de uso?",
-        "Ты бы также ограничил(а) время использования?"
+        "¿Te parece útil dejar de seguir algunas cuentas?",
+        ""
       ],
       [
-        "Sí, para que no interfiera con el descanso y otras actividades.",
-        "Да, чтобы это не мешало отдыху и другим занятиям."
+        "Sí, si su contenido me genera presión o me hace perder demasiado tiempo.",
+        ""
+      ],
+      [
+        "¿Y cómo distinguirías una opinión de una información comprobada?",
+        ""
+      ],
+      [
+        "Buscaría la fuente original y comprobaría si hay datos que respalden lo que se afirma.",
+        ""
+      ],
+      [
+        "¿Compartirías una noticia solo porque coincide con lo que piensas?",
+        ""
+      ],
+      [
+        "No. Que una noticia confirme mi opinión no significa que sea cierta.",
+        ""
+      ],
+      [
+        "Entonces también hay que revisar críticamente lo que nos gusta leer.",
+        ""
+      ],
+      [
+        "Exactamente. La responsabilidad digital incluye pensar antes de reaccionar y compartir.",
+        ""
       ]
     ]
   ],
