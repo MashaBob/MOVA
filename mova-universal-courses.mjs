@@ -1,5 +1,5 @@
 import {createContinueLearningHandler,selectLatestStartedCourse} from './mova-continue-learning.mjs?v=1';
-import {renderDialogueWorld} from './mova-dialogue-world.mjs?v=2';
+import {renderDialogueWorld} from './mova-dialogue-world.mjs?v=3';
 import { startSpanishTranslationGame } from './mova-spanish-translation-game.mjs?v=3';
 import { startSpanishMemoryGame } from './mova-spanish-memory-game.mjs';
 import { startSpanishLettersGame } from './mova-spanish-letters-game.mjs?v=3';
@@ -220,12 +220,13 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
    return;
   }
   feedback.textContent=ru?'✓ Верно':'✓ Correcto';
-  b(stage,ru?'Повторить':'Volver a jugar',()=>{
+  const replay=b(stage,ru?'Повторить':'Volver a jugar',()=>{
    if(!active()||!finished)return;
    finished=false;
    feedback.textContent='';
    restart();
   });
+  replay.disabled=false;
  }
  if(x.kind==='flashcards'){const cardKey=resumeKey+':card:'+day+':'+i;const remoteCard=remoteDrafts.get(day+':card-'+i),localCard=readLocal(cardKey);const savedCard=remoteCard&&(!localCard?.saved_at||remoteCard.saved_at>localCard.saved_at)?remoteCard:localCard;let index=Math.max(0,Math.min(x.pairs.length-1,Number(savedCard?.index)||0));function saveCard(){if(!personal)return;const payload={index,saved_at:new Date().toISOString()};writeLocal(cardKey,payload);remoteDrafts.set(day+':card-'+i,payload);persist(day,'draft','card-'+i,payload);}let hideTarget=false,hideTranslation=false;
  function card(){stage.replaceChildren();const pair=x.pairs[index];e('p',(ru?'Карточка ':'Tarjeta ')+(index+1)+' / '+x.pairs.length,stage);b(stage,ru?'Скрыть / показать испанский':'Mostrar / ocultar idioma de estudio',()=>{hideTarget=!hideTarget;card()});b(stage,ru?'Скрыть / показать русский':'Mostrar / ocultar traducción',()=>{hideTranslation=!hideTranslation;card()});const face=e('article','',stage);face.className='word-card';face.style.cssText='width:100%;box-sizing:border-box;padding:24px;text-align:center;border:1px solid #9acbd1;border-radius:16px;overflow-wrap:anywhere';if(!hideTarget)e('h2',pair[0],face);if(!hideTranslation)e('p',pair[1],face);b(face,ru?'🔊 Прослушать':'🔊 Escuchar',()=>speak(pair[0]));if(personal&&!review){const save=b(face,ru?'＋ В мой словарь':'＋ Mi diccionario',async()=>{try{const payload={es:ru?pair[0]:pair[1],ru:ru?pair[1]:pair[0],saved_at:new Date().toISOString()};if(!owner){const q=await store.save('artifacts',{user_id:uid,course_id:course.id,day,kind:'dictionary',item:i+'-'+index,payload,updated_at:payload.saved_at});if(q.error)throw q.error;}else{save.textContent=ru?'Недоступно в режиме владельца':'No disponible en modo propietario';return;}save.textContent=ru?'✓ В словаре':'✓ Guardado';}catch{save.textContent=ru?'Ошибка сохранения':'Error al guardar';}})}b(stage,ru?'← Назад':'← Atrás',()=>{playback.stop();index=(index+x.pairs.length-1)%x.pairs.length;saveCard();card()});b(stage,ru?'Далее →':'Siguiente →',()=>{
@@ -377,10 +378,15 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
    gameTypes.get(kind).push(key);
   }
   for(const [kind,keys] of gameTypes){
-   const button=b(menu,(keys.every(k=>gameScores.has(day+':game:'+kind))?'✓ ':'○ ')+(names[kind]||kind),()=>{
+   const label=(keys.every(k=>gameScores.has(day+':game:'+kind))?'✓ ':'○ ')+(names[kind]||kind);
+   const button=b(menu,label,()=>{
     const key=keys.find(k=>k.startsWith('exercises:')&&!answers.get(universalTaskIdentity(day,Number(k.split(':')[1])))?.correct)||keys[0];
     activateGroup('games',key);
    });
+   const plainLabel=(names[kind]||kind).trim();
+   for(const duplicate of body.querySelectorAll('button')){
+    if(duplicate!==button&&duplicate.textContent.replace(/^[✓○]\s*/,'').trim()===plainLabel)duplicate.remove();
+   }
    button.style.cssText='min-height:48px;white-space:normal';
    gameMenuButtons.set(kind,{button,keys});
   }
