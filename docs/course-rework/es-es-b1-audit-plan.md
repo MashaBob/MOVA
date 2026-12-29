@@ -95,3 +95,18 @@ Three lesson drafts are now prepared under `docs/course-rework/es-es-b1/`:
 All three drafts passed structural checks against the inspected `mova-universal-engine.js` contract: allowed task kinds, required prompts/answers, layout references, choice answer membership, order token/answer alignment, vocabulary/dialogue pairs, and dictation audio stimulus. This is a schema-level check only; it does not yet prove visual rendering, audio playback, scoring, or progress behavior in the browser.
 
 The drafts are not imported and do not replace any published lesson. Existing production lessons and student progress remain untouched. Because the current progress key is based on lesson day and exercise index, replacing tasks in-place could attach old saved answers to different questions. A safe import requires a separate test course/database or a deliberate progress migration strategy.
+
+
+## Expanded B1 pilot: lessons 01–14
+The pilot now contains lesson drafts 01–14 in `docs/course-rework/es-es-b1/`. The drafts preserve the source course's day numbers and themes while increasing communicative and grammatical demand.
+
+- 01–03: biography, personality, habits — richer self-description, ser/estar nuance, soler, connectors and sustained speaking.
+- 04–07: childhood, experiences, today, unexpected events — imperfecto/indefinido contrast, present perfect in Peninsular Spanish, narration and problem-solving.
+- 08–10: travel, memories, stories — hace/desde hace/llevar, pluscuamperfecto, narrative cohesion, contrast and consequence.
+- 11–14: renting, neighbours, employment, university — relative clauses and subjunctive for non-specific needs, polite requests, por/para, interviews, project planning and duration structures.
+
+Current draft inventory: 14 lessons, each with a focused grammar explanation, contextual vocabulary, a reading passage, a four-turn dialogue, NIKA conversation instructions, and 9–12 varied exercises. Most lessons include sentence reconstruction from TTS, contextual comprehension, controlled grammar, and a free production task.
+
+A structural audit of all 14 JSON drafts passed: format, required fields, layout keys, vocabulary/dialogue pairs, choice options, order token alignment and dictation stimulus types. This is not browser QA and does not validate audio output, scoring or persistence.
+
+Next work: continue reviewing the remaining source lesson themes in batches, build the next drafts with a gradual B1 progression, then create a separate test course/fixture and run browser-level checks. No production rows have been updated.
