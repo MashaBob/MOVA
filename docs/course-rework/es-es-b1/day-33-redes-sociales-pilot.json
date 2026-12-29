@@ -1,0 +1,197 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 33,
+  "title": "Redes sociales",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de privacidad y seguridad digital.",
+  "goals": [
+    "Hablar de privacidad y seguridad digital.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Es importante que / conviene que / recomiendo que + subjuntivo. En España: es mejor que reviséis la configuración de privacidad.",
+  "vocabulary": [
+    [
+      "publicación",
+      "публикация"
+    ],
+    [
+      "privacidad",
+      "конфиденциальность"
+    ],
+    [
+      "difundir",
+      "распространять"
+    ],
+    [
+      "seguidor",
+      "подписчик"
+    ],
+    [
+      "contenido",
+      "контент"
+    ],
+    [
+      "contraseña",
+      "пароль"
+    ],
+    [
+      "ajuste",
+      "настройка"
+    ],
+    [
+      "divulgar",
+      "разглашать"
+    ],
+    [
+      "verificar",
+      "проверять"
+    ],
+    [
+      "huella digital",
+      "цифровой след"
+    ]
+  ],
+  "reading": "Antes de publicar una fotografía, conviene comprobar quién puede verla y si aparecen otras personas. Es importante que pidamos permiso antes de difundir imágenes ajenas. También se recomienda utilizar contraseñas distintas y activar la verificación en dos pasos. Una publicación puede seguir circulando incluso después de borrarla.",
+  "dialogues": [
+    [
+      [
+        "¿Qué aconsejarías a alguien que publica demasiado?",
+        null
+      ],
+      [
+        "Le recomendaría que revisara quién puede ver sus publicaciones.",
+        null
+      ],
+      [
+        "¿Y si aparece otra persona en una foto?",
+        null
+      ],
+      [
+        "Es importante que le pidamos permiso antes de compartirla.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Redes sociales». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "aconsejarías",
+        "a",
+        "alguien",
+        "que",
+        "publica",
+        "demasiado"
+      ],
+      "answer": "Qué aconsejarías a alguien que publica demasiado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué aconsejarías a alguien que publica demasiado?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Le",
+        "recomendaría",
+        "que",
+        "revisara",
+        "quién",
+        "puede",
+        "ver",
+        "sus",
+        "publicaciones"
+      ],
+      "answer": "Le recomendaría que revisara quién puede ver sus publicaciones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Le recomendaría que revisara quién puede ver sus publicaciones."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Hablar de privacidad y seguridad digital»?",
+      "options": [
+        "Es importante que / conviene que / recomiendo que + subjuntivo",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Es importante que / conviene que / recomiendo que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con redes sociales",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con redes sociales"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Es importante que le pidamos permiso antes de compartirla.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Es importante que le pidamos permiso antes de compartirla."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Redes sociales». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Redes sociales». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «публикация»?",
+      "options": [
+        "publicación",
+        "privacidad",
+        "difundir"
+      ],
+      "answer": "publicación"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
