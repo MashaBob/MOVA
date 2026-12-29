@@ -66,98 +66,152 @@
   "dialogues": [
     [
       [
-        "¿Cuándo vais a reservar la casa?",
-        "Когда вы собираетесь бронировать дом?"
+        "¿Cuándo vais a reservar la casa para las vacaciones?",
+        ""
       ],
       [
-        "En cuanto sepamos cuántos somos, compararemos las opciones.",
-        "Как только узнаем, сколько нас будет, сравним варианты."
+        "En cuanto sepamos cuántos somos, compararemos las opciones y confirmaremos las fechas.",
+        ""
       ],
       [
         "Yo puedo preparar la ruta, pero necesitaré ayuda con el presupuesto.",
-        "Я могу подготовить маршрут, но мне понадобится помощь с бюджетом."
+        ""
       ],
       [
-        "Perfecto. Os enviaremos el plan cuando esté todo confirmado.",
-        "Отлично. Мы пришлём вам план, когда всё будет подтверждено."
+        "Perfecto. Os enviaremos una propuesta cuando tengamos los precios y los horarios.",
+        ""
+      ],
+      [
+        "¿Qué hacemos si alguien no puede venir al final?",
+        ""
+      ],
+      [
+        "Tendremos que revisar las condiciones de cancelación antes de pagar.",
+        ""
+      ],
+      [
+        "¿Habéis pensado en alquilar un coche?",
+        ""
+      ],
+      [
+        "Solo si el transporte público no nos permite llegar a los lugares que queremos visitar.",
+        ""
+      ],
+      [
+        "Entonces conviene decidirlo antes de reservar el alojamiento.",
+        ""
+      ],
+      [
+        "Sí, porque la ubicación dependerá bastante de cómo nos movamos.",
+        ""
+      ],
+      [
+        "Voy a preparar una tabla con las alternativas.",
+        ""
+      ],
+      [
+        "Genial. Así podremos comparar el coste y el tiempo de cada opción.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué te gustaría conseguir este año?",
-        "Чего ты хотел(а) бы добиться в этом году?"
+        "Me gustaría cambiar de trabajo el año que viene.",
+        ""
       ],
       [
-        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
-        "Хочу продвинуть личный проект и лучше его организовать."
+        "¿Tienes pensado qué tipo de puesto buscarás?",
+        ""
       ],
       [
-        "¿Ya has pensado cómo empezar?",
-        "Ты уже думал(а), с чего начать?"
+        "Quiero algo relacionado con la formación, pero también me interesa aprender a gestionar proyectos.",
+        ""
       ],
       [
-        "Sí, voy a dividirlo en etapas y revisar los plazos.",
-        "Да, разделю его на этапы и буду проверять сроки."
+        "Podrías empezar por revisar las ofertas y detectar qué competencias se repiten.",
+        ""
       ],
       [
-        "¿Y si surge un imprevisto?",
-        "А если возникнет непредвиденная ситуация?"
+        "¿Crees que debería hacer un curso antes de enviar solicitudes?",
+        ""
       ],
       [
-        "Tendré una alternativa y ajustaré el plan.",
-        "У меня будет запасной вариант, и я скорректирую план."
+        "Depende de los requisitos. Quizá puedas formarte mientras buscas oportunidades.",
+        ""
+      ],
+      [
+        "También quiero mejorar mi nivel de inglés.",
+        ""
+      ],
+      [
+        "Entonces podrías fijar objetivos mensuales y reservar tiempo para practicar.",
+        ""
+      ],
+      [
+        "¿Y si no encuentro nada durante los primeros meses?",
+        ""
+      ],
+      [
+        "Mantén varias opciones abiertas y revisa tu estrategia si no recibes respuestas.",
+        ""
+      ],
+      [
+        "Voy a preparar un plan con pasos concretos.",
+        ""
+      ],
+      [
+        "Buena idea. Un objetivo amplio es más fácil de alcanzar cuando lo divides en tareas pequeñas.",
+        ""
       ]
     ],
     [
       [
-        "¿Crees que cambiará la situación el próximo año?",
-        "Думаешь, ситуация изменится в следующем году?"
+        "¿Qué vais a hacer cuando terminéis la reforma?",
+        ""
       ],
       [
-        "Es posible, aunque todavía faltan datos.",
-        "Возможно, хотя пока не хватает данных."
+        "Queremos organizar una comida e invitar a los vecinos que nos han ayudado.",
+        ""
       ],
       [
-        "¿Qué podría ocurrir?",
-        "Что может произойти?"
+        "¿Habéis calculado cuánto os queda por gastar?",
+        ""
       ],
       [
-        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
-        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+        "Sí, aunque hemos reservado una cantidad por si surge algún imprevisto.",
+        ""
       ],
       [
-        "Entonces no podemos darlo por seguro.",
-        "Значит, нельзя считать это гарантированным."
+        "¿Quién se encargará de comprar los materiales que faltan?",
+        ""
       ],
       [
-        "Exacto; conviene prepararse para más de un escenario.",
-        "Именно, стоит подготовиться к нескольким сценариям."
-      ]
-    ],
-    [
-      [
-        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
-        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+        "Iré yo, pero necesito que me confirmes las medidas antes de salir.",
+        ""
       ],
       [
-        "Reservaría más tiempo para aprender y descansar.",
-        "Я бы выделил(а) больше времени на учёбу и отдых."
+        "¿Y si el proveedor no entrega todo a tiempo?",
+        ""
       ],
       [
-        "¿Y qué pasaría con tus obligaciones?",
-        "А что было бы с твоими обязанностями?"
+        "Podemos aplazar la parte menos urgente y terminar primero las habitaciones principales.",
+        ""
       ],
       [
-        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
-        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+        "Me parece una buena forma de priorizar.",
+        ""
       ],
       [
-        "¿Lo probarías aunque no fuera fácil?",
-        "Ты бы попробовал(а), даже если это непросто?"
+        "Además, así no tendremos que pagar un servicio urgente.",
+        ""
       ],
       [
-        "Sí, empezaría con un cambio pequeño.",
-        "Да, начал(а) бы с небольшого изменения."
+        "Entonces revisamos el calendario esta tarde.",
+        ""
+      ],
+      [
+        "De acuerdo. Cuando esté todo confirmado, avisamos a los vecinos.",
+        ""
       ]
     ]
   ],
