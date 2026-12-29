@@ -66,98 +66,152 @@
   "dialogues": [
     [
       [
-        "¿Sabéis qué línea tenemos que coger?",
-        "Вы знаете, на какую линию нам нужно сесть?"
+        "¿Qué zona de Madrid te apetece conocer primero?",
+        ""
       ],
       [
-        "Coged la línea 2 y bajad en Retiro.",
-        "Садитесь на линию 2 и выходите на Retiro."
+        "Me gustaría pasear por Lavapiés y después acercarme al centro, pero no sé cuánto tiempo necesitaremos.",
+        ""
       ],
       [
-        "¿Y si llueve por la mañana?",
-        "А если утром будет дождь?"
+        "Podemos ir en metro, aunque quizá sea más agradable caminar si hace buen día.",
+        ""
       ],
       [
-        "Podemos cambiar el orden, siempre que el mercado esté abierto.",
-        "Можем поменять порядок, если рынок будет открыт."
-      ]
-    ],
-    [
-      [
-        "¿Qué zona de Madrid te apetece conocer?",
-        "Какой район Мадрида тебе хочется посмотреть?"
-      ],
-      [
-        "Me gustaría pasear por Lavapiés y luego ir al centro.",
-        "Мне хотелось бы погулять по Лавапьес, а потом пойти в центр."
-      ],
-      [
-        "Podemos ir en metro, aunque quizá sea más agradable caminar.",
-        "Можем поехать на метро, хотя, возможно, приятнее пройтись пешком."
-      ],
-      [
-        "Depende del tiempo y de cuánto tardemos.",
-        "Зависит от погоды и от того, сколько времени займёт дорога."
+        "Depende del tiempo y de cuánto tardemos en cada visita.",
+        ""
       ],
       [
         "He visto una exposición cerca de Atocha.",
-        "Я видел(а) выставку недалеко от Аточи."
+        ""
       ],
       [
-        "Entonces organicemos la ruta alrededor de esa visita.",
-        "Тогда построим маршрут вокруг этого посещения."
+        "Entonces organicemos la ruta alrededor de esa visita y dejemos tiempo para comer.",
+        ""
+      ],
+      [
+        "¿Sabes si hay que reservar entrada?",
+        ""
+      ],
+      [
+        "Voy a comprobarlo en la página oficial antes de salir.",
+        ""
+      ],
+      [
+        "¿Y si llueve por la tarde?",
+        ""
+      ],
+      [
+        "Podemos cambiar el orden y visitar primero los espacios cubiertos.",
+        ""
+      ],
+      [
+        "Me parece bien. Así no tendremos que improvisar todo el recorrido.",
+        ""
+      ],
+      [
+        "Exacto. Dejaremos también un margen por si encontramos algún lugar interesante.",
+        ""
       ]
     ],
     [
       [
-        "¿Has encontrado piso cerca del trabajo?",
-        "Ты нашёл(ла) квартиру недалеко от работы?"
+        "He encontrado un piso cerca del trabajo, pero no sé si merece la pena.",
+        ""
       ],
       [
-        "He visto uno bien comunicado, pero es bastante pequeño.",
-        "Я видел(а) одну хорошо расположенную, но она довольно маленькая."
+        "¿Está bien comunicado con el transporte público?",
+        ""
+      ],
+      [
+        "Sí, aunque por la noche pasan menos autobuses.",
+        ""
       ],
       [
         "¿Incluye los gastos en el alquiler?",
-        "Коммунальные расходы включены в аренду?"
+        ""
       ],
       [
-        "No lo especifica; tengo que preguntarlo.",
-        "Не указано; нужно спросить."
+        "No lo especifica. Tengo que preguntárselo al propietario.",
+        ""
       ],
       [
-        "Comprueba también el transporte por la noche.",
-        "Проверь также транспорт ночью."
+        "Comprueba también si hay comercios y servicios cerca.",
+        ""
       ],
       [
-        "Sí, quiero comparar todos los detalles antes de decidir.",
-        "Да, хочу сравнить все детали перед решением."
+        "La zona parece tranquila, pero la calle es bastante ruidosa los fines de semana.",
+        ""
+      ],
+      [
+        "Podrías visitarla a distintas horas antes de decidir.",
+        ""
+      ],
+      [
+        "¿Crees que debería preguntar por la duración del contrato?",
+        ""
+      ],
+      [
+        "Sí, y también por la fianza, las reparaciones y las condiciones para dejar la vivienda.",
+        ""
+      ],
+      [
+        "Quiero comparar todos los detalles, no solo el precio del anuncio.",
+        ""
+      ],
+      [
+        "Es lo más sensato. Una vivienda bien situada no siempre es la opción más conveniente.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué es lo que más te gusta de vivir en la ciudad?",
-        "Что тебе больше всего нравится в городской жизни?"
+        "¿Qué es lo que más te gusta de vivir en una ciudad grande?",
+        ""
       ],
       [
-        "La variedad de actividades y la facilidad para encontrar servicios.",
-        "Разнообразие занятий и доступность услуг."
+        "La variedad de actividades y la facilidad para encontrar servicios, aunque a veces echo de menos la tranquilidad.",
+        ""
       ],
       [
-        "¿Y qué cambiarías?",
-        "А что бы ты изменил(а)?"
+        "¿Qué cambiarías del barrio?",
+        ""
       ],
       [
-        "Mejoraría los espacios verdes y reduciría el ruido.",
-        "Я бы улучшил(а) зелёные зоны и уменьшил(а) шум."
+        "Mejoraría los espacios verdes y reduciría el ruido, sobre todo por la noche.",
+        ""
       ],
       [
-        "Podríamos participar en la reunión del barrio.",
-        "Мы могли бы поучаствовать в собрании района."
+        "¿Habéis hablado de estos problemas en la asociación vecinal?",
+        ""
       ],
       [
-        "Buena idea; las propuestas concretas pueden ayudar.",
-        "Хорошая идея; конкретные предложения могут помочь."
+        "Sí, estamos preparando una propuesta para presentarla en la próxima reunión.",
+        ""
+      ],
+      [
+        "¿Qué medidas vais a sugerir?",
+        ""
+      ],
+      [
+        "Más zonas peatonales, mejor iluminación y bancos en los espacios públicos.",
+        ""
+      ],
+      [
+        "¿No os preocupa que algunas obras dificulten el acceso a los comercios?",
+        ""
+      ],
+      [
+        "Por eso queremos consultar a los comerciantes y organizar las obras por etapas.",
+        ""
+      ],
+      [
+        "Podríamos participar en la reunión y aportar ideas.",
+        ""
+      ],
+      [
+        "Buena idea. Las propuestas concretas pueden ayudar a mejorar el barrio.",
+        ""
       ]
     ]
   ],
