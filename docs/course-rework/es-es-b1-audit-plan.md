@@ -224,3 +224,18 @@ Se ampliaron los borradores de los días 1–5 en la rama de preview:
 Los textos de escucha de los días 2–5 están actualmente entre 192 y 221 palabras; el día 1 entre 222 y 247 palabras. Por tanto, son una primera ampliación sustancial, pero todavía deben crecer hasta el objetivo de 250–400 palabras por texto y pasar revisión lingüística y funcional. No se presenta esta fase como terminada.
 
 Estado de trabajo: días 01–05 actualizados; días 06–60 pendientes de esta ampliación. No se han modificado datos de producción ni el progreso de estudiantes.
+
+
+## Ampliación aplicada: días 06–10 (29 de diciembre de 2026)
+
+Se actualizaron los días 06–10 con tres diálogos bilingües de mayor desarrollo por lección y seis tareas nuevas de comprensión/producción basadas en dos textos de escucha originales por día. Cada uno queda con 15 ejercicios y referencias de layout para los tres diálogos y las actividades añadidas.
+
+- 06 Hoy: actualizaciones de trabajo, tareas pendientes, coordinación y comunicación de plazos.
+- 07 Imprevistos: averías, incidencias en edificios, reacción ante problemas y búsqueda de soluciones.
+- 08 Viajes: negociación de itinerarios, presupuesto, transporte y flexibilidad.
+- 09 Recuerdos: secuencia de hechos, malentendidos y recuerdos compartidos.
+- 10 Historias: narración con giro, selección de detalles y estructura del relato.
+
+Los textos de escucha de esta tanda están aproximadamente entre 189 y 226 palabras. Son materiales ampliados, pero todavía inferiores al objetivo de 250–400 palabras; quedan pendientes de ampliación y revisión. No se considera completado el estándar de audio por longitud.
+
+Estado acumulado de esta fase: días 01–10 ampliados; días 11–60 pendientes. Todo permanece en preview; producción y progreso de estudiantes no se han modificado.
