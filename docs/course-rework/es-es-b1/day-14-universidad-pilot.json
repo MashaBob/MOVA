@@ -79,151 +79,151 @@
     [
       [
         "¿Cuánto llevas estudiando ingeniería?",
-        ""
+        "Как давно ты изучаешь инженерное дело?"
       ],
       [
         "Llevo dos años y este trimestre estoy preparando un proyecto bastante exigente.",
-        ""
+        "Уже два года, и в этом семестре я готовлю довольно сложный проект."
       ],
       [
         "¿Habéis repartido ya las tareas?",
-        ""
+        "Вы уже распределили задачи?"
       ],
       [
         "Sí. Mi compañera ha investigado el tema y yo he buscado bibliografía y datos.",
-        ""
+        "Да. Моя одногруппница изучила тему, а я нашёл библиографию и данные."
       ],
       [
         "¿Cómo vais a presentar los resultados?",
-        ""
+        "Как вы собираетесь представить результаты?"
       ],
       [
         "Queremos combinar una explicación breve con ejemplos prácticos.",
-        ""
+        "Мы хотим совместить краткое объяснение с практическими примерами."
       ],
       [
         "¿Os queda mucho trabajo?",
-        ""
+        "У вас ещё много работы?"
       ],
       [
         "Tenemos que revisar las fuentes y comprobar que las conclusiones estén bien justificadas.",
-        ""
+        "Нам нужно проверить источники и убедиться, что выводы хорошо обоснованы."
       ],
       [
         "¿Y si no termináis a tiempo?",
-        ""
+        "А если вы не успеете вовремя?"
       ],
       [
         "Hablaremos con el tutor y propondremos una entrega parcial, aunque esperamos cumplir el plazo.",
-        ""
+        "Мы поговорим с научным руководителем и предложим сдать часть работы, хотя надеемся уложиться в срок."
       ],
       [
         "Parece que habéis organizado bien el proyecto.",
-        ""
+        "Похоже, вы хорошо организовали проект."
       ],
       [
         "Sí, pero necesitamos revisar el calendario para no acumularlo todo al final.",
-        ""
+        "Да, но нам нужно пересмотреть график, чтобы не откладывать всё на самый конец."
       ]
     ],
     [
       [
         "No sé si matricularme en otra asignatura optativa.",
-        ""
+        "Я не знаю, записываться ли мне ещё на один факультатив."
       ],
       [
         "¿Qué te hace dudar?",
-        ""
+        "Что заставляет тебя сомневаться?"
       ],
       [
         "Me interesa, pero coincide con las prácticas y no quiero sobrecargarme.",
-        ""
+        "Мне интересно, но он совпадает с практикой, и я не хочу брать на себя слишком много."
       ],
       [
         "Podrías consultar el programa y calcular cuánto trabajo semanal exige.",
-        ""
+        "Можешь посмотреть программу и подсчитать, сколько времени в неделю потребуется."
       ],
       [
         "También me preocupa que sea difícil compaginar los horarios.",
-        ""
+        "Ещё я переживаю, что будет трудно совместить расписания."
       ],
       [
         "Pregunta si hay grupos alternativos o materiales disponibles en línea.",
-        ""
+        "Спроси, есть ли другие группы или материалы, доступные онлайн."
       ],
       [
         "¿Crees que debería hablar con la coordinación?",
-        ""
+        "Как думаешь, мне стоит поговорить с учебной частью?"
       ],
       [
         "Sí, podrán explicarte las opciones y las fechas para hacer cambios.",
-        ""
+        "Да, там смогут объяснить тебе варианты и сроки, в которые можно внести изменения."
       ],
       [
         "No quiero elegir solo porque la asignatura parece interesante.",
-        ""
+        "Я не хочу выбирать предмет только потому, что он кажется интересным."
       ],
       [
         "Es mejor valorar el contenido, la carga de trabajo y cómo encaja con tus objetivos.",
-        ""
+        "Лучше оценить содержание, нагрузку и то, насколько он соответствует твоим целям."
       ],
       [
         "Voy a comparar las opciones antes de matricularme.",
-        ""
+        "Я сравню варианты, прежде чем записываться."
       ],
       [
         "Buena idea. Así tomarás una decisión más informada.",
-        ""
+        "Хорошая идея. Так ты примешь более обоснованное решение."
       ]
     ],
     [
       [
         "¿Has pensado en hacer un intercambio el próximo curso?",
-        ""
+        "Ты думал об обмене в следующем учебном году?"
       ],
       [
         "Sí, pero me preocupa no tener suficiente nivel de idioma para seguir las clases.",
-        ""
+        "Да, но я переживаю, что моего уровня языка будет недостаточно, чтобы посещать занятия."
       ],
       [
         "¿Has consultado los requisitos de la universidad?",
-        ""
+        "Ты проверил требования университета?"
       ],
       [
         "Sí. Piden una acreditación y una carta de motivación.",
-        ""
+        "Да. Они требуют сертификат и мотивационное письмо."
       ],
       [
         "¿Qué explicarás en la carta?",
-        ""
+        "Что ты напишешь в письме?"
       ],
       [
         "Por qué me interesa el programa, qué espero aprender y cómo se relaciona con mis estudios.",
-        ""
+        "Почему меня интересует программа, чему я надеюсь научиться и как она связана с моей учёбой."
       ],
       [
         "¿Has hablado con alguien que haya participado?",
-        ""
+        "Ты разговаривал с кем-нибудь, кто уже участвовал в программе?"
       ],
       [
         "Con una estudiante que estuvo allí el año pasado. Me explicó cómo se organizaban las asignaturas.",
-        ""
+        "С одной студенткой, которая была там в прошлом году. Она объяснила мне, как организованы предметы."
       ],
       [
         "¿Te ha ayudado a decidir?",
-        ""
+        "Это помогло тебе определиться?"
       ],
       [
         "Sí, aunque todavía tengo que calcular los gastos y comprobar las becas disponibles.",
-        ""
+        "Да, хотя мне ещё нужно рассчитать расходы и проверить доступные стипендии."
       ],
       [
         "Entonces ya tienes una lista de pasos concretos.",
-        ""
+        "Значит, у тебя уже есть список конкретных шагов."
       ],
       [
         "Exacto. Voy a reunir la documentación antes de que termine el plazo.",
-        ""
+        "Именно. Я соберу документы до окончания срока подачи."
       ]
     ]
   ],
