@@ -78,20 +78,96 @@
   "dialogues": [
     [
       [
-        "¿Qué problema teníais con los primeros pisos?",
-        "Какая проблема была с первыми квартирами?"
+        "La historia que contaste tenía un final inesperado. ¿Te ocurrió de verdad?",
+        "История, которую ты рассказал(а), закончилась неожиданно. Это правда?"
       ],
       [
-        "Una era demasiado cara y otra estaba lejos del trabajo.",
-        "Одна была слишком дорогой, а другая далеко от работы."
+        "Sí, aunque he cambiado algún detalle. Todo empezó cuando buscamos piso y encontramos un anuncio que parecía perfecto: el precio era razonable y la ubicación nos venía muy bien.",
+        "Да, хотя я изменил(а) детали. Всё началось с поиска квартиры: мы нашли объявление, которое казалось идеальным, с разумной ценой и удобным расположением."
       ],
       [
-        "¿Qué os hizo cambiar de opinión?",
-        "Что заставило вас передумать?"
+        "¿Qué pasó cuando fuisteis a verla?",
+        "Что произошло, когда вы её посмотрели?"
       ],
       [
-        "El propietario bajó el precio y volvimos a visitar el piso.",
-        "Хозяин снизил цену, и мы снова посмотрели квартиру."
+        "Había varias cosas que no encajaban. La instalación era antigua y el contrato incluía condiciones poco claras.",
+        "Некоторые вещи не сходились. Проводка была старой, а договор содержал неясные условия."
+      ],
+      [
+        "¿Por qué no la rechazasteis inmediatamente?",
+        "Почему вы сразу не отказались?"
+      ],
+      [
+        "Teníamos prisa y las otras viviendas eran más caras. Sin embargo, pedimos que nos aclararan las cláusulas y descubrimos gastos adicionales.",
+        "Мы торопились, а другие квартиры были дороже. Однако попросили разъяснить пункты договора и обнаружили дополнительные расходы."
+      ],
+      [
+        "¿Entonces qué hicisteis?",
+        "И что вы сделали?"
+      ],
+      [
+        "Rechazamos la oferta. Una semana después encontramos otro piso con mejores condiciones. A veces una oportunidad aparente termina siendo una advertencia.",
+        "Мы отказались. Через неделю нашли другую квартиру с лучшими условиями. Иногда мнимая возможность оказывается предупреждением."
+      ]
+    ],
+    [
+      [
+        "¿Cómo consigues que una historia no parezca una lista de acontecimientos?",
+        "Как сделать так, чтобы история не выглядела списком событий?"
+      ],
+      [
+        "Primero pienso qué quiero que entienda la otra persona. Después selecciono los momentos que explican el cambio principal y presento el contexto necesario.",
+        "Сначала думаю, что должен понять собеседник. Затем выбираю моменты, объясняющие главное изменение, и представляю необходимый контекст."
+      ],
+      [
+        "¿Cómo introduces el momento más importante?",
+        "Как ты вводишь самый важный момент?"
+      ],
+      [
+        "A veces hago una pausa o utilizo expresiones como «justo entonces». También describo brevemente qué esperaba el protagonista antes de que ocurriera algo inesperado.",
+        "Иногда делаю паузу или использую выражение «как раз тогда». Также кратко описываю, чего ожидал герой до неожиданного события."
+      ],
+      [
+        "¿No corres el riesgo de exagerar?",
+        "Ты не рискуешь преувеличить?"
+      ],
+      [
+        "Puede pasar. Por eso distingo entre lo que recuerdo con seguridad y lo que estoy interpretando. Una historia puede ser interesante sin inventar hechos.",
+        "Такое бывает. Поэтому отличаю то, что точно помню, от собственных интерпретаций. История может быть интересной без выдумывания фактов."
+      ],
+      [
+        "¿Qué haces si no recuerdas un detalle?",
+        "Что делаешь, если не помнишь деталь?"
+      ],
+      [
+        "Lo digo claramente o lo dejo fuera. Prefiero reconocer que no me acuerdo antes que rellenar el vacío con algo que quizá no ocurrió.",
+        "Говорю прямо или опускаю. Лучше признать, что не помню, чем заполнить пробел тем, чего, возможно, не было."
+      ]
+    ],
+    [
+      [
+        "Tenemos que presentar una historia en clase y no se me ocurre nada.",
+        "Нам нужно рассказать историю на занятии, а мне ничего не приходит в голову."
+      ],
+      [
+        "No hace falta que sea extraordinaria. Puedes partir de una situación cotidiana y pensar qué pequeño problema la cambia.",
+        "Она не обязана быть необычной. Можно начать с повседневной ситуации и подумать, какая небольшая проблема её изменит."
+      ],
+      [
+        "¿Qué tipo de situación podría funcionar?",
+        "Какая ситуация подойдёт?"
+      ],
+      [
+        "Imagina que vas a una entrevista y descubres que has confundido la dirección. Lo interesante no es solo el error, sino cómo reaccionas y a quién pides ayuda.",
+        "Представь, что идёшь на собеседование и обнаруживаешь, что перепутал(а) адрес. Интересна не только ошибка, но и твоя реакция и то, у кого ты просишь помощи."
+      ],
+      [
+        "¿Cómo podría terminar sin ser previsible?",
+        "Как закончить неожиданно?"
+      ],
+      [
+        "Podrías descubrir que la persona que te ayuda también va a la misma entrevista. Lo importante es que el giro tenga sentido con las pistas anteriores.",
+        "Можно обнаружить, что человек, который тебе помогает, тоже идёт на то же собеседование. Главное, чтобы поворот логично вытекал из предыдущих подсказок."
       ]
     ]
   ],
@@ -229,6 +305,76 @@
       "kind": "speech",
       "prompt": "Cuenta una historia con un problema y un desenlace inesperado. NIKA te interrumpirá con preguntas para que amplíes detalles y justifiques decisiones. Puedes hablar o escribir.",
       "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué provocó el giro de la primera historia?",
+      "options": [
+        "La oficina había cambiado de sede y el mensaje tenía una dirección antigua",
+        "La amiga perdió los documentos",
+        "El empleado cerró antes",
+        "No había documentos"
+      ],
+      "answer": "La oficina había cambiado de sede y el mensaje tenía una dirección antigua",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Todo comenzó con una llamada que recibí mientras volvía a casa. Una amiga me preguntó si podía ayudarla a recoger unos documentos en una oficina antes de que cerrara. Como estaba cerca, acepté y cambié de dirección. Al llegar, descubrí que había olvidado el número de expediente que necesitaban para localizar los documentos. Llamé a mi amiga, pero no contestaba. Mientras esperaba, vi que una mujer intentaba explicar algo al empleado y parecía bastante preocupada. Me acerqué para preguntarle si necesitaba ayuda. Resultó que también estaba esperando unos documentos, pero había recibido un mensaje con una dirección antigua. Le enseñé el correo que mi amiga me había enviado y comprobamos que la oficina había cambiado de sede hacía unos meses. En ese momento entendí por qué no encontraba la información en la entrada. La mujer conocía la nueva dirección porque había estado allí la semana anterior, así que me explicó cómo llegar. Cuando por fin hablé con mi amiga, me confirmó que había enviado el mensaje sin actualizarlo. Fuimos juntas a la otra oficina y conseguimos recoger los documentos justo antes del cierre. Lo que parecía una gestión sencilla se convirtió en una pequeña aventura. Sin embargo, gracias a aquel contratiempo conocí a alguien que después me ayudó con otro trámite. A veces una historia cambia de rumbo por un detalle que al principio parece insignificante."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué dificultad aparece en el primer testimonio?",
+      "options": [
+        "La situación exige reorganizarse y comunicar con claridad",
+        "Todo sale exactamente como estaba previsto",
+        "Nadie necesita tomar decisiones",
+        "El protagonista abandona la tarea"
+      ],
+      "answer": "La situación exige reorganizarse y comunicar con claridad",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Todo comenzó con una llamada que recibí mientras volvía a casa. Una amiga me preguntó si podía ayudarla a recoger unos documentos en una oficina antes de que cerrara. Como estaba cerca, acepté y cambié de dirección. Al llegar, descubrí que había olvidado el número de expediente que necesitaban para localizar los documentos. Llamé a mi amiga, pero no contestaba. Mientras esperaba, vi que una mujer intentaba explicar algo al empleado y parecía bastante preocupada. Me acerqué para preguntarle si necesitaba ayuda. Resultó que también estaba esperando unos documentos, pero había recibido un mensaje con una dirección antigua. Le enseñé el correo que mi amiga me había enviado y comprobamos que la oficina había cambiado de sede hacía unos meses. En ese momento entendí por qué no encontraba la información en la entrada. La mujer conocía la nueva dirección porque había estado allí la semana anterior, así que me explicó cómo llegar. Cuando por fin hablé con mi amiga, me confirmó que había enviado el mensaje sin actualizarlo. Fuimos juntas a la otra oficina y conseguimos recoger los documentos justo antes del cierre. Lo que parecía una gestión sencilla se convirtió en una pequeña aventura. Sin embargo, gracias a aquel contratiempo conocí a alguien que después me ayudó con otro trámite. A veces una historia cambia de rumbo por un detalle que al principio parece insignificante."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué hace que una narración tenga profundidad?",
+      "options": [
+        "Explicar contexto, reacciones y la importancia de los hechos",
+        "Acumular acontecimientos",
+        "Evitar conectores",
+        "Contar cada detalle"
+      ],
+      "answer": "Explicar contexto, reacciones y la importancia de los hechos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una buena narración no consiste en acumular acontecimientos, sino en seleccionar los detalles que permiten al oyente comprender por qué algo ha cambiado. Imagina que una persona cuenta que salió de casa, perdió el autobús, llegó tarde al trabajo y recibió una llamada. La secuencia se entiende, pero todavía no sabemos qué importancia tuvo cada hecho ni cómo reaccionó. Para dar profundidad a la historia, conviene presentar primero el contexto: por qué tenía prisa, qué esperaba conseguir y qué podía perder si llegaba tarde. Después se introduce el acontecimiento que rompe la situación inicial. Los conectores ayudan a orientar al oyente, pero no sustituyen a la explicación. Expresiones como «sin embargo», «a pesar de ello» o «por ese motivo» muestran la relación entre las ideas. También es útil incluir una reacción personal, porque permite entender qué pensaba el protagonista en cada momento. Finalmente, el desenlace no tiene por qué ser espectacular. Puede consistir en una decisión, una consecuencia inesperada o una conclusión que el narrador extrae de la experiencia. Cuando contamos una historia, debemos preguntarnos qué información necesita la otra persona para seguirla y qué detalles podemos dejar fuera. De esa manera, el relato resulta más claro, natural y convincente."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión se desprende del segundo testimonio?",
+      "options": [
+        "Conviene analizar la situación y actuar con criterio",
+        "Lo mejor es ocultar los problemas",
+        "Los imprevistos siempre se pueden evitar",
+        "Solo importa terminar rápido"
+      ],
+      "answer": "Conviene analizar la situación y actuar con criterio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una buena narración no consiste en acumular acontecimientos, sino en seleccionar los detalles que permiten al oyente comprender por qué algo ha cambiado. Imagina que una persona cuenta que salió de casa, perdió el autobús, llegó tarde al trabajo y recibió una llamada. La secuencia se entiende, pero todavía no sabemos qué importancia tuvo cada hecho ni cómo reaccionó. Para dar profundidad a la historia, conviene presentar primero el contexto: por qué tenía prisa, qué esperaba conseguir y qué podía perder si llegaba tarde. Después se introduce el acontecimiento que rompe la situación inicial. Los conectores ayudan a orientar al oyente, pero no sustituyen a la explicación. Expresiones como «sin embargo», «a pesar de ello» o «por ese motivo» muestran la relación entre las ideas. También es útil incluir una reacción personal, porque permite entender qué pensaba el protagonista en cada momento. Finalmente, el desenlace no tiene por qué ser espectacular. Puede consistir en una decisión, una consecuencia inesperada o una conclusión que el narrador extrae de la experiencia. Cuando contamos una historia, debemos preguntarnos qué información necesita la otra persona para seguirla y qué detalles podemos dejar fuera. De esa manera, el relato resulta más claro, natural y convincente."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume uno de los audios y explica qué decisión te parece más acertada. Justifica tu opinión con detalles del texto.",
+      "answer": "Respuesta libre: resumen fiel, valoración y justificación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuenta una experiencia parecida. Explica el contexto, el problema, las opciones que valoraste y el resultado. Puedes hablar o escribir.",
+      "answer": "Respuesta libre: narración desarrollada, conectores y reflexión."
     }
   ],
   "layout": [
@@ -244,7 +390,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not a complete 60-lesson package.",
