@@ -92,11 +92,11 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "Perdone,",
+        "Perdone",
         "nos",
         "falta",
         "una",
-        "ensalada."
+        "ensalada"
       ],
       "answer": "Perdone nos falta una ensalada",
       "stimulus": {
@@ -108,16 +108,16 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "Además,",
+        "Además",
         "habíamos",
         "pedido",
         "el",
         "plato",
         "sin",
         "frutos",
-        "secos.",
-        "¿Podrían",
-        "comprobarlo?"
+        "secos",
+        "Podrían",
+        "comprobarlo"
       ],
       "answer": "Además habíamos pedido el plato sin frutos secos Podrían comprobarlo",
       "stimulus": {
