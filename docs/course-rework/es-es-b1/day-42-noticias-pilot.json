@@ -1,0 +1,192 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 42,
+  "title": "Noticias",
+  "format": "mova-universal-v1",
+  "purpose": "Resumir noticias y utilizar la voz pasiva.",
+  "goals": [
+    "Resumir noticias y utilizar la voz pasiva.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Pasiva: ser + participio concordado. El edificio fue inaugurado; las obras fueron terminadas. En noticias también aparece se + verbo.",
+  "vocabulary": [
+    [
+      "titular",
+      "заголовок"
+    ],
+    [
+      "fuente",
+      "источник"
+    ],
+    [
+      "difusión",
+      "распространение"
+    ],
+    [
+      "inaugurar",
+      "открывать"
+    ],
+    [
+      "suceso",
+      "происшествие"
+    ],
+    [
+      "cobertura",
+      "освещение событий"
+    ],
+    [
+      "testigo",
+      "свидетель"
+    ],
+    [
+      "reportaje",
+      "репортаж"
+    ],
+    [
+      "difundir",
+      "распространять"
+    ],
+    [
+      "desmentido",
+      "опровержение"
+    ]
+  ],
+  "reading": "La nueva biblioteca municipal fue inaugurada ayer por la alcaldesa. El edificio ha sido reformado y sus salas serán utilizadas para talleres y actividades infantiles. Según el comunicado oficial, el proyecto fue financiado con fondos públicos. La noticia también fue difundida por varios medios locales.",
+  "dialogues": [
+    [
+      [
+        "¿Qué ocurrió ayer en el municipio?",
+        null
+      ],
+      [
+        "La nueva biblioteca fue inaugurada.",
+        null
+      ],
+      [
+        "¿Quién financió el proyecto?",
+        null
+      ],
+      [
+        "Según el comunicado, fue financiado con fondos públicos.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Noticias». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "ocurrió",
+        "ayer",
+        "en",
+        "el",
+        "municipio"
+      ],
+      "answer": "Qué ocurrió ayer en el municipio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué ocurrió ayer en el municipio?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "La",
+        "nueva",
+        "biblioteca",
+        "fue",
+        "inaugurada"
+      ],
+      "answer": "La nueva biblioteca fue inaugurada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La nueva biblioteca fue inaugurada."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Resumir noticias y utilizar la voz pasiva»?",
+      "options": [
+        "Pasiva: ser + participio concordado",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Pasiva: ser + participio concordado"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con noticias",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con noticias"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Según el comunicado, fue financiado con fondos públicos.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Según el comunicado, fue financiado con fondos públicos."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Noticias». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Noticias». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «заголовок»?",
+      "options": [
+        "titular",
+        "fuente",
+        "difusión"
+      ],
+      "answer": "titular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
