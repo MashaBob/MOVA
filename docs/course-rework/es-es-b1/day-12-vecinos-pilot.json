@@ -93,6 +93,84 @@
         "Claro, a partir de las diez bajaremos el volumen.",
         "Конечно, после десяти будем делать потише."
       ]
+    ],
+    [
+      [
+        "¿Has hablado con los vecinos del tercero?",
+        "Ты поговорил(а) с соседями с третьего этажа?"
+      ],
+      [
+        "Todavía no. La música se oye hasta tarde, pero no quiero empezar con una discusión.",
+        "Пока нет. Музыку слышно допоздна, но я не хочу начинать со ссоры."
+      ],
+      [
+        "Quizá no saben que el sonido llega a tu dormitorio.",
+        "Возможно, они не знают, что звук доходит до твоей спальни."
+      ],
+      [
+        "Voy a llamar a la puerta mañana y explicarlo con tranquilidad.",
+        "Завтра постучу и спокойно всё объясню."
+      ],
+      [
+        "Si no funciona, podéis hablar con la administración.",
+        "Если не поможет, можно поговорить с управляющей компанией."
+      ],
+      [
+        "Sí, prefiero intentar primero una solución directa.",
+        "Да, сначала предпочитаю попробовать решить вопрос напрямую."
+      ]
+    ],
+    [
+      [
+        "La comunidad ha convocado una reunión.",
+        "Управляющая компания созвала собрание жильцов."
+      ],
+      [
+        "¿Qué temas van a tratar?",
+        "Какие вопросы будут обсуждать?"
+      ],
+      [
+        "El ascensor, la limpieza y el uso del patio común.",
+        "Лифт, уборку и использование общего двора."
+      ],
+      [
+        "¿Vas a proponer algo?",
+        "Ты собираешься что-нибудь предложить?"
+      ],
+      [
+        "Sí, un calendario para usar el patio y un canal para avisar de averías.",
+        "Да, расписание использования двора и канал для сообщений о поломках."
+      ],
+      [
+        "Buena idea; así todos pueden participar.",
+        "Хорошая идея: так все смогут участвовать."
+      ]
+    ],
+    [
+      [
+        "He recibido una nota por dejar la bicicleta en la entrada.",
+        "Я получил(а) записку из-за велосипеда у входа."
+      ],
+      [
+        "¿Está prohibido dejarla allí?",
+        "Его запрещено там оставлять?"
+      ],
+      [
+        "Sí, bloquea parcialmente el paso y puede ser peligroso.",
+        "Да, он частично перекрывает проход и может быть опасен."
+      ],
+      [
+        "¿Hay un lugar para guardarla?",
+        "Есть место, где его хранить?"
+      ],
+      [
+        "La comunidad va a estudiar instalar un soporte en el patio.",
+        "Жильцы собираются обсудить установку крепления во дворе."
+      ],
+      [
+        "Mientras tanto, busca otra solución para no molestar.",
+        "А пока найди другое решение, чтобы никому не мешать."
+      ]
     ]
   ],
   "nika": {
@@ -229,6 +307,70 @@
       "kind": "speech",
       "prompt": "Representa una conversación con un vecino. Explica el problema, escucha su punto de vista y negocia un acuerdo. Puedes hablar o escribir.",
       "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué aprendió la protagonista sobre la decisión principal?",
+      "options": [
+        "Que debía comprobar las condiciones y aclarar las dudas antes de comprometerse",
+        "Que era mejor decidir únicamente por la primera impresión",
+        "Que no hacía falta leer los documentos"
+      ],
+      "answer": "Que debía comprobar las condiciones y aclarar las dudas antes de comprometerse",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En el edificio donde vive Marina, los problemas entre vecinos no suelen ser graves, pero se repiten porque nadie sabe exactamente cómo comunicarlos. Unos dejan bolsas junto a los contenedores, otros ponen música por la noche y algunas personas utilizan el patio común como si fuera una extensión de su vivienda. Durante meses, Marina evitó intervenir. Pensaba que cualquier comentario podía convertirse en una discusión y prefería cerrar la ventana o esperar a que el ruido terminara. La situación cambió cuando la comunidad organizó una reunión para hablar de la convivencia. Al principio, varios vecinos llegaron con quejas preparadas y se interrumpían constantemente. La presidenta propuso que cada persona explicara un problema concreto y, después, sugiriera una solución posible. Marina habló del ruido nocturno y explicó que no pedía silencio absoluto, sino que se respetaran ciertas horas de descanso. Un estudiante que vivía en el tercer piso reconoció que a veces invitaba a amigos sin darse cuenta de cuánto se oía en otras viviendas. Se comprometió a avisar y bajar el volumen. Otra vecina propuso colocar un aviso en el portal con las normas principales y los teléfonos de contacto. También acordaron crear un grupo informativo, pero dejaron claro que no debía utilizarse para insultos ni discusiones interminables. Al terminar la reunión, no todos los problemas estaban resueltos, aunque había un acuerdo sobre cómo tratarlos. Marina se dio cuenta de que convivir no significa pensar igual, sino escuchar, explicar las necesidades propias y aceptar límites razonables. Desde entonces, cuando surge una dificultad, intenta hablar primero con la persona implicada y evita hacer suposiciones sobre sus intenciones."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según el primer audio, ¿qué acción ayudó a evitar malentendidos?",
+      "options": [
+        "Dejar los acuerdos y responsabilidades claros por escrito",
+        "Evitar hacer preguntas",
+        "Esperar hasta el último día"
+      ],
+      "answer": "Dejar los acuerdos y responsabilidades claros por escrito",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En el edificio donde vive Marina, los problemas entre vecinos no suelen ser graves, pero se repiten porque nadie sabe exactamente cómo comunicarlos. Unos dejan bolsas junto a los contenedores, otros ponen música por la noche y algunas personas utilizan el patio común como si fuera una extensión de su vivienda. Durante meses, Marina evitó intervenir. Pensaba que cualquier comentario podía convertirse en una discusión y prefería cerrar la ventana o esperar a que el ruido terminara. La situación cambió cuando la comunidad organizó una reunión para hablar de la convivencia. Al principio, varios vecinos llegaron con quejas preparadas y se interrumpían constantemente. La presidenta propuso que cada persona explicara un problema concreto y, después, sugiriera una solución posible. Marina habló del ruido nocturno y explicó que no pedía silencio absoluto, sino que se respetaran ciertas horas de descanso. Un estudiante que vivía en el tercer piso reconoció que a veces invitaba a amigos sin darse cuenta de cuánto se oía en otras viviendas. Se comprometió a avisar y bajar el volumen. Otra vecina propuso colocar un aviso en el portal con las normas principales y los teléfonos de contacto. También acordaron crear un grupo informativo, pero dejaron claro que no debía utilizarse para insultos ni discusiones interminables. Al terminar la reunión, no todos los problemas estaban resueltos, aunque había un acuerdo sobre cómo tratarlos. Marina se dio cuenta de que convivir no significa pensar igual, sino escuchar, explicar las necesidades propias y aceptar límites razonables. Desde entonces, cuando surge una dificultad, intenta hablar primero con la persona implicada y evita hacer suposiciones sobre sus intenciones."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Cuál fue el principal problema al comienzo?",
+      "options": [
+        "Faltaba organización y comunicación sobre las responsabilidades",
+        "No había suficientes personas interesadas",
+        "El proyecto ya estaba terminado"
+      ],
+      "answer": "Faltaba organización y comunicación sobre las responsabilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El patio interior del edificio de Pablo era un espacio compartido que casi nadie utilizaba. Había unas macetas secas, dos bancos antiguos y una zona donde se acumulaban objetos que los residentes ya no necesitaban. Un día, una familia nueva propuso organizar una jornada para limpiarlo y convertirlo en un lugar agradable. La idea recibió respuestas muy diferentes. Algunas personas estaban encantadas, mientras que otras temían que el patio se llenara de ruido o que alguien tuviera que encargarse siempre del mantenimiento. Pablo sugirió empezar con una prueba de un mes. Prepararon una lista de tareas voluntarias, acordaron horarios y decidieron conservar una zona libre para el paso y el acceso de los servicios de mantenimiento. También preguntaron a la administración qué cambios podían hacer sin autorización adicional. El primer sábado participaron ocho vecinos. Unos limpiaron, otros arreglaron los bancos y dos niños plantaron hierbas aromáticas con ayuda de sus padres. Al acabar, todos compartieron algo de comida y hablaron de cómo mantener el espacio. La experiencia no eliminó las diferencias: todavía había opiniones distintas sobre las plantas, los horarios y el uso del patio. Sin embargo, ahora podían discutirlas con ejemplos concretos. Pablo observó que las personas que apenas se saludaban empezaron a reconocerse y a ofrecer ayuda. Para él, el resultado más importante no fue el patio renovado, sino haber creado una forma sencilla de colaborar. La comunidad decidió repetir la actividad cada dos meses y revisar las normas si aparecía algún inconveniente."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué solución se adoptó en el segundo audio?",
+      "options": [
+        "Establecer un plan, repartir tareas y revisar los avances",
+        "Cancelar toda colaboración",
+        "Dejar que una sola persona hiciera todo"
+      ],
+      "answer": "Establecer un plan, repartir tareas y revisar los avances",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El patio interior del edificio de Pablo era un espacio compartido que casi nadie utilizaba. Había unas macetas secas, dos bancos antiguos y una zona donde se acumulaban objetos que los residentes ya no necesitaban. Un día, una familia nueva propuso organizar una jornada para limpiarlo y convertirlo en un lugar agradable. La idea recibió respuestas muy diferentes. Algunas personas estaban encantadas, mientras que otras temían que el patio se llenara de ruido o que alguien tuviera que encargarse siempre del mantenimiento. Pablo sugirió empezar con una prueba de un mes. Prepararon una lista de tareas voluntarias, acordaron horarios y decidieron conservar una zona libre para el paso y el acceso de los servicios de mantenimiento. También preguntaron a la administración qué cambios podían hacer sin autorización adicional. El primer sábado participaron ocho vecinos. Unos limpiaron, otros arreglaron los bancos y dos niños plantaron hierbas aromáticas con ayuda de sus padres. Al acabar, todos compartieron algo de comida y hablaron de cómo mantener el espacio. La experiencia no eliminó las diferencias: todavía había opiniones distintas sobre las plantas, los horarios y el uso del patio. Sin embargo, ahora podían discutirlas con ejemplos concretos. Pablo observó que las personas que apenas se saludaban empezaron a reconocerse y a ofrecer ayuda. Para él, el resultado más importante no fue el patio renovado, sino haber creado una forma sencilla de colaborar. La comunidad decidió repetir la actividad cada dos meses y revisar las normas si aparecía algún inconveniente."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–130 palabras sobre una experiencia relacionada con vecinos. Explica el problema, las opciones que consideraste y la decisión final. Usa conectores como sin embargo, por eso y aunque."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos: describe una situación relacionada con vecinos, explica qué harías y justifica tu opinión con al menos dos razones."
     }
   ],
   "layout": [
@@ -244,11 +386,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
-  "implementationNotes": [
-    "Pilot content only; not a complete 60-lesson package.",
-    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
-    "Run in an isolated test course after renderer and validator checks."
-  ]
+  "implementationNotes": "Pilot content only; not a complete 60-lesson package.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Run in an isolated test course after renderer and validator checks.\nAmpliación de revisión: se añadieron dos diálogos bilingües adicionales, dos audios TTS con comprensión auditiva y dos tareas de producción escrita/oral. El contenido queda en la rama de preview; requiere QA del renderizado y del audio."
 }
