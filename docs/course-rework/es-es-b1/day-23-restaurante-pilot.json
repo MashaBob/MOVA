@@ -1,0 +1,204 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 23,
+  "title": "En un restaurante",
+  "format": "mova-universal-v1",
+  "purpose": "Resolver una situación en un restaurante, pedir cambios y reclamar con cortesía usando combinaciones de pronombres.",
+  "goals": [
+    "Resolver una situación en un restaurante, pedir cambios y reclamar con cortesía usando combinaciones de pronombres.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Con dos pronombres, el indirecto precede al directo: me lo, te la, se los. Le/les se convierte en se delante de lo/la/los/las: Se lo traigo. Para peticiones corteses: ¿Nos lo podría traer?; ¿Sería posible cambiarlo? En España son habituales la cuenta, la ración, el menú del día y «para compartir».",
+  "vocabulary": [
+    [
+      "comensal",
+      "посетитель"
+    ],
+    [
+      " ración",
+      "порция"
+    ],
+    [
+      "guarnición",
+      "гарнир"
+    ],
+    [
+      "al punto",
+      "средней прожарки"
+    ],
+    [
+      "pasado",
+      "пережаренный"
+    ],
+    [
+      "alérgeno",
+      "аллерген"
+    ],
+    [
+      "comanda",
+      "заказ"
+    ],
+    [
+      "reclamar",
+      "предъявлять претензию"
+    ],
+    [
+      "traer la cuenta",
+      "принести счёт"
+    ],
+    [
+      "invitar",
+      "угощать"
+    ],
+    [
+      "para compartir",
+      "на всех"
+    ],
+    [
+      "estar incluido",
+      "быть включённым"
+    ]
+  ],
+  "reading": "En una terraza de Granada, un grupo pide varias raciones para compartir. Al llegar la comida, se dan cuenta de que falta una ensalada y de que uno de los platos contiene un ingrediente que habían pedido retirar. La camarera comprueba la comanda, se disculpa y ofrece cambiar el plato. Los clientes aceptan, pero preguntan si el suplemento está incluido en el precio. Antes de pagar, revisan la cuenta y piden que les aclaren un cargo.",
+  "dialogues": [
+    [
+      [
+        "Perdone, nos falta una ensalada.",
+        "Извините, нам не принесли салат."
+      ],
+      [
+        "Ahora mismo se la traigo. ¿Necesitan algo más?",
+        "Сейчас принесу. Вам ещё что-нибудь нужно?"
+      ],
+      [
+        "Además, habíamos pedido el plato sin frutos secos. ¿Podrían comprobarlo?",
+        "Кроме того, мы просили блюдо без орехов. Не могли бы вы проверить?"
+      ],
+      [
+        "Por supuesto. Se lo cambio y le explico el suplemento.",
+        "Конечно. Я заменю его и объясню доплату."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Roleplay en un restaurante de España. Haz un pedido, pide una modificación, detecta un error en la cuenta y reclama con educación. Practica me lo/se lo/nos la.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Perdone,",
+        "nos",
+        "falta",
+        "una",
+        "ensalada."
+      ],
+      "answer": "Perdone nos falta una ensalada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Perdone, nos falta una ensalada."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Además,",
+        "habíamos",
+        "pedido",
+        "el",
+        "plato",
+        "sin",
+        "frutos",
+        "secos.",
+        "¿Podrían",
+        "comprobarlo?"
+      ],
+      "answer": "Además habíamos pedido el plato sin frutos secos Podrían comprobarlo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Además, habíamos pedido el plato sin frutos secos. ¿Podrían comprobarlo?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Roleplay en un restaurante de España. Haz un pedido, pide una modificación, detecta un error en la cuenta y reclama con educación. Practica me lo/se lo/nos la. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
