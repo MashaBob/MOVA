@@ -1,0 +1,199 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 35,
+  "title": "Ecología",
+  "format": "mova-universal-v1",
+  "purpose": "Explicar objetivos y medidas ambientales.",
+  "goals": [
+    "Explicar objetivos y medidas ambientales.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Para que + subjuntivo cuando cambia el sujeto: instalamos puntos limpios para que los vecinos reciclen. Para + infinitivo si el sujeto es el mismo.",
+  "vocabulary": [
+    [
+      "residuo",
+      "отход"
+    ],
+    [
+      "reciclar",
+      "перерабатывать"
+    ],
+    [
+      "contaminación",
+      "загрязнение"
+    ],
+    [
+      "ahorrar",
+      "экономить"
+    ],
+    [
+      "medio ambiente",
+      "окружающая среда"
+    ],
+    [
+      "sequía",
+      "засуха"
+    ],
+    [
+      "vertido",
+      "сброс отходов"
+    ],
+    [
+      "reutilizar",
+      "использовать повторно"
+    ],
+    [
+      "emisión",
+      "выброс"
+    ],
+    [
+      "sostenible",
+      "устойчивый"
+    ]
+  ],
+  "reading": "El ayuntamiento ha puesto en marcha un plan para reducir los residuos. Se han instalado contenedores para que los vecinos separen papel, vidrio y envases. Además, se repararán las fuentes públicas para ahorrar agua. La campaña pretende que los comercios utilicen menos embalajes y que los ciudadanos adopten hábitos sostenibles.",
+  "dialogues": [
+    [
+      [
+        "¿Qué medida propondrías en tu barrio?",
+        null
+      ],
+      [
+        "Pondría más puntos de reciclaje para que la gente separase los residuos.",
+        null
+      ],
+      [
+        "¿Y para ahorrar agua?",
+        null
+      ],
+      [
+        "Informaría a los vecinos para que detecten las fugas.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Ecología». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "medida",
+        "propondrías",
+        "en",
+        "tu",
+        "barrio"
+      ],
+      "answer": "Qué medida propondrías en tu barrio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué medida propondrías en tu barrio?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Pondría",
+        "más",
+        "puntos",
+        "de",
+        "reciclaje",
+        "para",
+        "que",
+        "la",
+        "gente",
+        "separase",
+        "los",
+        "residuos"
+      ],
+      "answer": "Pondría más puntos de reciclaje para que la gente separase los residuos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Pondría más puntos de reciclaje para que la gente separase los residuos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Explicar objetivos y medidas ambientales»?",
+      "options": [
+        "Para que + subjuntivo cuando cambia el sujeto: instalamos puntos limpios para que los vecinos reciclen",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Para que + subjuntivo cuando cambia el sujeto: instalamos puntos limpios para que los vecinos reciclen"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con ecología",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con ecología"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Informaría a los vecinos para que detecten las fugas.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Informaría a los vecinos para que detecten las fugas."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Ecología». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Ecología». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «отход»?",
+      "options": [
+        "residuo",
+        "reciclar",
+        "contaminación"
+      ],
+      "answer": "residuo"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
