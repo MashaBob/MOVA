@@ -66,98 +66,152 @@
   "dialogues": [
     [
       [
-        "Me han ofrecido coordinar otro proyecto, pero voy saturada.",
-        "Мне предложили координировать ещё один проект, но я перегружена."
+        "Me han ofrecido coordinar otro proyecto, pero voy bastante saturada.",
+        ""
       ],
       [
         "Yo que tú, hablaría con tu responsable antes de aceptar.",
-        "На твоём месте я бы поговорил с руководителем, прежде чем соглашаться."
+        ""
       ],
       [
         "¿Crees que debería pedir más recursos?",
-        "Думаешь, мне стоит попросить больше ресурсов?"
+        ""
       ],
       [
         "Sí. Te recomiendo que expliques qué necesitas y que propongas un plazo realista.",
-        "Да. Советую объяснить, что тебе нужно, и предложить реалистичный срок."
+        ""
+      ],
+      [
+        "Me preocupa que piensen que no sé organizarme.",
+        ""
+      ],
+      [
+        "Puedes llevar una lista de tus tareas actuales para mostrar cuánto tiempo requieren.",
+        ""
+      ],
+      [
+        "¿Y si me dicen que el proyecto tiene que empezar ya?",
+        ""
+      ],
+      [
+        "Preguntaría qué prioridades debo cambiar y qué tareas pueden aplazarse.",
+        ""
+      ],
+      [
+        "No quiero rechazar una oportunidad interesante.",
+        ""
+      ],
+      [
+        "No tienes por qué rechazarla; se trata de acordar unas condiciones que puedas cumplir.",
+        ""
+      ],
+      [
+        "Voy a pedir una reunión esta semana.",
+        ""
+      ],
+      [
+        "Me parece bien. Es mejor hablarlo antes de comprometerte.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué te gustaría conseguir este año?",
-        "Чего ты хотел(а) бы добиться в этом году?"
+        "Mi hermano quiere dejar los estudios porque no le va bien este curso.",
+        ""
       ],
       [
-        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
-        "Хочу продвинуть личный проект и лучше его организовать."
+        "Quizá deberías escuchar qué es lo que más le está costando antes de aconsejarle.",
+        ""
       ],
       [
-        "¿Ya has pensado cómo empezar?",
-        "Ты уже думал(а), с чего начать?"
+        "Dice que no entiende algunas asignaturas y que se siente atrasado.",
+        ""
       ],
       [
-        "Sí, voy a dividirlo en etapas y revisar los plazos.",
-        "Да, разделю его на этапы и буду проверять сроки."
+        "Podrías sugerirle que hable con sus profesores y pregunte por clases de apoyo.",
+        ""
       ],
       [
-        "¿Y si surge un imprevisto?",
-        "А если возникнет непредвиденная ситуация?"
+        "¿Y si le da vergüenza pedir ayuda?",
+        ""
       ],
       [
-        "Tendré una alternativa y ajustaré el plan.",
-        "У меня будет запасной вариант, и я скорректирую план."
+        "Recuérdale que pedir una explicación no significa que sea menos capaz.",
+        ""
+      ],
+      [
+        "También podría organizar mejor el tiempo.",
+        ""
+      ],
+      [
+        "Sí, pero no le recomendaría que estudiara más horas sin descansar.",
+        ""
+      ],
+      [
+        "¿Crees que debería cambiar de estudios?",
+        ""
+      ],
+      [
+        "Primero convendría explorar las opciones y conocer las consecuencias de cada una.",
+        ""
+      ],
+      [
+        "Voy a hablar con él sin presionarle.",
+        ""
+      ],
+      [
+        "Buena idea. A veces necesita que le escuchen antes de tomar una decisión.",
+        ""
       ]
     ],
     [
       [
-        "¿Crees que cambiará la situación el próximo año?",
-        "Думаешь, ситуация изменится в следующем году?"
+        "Una amiga quiere mudarse a otra ciudad, pero no conoce a nadie allí.",
+        ""
       ],
       [
-        "Es posible, aunque todavía faltan datos.",
-        "Возможно, хотя пока не хватает данных."
+        "Le aconsejaría que investigara los barrios y las oportunidades de trabajo antes de decidir.",
+        ""
       ],
       [
-        "¿Qué podría ocurrir?",
-        "Что может произойти?"
+        "¿Le dirías que se fuera aunque tenga dudas?",
+        ""
       ],
       [
-        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
-        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+        "No. Le recomendaría que visitara la ciudad y hablara con personas que ya viven allí.",
+        ""
       ],
       [
-        "Entonces no podemos darlo por seguro.",
-        "Значит, нельзя считать это гарантированным."
+        "¿Qué debería tener en cuenta además del empleo?",
+        ""
       ],
       [
-        "Exacto; conviene prepararse para más de un escenario.",
-        "Именно, стоит подготовиться к нескольким сценариям."
-      ]
-    ],
-    [
-      [
-        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
-        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+        "El precio de la vivienda, el transporte, los servicios y la posibilidad de crear una red social.",
+        ""
       ],
       [
-        "Reservaría más tiempo para aprender y descansar.",
-        "Я бы выделил(а) больше времени на учёбу и отдых."
+        "Dice que tiene miedo de equivocarse.",
+        ""
       ],
       [
-        "¿Y qué pasaría con tus obligaciones?",
-        "А что было бы с твоими обязанностями?"
+        "Es normal. Podría fijarse un periodo de prueba y revisar cómo se siente después.",
+        ""
       ],
       [
-        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
-        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+        "¿Y si no consigue adaptarse?",
+        ""
       ],
       [
-        "¿Lo probarías aunque no fuera fácil?",
-        "Ты бы попробовал(а), даже если это непросто?"
+        "Tendría que valorar otras alternativas; cambiar de opinión no significa fracasar.",
+        ""
       ],
       [
-        "Sí, empezaría con un cambio pequeño.",
-        "Да, начал(а) бы с небольшого изменения."
+        "Me gusta ese enfoque. Le permite decidir sin sentirse obligada.",
+        ""
+      ],
+      [
+        "Exacto. Un buen consejo ayuda a pensar, no decide por la otra persona.",
+        ""
       ]
     ]
   ],
