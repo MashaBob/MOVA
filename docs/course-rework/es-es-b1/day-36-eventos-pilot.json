@@ -58,98 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Cuándo nos vemos en el festival?",
-        null
-      ],
-      [
-        "Cuando lleguéis, mandadme un mensaje.",
-        null
-      ],
-      [
-        "¿Y si se aplaza?",
-        null
-      ],
-      [
-        "En cuanto publiquen la nueva fecha, os aviso.",
-        null
-      ]
-    ],
-    [
-      [
         "¿A qué hora empieza el festival?",
-        "Во сколько начинается фестиваль?"
+        ""
       ],
       [
-        "La primera actuación está prevista para las siete.",
-        "Первое выступление запланировано на семь."
+        "La primera actuación está prevista para las siete, aunque las puertas abren una hora antes.",
+        ""
       ],
       [
         "¿Y si llueve?",
-        "А если пойдёт дождь?"
+        ""
       ],
       [
-        "La organización publicará cualquier cambio en su página.",
-        "Организаторы опубликуют любые изменения на своём сайте."
+        "La organización publicará cualquier cambio en su página y en las redes oficiales.",
+        ""
       ],
       [
         "¿Podemos llevar comida?",
-        "Можно ли приносить еду?"
+        ""
       ],
       [
-        "Mejor comprobar las normas antes de salir.",
-        "Лучше проверить правила перед выходом."
-      ]
-    ],
-    [
+        "Mejor comprobar las normas antes de salir, porque algunos recintos no permiten entrar con bebidas.",
+        ""
+      ],
       [
         "¿Has comprado ya las entradas?",
-        "Ты уже купил(а) билеты?"
+        ""
       ],
       [
-        "Sí, pero todavía no sé si podremos llegar a tiempo.",
-        "Да, но пока не знаю, успеем ли мы."
+        "Sí, pero todavía no sé si podremos llegar a tiempo por el trabajo.",
+        ""
       ],
       [
-        "Podemos quedar cerca de la entrada principal.",
-        "Можем встретиться возле главного входа."
+        "Podemos quedar cerca de la entrada principal y entrar juntos.",
+        ""
       ],
       [
-        "Perfecto, te enviaré mi ubicación cuando llegue.",
-        "Отлично, отправлю тебе своё местоположение, когда приеду."
+        "Perfecto. Te enviaré mi ubicación cuando llegue.",
+        ""
       ],
       [
         "¿Y si hay mucha cola?",
-        "А если будет большая очередь?"
+        ""
       ],
       [
-        "Entramos juntos y preguntamos al personal.",
-        "Зайдём вместе и спросим сотрудников."
+        "Preguntamos al personal y seguimos las indicaciones para no bloquear el acceso.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué actividad te interesa más?",
-        "Какое мероприятие тебя интересует больше всего?"
+        "Me gustaría asistir al taller, pero no sé si quedan plazas.",
+        ""
       ],
       [
-        "Me gustaría asistir al taller y después escuchar música.",
-        "Мне хотелось бы посетить мастер-класс, а потом послушать музыку."
+        "En la página pone que la inscripción es gratuita, aunque hay que reservar con antelación.",
+        ""
       ],
       [
-        "¿Has reservado plaza en el taller?",
-        "Ты записался(лась) на мастер-класс?"
+        "¿Sabes cuánto dura?",
+        ""
       ],
       [
-        "Todavía no; voy a consultar si quedan plazas.",
-        "Пока нет; уточню, остались ли места."
+        "Una hora y media. Después habrá una conversación con los organizadores.",
+        ""
       ],
       [
-        "Avísame si necesitas que te ayude.",
-        "Дай знать, если понадобится помощь."
+        "¿Podemos apuntarnos los dos?",
+        ""
       ],
       [
-        "Gracias, así podremos organizar la tarde.",
-        "Спасибо, так мы сможем организовать вечер."
+        "Sí, pero cada persona tiene que completar el formulario por separado.",
+        ""
+      ],
+      [
+        "¿Y si finalmente no podemos ir?",
+        ""
+      ],
+      [
+        "Conviene cancelar la reserva para que otra persona pueda ocupar la plaza.",
+        ""
+      ],
+      [
+        "Me parece justo. ¿Llevamos algo para tomar notas?",
+        ""
+      ],
+      [
+        "Sí, aunque quizá faciliten el material al terminar.",
+        ""
+      ],
+      [
+        "Voy a revisar el correo de confirmación.",
+        ""
+      ],
+      [
+        "Buena idea. Ahí deben aparecer el horario y las condiciones de acceso.",
+        ""
+      ]
+    ],
+    [
+      [
+        "La organización ha cambiado el lugar del concierto.",
+        ""
+      ],
+      [
+        "¿Lo han anunciado oficialmente o es un mensaje que circula por el grupo?",
+        ""
+      ],
+      [
+        "Lo han publicado en su página hace unos minutos.",
+        ""
+      ],
+      [
+        "Entonces deberíamos avisar a quienes todavía no lo han visto.",
+        ""
+      ],
+      [
+        "¿Sabes si las entradas siguen siendo válidas?",
+        ""
+      ],
+      [
+        "El comunicado dice que no hace falta cambiarlas.",
+        ""
+      ],
+      [
+        "¿Cómo llegamos al nuevo recinto?",
+        ""
+      ],
+      [
+        "Podemos consultar el transporte público y calcular cuánto tardaremos.",
+        ""
+      ],
+      [
+        "¿Quedamos antes para ir juntos?",
+        ""
+      ],
+      [
+        "Sí, así evitamos que alguien se pierda o llegue tarde.",
+        ""
+      ],
+      [
+        "Voy a reenviar el aviso con la dirección actualizada.",
+        ""
+      ],
+      [
+        "Perfecto. Comprueba que el enlace sea el oficial antes de compartirlo.",
+        ""
       ]
     ]
   ],
