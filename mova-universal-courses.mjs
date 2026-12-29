@@ -318,7 +318,7 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
    if(!valid()||!results.isConnected)return;
    const state=core.renderLessonResult(summary,dayProgress(row));
    core.renderGameResults(scores,gameScores,day,games);
-   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.textContent=(names[kind]||kind);item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
+   for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.textContent=item.label;item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
    if(resume)resume.textContent=state.finished
     ?(russian?'Практиковаться снова':'Volver a practicar')
     :(russian?'К первому незавершённому заданию':'Ir a la primera actividad pendiente');
@@ -390,7 +390,7 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
     if(duplicate!==button&&duplicate.textContent.replace(/^[✓○]\s*/,'').trim()===plainLabel)duplicate.remove();
    }
    button.style.cssText='min-height:48px;white-space:normal';
-   gameMenuButtons.set(kind,{button,keys});
+   gameMenuButtons.set(kind,{button,keys,label});
   }
   const refreshMenu=()=>{
    for(const [kind,item] of gameMenuButtons){const done=item.keys.every(k=>gameScores.has(day+':game:'+kind));item.button.textContent=(names[kind]||kind);item.button.style.background=done?'#d5f5df':'#eaf8fa';item.button.style.color=done?'#125c32':'#164c60';item.button.style.borderColor=done?'#239b70':'#78c9cf';}
