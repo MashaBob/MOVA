@@ -260,23 +260,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la explicación. ¿Por qué la respuesta provocó risas?",
       "options": [
-        "En una conversación, Pablo llegó tarde y dijo que el reloj iba demasiado rápido.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "La respuesta es irónica y expresa frustración, no satisfacción",
+        "La persona está realmente encantada con el problema",
+        "La frase no tiene relación con la situación"
       ],
-      "answer": "En una conversación, Pablo llegó tarde y dijo que el reloj iba demasiado rápido."
+      "answer": "La respuesta es irónica y expresa frustración, no satisfacción",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una clase de español, la profesora propuso analizar varios ejemplos de humor para entender por qué una frase puede provocar risa en una situación y resultar confusa en otra. Primero presentó un diálogo en el que una persona decía que tenía muchísimo trabajo y su compañero respondía: «Pues qué suerte, así no te aburres». La clase observó que la respuesta no debía interpretarse literalmente: el compañero utilizaba ironía para señalar que tener demasiadas tareas no era precisamente una ventaja. Después escucharon un chiste basado en una palabra con dos significados. Algunos estudiantes lo entendieron enseguida, mientras que otros necesitaron conocer el contexto cultural. La profesora explicó que el humor depende a menudo de la sorpresa, la exageración, el doble sentido y las expectativas del público. También advirtió que una broma puede resultar ofensiva si se basa en estereotipos o se dirige a una persona que no se siente cómoda con ese tema. Un estudiante preguntó cómo saber si alguien está siendo irónico. La respuesta fue que conviene observar el tono, la situación y la relación entre quienes hablan, aunque no siempre sea posible estar seguro. En ese caso, se puede pedir una aclaración sin dramatizar: «¿Lo dices en serio o estás bromeando?». Durante la actividad final, los grupos inventaron pequeñas situaciones cómicas y explicaron dónde estaba el contraste inesperado. La profesora valoró especialmente las bromas que no necesitaban ridiculizar a nadie. La sesión terminó con una conclusión sencilla: comprender el humor no consiste solo en traducir palabras, sino en reconocer intenciones, referencias y matices. Si una broma no se entiende, preguntar por el sentido puede ser una forma natural de seguir participando en la conversación."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «chiste»?",
+      "prompt": "Escucha la conversación de oficina. ¿Qué conclusión sacó el equipo sobre el humor?",
       "options": [
-        "шутка",
-        "ирония",
-        "юмор"
+        "El humor puede aliviar la tensión, pero también causar malentendidos",
+        "Las bromas siempre se entienden igual en cualquier contexto",
+        "La intención elimina cualquier efecto de una broma"
       ],
-      "answer": "шутка"
+      "answer": "El humor puede aliviar la tensión, pero también causar malentendidos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una oficina, el equipo preparaba una presentación para una reunión importante cuando el proyector dejó de funcionar. Después de varios intentos, alguien comentó: «Fantástico, justo lo que necesitábamos». La frase provocó algunas risas porque todos entendieron que no estaba expresando satisfacción, sino frustración de manera irónica. Sin embargo, una compañera nueva pensó que hablaba en serio y empezó a buscar otro cable. Cuando se dio cuenta del malentendido, el grupo explicó que el tono y la situación cambiaban el significado de las palabras. Más tarde, durante la pausa, hablaron de otras expresiones que podían interpretarse de varias maneras. Un compañero contó que una vez había dicho «menudo genio» para felicitar a un amigo, pero este creyó que se estaba burlando de él porque acababa de cometer un error. Otra persona señaló que la ironía funciona mejor cuando existe confianza y cuando ambas partes comparten suficiente contexto. También comentaron que no todas las culturas utilizan las bromas del mismo modo y que, en una conversación profesional, conviene tener cuidado con los dobles sentidos. La responsable de la reunión propuso que, si alguien no entendía una expresión, pudiera preguntar sin sentirse incómodo. Después resolvieron el problema técnico y continuaron la presentación. Al final, uno de los participantes dijo que la avería había servido para recordar que el humor puede aliviar la tensión, pero también crear confusión. El grupo estuvo de acuerdo en que una broma no deja de tener consecuencias solo porque quien la hace no tenga mala intención. Para comunicarse bien, es útil prestar atención a la reacción de los demás, aclarar el sentido cuando sea necesario y elegir un tipo de humor que no excluya ni humille a nadie."
+      }
     },
     {
       "kind": "write",
