@@ -281,3 +281,20 @@ Se añadió `tests/es-es-b1-course-map.test.mjs` para comprobar que la navegaci�
 
 **Límite importante:** el mapa y la prueba ya están en la rama de trabajo, pero todavía no están conectados al componente de navegación de alumnos. No se cambia la navegación del curso publicado ni se escribe en producción. El siguiente paso técnico es crear una vista previa de módulos que lea este mapa y abra el registro interno correspondiente, y después comprobar restauración de progreso y navegación móvil.
 
+
+
+## Ampliación de diálogos: días 11–60 (29 de diciembre de 2026)
+
+Se sustituyeron los intercambios breves de los días 11–60 por tres diálogos más desarrollados en cada lección, con doce intervenciones por diálogo (36 intervenciones por lección). Los temas siguen el objetivo comunicativo y la progresión gramatical de cada unidad: vivienda, vecindario, empleo, universidad, viajes, salud, consumo, relaciones, pensamiento crítico, tecnología, cultura, trámites y tareas DELE.
+
+Se conserva la estructura de pares ES–RU en el contenido de diálogo. Los diálogos incluyen seguimiento, aclaraciones, justificación de opiniones, negociación, resolución de problemas y cambios de registro. En el bloque de España se mantiene el uso peninsular y las formas de vosotros cuando corresponde.
+
+Se añadió `tests/es-es-b1-dialogue-depth.test.mjs`, que comprueba en los días 11–60 tres diálogos de doce turnos por lección y la presencia de texto español en cada intervención. Esta prueba es estructural: no sustituye una revisión lingüística humana ni una comprobación visual del diálogo en el navegador.
+
+**Estado de diálogo:** días 11–60 cumplen el nuevo estándar 3 × 12. Los días 01–10 ya contienen tres diálogos desarrollados, pero su longitud varía; quedan para una revisión de uniformidad y calidad, sin recortar contenido útil.
+
+## Audio español: arquitectura encontrada y siguiente verificación
+
+El repositorio contiene `mova-tts.js` y `mova-spanish-audio.mjs`. El primero solicita audio al endpoint autenticado `mova-tts` y puede reproducir un MP3 generado por el servicio; si el endpoint no está disponible para una lengua no rusa, el código actual contempla una alternativa de síntesis del navegador. `mova-spanish-audio.mjs` solicita español con locale `es-MX`, por lo que no debe reutilizarse sin revisar la selección de voz y locale para este curso de España.
+
+No se ha generado ni conectado todavía un paquete de MP3 específico para los 60 diálogos B1. Próximos pasos: verificar qué locales/voices admite el endpoint, seleccionar una voz de español peninsular, generar los audios en un lote controlado, revisar pronunciación y velocidad, y enlazarlos a los estímulos de escucha sin cambiar los identificadores de ejercicios. Hasta completar esas pruebas, no se debe presentar el audio existente como ya validado para España.
