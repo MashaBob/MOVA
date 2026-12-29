@@ -260,23 +260,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "¿Cuál es la idea principal del texto?",
+      "prompt": "Escucha el testimonio de Marta. ¿Qué criterio fue decisivo para elegir la cuenta?",
       "options": [
-        "Se presenta una situación relacionada con banco",
-        "Se describe una receta tradicional",
-        "Se narra una competición deportiva"
+        "Poder comparar por escrito las condiciones y los costes reales",
+        "Contratar la primera cuenta anunciada como gratuita",
+        "Elegir la aplicación con más funciones visuales"
       ],
-      "answer": "Se presenta una situación relacionada con banco"
+      "answer": "Poder comparar por escrito las condiciones y los costes reales",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Marta empezó a buscar una cuenta bancaria para recibir su sueldo, pensaba que lo único importante era que no tuviera una comisión mensual. Había visto varios anuncios que destacaban esa ventaja y estuvo a punto de contratar la primera opción que encontró. Sin embargo, antes de aceptar, decidió pedir una cita en una oficina para entender las condiciones. La empleada le explicó que una cuenta puede no tener cuota de mantenimiento y, aun así, aplicar tarifas a determinadas operaciones. Por ejemplo, algunas transferencias internacionales tienen un coste, y ciertas tarjetas solo son gratuitas si se cumplen unos requisitos. Marta preguntó también si era obligatorio domiciliar la nómina y si existía un saldo mínimo. La respuesta dependía del tipo de cuenta y de la oferta vigente. En lugar de quedarse con una explicación general, pidió que le entregaran la información por escrito para poder compararla con la de otras entidades. En casa preparó una tabla con varios criterios: mantenimiento, transferencias, retirada de efectivo, tarjeta, atención al cliente y condiciones para cancelar el contrato. Se dio cuenta de que una cuenta aparentemente gratuita podía resultar más cara si utilizaba con frecuencia servicios que no estaban incluidos. También valoró la facilidad para consultar los movimientos desde el móvil, aunque no quiso basar toda su decisión en una aplicación atractiva. Le interesaba saber qué ocurriría si perdía la tarjeta o detectaba un cargo que no reconocía. Finalmente, eligió una cuenta cuyas condiciones entendía y guardó el documento informativo. No tomó la decisión más rápida, sino la que podía justificar con datos. Su experiencia le confirmó que, cuando se trata de dinero, preguntar antes de firmar evita malentendidos y permite comparar ofertas con criterio."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "prompt": "Escucha la llamada sobre un cargo no reconocido. ¿Qué recomendación recibió el cliente mientras se investigaba la operación?",
       "options": [
-        "Querría saber también si es obligatorio domiciliar la nómina.",
-        "No me interesa. Adiós.",
-        "Eso no tiene sentido."
+        "Bloquear temporalmente la tarjeta y conservar la referencia de la incidencia",
+        "Compartir sus códigos de seguridad con la persona que llamó",
+        "Cancelar inmediatamente la cuenta y abrir otra"
       ],
-      "answer": "Querría saber también si es obligatorio domiciliar la nómina."
+      "answer": "Bloquear temporalmente la tarjeta y conservar la referencia de la incidencia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un cliente llamó al banco después de descubrir un movimiento de treinta y ocho euros que no recordaba haber realizado. Al principio estaba convencido de que se trataba de un error, pero la persona que le atendió le pidió que comprobara la fecha, el concepto y si alguien autorizado había utilizado la tarjeta. El cliente explicó que había pagado varias compras por internet durante la semana, aunque ninguna coincidía con aquel importe. La empleada no le aseguró inmediatamente que el banco devolvería el dinero. Le indicó que primero debían revisar la operación y abrir una incidencia. También le recomendó bloquear temporalmente la tarjeta desde la aplicación mientras se investigaba el cargo. El cliente preguntó si eso impediría recibir una transferencia pendiente. Le aclararon que el bloqueo de la tarjeta no afectaba a los ingresos en la cuenta, pero sí podía impedir nuevos pagos con ese medio. Antes de terminar la llamada, la empleada resumió los pasos: confirmar los datos, presentar la reclamación, conservar el número de referencia y revisar los mensajes del banco. El cliente agradeció que le explicaran el procedimiento con calma, porque hasta entonces no sabía qué información debía aportar. Dos días después recibió una notificación en la que se confirmaba que la operación estaba siendo revisada. Aunque todavía no tenía una resolución, sabía cómo consultar el estado de la incidencia y qué plazo orientativo debía esperar. La experiencia le hizo comprender que una reclamación eficaz necesita datos concretos y una comunicación clara. También aprendió que conviene revisar los movimientos con regularidad, activar avisos y no compartir códigos de seguridad por teléfono o mensajería. Si alguien solicita esos datos de forma inesperada, lo prudente es interrumpir el contacto y llamar al número oficial de la entidad."
+      }
     },
     {
       "kind": "write",
