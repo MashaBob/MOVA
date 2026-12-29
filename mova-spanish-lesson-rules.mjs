@@ -13,3 +13,15 @@ export const counts = [
 export const count = (d) => counts[d - 1];
 export const rounds = (d) => (d === 30 ? 1 : 6);
 export const taskKey = spanishTaskIdentity;
+
+// Keep lesson rendering resilient when database content has incomplete grammar_details.
+export function normalizeGrammarRules(supplied, fallback) {
+  const defaults = Array.isArray(fallback) ? fallback : [];
+  const values = Array.isArray(supplied) ? supplied : [];
+  return Array.from({ length: 5 }, (_, index) => {
+    const value = values[index];
+    if (typeof value === "string" && value.trim()) return value;
+    const safeDefault = defaults[index];
+    return typeof safeDefault === "string" ? safeDefault : "";
+  });
+}
