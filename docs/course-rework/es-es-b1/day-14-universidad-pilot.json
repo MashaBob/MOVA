@@ -1,0 +1,238 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 14,
+  "title": "Universidad",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de estudios, proyectos y plazos, describiendo procesos que continúan en el presente.",
+  "goals": [
+    "Explicar cuánto tiempo llevas estudiando algo.",
+    "Usar llevar + periodo + gerundio y desde hace.",
+    "Organizar un proyecto académico y negociar responsabilidades."
+  ],
+  "grammar": "Llevar + periodo + gerundio expresa duración: Llevo dos años estudiando. Equivale a Estudio desde hace dos años. Para acciones terminadas: Estudié durante dos años. Para plazo límite: entregar antes del viernes / para el viernes. Contraste: llevo preparando (proceso en curso) vs he preparado (resultado).",
+  "vocabulary": [
+    [
+      "asignatura",
+      "предмет"
+    ],
+    [
+      "matrícula",
+      "зачисление"
+    ],
+    [
+      "apuntes",
+      "конспекты"
+    ],
+    [
+      "beca",
+      "стипендия"
+    ],
+    [
+      "aprobar",
+      "сдать экзамен"
+    ],
+    [
+      "suspender",
+      "провалить экзамен"
+    ],
+    [
+      "entregar un trabajo",
+      "сдать работу"
+    ],
+    [
+      "plazo",
+      "срок"
+    ],
+    [
+      "grado",
+      "бакалавриат"
+    ],
+    [
+      "compañero de grupo",
+      "одногруппник"
+    ],
+    [
+      "convocatoria",
+      "экзаменационная сессия"
+    ],
+    [
+      "temario",
+      "программа курса"
+    ],
+    [
+      "docente",
+      "преподаватель"
+    ],
+    [
+      "investigar",
+      "исследовать"
+    ],
+    [
+      "graduarse",
+      "окончить университет"
+    ]
+  ],
+  "reading": "Llevo dos años estudiando ingeniería. Este trimestre estoy preparando un trabajo en grupo y me cuesta organizar el tiempo. Una compañera lleva investigando el tema desde septiembre, mientras que yo me he encargado de buscar bibliografía. Tenemos que entregar el proyecto antes del viernes y todavía nos queda revisar las conclusiones.",
+  "dialogues": [
+    [
+      [
+        "¿Cuánto llevas estudiando ingeniería?",
+        "Как давно ты изучаешь инженерное дело?"
+      ],
+      [
+        "Llevo dos años, y este trimestre estoy preparando un proyecto importante.",
+        "Уже два года, а в этом семестре готовлю важный проект."
+      ],
+      [
+        "¿Habéis repartido las tareas?",
+        "Вы распределили задачи?"
+      ],
+      [
+        "Sí. Mi compañera ha investigado el tema y yo he buscado bibliografía.",
+        "Да. Моя одногруппница исследовала тему, а я искал(а) литературу."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Explica qué estás estudiando, cuánto tiempo llevas y qué proyecto tienes entre manos.",
+    "instructions": "Conversa sobre estudios y proyectos. Pregunta por duración, reparto de tareas, plazos y dificultades. Contrasta llevar + gerundio, desde hace y perfecto. Usa español peninsular y correcciones breves en ruso."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Llevo",
+        "dos",
+        "años",
+        "estudiando",
+        "ingeniería"
+      ],
+      "answer": "Llevo dos años estudiando ingeniería",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Llevo dos años estudiando ingeniería."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Este",
+        "trimestre",
+        "estoy",
+        "preparando",
+        "un",
+        "trabajo",
+        "en",
+        "grupo"
+      ],
+      "answer": "Este trimestre estoy preparando un trabajo en grupo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Este trimestre estoy preparando un trabajo en grupo."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Mi",
+        "compañera",
+        "lleva",
+        "investigando",
+        "el",
+        "tema",
+        "desde",
+        "septiembre"
+      ],
+      "answer": "Mi compañera lleva investigando el tema desde septiembre",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mi compañera lleva investigando el tema desde septiembre."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ tres meses preparando el examen.",
+      "options": [
+        "Llevo",
+        "Desde hace",
+        "Hace"
+      ],
+      "answer": "Llevo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Estudio en esta universidad ___ 2023.",
+      "options": [
+        "desde",
+        "llevo",
+        "hace"
+      ],
+      "answer": "desde"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nLlevo dos años estudiando ingeniería. Este trimestre estoy preparando un trabajo en grupo y me cuesta organizar el tiempo. Una compañera lleva investigando el tema desde septiembre, mientras que yo me he encargado de buscar bibliografía. Tenemos que entregar el proyecto antes del viernes y todavía nos queda revisar las conclusiones.\n¿Qué tarea tiene pendiente el grupo?",
+      "options": [
+        "Revisar las conclusiones",
+        "Buscar una universidad",
+        "Elegir el tema",
+        "Matricularse"
+      ],
+      "answer": "Revisar las conclusiones"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Tenemos",
+        "que",
+        "entregar",
+        "el",
+        "proyecto",
+        "antes",
+        "del",
+        "viernes"
+      ],
+      "answer": "Tenemos que entregar el proyecto antes del viernes",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Tenemos que entregar el proyecto antes del viernes."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje a tu grupo de estudio: explica qué llevas haciendo, qué has terminado y qué falta antes de la fecha límite.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Organiza con NIKA un proyecto académico en grupo. Reparte tareas, fija plazos y resuelve un desacuerdo. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
