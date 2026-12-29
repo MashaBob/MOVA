@@ -1,0 +1,206 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 17,
+  "title": "Predicciones y probabilidad",
+  "format": "mova-universal-v1",
+  "purpose": "Formular hipótesis sobre el presente y el futuro y graduar el grado de certeza.",
+  "goals": [
+    "Usar futuro de probabilidad para hacer conjeturas sobre el presente.",
+    "Distinguir quizá, a lo mejor, seguramente y probablemente.",
+    "Explicar qué indicios apoyan una hipótesis."
+  ],
+  "grammar": "El futuro simple puede expresar probabilidad sobre el presente: Estará en casa = probablemente está en casa. El futuro compuesto puede expresar una hipótesis sobre algo ya ocurrido: Se habrá olvidado = quizá se ha olvidado. Para hipótesis también usamos quizá(s), tal vez y probablemente; con quizá/tal vez puede aparecer indicativo o subjuntivo según el grado de certeza y la intención. A lo mejor y lo mismo suelen ir con indicativo. No confundas una conjetura con una predicción segura.",
+  "vocabulary": [
+    [
+      "indicio",
+      "признак, улика"
+    ],
+    [
+      "deducir",
+      "делать вывод"
+    ],
+    [
+      "tener pinta de",
+      "похоже на"
+    ],
+    [
+      "dar por hecho",
+      "считать само собой разумеющимся"
+    ],
+    [
+      "descartar",
+      "исключать"
+    ],
+    [
+      "encajar",
+      "соответствовать"
+    ],
+    [
+      "probablemente",
+      "вероятно"
+    ],
+    [
+      "a lo mejor",
+      "может быть"
+    ],
+    [
+      "estar al tanto",
+      "быть в курсе"
+    ],
+    [
+      "no cuadrar",
+      "не сходиться"
+    ],
+    [
+      "suponer",
+      "предполагать"
+    ],
+    [
+      "sacar una conclusión",
+      "сделать вывод"
+    ]
+  ],
+  "reading": "Son casi las nueve y Pablo no ha llegado a la reunión. Su móvil está apagado y nadie sabe dónde está. A lo mejor ha perdido el autobús, aunque también puede que se haya quedado sin batería. Su compañera piensa que estará terminando una llamada con un cliente. Como había confirmado la cita esta mañana, no parece que se haya olvidado. El equipo decide esperar diez minutos antes de cambiar el orden de la presentación.",
+  "dialogues": [
+    [
+      [
+        "Pablo no contesta. ¿Qué le habrá pasado?",
+        "Пабло не отвечает. Что могло случиться?"
+      ],
+      [
+        "Estará hablando con el cliente; dijo que tenía una llamada.",
+        "Наверное, он разговаривает с клиентом: он говорил, что у него звонок."
+      ],
+      [
+        "¿Y si ha perdido el autobús?",
+        "А если он опоздал на автобус?"
+      ],
+      [
+        "Puede ser. Esperaremos un poco y, si no llega, empezaremos.",
+        "Возможно. Немного подождём, а если не придёт, начнём."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "NIKA presenta tres situaciones incompletas. Formula dos hipótesis para cada una, ordénalas de más a menos probable y explica los indicios. Incluye futuro de probabilidad y quizá/tal vez.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la hipótesis.",
+      "words": [
+        "Estará",
+        "terminando",
+        "una",
+        "reunión",
+        "con",
+        "el",
+        "cliente"
+      ],
+      "answer": "Estará terminando una reunión con el cliente",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Estará terminando una reunión con el cliente."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Se",
+        "habrá",
+        "quedado",
+        "sin",
+        "batería"
+      ],
+      "answer": "Se habrá quedado sin batería",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Se habrá quedado sin batería."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "No abre la puerta. ___ no está en casa.",
+      "options": [
+        "A lo mejor",
+        "A lo mejor esté",
+        "A lo mejor estará"
+      ],
+      "answer": "A lo mejor"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «Serán las diez» en este contexto?",
+      "options": [
+        "Probablemente son las diez.",
+        "Serán las diez mañana.",
+        "Las diez son una obligación."
+      ],
+      "answer": "Probablemente son las diez."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Ha visto el mensaje, pero no responde. ¿Qué hipótesis expresa anterioridad?",
+      "options": [
+        "Se habrá quedado sin tiempo.",
+        "Se quedará sin tiempo mañana.",
+        "Se queda sin tiempo todos los días."
+      ],
+      "answer": "Se habrá quedado sin tiempo."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresión suele construirse con indicativo?",
+      "options": [
+        "A lo mejor",
+        "Es posible que",
+        "Puede que"
+      ],
+      "answer": "A lo mejor"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje breve con tres hipótesis sobre por qué se ha cancelado una reunión. Señala qué indicio apoya cada una y cuál te parece más probable.",
+      "answer": "Respuesta libre: valorar hipótesis, evidencias y marcadores de probabilidad."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Resuelve con NIKA un pequeño misterio cotidiano a partir de pistas. Propón explicaciones, descarta una y justifica tu conclusión. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar inferencia, matización y coherencia."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: Puede que Marta ___ el tren; todavía no ha llegado.",
+      "options": [
+        "haya perdido",
+        "ha perdido",
+        "perderá"
+      ],
+      "answer": "haya perdido"
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
+  ]
+}
