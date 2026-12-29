@@ -1,0 +1,199 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 32,
+  "title": "Debate",
+  "format": "mova-universal-v1",
+  "purpose": "Organizar argumentos y contraargumentos.",
+  "goals": [
+    "Organizar argumentos y contraargumentos.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Por un lado / por otro lado ordenan argumentos; sin embargo introduce contraste. Estoy de acuerdo hasta cierto punto; aun así; en cambio.",
+  "vocabulary": [
+    [
+      "argumento",
+      "аргумент"
+    ],
+    [
+      "discrepar",
+      "не соглашаться"
+    ],
+    [
+      "defender",
+      "защищать"
+    ],
+    [
+      "matizar",
+      "уточнять"
+    ],
+    [
+      "conclusión",
+      "вывод"
+    ],
+    [
+      "objeción",
+      "возражение"
+    ],
+    [
+      "refutar",
+      "опровергать"
+    ],
+    [
+      "fundamento",
+      "основание"
+    ],
+    [
+      "razonamiento",
+      "рассуждение"
+    ],
+    [
+      "convencer",
+      "убеждать"
+    ]
+  ],
+  "reading": "En una reunión sobre el teletrabajo, Laura defendió que trabajar desde casa ahorra desplazamientos y facilita la conciliación. Marcos señaló que algunas tareas requieren coordinación presencial. Ambos reconocieron que no existe una solución válida para todos los puestos. Finalmente propusieron combinar jornadas remotas con encuentros de equipo previamente organizados.",
+  "dialogues": [
+    [
+      [
+        "¿Defiendes el teletrabajo todos los días?",
+        null
+      ],
+      [
+        "No del todo. Por un lado ahorra tiempo; por otro, puede aislar.",
+        null
+      ],
+      [
+        "¿Qué solución propones?",
+        null
+      ],
+      [
+        "Un modelo híbrido, siempre que las tareas lo permitan.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Debate». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Defiendes",
+        "el",
+        "teletrabajo",
+        "todos",
+        "los",
+        "días"
+      ],
+      "answer": "Defiendes el teletrabajo todos los días",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Defiendes el teletrabajo todos los días?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "No",
+        "del",
+        "todo",
+        "Por",
+        "un",
+        "lado",
+        "ahorra",
+        "tiempo;",
+        "por",
+        "otro",
+        "puede",
+        "aislar"
+      ],
+      "answer": "No del todo Por un lado ahorra tiempo; por otro puede aislar",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No del todo. Por un lado ahorra tiempo; por otro, puede aislar."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Organizar argumentos y contraargumentos»?",
+      "options": [
+        "Por un lado / por otro lado ordenan argumentos; sin embargo introduce contraste",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Por un lado / por otro lado ordenan argumentos; sin embargo introduce contraste"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con debate",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con debate"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Un modelo híbrido, siempre que las tareas lo permitan.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Un modelo híbrido, siempre que las tareas lo permitan."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Debate». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Debate». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «аргумент»?",
+      "options": [
+        "argumento",
+        "discrepar",
+        "defender"
+      ],
+      "answer": "argumento"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
