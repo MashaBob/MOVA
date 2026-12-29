@@ -210,3 +210,17 @@ Se sustituye el objetivo anterior de nueve ejercicios breves por un estándar de
 El borrador del día 1 se amplió con tres diálogos bilingües de mayor desarrollo y seis preguntas de comprensión vinculadas a dos textos de escucha originales (247 y 222 palabras en esta primera versión). El día 1 queda en 15 ejercicios. Esta ampliación es el primer ejemplo de trabajo, no la finalización del resto de las 60 lecciones. Los textos de escucha deben ampliarse y revisarse hasta el rango objetivo antes de dar por aprobado el contenido.
 
 Todo sigue en la rama de preview. No se ha modificado la base de datos de producción ni el progreso de estudiantes.
+
+
+## Ampliación aplicada: días 01–05 (29 de diciembre de 2026)
+
+Se ampliaron los borradores de los días 1–5 en la rama de preview:
+- Día 1: tres diálogos extensos y seis tareas de comprensión añadidas; total 15 ejercicios.
+- Día 2: tres diálogos extensos y dos textos de escucha con preguntas de comprensión; total 15 ejercicios.
+- Día 3: tres diálogos extensos sobre rutinas, convivencia y cambio de hábitos; dos testimonios de escucha y tareas de comprensión/producción; total 15 ejercicios.
+- Día 4: tres diálogos extensos sobre recuerdos y diferencias de infancia; dos relatos de escucha; total 15 ejercicios.
+- Día 5: tres diálogos extensos sobre viajes e imprevistos; dos relatos de escucha; total 15 ejercicios.
+
+Los textos de escucha de los días 2–5 están actualmente entre 192 y 221 palabras; el día 1 entre 222 y 247 palabras. Por tanto, son una primera ampliación sustancial, pero todavía deben crecer hasta el objetivo de 250–400 palabras por texto y pasar revisión lingüística y funcional. No se presenta esta fase como terminada.
+
+Estado de trabajo: días 01–05 actualizados; días 06–60 pendientes de esta ampliación. No se han modificado datos de producción ni el progreso de estudiantes.
