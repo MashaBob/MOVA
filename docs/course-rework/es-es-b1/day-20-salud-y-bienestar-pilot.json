@@ -81,6 +81,84 @@
         "¿Podría explicarme cuándo debo volver?",
         "Не могли бы вы объяснить, когда мне нужно прийти снова?"
       ]
+    ],
+    [
+      [
+        "¿Qué te gustaría conseguir este año?",
+        "Чего ты хотел(а) бы добиться в этом году?"
+      ],
+      [
+        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
+        "Хочу продвинуть личный проект и лучше его организовать."
+      ],
+      [
+        "¿Ya has pensado cómo empezar?",
+        "Ты уже думал(а), с чего начать?"
+      ],
+      [
+        "Sí, voy a dividirlo en etapas y revisar los plazos.",
+        "Да, разделю его на этапы и буду проверять сроки."
+      ],
+      [
+        "¿Y si surge un imprevisto?",
+        "А если возникнет непредвиденная ситуация?"
+      ],
+      [
+        "Tendré una alternativa y ajustaré el plan.",
+        "У меня будет запасной вариант, и я скорректирую план."
+      ]
+    ],
+    [
+      [
+        "¿Crees que cambiará la situación el próximo año?",
+        "Думаешь, ситуация изменится в следующем году?"
+      ],
+      [
+        "Es posible, aunque todavía faltan datos.",
+        "Возможно, хотя пока не хватает данных."
+      ],
+      [
+        "¿Qué podría ocurrir?",
+        "Что может произойти?"
+      ],
+      [
+        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
+        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+      ],
+      [
+        "Entonces no podemos darlo por seguro.",
+        "Значит, нельзя считать это гарантированным."
+      ],
+      [
+        "Exacto; conviene prepararse para más de un escenario.",
+        "Именно, стоит подготовиться к нескольким сценариям."
+      ]
+    ],
+    [
+      [
+        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
+        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+      ],
+      [
+        "Reservaría más tiempo para aprender y descansar.",
+        "Я бы выделил(а) больше времени на учёбу и отдых."
+      ],
+      [
+        "¿Y qué pasaría con tus obligaciones?",
+        "А что было бы с твоими обязанностями?"
+      ],
+      [
+        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
+        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+      ],
+      [
+        "¿Lo probarías aunque no fuera fácil?",
+        "Ты бы попробовал(а), даже если это непросто?"
+      ],
+      [
+        "Sí, empezaría con un cambio pequeño.",
+        "Да, начал(а) бы с небольшого изменения."
+      ]
     ]
   ],
   "nika": {
@@ -180,6 +258,70 @@
         "te lo"
       ],
       "answer": "lo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué ayudó a tomar una decisión?",
+      "options": [
+        "Analizar las opciones y establecer prioridades",
+        "Actuar sin revisar la información",
+        "Ignorar las necesidades del grupo"
+      ],
+      "answer": "Analizar las opciones y establecer prioridades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una empresa de diseño, varias personas empezaron a comentar que terminaban la jornada con la sensación de no haber descansado. No era un problema exclusivo de quienes tenían más tareas: incluso algunos trabajadores con horarios flexibles revisaban mensajes durante la noche y respondían a cualquier petición inmediatamente. La responsable de equipo decidió organizar una conversación sobre hábitos de bienestar. Antes de proponer cambios, preguntó qué situaciones generaban más cansancio. Unos mencionaron las reuniones demasiado largas; otros, la dificultad para concentrarse cuando recibían notificaciones constantes. También hubo quien explicó que no se atrevía a pedir una pausa porque pensaba que parecía poco comprometido. El equipo acordó probar varias medidas durante un mes. Las reuniones tendrían una duración definida y un objetivo claro; los mensajes no urgentes se responderían dentro del horario laboral y cada persona podría reservar bloques de concentración. Además, se animó a los trabajadores a levantarse, caminar un poco y hacer pausas breves. Nadie prometió que estas medidas resolverían todos los problemas, porque el bienestar depende de muchos factores y cada persona tiene necesidades distintas. Sin embargo, al cabo de unas semanas, varios participantes dijeron que podían organizar mejor su trabajo y desconectar con más facilidad. La empresa también observó que algunas tareas se completaban con menos interrupciones. La responsable recordó que cuidar la salud no consiste únicamente en adoptar hábitos individuales: las condiciones de trabajo, la comunicación y el apoyo del equipo también importan. El grupo decidió revisar las medidas cada trimestre y mantener las que resultaran útiles. La experiencia demostró que los cambios pequeños pueden tener un efecto positivo cuando se acuerdan de manera realista y se respetan."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud se considera importante en el primer audio?",
+      "options": [
+        "Adaptar el plan según las circunstancias",
+        "Mantener cualquier plan aunque no funcione",
+        "Evitar escuchar otras opiniones"
+      ],
+      "answer": "Adaptar el plan según las circunstancias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una empresa de diseño, varias personas empezaron a comentar que terminaban la jornada con la sensación de no haber descansado. No era un problema exclusivo de quienes tenían más tareas: incluso algunos trabajadores con horarios flexibles revisaban mensajes durante la noche y respondían a cualquier petición inmediatamente. La responsable de equipo decidió organizar una conversación sobre hábitos de bienestar. Antes de proponer cambios, preguntó qué situaciones generaban más cansancio. Unos mencionaron las reuniones demasiado largas; otros, la dificultad para concentrarse cuando recibían notificaciones constantes. También hubo quien explicó que no se atrevía a pedir una pausa porque pensaba que parecía poco comprometido. El equipo acordó probar varias medidas durante un mes. Las reuniones tendrían una duración definida y un objetivo claro; los mensajes no urgentes se responderían dentro del horario laboral y cada persona podría reservar bloques de concentración. Además, se animó a los trabajadores a levantarse, caminar un poco y hacer pausas breves. Nadie prometió que estas medidas resolverían todos los problemas, porque el bienestar depende de muchos factores y cada persona tiene necesidades distintas. Sin embargo, al cabo de unas semanas, varios participantes dijeron que podían organizar mejor su trabajo y desconectar con más facilidad. La empresa también observó que algunas tareas se completaban con menos interrupciones. La responsable recordó que cuidar la salud no consiste únicamente en adoptar hábitos individuales: las condiciones de trabajo, la comunicación y el apoyo del equipo también importan. El grupo decidió revisar las medidas cada trimestre y mantener las que resultaran útiles. La experiencia demostró que los cambios pequeños pueden tener un efecto positivo cuando se acuerdan de manera realista y se respetan."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué dificultad se describe?",
+      "options": [
+        "La necesidad de organizarse y revisar distintas posibilidades",
+        "La falta absoluta de objetivos",
+        "La ausencia de cualquier alternativa"
+      ],
+      "answer": "La necesidad de organizarse y revisar distintas posibilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante años, Roberto pensó que para sentirse mejor tenía que cambiar todos sus hábitos al mismo tiempo. Cada enero preparaba una lista enorme: hacer deporte todos los días, cocinar siempre en casa, leer por la noche y dejar de mirar el teléfono. Durante la primera semana cumplía casi todos sus objetivos, pero pronto el trabajo y otras responsabilidades alteraban sus planes. Cuando no conseguía seguir la lista, se frustraba y abandonaba por completo. Un día habló con una amiga que estudiaba psicología de la salud. Ella le sugirió que eligiera una sola conducta y la relacionara con una actividad que ya formara parte de su rutina. Roberto decidió caminar veinte minutos después de comer tres veces por semana. No buscó resultados inmediatos ni comparó su progreso con el de otras personas. Al cabo de un mes, notó que la caminata le ayudaba a despejarse y empezó a disfrutarla. Después añadió otra pequeña costumbre: preparar la ropa y la mochila la noche anterior para reducir las prisas de la mañana. También empezó a dejar el móvil fuera de la habitación durante los últimos minutos del día. Cuando una semana no podía cumplir el plan, no intentaba compensarlo con una sesión agotadora; simplemente retomaba la rutina cuando le resultaba posible. Roberto comprendió que el bienestar no depende de una fórmula perfecta y que las recomendaciones deben adaptarse a cada situación. Si una persona tiene síntomas persistentes o necesita orientación específica, es importante consultar a profesionales cualificados. En su caso, los cambios graduales le permitieron construir hábitos sostenibles sin convertir el cuidado personal en otra fuente de presión. Ahora prefiere mantener dos o tres acciones realistas antes que prometerse una transformación completa que no puede sostener."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión presenta el segundo audio?",
+      "options": [
+        "Los cambios realistas requieren revisar los resultados",
+        "Una única solución sirve para todo el mundo",
+        "No hace falta ajustar las decisiones"
+      ],
+      "answer": "Los cambios realistas requieren revisar los resultados",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante años, Roberto pensó que para sentirse mejor tenía que cambiar todos sus hábitos al mismo tiempo. Cada enero preparaba una lista enorme: hacer deporte todos los días, cocinar siempre en casa, leer por la noche y dejar de mirar el teléfono. Durante la primera semana cumplía casi todos sus objetivos, pero pronto el trabajo y otras responsabilidades alteraban sus planes. Cuando no conseguía seguir la lista, se frustraba y abandonaba por completo. Un día habló con una amiga que estudiaba psicología de la salud. Ella le sugirió que eligiera una sola conducta y la relacionara con una actividad que ya formara parte de su rutina. Roberto decidió caminar veinte minutos después de comer tres veces por semana. No buscó resultados inmediatos ni comparó su progreso con el de otras personas. Al cabo de un mes, notó que la caminata le ayudaba a despejarse y empezó a disfrutarla. Después añadió otra pequeña costumbre: preparar la ropa y la mochila la noche anterior para reducir las prisas de la mañana. También empezó a dejar el móvil fuera de la habitación durante los últimos minutos del día. Cuando una semana no podía cumplir el plan, no intentaba compensarlo con una sesión agotadora; simplemente retomaba la rutina cuando le resultaba posible. Roberto comprendió que el bienestar no depende de una fórmula perfecta y que las recomendaciones deben adaptarse a cada situación. Si una persona tiene síntomas persistentes o necesita orientación específica, es importante consultar a profesionales cualificados. En su caso, los cambios graduales le permitieron construir hábitos sostenibles sin convertir el cuidado personal en otra fuente de presión. Ahora prefiere mantener dos o tres acciones realistas antes que prometerse una transformación completa que no puede sostener."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre salud y bienestar. Presenta una situación, compara dos opciones y explica tu decisión o recomendación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre salud y bienestar. Explica tu opinión, incluye una hipótesis o recomendación y justifica tu respuesta."
     }
   ],
   "layout": [
@@ -195,11 +337,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
-  "implementationNotes": [
-    "Pilot content only; not approved for production import.",
-    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
-    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
-  ]
+  "implementationNotes": "Pilot content only; not approved for production import.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Validate in an isolated test course and test browser rendering, audio, scoring and persistence.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
 }
