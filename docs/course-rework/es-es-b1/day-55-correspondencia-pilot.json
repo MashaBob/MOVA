@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué incluirías en un correo para pedir información?",
-        null
+        "Buenos días. Quería solicitar información sobre el curso de preparación para el examen B1.",
+        ""
       ],
       [
-        "Explicaría el motivo y preguntaría por los horarios y el precio.",
-        null
+        "Buenos días. Por supuesto. ¿Qué aspectos le interesa conocer?",
+        ""
       ],
       [
-        "¿Cómo cerrarías el mensaje?",
-        null
+        "Me gustaría saber si todavía quedan plazas y cuál es el horario de las clases.",
+        ""
       ],
       [
-        "Le agradecería que me enviara los detalles. Atentamente, [nombre].",
-        null
+        "Hay plazas disponibles en el grupo de tarde. Las sesiones son los martes y jueves.",
+        ""
+      ],
+      [
+        "¿Podría indicarme también el precio y si el material está incluido?",
+        ""
+      ],
+      [
+        "El material digital está incluido, pero los libros impresos se pagan aparte.",
+        ""
+      ],
+      [
+        "Entiendo. ¿Sería posible recibir esa información por correo electrónico?",
+        ""
+      ],
+      [
+        "Naturalmente. ¿Me facilita una dirección de contacto?",
+        ""
+      ],
+      [
+        "Sí. También quisiera saber qué documentación debo adjuntar para formalizar la matrícula.",
+        ""
+      ],
+      [
+        "Le enviaré el formulario y la lista de documentos necesarios durante el día de hoy.",
+        ""
+      ],
+      [
+        "Muchas gracias por su atención. Quedo a la espera de su mensaje.",
+        ""
+      ],
+      [
+        "Ha sido un placer atenderle. Reciba un cordial saludo.",
+        ""
+      ]
+    ],
+    [
+      [
+        "He recibido su correo, pero no encuentro el archivo adjunto que menciona.",
+        ""
+      ],
+      [
+        "Disculpe las molestias. Es posible que olvidara incluirlo al enviar el mensaje.",
+        ""
+      ],
+      [
+        "No se preocupe. ¿Podría remitirlo de nuevo, por favor?",
+        ""
+      ],
+      [
+        "Por supuesto. Se lo enviaré en unos minutos con el asunto «Documentación solicitada».",
+        ""
+      ],
+      [
+        "¿Podría confirmar también si ha recibido mi solicitud de inscripción?",
+        ""
+      ],
+      [
+        "Sí, consta en nuestro sistema desde ayer por la tarde.",
+        ""
+      ],
+      [
+        "¿Me enviarán un acuse de recibo?",
+        ""
+      ],
+      [
+        "Sí. Recibirá una notificación automática cuando se registre toda la documentación.",
+        ""
+      ],
+      [
+        "Perfecto. ¿Debo hacer algo más por el momento?",
+        ""
+      ],
+      [
+        "De momento no. Si falta algún dato, nos pondremos en contacto con usted.",
+        ""
+      ],
+      [
+        "Le agradezco la rapidez y la aclaración.",
+        ""
+      ],
+      [
+        "No hay de qué. Quedamos a su disposición para cualquier otra consulta.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Estoy preparando un correo para solicitar un cambio de fecha en una entrevista.",
+        ""
+      ],
+      [
+        "Entonces conviene explicar el motivo sin dar demasiados detalles personales.",
+        ""
+      ],
+      [
+        "¿Debería proponer directamente otra fecha?",
+        ""
+      ],
+      [
+        "Sí. Es mejor ofrecer dos opciones y preguntar si alguna les viene bien.",
+        ""
+      ],
+      [
+        "¿Puedo empezar con «Hola»?",
+        ""
+      ],
+      [
+        "Si no conoce al destinatario, utilice «Estimado señor» o «Estimada señora».",
+        ""
+      ],
+      [
+        "¿Y cómo puedo cerrar el mensaje sin sonar demasiado distante?",
+        ""
+      ],
+      [
+        "Puede escribir «Muchas gracias por su comprensión» y terminar con «Atentamente».",
+        ""
+      ],
+      [
+        "¿Tengo que adjuntar algún documento que justifique el cambio?",
+        ""
+      ],
+      [
+        "Solo si se lo han solicitado o si resulta necesario para explicar la situación.",
+        ""
+      ],
+      [
+        "Revisaré el asunto y comprobaré que no haya errores antes de enviarlo.",
+        ""
+      ],
+      [
+        "Buena idea. Un mensaje claro y cortés facilita que le respondan con precisión.",
+        ""
       ]
     ]
   ],
