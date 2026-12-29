@@ -1,0 +1,203 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 25,
+  "title": "Amistad y relaciones",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de relaciones, límites y expectativas usando presente de subjuntivo tras valoraciones y recomendaciones.",
+  "goals": [
+    "Hablar de relaciones, límites y expectativas usando presente de subjuntivo tras valoraciones y recomendaciones.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "El presente de subjuntivo aparece tras valoraciones y expresiones de influencia: Es importante que nos escuchemos; Te pido que respetes mi decisión. Con el mismo sujeto suele usarse infinitivo: Es importante escuchar. Formas irregulares frecuentes: sea, esté, vaya, haya, sepa, dé. Distingue una opinión sobre un hecho (Sé que viene) de una valoración o deseo (Me alegra que venga).",
+  "vocabulary": [
+    [
+      "confianza",
+      "доверие"
+    ],
+    [
+      "apoyar",
+      "поддерживать"
+    ],
+    [
+      "poner límites",
+      "устанавливать границы"
+    ],
+    [
+      "malentendido",
+      "недоразумение"
+    ],
+    [
+      "reconciliarse",
+      "мириться"
+    ],
+    [
+      "escuchar activamente",
+      "активно слушать"
+    ],
+    [
+      "tener en cuenta",
+      "принимать во внимание"
+    ],
+    [
+      "decepcionar",
+      "разочаровывать"
+    ],
+    [
+      "aclarar las cosas",
+      "прояснить ситуацию"
+    ],
+    [
+      "respetar el espacio",
+      "уважать личное пространство"
+    ],
+    [
+      "vínculo",
+      "связь"
+    ],
+    [
+      "comprometerse",
+      "брать обязательства"
+    ]
+  ],
+  "reading": "Después de varios meses de tensión, Clara y su amiga deciden hablar con calma. Clara reconoce que le molestó que cancelara los planes sin avisar, pero también admite que no preguntó qué había ocurrido. Las dos coinciden en que es fundamental que se escuchen sin interrumpirse y que expresen lo que necesitan. Para recuperar la confianza, acuerdan avisarse con tiempo y respetar los compromisos. No esperan resolverlo todo en una tarde, pero quieren que la amistad siga siendo un espacio seguro.",
+  "dialogues": [
+    [
+      [
+        "Me molestó que cancelaras sin avisar.",
+        "Меня задело, что ты отменила планы, не предупредив."
+      ],
+      [
+        "No quería que pensaras que no me importaba.",
+        "Я не хотела, чтобы ты подумала, будто мне всё равно."
+      ],
+      [
+        "Creo que necesitamos hablar antes de sacar conclusiones.",
+        "Думаю, нам нужно поговорить, прежде чем делать выводы."
+      ],
+      [
+        "Estoy de acuerdo. Es importante que nos digamos las cosas con sinceridad.",
+        "Согласна. Важно, чтобы мы говорили друг другу всё искренне."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Habla con NIKA de un desacuerdo entre amigos. Explica qué te molestó, reconoce la perspectiva de otra persona y propone acuerdos. Usa valoraciones + subjuntivo y límites respetuosos.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "molestó",
+        "que",
+        "cancelaras",
+        "sin",
+        "avisar."
+      ],
+      "answer": "Me molestó que cancelaras sin avisar",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me molestó que cancelaras sin avisar."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Creo",
+        "que",
+        "necesitamos",
+        "hablar",
+        "antes",
+        "de",
+        "sacar",
+        "conclusiones."
+      ],
+      "answer": "Creo que necesitamos hablar antes de sacar conclusiones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Creo que necesitamos hablar antes de sacar conclusiones."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla con NIKA de un desacuerdo entre amigos. Explica qué te molestó, reconoce la perspectiva de otra persona y propone acuerdos. Usa valoraciones + subjuntivo y límites respetuosos. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
