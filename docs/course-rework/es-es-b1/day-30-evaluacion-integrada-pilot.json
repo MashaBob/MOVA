@@ -92,11 +92,11 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "¿Qué",
+        "Qué",
         "salió",
         "mal",
         "al",
-        "principio?"
+        "principio"
       ],
       "answer": "Qué salió mal al principio",
       "stimulus": {
@@ -108,12 +108,12 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "¿Qué",
+        "Qué",
         "habríais",
         "hecho",
         "si",
         "hubiera",
-        "llovido?"
+        "llovido"
       ],
       "answer": "Qué habríais hecho si hubiera llovido",
       "stimulus": {
