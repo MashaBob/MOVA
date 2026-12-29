@@ -266,23 +266,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el primer testimonio. ¿Cómo entiende el pueblo la tradición?",
       "options": [
-        "En muchos pueblos, las fiestas patronales reúnen a vecinos y visitantes.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Adaptar la celebración sin perder su significado y facilitar la participación",
+        "Eliminar las costumbres antiguas",
+        "Mantener la fiesta cerrada a personas nuevas"
       ],
-      "answer": "En muchos pueblos, las fiestas patronales reúnen a vecinos y visitantes."
+      "answer": "Adaptar la celebración sin perder su significado y facilitar la participación",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un pueblo de Castilla, la celebración de la fiesta mayor combina actos religiosos, música, gastronomía y actividades organizadas por asociaciones locales. Aunque el programa mantiene algunas costumbres antiguas, cada generación ha incorporado cambios. Por ejemplo, la romería sigue reuniendo a familias que recorren juntas el camino hasta una ermita, pero ahora también participan personas que han llegado al pueblo hace pocos años. La comisión organizadora procura explicar el significado de los símbolos y las normas de la celebración para que nadie se sienta excluido. Una vecina mayor recuerda que antes casi todas las tareas se repartían entre familias que se conocían desde siempre. Hoy colaboran también grupos de jóvenes, comerciantes y voluntarios de otros municipios. Durante una reunión, surgió un debate sobre la música de la noche principal. Algunas personas querían mantener únicamente las canciones tradicionales, mientras que otras proponían incluir estilos actuales. Finalmente acordaron reservar un espacio para cada propuesta y explicar que la fiesta no tenía que elegir entre conservar su historia y adaptarse. También decidieron reducir los residuos, ofrecer agua en varios puntos y facilitar el acceso a quienes tenían movilidad limitada. La experiencia mostró que una tradición no permanece viva simplemente porque se repita cada año. Necesita personas que la conozcan, la transmitan y la revisen cuando las circunstancias cambian. Al comparar la celebración con las fiestas de localidades cercanas, los vecinos descubrieron elementos comunes, pero también diferencias relacionadas con la historia y el entorno. La comisión concluyó que respetar una costumbre no significa impedir cualquier cambio, sino comprender qué valor tiene y cómo puede compartirse con quienes llegan nuevos."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «romería»?",
+      "prompt": "Escucha el segundo testimonio. ¿Qué condición se considera importante al compartir costumbres?",
       "options": [
-        "паломнический праздник",
-        "обычай",
-        "парад"
+        "Compartir tradiciones respetando las diferencias y decisiones de cada grupo",
+        "Presentar una única versión de cada costumbre",
+        "Convertir todas las actividades en espectáculos turísticos"
       ],
-      "answer": "паломнический праздник"
+      "answer": "Compartir tradiciones respetando las diferencias y decisiones de cada grupo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una ciudad costera, el ayuntamiento organizó una semana dedicada a las tradiciones de las distintas comunidades que vivían en el municipio. El programa incluía talleres de cocina, música en directo, relatos familiares y demostraciones de oficios. Al principio, algunas asociaciones temían que sus celebraciones se presentaran como simples espectáculos para turistas. Por eso, los organizadores pidieron a cada grupo que explicara qué aspectos quería compartir y cuáles prefería mantener en un ámbito privado. Una asociación propuso mostrar cómo se preparaba una receta que solía cocinarse durante una festividad familiar. Otra decidió organizar una conversación sobre los recuerdos de quienes habían emigrado y regresado años después. Los participantes coincidieron en que las tradiciones no son idénticas en todas las familias, incluso cuando comparten un origen. Una mujer contó que su manera de celebrar había cambiado al vivir en otra región, pero que seguía conservando algunos gestos que le recordaban a sus abuelos. Un joven añadió que había aprendido una canción tradicional gracias a un vecino, no a través de su propia familia. Durante la semana, el público pudo hacer preguntas y conocer las historias detrás de cada actividad. Los organizadores evitaron presentar una versión única de cada costumbre y animaron a los participantes a explicar sus diferencias. Al terminar, varias asociaciones propusieron mantener el contacto y organizar actividades conjuntas durante el año. La iniciativa demostró que compartir tradiciones puede favorecer el diálogo si se evita convertirlas en etiquetas rígidas. También recordó que una costumbre puede transformarse sin perder necesariamente su significado, siempre que las personas que la mantienen tengan voz en ese proceso."
+      }
     },
     {
       "kind": "write",
