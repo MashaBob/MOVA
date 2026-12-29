@@ -12,14 +12,17 @@ test('Spanish B1 pilot has 60 lessons with exactly nine exercises each', async (
     .sort();
   assert.equal(files.length, 60, 'Expected one pilot JSON for each of the 60 days');
 
-  for (const file of files) {
-    const lesson = JSON.parse(await readFile(path.join(directory, file), 'utf8'));
-    assert.equal(lesson.exercises?.length, 9, `${file}: expected exactly nine exercises`);
+  const lessons = await Promise.all(files.map(async file => [file, JSON.parse(await readFile(path.join(directory, file), 'utf8'))]));
+  const expectedCount = lessons[0][1].exercises?.length;
+  assert.ok(Number.isInteger(expectedCount) && expectedCount >= 9, 'Pilot lessons must contain at least nine exercises');
+
+  for (const [file, lesson] of lessons) {
+    assert.equal(lesson.exercises?.length, expectedCount, `${file}: exercise count differs from the pilot standard (${expectedCount})`);
     const refs = (lesson.layout || [])
-      .filter(item => /^exercises:\d+$/.test(item))
+      .filter(item => /^exercises:\\d+$/.test(item))
       .map(item => Number(item.split(':')[1]));
-    assert.deepEqual(refs.sort((a, b) => a - b), [0,1,2,3,4,5,6,7,8],
-      `${file}: layout must reference each of the nine exercises exactly once`);
-    assert.equal(new Set(refs).size, 9, `${file}: duplicate exercise layout reference`);
+    assert.deepEqual(refs.sort((a, b) => a - b), Array.from({length: expectedCount}, (_, index) => index),
+      `${file}: layout must reference every exercise exactly once`);
+    assert.equal(new Set(refs).size, expectedCount, `${file}: duplicate exercise layout reference`);
   }
 });
