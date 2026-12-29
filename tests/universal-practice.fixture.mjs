@@ -98,7 +98,7 @@ async function run(){
  check(count(0)===1,'Replay duplicated completion');
  tab('Игры');
  for(const label of ['hoy','сегодня','ayer','вчера'])click(label);
- await nextTick();click('Повторить');click('hoy');
+ await nextTick();await clickWhenReady('Повторить');click('hoy');
  next();click('★');await nextTick();click('Reiniciar');click('★');await nextTick();
  check(count(2)===1,'Maze replay rewrote progress');
  next();click('Начать или продолжить');
