@@ -181,14 +181,91 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase que compara dos regiones.",
+      "words": [
+        "Mientras",
+        "que",
+        "el",
+        "norte",
+        "es",
+        "más",
+        "húmedo",
+        "el",
+        "sureste",
+        "suele",
+        "ser",
+        "más",
+        "seco."
+      ],
+      "answer": "Mientras que el norte es más húmedo el sureste suele ser más seco.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mientras que el norte es más húmedo, el sureste suele ser más seco."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Quieres recomendar una región para hacer senderismo en verano. ¿Qué información sería más útil?",
+      "options": [
+        "El clima, la dificultad de las rutas, el acceso y los servicios disponibles.",
+        "Solo el nombre de la región.",
+        "La opinión de alguien que nunca ha estado allí."
+      ],
+      "answer": "El clima, la dificultad de las rutas, el acceso y los servicios disponibles."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: «La zona mediterránea tiene veranos secos; ___, algunas regiones del norte reciben más precipitaciones».",
+      "options": [
+        "en cambio",
+        "por lo tanto",
+        "a pesar de que"
+      ],
+      "answer": "en cambio"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para describir la diversidad regional.",
+      "words": [
+        "Además",
+        "de",
+        "sus",
+        "paisajes",
+        "cada",
+        "región",
+        "conserva",
+        "tradiciones",
+        "gastronómicas",
+        "propias."
+      ],
+      "answer": "Además de sus paisajes cada región conserva tradiciones gastronómicas propias.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Además de sus paisajes, cada región conserva tradiciones gastronómicas propias."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–120 palabras comparando dos regiones que conozcas. Describe el clima, el paisaje, la gastronomía y el ritmo de vida. Utiliza al menos tres conectores de contraste o adición y termina explicando cuál recomendarías y por qué.",
+      "answer": "Respuesta libre: valorar comparaciones claras, conectores variados, vocabulario geográfico y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase evita generalizar sobre todos los habitantes de una región?",
+      "options": [
+        "En algunas zonas se suele comer más tarde, aunque los hábitos varían entre personas y localidades.",
+        "Todos los habitantes de esa región hacen exactamente lo mismo.",
+        "La gente de esa región siempre piensa igual."
+      ],
+      "answer": "En algunas zonas se suele comer más tarde, aunque los hábitos varían entre personas y localidades."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -196,6 +273,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
