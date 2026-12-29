@@ -218,7 +218,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
    field.placeholder=ru?'Напиши собственный ответ здесь':'Escribe tu propia respuesta aquí';
    field.style.cssText='width:100%;box-sizing:border-box;min-height:64px';
    b(stage,ru?'Проверить написанный ответ':'Comprobar respuesta escrita',()=>validate(field.value,'text'));
-   const words=String(s.answer||'').split(/\\s+/).filter(Boolean);
+   const words=core.shuffleItems(String(s.answer||'').split(/\s+/).filter(Boolean));
    const bank=e('div','',stage);e('p',ru?'Собери ответ из слов:':'Construye la respuesta con palabras:',bank);
    const selected=[];
    const built=e('p','',bank);
