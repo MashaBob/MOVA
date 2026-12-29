@@ -239,3 +239,30 @@ Se actualizaron los días 06–10 con tres diálogos bilingües de mayor desarro
 Los textos de escucha de esta tanda están aproximadamente entre 189 y 226 palabras. Son materiales ampliados, pero todavía inferiores al objetivo de 250–400 palabras; quedan pendientes de ampliación y revisión. No se considera completado el estándar de audio por longitud.
 
 Estado acumulado de esta fase: días 01–10 ampliados; días 11–60 pendientes. Todo permanece en preview; producción y progreso de estudiantes no se han modificado.
+
+## Corrección de presentación y organización del curso (29 de diciembre de 2026)
+
+**El curso B1 no debe presentarse al alumno como un calendario de 60 días ni dividirse en «Día 1», «Día 2» y así sucesivamente.** La numeración day-01…day-60 se conserva únicamente como identificador técnico interno de los registros existentes, porque el motor y la persistencia actuales se apoyan en esos identificadores. No debe convertirse en la navegación ni en la experiencia pedagógica visible.
+
+La experiencia del alumno debe ser un curso continuo organizado por **módulos temáticos y objetivos comunicativos**, con una secuencia progresiva. Cada módulo puede contener varias sesiones o bloques de práctica, pero sin imponer un ritmo diario ni presentar el contenido como 60 días consecutivos. El alumno debe poder continuar desde su progreso guardado y elegir cuándo estudiar.
+
+Criterios obligatorios para la reorganización:
+- La navegación visible utiliza nombres de módulos y temas, no etiquetas «Día N».
+- Los temas se agrupan en unidades coherentes y progresivas; se evitan saltos artificiales entre temas.
+- Los bloques de aprendizaje mantienen un formato uniforme, pero el número de actividades no se confunde con la división temporal.
+- Los 15 ejercicios constituyen el estándar actual de profundidad para el bloque piloto, no una indicación de que cada bloque sea un día.
+- Los tres diálogos extensos y los dos textos de comprensión auditiva se integran en el flujo del módulo; no se presentan como tareas diarias aisladas.
+- Se mantienen los identificadores internos y se protege el progreso del alumno; no renumerar registros ni cambiar claves de persistencia sin migración probada.
+- Antes de modificar la navegación real, localizar el componente que muestra las etiquetas de día y probar el agrupamiento en preview. No escribir en producción ni desplegar sin aprobación explícita.
+
+Propuesta inicial de agrupación temática:
+1. Identidad, personalidad y experiencias: biografía, hábitos, infancia, recuerdos y narración.
+2. Vida cotidiana y decisiones: vivienda, vecindario, trabajo, estudios, salud, servicios y consumo.
+3. Planes, hipótesis y deseos: futuro, probabilidad, condicional, subjuntivo y recomendaciones.
+4. Comunicación y pensamiento crítico: opiniones, debates, redes, tecnología, ecología, noticias y rumores.
+5. Relaciones y vida social: acuerdos, conflictos, amistad, bienestar, cultura, humor y tradiciones.
+6. España en contexto: regiones, coloquialismos, vosotros y situaciones cotidianas peninsulares.
+7. Comunicación formal y certificación: correspondencia, reclamaciones y preparación integrada para DELE B1.
+
+Esta agrupación es la estructura visible propuesta; los registros internos existentes se mantienen intactos hasta validar la correspondencia módulo–contenido y la navegación en preview.
+
