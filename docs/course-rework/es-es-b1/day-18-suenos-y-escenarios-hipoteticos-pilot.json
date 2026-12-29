@@ -1,0 +1,209 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 18,
+  "title": "Sueños y escenarios hipotéticos",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de deseos, posibilidades y situaciones imaginarias con matices.",
+  "goals": [
+    "Expresar deseos y preferencias con condicional.",
+    "Formular hipótesis con si + imperfecto de subjuntivo + condicional.",
+    "Desarrollar una idea imaginaria y explicar sus consecuencias."
+  ],
+  "grammar": "El condicional simple expresa deseos, hipótesis y consejos: Me gustaría cambiar de trabajo; viviría cerca del mar. Para situaciones hipotéticas poco probables usamos si + imperfecto de subjuntivo + condicional: Si tuviera más tiempo, aprendería italiano. La cláusula con si no lleva condicional en este patrón: no *si tendría*. Para deseos sobre el presente también usamos ojalá + imperfecto de subjuntivo: Ojalá pudiera viajar más.",
+  "vocabulary": [
+    [
+      "atreverse a",
+      "осмелиться"
+    ],
+    [
+      "plantearse",
+      "задуматься"
+    ],
+    [
+      "mudarse",
+      "переехать"
+    ],
+    [
+      "estabilidad",
+      "стабильность"
+    ],
+    [
+      "conciliar",
+      "совмещать"
+    ],
+    [
+      "emprender",
+      "начать своё дело"
+    ],
+    [
+      "disponer de",
+      "располагать"
+    ],
+    [
+      "a largo plazo",
+      "в долгосрочной перспективе"
+    ],
+    [
+      "renunciar a",
+      "отказаться от"
+    ],
+    [
+      "compaginar",
+      "совмещать"
+    ],
+    [
+      "satisfacción",
+      "удовлетворение"
+    ],
+    [
+      "dar el paso",
+      "сделать шаг"
+    ]
+  ],
+  "reading": "Si pudiera organizar mi vida de otra manera, trabajaría menos horas y dedicaría más tiempo a aprender cosas nuevas. No dejaría mi empleo de un día para otro, porque necesito cierta estabilidad, pero me plantearía reducir la jornada. También me mudaría a una ciudad más pequeña, siempre que tuviera buenas conexiones de transporte. Mi objetivo no sería ganar más dinero, sino disponer de tiempo para proyectos que me ilusionan.",
+  "dialogues": [
+    [
+      [
+        "Si pudieras cambiar una cosa de tu rutina, ¿qué harías?",
+        "Если бы ты мог изменить что-то в распорядке, что бы ты сделал?"
+      ],
+      [
+        "Trabajaría menos horas y dedicaría más tiempo a mis proyectos.",
+        "Я бы работал меньше и уделял больше времени своим проектам."
+      ],
+      [
+        "¿Y te mudarías a otra ciudad?",
+        "А ты бы переехал в другой город?"
+      ],
+      [
+        "Quizá, pero solo si encontrara un trabajo estable allí.",
+        "Возможно, но только если бы нашёл там стабильную работу."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Explora con NIKA un cambio de vida imaginario. Pregunta por prioridades, ventajas, riesgos y condiciones. Ayuda a ampliar respuestas con si + imperfecto de subjuntivo + condicional.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Si",
+        "tuviera",
+        "más",
+        "tiempo",
+        "aprendería",
+        "otro",
+        "idioma"
+      ],
+      "answer": "Si tuviera más tiempo aprendería otro idioma",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Si tuviera más tiempo, aprendería otro idioma."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "mudaria",
+        "a",
+        "otra",
+        "ciudad",
+        "si",
+        "encontrara",
+        "trabajo"
+      ],
+      "answer": "Me mudaría a otra ciudad si encontrara trabajo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me mudaría a otra ciudad si encontrara trabajo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Si ___ más dinero, viajaría durante varios meses.",
+      "options": [
+        "tuviera",
+        "tendría",
+        "tengo"
+      ],
+      "answer": "tuviera"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Me ___ vivir cerca del mar.",
+      "options": [
+        "gustaría",
+        "gustaba",
+        "gustará"
+      ],
+      "answer": "gustaría"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase es correcta?",
+      "options": [
+        "Si pudiera, cambiaría de trabajo.",
+        "Si podría, cambiaría de trabajo.",
+        "Si puedo, cambiaría de trabajo."
+      ],
+      "answer": "Si pudiera, cambiaría de trabajo."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Ojalá ___ más tiempo para mis amigos.",
+      "options": [
+        "tuviera",
+        "tendría",
+        "tengo"
+      ],
+      "answer": "tuviera"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una propuesta de vida alternativa (100–120 palabras). Explica qué cambiarías, qué mantendrías y bajo qué condiciones.",
+      "answer": "Respuesta libre: valorar hipótesis, condicional y desarrollo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Imagina que te ofrecen vivir un año en otra ciudad. Decide si aceptarías y negocia con NIKA las condiciones. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar argumentación, matices y estructuras hipotéticas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: No aceptaría el puesto si ___ que renunciar a mis estudios.",
+      "options": [
+        "tuviera",
+        "tendría",
+        "tengo"
+      ],
+      "answer": "tuviera"
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
+  ]
+}
