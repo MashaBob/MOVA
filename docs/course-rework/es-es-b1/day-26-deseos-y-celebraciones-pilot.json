@@ -1,0 +1,207 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 26,
+  "title": "Deseos y celebraciones",
+  "format": "mova-universal-v1",
+  "purpose": "Expresar deseos, peticiones y expectativas diferenciando sujetos iguales y distintos.",
+  "goals": [
+    "Expresar deseos, peticiones y expectativas diferenciando sujetos iguales y distintos.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Con querer, esperar, desear y preferir: si el sujeto es el mismo, infinitivo (Quiero descansar); si cambia, que + subjuntivo (Quiero que descanses). Ojalá + subjuntivo expresa deseo: Ojalá podáis venir. Para deseos sobre hechos pasados se usa ojalá + pluscuamperfecto de subjuntivo: Ojalá hubieras venido. En invitaciones, suaviza propuestas con ¿Te apetece...? y ¿Os vendría bien...?",
+  "vocabulary": [
+    [
+      "invitar",
+      "приглашать"
+    ],
+    [
+      "celebrar",
+      "праздновать"
+    ],
+    [
+      "apetecer",
+      "хотеться"
+    ],
+    [
+      "confirmar asistencia",
+      "подтвердить присутствие"
+    ],
+    [
+      "organizar",
+      "организовывать"
+    ],
+    [
+      "poner de acuerdo",
+      "согласовать"
+    ],
+    [
+      "ilusionarse",
+      "радоваться"
+    ],
+    [
+      "brindar",
+      "произносить тост"
+    ],
+    [
+      "quedar",
+      "договориться"
+    ],
+    [
+      "venirse arriba",
+      "воодушевиться"
+    ],
+    [
+      "tener ganas de",
+      "хотеть"
+    ],
+    [
+      "por si acaso",
+      "на всякий случай"
+    ]
+  ],
+  "reading": "Para celebrar su cumpleaños, Irene quiere organizar una comida en casa. Le apetece que sus amigos traigan algún plato, pero no quiere que nadie se sienta obligado. Espera que puedan venir todos, aunque sabe que algunos trabajan ese sábado. Ha creado un grupo para ponerse de acuerdo con el horario y las preferencias. Ojalá haga buen tiempo, porque le gustaría terminar la tarde en la terraza.",
+  "dialogues": [
+    [
+      [
+        "¿Te apetece venir a comer el sábado?",
+        "Хочешь прийти на обед в субботу?"
+      ],
+      [
+        "¡Claro! Ojalá pueda quedarme toda la tarde.",
+        "Конечно! Надеюсь, смогу остаться на весь день."
+      ],
+      [
+        "Me gustaría que trajeras algo para compartir, si te viene bien.",
+        "Мне бы хотелось, чтобы ты принёс что-нибудь к общему столу, если тебе удобно."
+      ],
+      [
+        "Perfecto. Confirmaré cuando sepa el horario.",
+        "Отлично. Подтвержу, когда узнаю время."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Organiza una celebración con NIKA. Invita a distintas personas, expresa deseos, acepta o rechaza propuestas y negocia detalles con tacto. Alterna infinitivo y subjuntivo según el sujeto.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "¿Te",
+        "apetece",
+        "venir",
+        "a",
+        "comer",
+        "el",
+        "sábado?"
+      ],
+      "answer": "Te apetece venir a comer el sábado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Te apetece venir a comer el sábado?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "gustaría",
+        "que",
+        "trajeras",
+        "algo",
+        "para",
+        "compartir,",
+        "si",
+        "te",
+        "viene",
+        "bien."
+      ],
+      "answer": "Me gustaría que trajeras algo para compartir si te viene bien",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me gustaría que trajeras algo para compartir, si te viene bien."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Organiza una celebración con NIKA. Invita a distintas personas, expresa deseos, acepta o rechaza propuestas y negocia detalles con tacto. Alterna infinitivo y subjuntivo según el sujeto. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
