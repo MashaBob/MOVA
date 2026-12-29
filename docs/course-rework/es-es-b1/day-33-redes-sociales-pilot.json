@@ -1,0 +1,348 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 33,
+  "title": "Redes sociales",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de privacidad y seguridad digital.",
+  "goals": [
+    "Hablar de privacidad y seguridad digital.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Es importante que / conviene que / recomiendo que + subjuntivo. En España: es mejor que reviséis la configuración de privacidad.",
+  "vocabulary": [
+    [
+      "publicación",
+      "публикация"
+    ],
+    [
+      "privacidad",
+      "конфиденциальность"
+    ],
+    [
+      "difundir",
+      "распространять"
+    ],
+    [
+      "seguidor",
+      "подписчик"
+    ],
+    [
+      "contenido",
+      "контент"
+    ],
+    [
+      "contraseña",
+      "пароль"
+    ],
+    [
+      "ajuste",
+      "настройка"
+    ],
+    [
+      "divulgar",
+      "разглашать"
+    ],
+    [
+      "verificar",
+      "проверять"
+    ],
+    [
+      "huella digital",
+      "цифровой след"
+    ]
+  ],
+  "reading": "Antes de publicar una fotografía, conviene comprobar quién puede verla y si aparecen otras personas. Es importante que pidamos permiso antes de difundir imágenes ajenas. También se recomienda utilizar contraseñas distintas y activar la verificación en dos pasos. Una publicación puede seguir circulando incluso después de borrarla.",
+  "dialogues": [
+    [
+      [
+        "¿Qué aconsejarías a alguien que publica demasiado?",
+        null
+      ],
+      [
+        "Le recomendaría que revisara quién puede ver sus publicaciones.",
+        null
+      ],
+      [
+        "¿Y si aparece otra persona en una foto?",
+        null
+      ],
+      [
+        "Es importante que le pidamos permiso antes de compartirla.",
+        null
+      ]
+    ],
+    [
+      [
+        "¿Qué aconsejarías a alguien que publica demasiado?",
+        "Что бы ты посоветовал(а) тому, кто слишком много публикует?"
+      ],
+      [
+        "Le recomendaría que revisara quién puede ver sus publicaciones.",
+        "Я бы посоветовал(а) проверить, кто видит его публикации."
+      ],
+      [
+        "¿Y si aparece otra persona en una foto?",
+        "А если на фотографии есть другой человек?"
+      ],
+      [
+        "Es importante que le pidamos permiso antes de compartirla.",
+        "Важно попросить у него разрешение, прежде чем делиться."
+      ],
+      [
+        "¿Borrarías una publicación antigua?",
+        "Ты бы удалил(а) старую публикацию?"
+      ],
+      [
+        "Depende de la información que contenga y de quién pueda verla.",
+        "Зависит от информации в ней и от того, кто может её видеть."
+      ]
+    ],
+    [
+      [
+        "Me ha llegado un mensaje que pide mi contraseña.",
+        "Мне пришло сообщение с просьбой сообщить пароль."
+      ],
+      [
+        "No lo abras ni respondas; podría ser un intento de fraude.",
+        "Не открывай и не отвечай; это может быть попытка мошенничества."
+      ],
+      [
+        "Pero parece enviado por una empresa conocida.",
+        "Но кажется, что его отправила известная компания."
+      ],
+      [
+        "Comprueba la dirección y entra en la web oficial por tu cuenta.",
+        "Проверь адрес и самостоятельно зайди на официальный сайт."
+      ],
+      [
+        "¿Y si ya he pulsado el enlace?",
+        "А если я уже нажал(а) на ссылку?"
+      ],
+      [
+        "Cambia la contraseña y revisa la actividad de tu cuenta.",
+        "Смени пароль и проверь активность аккаунта."
+      ]
+    ],
+    [
+      [
+        "¿Crees que las redes acercan a las personas?",
+        "Думаешь, соцсети сближают людей?"
+      ],
+      [
+        "Pueden facilitar el contacto, aunque no sustituyen todas las conversaciones.",
+        "Они могут облегчить общение, хотя не заменяют все разговоры."
+      ],
+      [
+        "¿Qué límite pondrías?",
+        "Какую границу ты бы установил(а)?"
+      ],
+      [
+        "Evitaría compartir datos personales y discutir impulsivamente.",
+        "Я бы избегал(а) публикации личных данных и импульсивных споров."
+      ],
+      [
+        "¿También limitarías el tiempo de uso?",
+        "Ты бы также ограничил(а) время использования?"
+      ],
+      [
+        "Sí, para que no interfiera con el descanso y otras actividades.",
+        "Да, чтобы это не мешало отдыху и другим занятиям."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Redes sociales». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "aconsejarías",
+        "a",
+        "alguien",
+        "que",
+        "publica",
+        "demasiado"
+      ],
+      "answer": "Qué aconsejarías a alguien que publica demasiado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué aconsejarías a alguien que publica demasiado?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Le",
+        "recomendaría",
+        "que",
+        "revisara",
+        "quién",
+        "puede",
+        "ver",
+        "sus",
+        "publicaciones"
+      ],
+      "answer": "Le recomendaría que revisara quién puede ver sus publicaciones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Le recomendaría que revisara quién puede ver sus publicaciones."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Hablar de privacidad y seguridad digital»?",
+      "options": [
+        "Es importante que / conviene que / recomiendo que + subjuntivo",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Es importante que / conviene que / recomiendo que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con redes sociales",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con redes sociales"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Es importante que le pidamos permiso antes de compartirla.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Es importante que le pidamos permiso antes de compartirla."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Redes sociales». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Redes sociales». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «публикация»?",
+      "options": [
+        "publicación",
+        "privacidad",
+        "difundir"
+      ],
+      "answer": "publicación"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué conviene revisar antes de publicar una foto?",
+      "options": [
+        "Comprobar quién aparece y si ha dado su consentimiento",
+        "Compartir la imagen en todas las cuentas",
+        "Utilizar la misma contraseña en todas partes"
+      ],
+      "answer": "Comprobar quién aparece y si ha dado su consentimiento",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Las redes sociales permiten compartir noticias, fotografías, opiniones y experiencias con personas que viven en lugares distintos. También facilitan encontrar comunidades con intereses comunes y mantener el contacto cuando no podemos vernos en persona. Sin embargo, publicar contenido implica tomar decisiones sobre privacidad y seguridad. Antes de subir una fotografía, conviene comprobar si aparecen otras personas y si están de acuerdo con que se difunda. También debemos pensar qué información revela el fondo de una imagen: una dirección, un documento o la ubicación habitual pueden quedar expuestos sin que lo notemos. Las opciones de privacidad permiten limitar quién ve las publicaciones, pero es importante revisarlas porque las plataformas pueden modificarlas. Para proteger una cuenta, se recomienda utilizar contraseñas únicas, activar la verificación en dos pasos y desconfiar de los mensajes que solicitan datos personales. Un enlace puede parecer legítimo y, aun así, dirigir a una página falsa. En caso de duda, es mejor acceder al servicio escribiendo su dirección oficial en el navegador. Otro aspecto importante es la huella digital. Aunque borremos una publicación, alguien puede haberla guardado o compartido. Por eso merece la pena pensar antes de publicar y evitar difundir información de otras personas sin permiso. Las redes también pueden generar discusiones rápidas y malentendidos, porque un mensaje escrito no siempre transmite el tono que pretendemos. Antes de responder con enfado, conviene leer de nuevo y pedir aclaraciones. Utilizadas con criterio, estas herramientas ofrecen oportunidades de comunicación. La clave está en conocer sus límites, proteger nuestros datos y respetar la privacidad ajena."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué medida ayuda a proteger una cuenta?",
+      "options": [
+        "Usar contraseñas únicas y activar la verificación en dos pasos",
+        "Utilizar la misma contraseña en todas partes",
+        "Responder al enlace para confirmar la identidad"
+      ],
+      "answer": "Usar contraseñas únicas y activar la verificación en dos pasos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Las redes sociales permiten compartir noticias, fotografías, opiniones y experiencias con personas que viven en lugares distintos. También facilitan encontrar comunidades con intereses comunes y mantener el contacto cuando no podemos vernos en persona. Sin embargo, publicar contenido implica tomar decisiones sobre privacidad y seguridad. Antes de subir una fotografía, conviene comprobar si aparecen otras personas y si están de acuerdo con que se difunda. También debemos pensar qué información revela el fondo de una imagen: una dirección, un documento o la ubicación habitual pueden quedar expuestos sin que lo notemos. Las opciones de privacidad permiten limitar quién ve las publicaciones, pero es importante revisarlas porque las plataformas pueden modificarlas. Para proteger una cuenta, se recomienda utilizar contraseñas únicas, activar la verificación en dos pasos y desconfiar de los mensajes que solicitan datos personales. Un enlace puede parecer legítimo y, aun así, dirigir a una página falsa. En caso de duda, es mejor acceder al servicio escribiendo su dirección oficial en el navegador. Otro aspecto importante es la huella digital. Aunque borremos una publicación, alguien puede haberla guardado o compartido. Por eso merece la pena pensar antes de publicar y evitar difundir información de otras personas sin permiso. Las redes también pueden generar discusiones rápidas y malentendidos, porque un mensaje escrito no siempre transmite el tono que pretendemos. Antes de responder con enfado, conviene leer de nuevo y pedir aclaraciones. Utilizadas con criterio, estas herramientas ofrecen oportunidades de comunicación. La clave está en conocer sus límites, proteger nuestros datos y respetar la privacidad ajena."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué hizo el voluntario ante el mensaje sospechoso?",
+      "options": [
+        "Entrar directamente en la página oficial sin responder al mensaje",
+        "Responder al enlace para confirmar la identidad",
+        "Compartir la imagen en todas las cuentas"
+      ],
+      "answer": "Entrar directamente en la página oficial sin responder al mensaje",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un club deportivo decidió abrir una cuenta en una red social para informar sobre entrenamientos y actividades. Al principio, varios miembros publicaban fotografías sin consultar a las personas que aparecían en ellas. Una madre pidió que no se compartieran imágenes de su hija y explicó que prefería mantener su identidad fuera de internet. El club revisó entonces sus normas. Acordó solicitar autorización antes de publicar fotos, evitar incluir datos sobre horarios habituales de menores y ofrecer una alternativa para quienes no quisieran aparecer. Además, dos voluntarios recibieron la responsabilidad de revisar los mensajes y comprobar que los enlaces dirigieran a páginas oficiales. Un día llegó un mensaje que imitaba el diseño de la plataforma y pedía la contraseña de la cuenta para evitar un supuesto bloqueo. Uno de los voluntarios sospechó porque el remitente tenía una dirección extraña. En lugar de responder, entró directamente en la página oficial y comprobó que no existía ningún aviso. Después informó al resto del equipo para que nadie pulsara el enlace. La experiencia llevó al club a activar la verificación en dos pasos y guardar los datos de acceso de forma segura. También prepararon una guía breve para las familias sobre privacidad y consentimiento. Comprendieron que gestionar una cuenta no consiste solo en publicar contenido atractivo. Es necesario proteger a las personas, revisar la información y actuar con prudencia ante mensajes inesperados. Las redes podían ayudar a dar visibilidad a las actividades, pero la confianza de los miembros era más importante que conseguir muchas visitas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué comprendió el club sobre gestionar una cuenta?",
+      "options": [
+        "Proteger a las personas y revisar la información compartida",
+        "Compartir la imagen en todas las cuentas",
+        "Utilizar la misma contraseña en todas partes"
+      ],
+      "answer": "Proteger a las personas y revisar la información compartida",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un club deportivo decidió abrir una cuenta en una red social para informar sobre entrenamientos y actividades. Al principio, varios miembros publicaban fotografías sin consultar a las personas que aparecían en ellas. Una madre pidió que no se compartieran imágenes de su hija y explicó que prefería mantener su identidad fuera de internet. El club revisó entonces sus normas. Acordó solicitar autorización antes de publicar fotos, evitar incluir datos sobre horarios habituales de menores y ofrecer una alternativa para quienes no quisieran aparecer. Además, dos voluntarios recibieron la responsabilidad de revisar los mensajes y comprobar que los enlaces dirigieran a páginas oficiales. Un día llegó un mensaje que imitaba el diseño de la plataforma y pedía la contraseña de la cuenta para evitar un supuesto bloqueo. Uno de los voluntarios sospechó porque el remitente tenía una dirección extraña. En lugar de responder, entró directamente en la página oficial y comprobó que no existía ningún aviso. Después informó al resto del equipo para que nadie pulsara el enlace. La experiencia llevó al club a activar la verificación en dos pasos y guardar los datos de acceso de forma segura. También prepararon una guía breve para las familias sobre privacidad y consentimiento. Comprendieron que gestionar una cuenta no consiste solo en publicar contenido atractivo. Es necesario proteger a las personas, revisar la información y actuar con prudencia ante mensajes inesperados. Las redes podían ayudar a dar visibilidad a las actividades, pero la confianza de los miembros era más importante que conseguir muchas visitas."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre redes sociales. Presenta tu postura, justifica tus ideas y considera al menos una perspectiva diferente."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre redes sociales. Expón argumentos, responde a una posible objeción y formula una conclusión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

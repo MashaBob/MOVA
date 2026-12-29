@@ -1,0 +1,406 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 7,
+  "title": "Imprevistos",
+  "format": "mova-universal-v1",
+  "purpose": "Narrar incidentes y problemas cotidianos con precisión, explicando qué estaba ocurriendo cuando sucedió algo.",
+  "goals": [
+    "Describir el contexto de un incidente.",
+    "Combinar imperfecto e indefinido en una narración.",
+    "Explicar consecuencias y soluciones con conectores."
+  ],
+  "grammar": "Imperfecto = situación en desarrollo o contexto; indefinido = acontecimiento puntual que interrumpe o hace avanzar la historia. Mientras + imperfecto: Mientras esperaba, empezó a llover. Cuando + indefinido: Cuando llegué, ya no había nadie. Conectores: de repente, justo entonces, por suerte, así que, al final.",
+  "vocabulary": [
+    [
+      "avería",
+      "поломка"
+    ],
+    [
+      "retraso",
+      "задержка"
+    ],
+    [
+      "de repente",
+      "внезапно"
+    ],
+    [
+      "refugiarse",
+      "укрываться"
+    ],
+    [
+      "paraguas",
+      "зонт"
+    ],
+    [
+      "ocurrir",
+      "происходить"
+    ],
+    [
+      "solucionar",
+      "решать"
+    ],
+    [
+      "avisar",
+      "предупреждать"
+    ],
+    [
+      "por suerte",
+      "к счастью"
+    ],
+    [
+      "pinchazo",
+      "прокол шины"
+    ],
+    [
+      "estropearse",
+      "ломаться"
+    ],
+    [
+      "auxilio",
+      "помощь"
+    ],
+    [
+      "urgencia",
+      "срочность"
+    ],
+    [
+      "percance",
+      "неприятность"
+    ],
+    [
+      "quedarse tirado",
+      "застрять, остаться без помощи"
+    ]
+  ],
+  "reading": "Mientras esperaba el autobús, empezó a llover a cántaros. No llevaba paraguas, así que entré en una cafetería. Justo cuando estaba pidiendo un café, recibí una llamada: el autobús se había averiado y tardaría al menos una hora. Por suerte, una compañera pasaba por allí y me acercó al trabajo. Llegué tarde, pero pude avisar con tiempo.",
+  "dialogues": [
+    [
+      [
+        "¿Qué te ha pasado con el coche?",
+        "Что случилось с машиной?"
+      ],
+      [
+        "Al salir del aparcamiento he oído un ruido y se ha encendido una luz en el salpicadero. He parado para no correr riesgos.",
+        "При выезде с парковки я услышал(а) шум, и на панели загорелся индикатор. Я остановился(ась), чтобы не рисковать."
+      ],
+      [
+        "¿Has llamado a la asistencia?",
+        "Ты вызвал(а) помощь?"
+      ],
+      [
+        "Sí. Mientras esperaba he avisado al trabajo, aunque la cobertura era bastante mala.",
+        "Да. Пока ждал(а), предупредил(а) работу, хотя связь была довольно плохой."
+      ],
+      [
+        "¿Te han dicho qué ocurre?",
+        "Тебе сказали, что случилось?"
+      ],
+      [
+        "Todavía no. El mecánico necesita revisarlo. Mañana tengo un desplazamiento largo, así que quizá tenga que cambiar la cita.",
+        "Пока нет. Механику нужно проверить. Завтра у меня долгая поездка, поэтому, возможно, придётся перенести встречу."
+      ],
+      [
+        "¿No puedes ir en transporte público?",
+        "Ты не можешь поехать на общественном транспорте?"
+      ],
+      [
+        "Podría, pero tendría que salir mucho antes. Primero esperaré el diagnóstico y después decidiré qué opción es más segura.",
+        "Могу, но пришлось бы выехать намного раньше. Сначала дождусь диагностики, а потом решу, какой вариант безопаснее."
+      ]
+    ],
+    [
+      [
+        "¿Qué ocurrió anoche en el edificio?",
+        "Что произошло вчера вечером в доме?"
+      ],
+      [
+        "Estaba preparando la cena cuando se fue la luz. Pensé que era un corte general, pero el pasillo seguía iluminado.",
+        "Я готовил(а) ужин, когда отключился свет. Я подумал(а), что это общий сбой, но в коридоре свет продолжал гореть."
+      ],
+      [
+        "¿Tocaste el cuadro eléctrico?",
+        "Ты трогал(а) электрощиток?"
+      ],
+      [
+        "No, porque no sabía qué interruptor correspondía a mi vivienda. Llamé al administrador y me dijo que otro vecino había avisado de algo parecido.",
+        "Нет, потому что не знал(а), какой выключатель относится к моей квартире. Я позвонил(а) управляющему, и он сказал, что другой сосед сообщил о похожей проблеме."
+      ],
+      [
+        "¿Cuánto tardaron en solucionarlo?",
+        "Сколько времени заняло решение?"
+      ],
+      [
+        "Casi dos horas. Mientras tanto, una vecina me dejó guardar algunos alimentos en su frigorífico.",
+        "Почти два часа. Тем временем соседка разрешила мне оставить продукты в её холодильнике."
+      ],
+      [
+        "¿Te enfadaste?",
+        "Ты разозлился(ась)?"
+      ],
+      [
+        "Al principio sí, porque nadie había avisado de las obras. Después me tranquilicé al saber que estaban trabajando para resolverlo.",
+        "Сначала да, потому что никто не предупредил о работах. Потом я успокоился(ась), узнав, что проблему решают."
+      ]
+    ],
+    [
+      [
+        "¿Qué harías si tuvieras un imprevisto antes de una entrevista?",
+        "Что бы ты сделал(а), если бы непредвиденная ситуация возникла перед собеседованием?"
+      ],
+      [
+        "Dependería del problema. Si pudiera resolverlo rápido, lo haría; si no, avisaría a la empresa cuanto antes.",
+        "Зависело бы от проблемы. Если бы мог(ла) быстро решить её, сделал(а) бы это; если нет — сразу предупредил(а) бы компанию."
+      ],
+      [
+        "¿No te preocuparía dar mala impresión?",
+        "Тебя бы не беспокоило плохое впечатление?"
+      ],
+      [
+        "Claro, pero creo que la manera de reaccionar también dice mucho. Es mejor explicar lo ocurrido con educación que inventar una excusa.",
+        "Конечно, но я думаю, что реакция тоже многое говорит. Лучше вежливо объяснить ситуацию, чем придумывать оправдание."
+      ],
+      [
+        "¿Te ha pasado algo parecido?",
+        "С тобой случалось что-то подобное?"
+      ],
+      [
+        "Una vez se canceló mi tren. Busqué otra ruta, llamé para avisar y llegué veinte minutos tarde.",
+        "Однажды мой поезд отменили. Я нашёл(ла) другой маршрут, предупредил(а) и опоздал(а) на двадцать минут."
+      ],
+      [
+        "¿Cómo reaccionaron?",
+        "Как они отреагировали?"
+      ],
+      [
+        "Fueron comprensivos porque avisé y expliqué lo que había intentado hacer. Aprendí que no controlamos todo, pero sí nuestra respuesta.",
+        "Они отнеслись с пониманием, потому что я предупредил(а) и объяснил(а), что предпринял(а). Я понял(а), что не всё контролируем, но можем контролировать свою реакцию."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Cuéntame un imprevisto que te haya ocurrido y cómo reaccionaste.",
+    "instructions": "Guía una narración B1 de un imprevisto. Pregunta qué estaba pasando, qué ocurrió de repente y cómo se solucionó. Contrasta imperfecto e indefinido; correcciones breves en ruso y español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Mientras",
+        "esperaba",
+        "el",
+        "autobús",
+        "empezó",
+        "a",
+        "llover",
+        "a",
+        "cántaros"
+      ],
+      "answer": "Mientras esperaba el autobús empezó a llover a cántaros",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mientras esperaba el autobús empezó a llover a cántaros."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "No",
+        "llevaba",
+        "paraguas",
+        "así",
+        "que",
+        "entré",
+        "en",
+        "una",
+        "cafetería"
+      ],
+      "answer": "No llevaba paraguas así que entré en una cafetería",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No llevaba paraguas, así que entré en una cafetería."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Justo",
+        "cuando",
+        "pedía",
+        "un",
+        "café",
+        "recibí",
+        "una",
+        "llamada"
+      ],
+      "answer": "Justo cuando pedía un café recibí una llamada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Justo cuando pedía un café recibí una llamada."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "El",
+        "autobús",
+        "se",
+        "había",
+        "averiado",
+        "y",
+        "tardaría",
+        "una",
+        "hora"
+      ],
+      "answer": "El autobús se había averiado y tardaría una hora",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El autobús se había averiado y tardaría una hora."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Mientras ___ en la parada, empezó a nevar.",
+      "options": [
+        "esperaba",
+        "esperé",
+        "he esperado"
+      ],
+      "answer": "esperaba"
+    },
+    {
+      "kind": "choice",
+      "prompt": "De repente, el coche ___ en mitad de la carretera.",
+      "options": [
+        "se estropeaba",
+        "se estropeó",
+        "se ha estropeado"
+      ],
+      "answer": "se estropeó"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nMientras esperaba el autobús, empezó a llover a cántaros. No llevaba paraguas, así que entré en una cafetería. Justo cuando estaba pidiendo un café, recibí una llamada: el autobús se había averiado y tardaría al menos una hora. Por suerte, una compañera pasaba por allí y me acercó al trabajo.\n¿Cómo llegó finalmente al trabajo?",
+      "options": [
+        "Una compañera la llevó",
+        "Cogió un taxi",
+        "Esperó una hora",
+        "Volvió a casa"
+      ],
+      "answer": "Una compañera la llevó"
+    },
+    {
+      "kind": "write",
+      "prompt": "Cuenta un imprevisto real o inventado en 7–9 frases. Usa mientras, de repente, por suerte y al final.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Narra un problema inesperado. NIKA te pedirá que aclares el contexto, las consecuencias y la solución. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Cómo reaccionó el protagonista ante el tráfico?",
+      "options": [
+        "Avisó y buscó una ruta segura",
+        "Condujo por el arcén",
+        "Volvió a casa",
+        "Ignoró las indicaciones"
+      ],
+      "answer": "Avisó y buscó una ruta segura",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El martes por la mañana iba camino de una reunión importante cuando empezó a llover con mucha fuerza. Había salido con tiempo suficiente, pero una avenida estaba cortada porque se había producido un accidente. El tráfico avanzaba muy despacio y el navegador me proponía una ruta alternativa que no conocía. Al principio pensé que llegaría tarde y me puse bastante nervioso. Después recordé que tenía el teléfono del organizador, así que llamé para explicar lo que estaba ocurriendo. Me indicó que podía incorporarme a la reunión por videollamada si no conseguía llegar a tiempo. Mientras buscaba un lugar seguro para detenerme, vi que un autobús estaba parado delante de mí y que varios pasajeros estaban bajando. Resultó que también había cambiado su recorrido. Decidí seguir las indicaciones de la policía y tomar una calle secundaria. Finalmente llegué con diez minutos de retraso, pero la reunión todavía no había empezado. Lo más importante fue que no intenté conducir deprisa ni hacer maniobras peligrosas para recuperar el tiempo perdido. Después comentamos lo ocurrido y varios compañeros reconocieron que también habían tenido dificultades para llegar. Desde entonces, cuando tengo una cita importante, compruebo el estado del tráfico antes de salir y guardo un margen de tiempo adicional."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué dificultad aparece en el primer testimonio?",
+      "options": [
+        "La situación exige reorganizarse y comunicar con claridad",
+        "Todo sale exactamente como estaba previsto",
+        "Nadie necesita tomar decisiones",
+        "El protagonista abandona la tarea"
+      ],
+      "answer": "La situación exige reorganizarse y comunicar con claridad",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El martes por la mañana iba camino de una reunión importante cuando empezó a llover con mucha fuerza. Había salido con tiempo suficiente, pero una avenida estaba cortada porque se había producido un accidente. El tráfico avanzaba muy despacio y el navegador me proponía una ruta alternativa que no conocía. Al principio pensé que llegaría tarde y me puse bastante nervioso. Después recordé que tenía el teléfono del organizador, así que llamé para explicar lo que estaba ocurriendo. Me indicó que podía incorporarme a la reunión por videollamada si no conseguía llegar a tiempo. Mientras buscaba un lugar seguro para detenerme, vi que un autobús estaba parado delante de mí y que varios pasajeros estaban bajando. Resultó que también había cambiado su recorrido. Decidí seguir las indicaciones de la policía y tomar una calle secundaria. Finalmente llegué con diez minutos de retraso, pero la reunión todavía no había empezado. Lo más importante fue que no intenté conducir deprisa ni hacer maniobras peligrosas para recuperar el tiempo perdido. Después comentamos lo ocurrido y varios compañeros reconocieron que también habían tenido dificultades para llegar. Desde entonces, cuando tengo una cita importante, compruebo el estado del tráfico antes de salir y guardo un margen de tiempo adicional."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué evitó daños mayores en el edificio?",
+      "options": [
+        "Avisarse rápidamente y no manipular la instalación",
+        "Esperar sin hacer nada",
+        "Intentar reparar la tubería",
+        "Cerrar las ventanas"
+      ],
+      "answer": "Avisarse rápidamente y no manipular la instalación",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando se produce una avería en casa, la primera reacción suele ser intentar solucionarlo todo inmediatamente. Sin embargo, no siempre sabemos de dónde viene el problema ni qué riesgos puede tener. Hace unos meses, en mi edificio se rompió una tubería durante la noche. Una vecina oyó un ruido en el baño y, al abrir la puerta, vio que el agua ya estaba entrando en el pasillo. Despertó al administrador y avisó a los vecinos de las viviendas cercanas. Mientras llegaba el servicio de mantenimiento, varias personas apartaron muebles y colocaron toallas para evitar que el agua llegara a los enchufes. Nadie intentó desmontar la instalación por su cuenta. Cuando llegó el técnico, cerró la llave general y explicó que una pieza se había desgastado. La reparación tardó varias horas y algunos vecinos tuvieron que pasar la mañana sin agua. Aunque fue una situación incómoda, la rapidez con la que se avisaron unos a otros evitó daños mayores. Después, la comunidad acordó revisar las instalaciones comunes y compartir un número de contacto para emergencias. La experiencia demostró que, ante un imprevisto, mantener la calma, comunicar la información y no asumir riesgos innecesarios puede ser más útil que actuar deprisa."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión se desprende del segundo testimonio?",
+      "options": [
+        "Conviene analizar la situación y actuar con criterio",
+        "Lo mejor es ocultar los problemas",
+        "Los imprevistos siempre se pueden evitar",
+        "Solo importa terminar rápido"
+      ],
+      "answer": "Conviene analizar la situación y actuar con criterio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando se produce una avería en casa, la primera reacción suele ser intentar solucionarlo todo inmediatamente. Sin embargo, no siempre sabemos de dónde viene el problema ni qué riesgos puede tener. Hace unos meses, en mi edificio se rompió una tubería durante la noche. Una vecina oyó un ruido en el baño y, al abrir la puerta, vio que el agua ya estaba entrando en el pasillo. Despertó al administrador y avisó a los vecinos de las viviendas cercanas. Mientras llegaba el servicio de mantenimiento, varias personas apartaron muebles y colocaron toallas para evitar que el agua llegara a los enchufes. Nadie intentó desmontar la instalación por su cuenta. Cuando llegó el técnico, cerró la llave general y explicó que una pieza se había desgastado. La reparación tardó varias horas y algunos vecinos tuvieron que pasar la mañana sin agua. Aunque fue una situación incómoda, la rapidez con la que se avisaron unos a otros evitó daños mayores. Después, la comunidad acordó revisar las instalaciones comunes y compartir un número de contacto para emergencias. La experiencia demostró que, ante un imprevisto, mantener la calma, comunicar la información y no asumir riesgos innecesarios puede ser más útil que actuar deprisa."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume uno de los audios y explica qué decisión te parece más acertada. Justifica tu opinión con detalles del texto.",
+      "answer": "Respuesta libre: resumen fiel, valoración y justificación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuenta una experiencia parecida. Explica el contexto, el problema, las opciones que valoraste y el resultado. Puedes hablar o escribir.",
+      "answer": "Respuesta libre: narración desarrollada, conectores y reflexión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}

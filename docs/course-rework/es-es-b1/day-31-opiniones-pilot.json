@@ -1,0 +1,349 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 31,
+  "title": "Opiniones",
+  "format": "mova-universal-v1",
+  "purpose": "Expresar opinión y desacuerdo.",
+  "goals": [
+    "Expresar opinión y desacuerdo.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Creo que + indicativo presenta una opinión; no creo que + subjuntivo expresa duda o rechazo. Para matizar: desde mi punto de vista, hasta cierto punto, me da la impresión de que.",
+  "vocabulary": [
+    [
+      "ventaja",
+      "преимущество"
+    ],
+    [
+      "inconveniente",
+      "недостаток"
+    ],
+    [
+      "opinar",
+      "высказывать мнение"
+    ],
+    [
+      "postura",
+      "позиция"
+    ],
+    [
+      "criterio",
+      "критерий"
+    ],
+    [
+      "perspectiva",
+      "точка зрения"
+    ],
+    [
+      "considerar",
+      "считать"
+    ],
+    [
+      "juicio",
+      "суждение"
+    ],
+    [
+      "razonable",
+      "разумный"
+    ],
+    [
+      "matizar",
+      "уточнять оттенки"
+    ]
+  ],
+  "reading": "En el barrio se debate si debería limitarse el tráfico del centro. Algunos vecinos creen que la medida mejoraría la calidad del aire. Otros consideran que perjudicaría a los comercios. Una postura intermedia propone restringir los coches durante el fin de semana y reforzar el transporte público. La decisión dependerá de los datos sobre contaminación, movilidad y actividad económica.",
+  "dialogues": [
+    [
+      [
+        "¿Qué opinas de la propuesta?",
+        null
+      ],
+      [
+        "Creo que tiene ventajas, aunque no creo que resuelva todos los problemas.",
+        null
+      ],
+      [
+        "¿Qué alternativa considerarías?",
+        null
+      ],
+      [
+        "Me parecería razonable mejorar primero el transporte público.",
+        null
+      ]
+    ],
+    [
+      [
+        "¿Qué opinas de limitar el tráfico en el centro?",
+        "Что ты думаешь об ограничении движения в центре?"
+      ],
+      [
+        "Creo que mejoraría el aire, aunque habría que apoyar a los comercios.",
+        "Думаю, это улучшило бы воздух, хотя нужно поддержать магазины."
+      ],
+      [
+        "¿Qué medida te parece más equilibrada?",
+        "Какая мера кажется тебе наиболее сбалансированной?"
+      ],
+      [
+        "Restringir los coches algunos días y mejorar el transporte público.",
+        "Ограничивать автомобили в некоторые дни и улучшить общественный транспорт."
+      ],
+      [
+        "¿No perjudicaría a quienes viven lejos?",
+        "Разве это не навредит тем, кто живёт далеко?"
+      ],
+      [
+        "Por eso habría que ofrecer alternativas accesibles.",
+        "Поэтому нужно предложить доступные альтернативы."
+      ]
+    ],
+    [
+      [
+        "¿Te parece buena idea estudiar en línea?",
+        "Тебе кажется хорошей идеей учиться онлайн?"
+      ],
+      [
+        "Depende de la asignatura y de la autonomía del estudiante.",
+        "Зависит от предмета и самостоятельности ученика."
+      ],
+      [
+        "¿Qué ventaja destacarías?",
+        "Какое преимущество ты бы выделил(а)?"
+      ],
+      [
+        "Permite organizar mejor el horario y acceder a materiales.",
+        "Позволяет лучше организовать расписание и получать доступ к материалам."
+      ],
+      [
+        "¿Y el principal inconveniente?",
+        "А главный недостаток?"
+      ],
+      [
+        "Puede reducir el contacto directo si no se organizan actividades.",
+        "Может сократить живое общение, если не организовывать совместные занятия."
+      ]
+    ],
+    [
+      [
+        "No estoy de acuerdo con tu conclusión.",
+        "Я не согласен(на) с твоим выводом."
+      ],
+      [
+        "¿Qué parte cuestionas exactamente?",
+        "Какую именно часть ты ставишь под сомнение?"
+      ],
+      [
+        "Creo que los datos no representan a todos los vecinos.",
+        "Думаю, данные не представляют всех жителей."
+      ],
+      [
+        "Es una observación razonable; habría que ampliar la encuesta.",
+        "Это разумное замечание; нужно расширить опрос."
+      ],
+      [
+        "Entonces podemos matizar la propuesta.",
+        "Тогда можем уточнить предложение."
+      ],
+      [
+        "Sí, así nuestra postura será más precisa.",
+        "Да, так наша позиция будет точнее."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Opiniones». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "opinas",
+        "de",
+        "la",
+        "propuesta"
+      ],
+      "answer": "Qué opinas de la propuesta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué opinas de la propuesta?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Creo",
+        "que",
+        "tiene",
+        "ventajas",
+        "aunque",
+        "no",
+        "creo",
+        "que",
+        "resuelva",
+        "todos",
+        "los",
+        "problemas"
+      ],
+      "answer": "Creo que tiene ventajas aunque no creo que resuelva todos los problemas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Creo que tiene ventajas, aunque no creo que resuelva todos los problemas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Expresar opinión y desacuerdo»?",
+      "options": [
+        "Creo que + indicativo presenta una opinión; no creo que + subjuntivo expresa duda o rechazo",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Creo que + indicativo presenta una opinión; no creo que + subjuntivo expresa duda o rechazo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con opiniones",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con opiniones"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Me parecería razonable mejorar primero el transporte público.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Me parecería razonable mejorar primero el transporte público."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Opiniones». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Opiniones». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «преимущество»?",
+      "options": [
+        "ventaja",
+        "inconveniente",
+        "opinar"
+      ],
+      "answer": "ventaja"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué ayuda a construir una opinión convincente?",
+      "options": [
+        "Separar hechos y valoraciones y justificar la idea",
+        "Defender una postura sin escuchar objeciones",
+        "Basarse únicamente en impresiones"
+      ],
+      "answer": "Separar hechos y valoraciones y justificar la idea",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Expresar una opinión parece una actividad sencilla, pero hacerlo de manera convincente requiere algo más que decir si estamos de acuerdo o no. Primero conviene identificar el tema y aclarar qué aspecto estamos valorando. Una propuesta puede tener ventajas económicas y, al mismo tiempo, presentar inconvenientes sociales o ambientales. Por eso es útil separar los distintos criterios antes de llegar a una conclusión. También debemos distinguir entre hechos y valoraciones personales. Si afirmamos que una medida ha reducido el tráfico, necesitamos datos que lo demuestren. Si decimos que nos parece injusta, estamos expresando una opinión que podemos justificar con razones. En una conversación, no siempre es necesario defender una postura de forma absoluta. Podemos reconocer que la otra persona tiene un argumento válido y explicar en qué punto seguimos pensando de otra manera. Expresiones como «desde mi punto de vista», «hasta cierto punto» o «entiendo lo que dices, pero...» ayudan a mostrar matices. Escuchar con atención es tan importante como hablar. A veces descubrimos que el desacuerdo se debe a que cada persona entiende el problema de forma distinta. Hacer preguntas concretas permite aclararlo. Por ejemplo, antes de discutir sobre el transporte, conviene saber si hablamos de desplazamientos diarios, de turismo o de acceso a los comercios. Una opinión bien construida incluye una idea principal, una explicación y, cuando es posible, un ejemplo. También puede mencionar una limitación o una condición. De esta manera, el diálogo no se convierte en una competición para ver quién tiene razón, sino en una oportunidad para comprender mejor el tema y buscar soluciones razonables."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué permite avanzar en una conversación con desacuerdo?",
+      "options": [
+        "Preguntar y aclarar qué problema se está discutiendo",
+        "Basarse únicamente en impresiones",
+        "Elegir la primera solución disponible"
+      ],
+      "answer": "Preguntar y aclarar qué problema se está discutiendo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Expresar una opinión parece una actividad sencilla, pero hacerlo de manera convincente requiere algo más que decir si estamos de acuerdo o no. Primero conviene identificar el tema y aclarar qué aspecto estamos valorando. Una propuesta puede tener ventajas económicas y, al mismo tiempo, presentar inconvenientes sociales o ambientales. Por eso es útil separar los distintos criterios antes de llegar a una conclusión. También debemos distinguir entre hechos y valoraciones personales. Si afirmamos que una medida ha reducido el tráfico, necesitamos datos que lo demuestren. Si decimos que nos parece injusta, estamos expresando una opinión que podemos justificar con razones. En una conversación, no siempre es necesario defender una postura de forma absoluta. Podemos reconocer que la otra persona tiene un argumento válido y explicar en qué punto seguimos pensando de otra manera. Expresiones como «desde mi punto de vista», «hasta cierto punto» o «entiendo lo que dices, pero...» ayudan a mostrar matices. Escuchar con atención es tan importante como hablar. A veces descubrimos que el desacuerdo se debe a que cada persona entiende el problema de forma distinta. Hacer preguntas concretas permite aclararlo. Por ejemplo, antes de discutir sobre el transporte, conviene saber si hablamos de desplazamientos diarios, de turismo o de acceso a los comercios. Una opinión bien construida incluye una idea principal, una explicación y, cuando es posible, un ejemplo. También puede mencionar una limitación o una condición. De esta manera, el diálogo no se convierte en una competición para ver quién tiene razón, sino en una oportunidad para comprender mejor el tema y buscar soluciones razonables."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué pidió la moderadora a los vecinos?",
+      "options": [
+        "Consultar datos de accidentes y entrevistar a comerciantes",
+        "Elegir la primera solución disponible",
+        "Defender una postura sin escuchar objeciones"
+      ],
+      "answer": "Consultar datos de accidentes y entrevistar a comerciantes",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una reunión vecinal se debatió una propuesta para transformar una calle con mucho tráfico en una zona con más espacio peatonal. Elena apoyaba el cambio porque, según ella, los coches producían ruido y dificultaban que los niños caminaran con seguridad. Javier estaba preocupado por las personas mayores y por los clientes que llegaban en coche a los comercios. Al principio, ambos defendieron sus posturas sin escuchar demasiado al otro. La moderadora les pidió que explicaran qué problema querían resolver y qué información necesitaban. Elena propuso consultar los datos de accidentes y medir la contaminación. Javier sugirió entrevistar a los comerciantes y estudiar las plazas de aparcamiento disponibles en las calles cercanas. Después de comparar las propuestas, el grupo consideró una solución gradual: ampliar las aceras, crear zonas de carga y descarga y probar la restricción de tráfico durante determinados fines de semana. No todos quedaron completamente satisfechos, pero la conversación avanzó porque dejaron de presentar el asunto como una elección entre dos extremos. También acordaron evaluar los resultados después de unos meses. La experiencia mostró que una opinión puede cambiar cuando aparecen datos nuevos o cuando comprendemos mejor las necesidades de otras personas. No significa que debamos renunciar a nuestros principios. Significa que una postura razonada puede incorporar condiciones, reconocer dificultades y mejorar con el diálogo. Al final, la comunidad decidió que la propuesta debía incluir medidas para los residentes, los comercios y quienes visitaban la zona. La solución no era perfecta, pero respondía a más perspectivas que la idea inicial."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión se puede sacar de la reunión?",
+      "options": [
+        "Buscar una solución que tenga en cuenta varias perspectivas",
+        "Defender una postura sin escuchar objeciones",
+        "Basarse únicamente en impresiones"
+      ],
+      "answer": "Buscar una solución que tenga en cuenta varias perspectivas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una reunión vecinal se debatió una propuesta para transformar una calle con mucho tráfico en una zona con más espacio peatonal. Elena apoyaba el cambio porque, según ella, los coches producían ruido y dificultaban que los niños caminaran con seguridad. Javier estaba preocupado por las personas mayores y por los clientes que llegaban en coche a los comercios. Al principio, ambos defendieron sus posturas sin escuchar demasiado al otro. La moderadora les pidió que explicaran qué problema querían resolver y qué información necesitaban. Elena propuso consultar los datos de accidentes y medir la contaminación. Javier sugirió entrevistar a los comerciantes y estudiar las plazas de aparcamiento disponibles en las calles cercanas. Después de comparar las propuestas, el grupo consideró una solución gradual: ampliar las aceras, crear zonas de carga y descarga y probar la restricción de tráfico durante determinados fines de semana. No todos quedaron completamente satisfechos, pero la conversación avanzó porque dejaron de presentar el asunto como una elección entre dos extremos. También acordaron evaluar los resultados después de unos meses. La experiencia mostró que una opinión puede cambiar cuando aparecen datos nuevos o cuando comprendemos mejor las necesidades de otras personas. No significa que debamos renunciar a nuestros principios. Significa que una postura razonada puede incorporar condiciones, reconocer dificultades y mejorar con el diálogo. Al final, la comunidad decidió que la propuesta debía incluir medidas para los residentes, los comercios y quienes visitaban la zona. La solución no era perfecta, pero respondía a más perspectivas que la idea inicial."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre opiniones. Presenta tu postura, justifica tus ideas y considera al menos una perspectiva diferente."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre opiniones. Expón argumentos, responde a una posible objeción y formula una conclusión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

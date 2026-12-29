@@ -1,0 +1,450 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 1,
+  "title": "Biografía",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de tu trayectoria, tu trabajo y tu vida actual con naturalidad.",
+  "goals": [
+    "Contar a qué te dedicas y cómo has llegado a tu situación actual.",
+    "Explicar cómo compaginas trabajo, estudios y vida personal.",
+    "Conectar ideas usando porque, aunque, desde hace y actualmente."
+  ],
+  "grammar": "Presente de indicativo y expresiones de duración: desde hace + periodo. Verbos y estructuras: dedicarse a, compaginar, soler + infinitivo. Ejemplo: Actualmente me dedico a la enseñanza y desde hace dos años compagino el trabajo con mis estudios.",
+  "vocabulary": [
+    [
+      "trayectoria",
+      "жизненный путь"
+    ],
+    [
+      "dedicarse a",
+      "заниматься"
+    ],
+    [
+      "compaginar",
+      "совмещать"
+    ],
+    [
+      "actualmente",
+      "в настоящее время"
+    ],
+    [
+      "desde hace",
+      "уже / на протяжении"
+    ],
+    [
+      "afición",
+      "увлечение"
+    ],
+    [
+      "entorno",
+      "окружение"
+    ],
+    [
+      "quedar",
+      "встречаться"
+    ],
+    [
+      "ganarse la vida",
+      "зарабатывать на жизнь"
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "¿A qué te dedicas actualmente y cómo has llegado hasta tu trabajo?",
+    "instructions": "Practica una conversación B1 sobre biografía y trayectoria con un estudiante rusohablante. Haz preguntas abiertas de seguimiento, invita a usar conectores y expresiones del tema, corrige con explicaciones breves en ruso y utiliza español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Actualmente",
+        "me",
+        "dedico",
+        "a",
+        "la",
+        "enseñanza"
+      ],
+      "answer": "Actualmente me dedico a la enseñanza",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Actualmente me dedico a la enseñanza."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Desde",
+        "hace",
+        "tres",
+        "años",
+        "vivo",
+        "en",
+        "Valencia"
+      ],
+      "answer": "Desde hace tres años vivo en Valencia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Desde hace tres años vivo en Valencia."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Me",
+        "cuesta",
+        "compaginar",
+        "el",
+        "trabajo",
+        "con",
+        "los",
+        "estudios"
+      ],
+      "answer": "Me cuesta compaginar el trabajo con los estudios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me cuesta compaginar el trabajo con los estudios."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha el texto y reconstruye la idea principal.",
+      "words": [
+        "Lucía",
+        "cambió",
+        "de",
+        "trabajo",
+        "para",
+        "poder",
+        "estudiar"
+      ],
+      "answer": "Lucía cambió de trabajo para poder estudiar",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Lucía trabajaba en una tienda, pero tenía un horario complicado. Cambió de trabajo para poder estudiar un máster y organizar mejor su jornada."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Me llamo Lucía y soy de Zaragoza, aunque actualmente vivo en Valencia. Me dedico al diseño gráfico y, desde hace tres años, trabajo en una pequeña editorial. Al principio me costaba compaginar el trabajo con un máster, pero ahora organizo mejor mi jornada. En mi tiempo libre suelo quedar con mis amigos y salir a correr. Mi trayectoria no ha sido siempre fácil, pero estoy contenta con las decisiones que he tomado.\n¿Para qué cambió Lucía de trabajo?",
+      "options": [
+        "Para ganar un premio",
+        "Para organizar mejor su jornada y estudiar",
+        "Porque se mudó al extranjero",
+        "Para dejar de trabajar"
+      ],
+      "answer": "Para organizar mejor su jornada y estudiar",
+      "acceptedAnswers": [
+        "Para organizar mejor su jornada y estudiar"
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la opción que expresa una duración que continúa en el presente.",
+      "options": [
+        "Hace tres años viví en Valencia",
+        "Desde hace tres años vivo en Valencia",
+        "Dentro de tres años viviré en Valencia",
+        "Ayer vivía en Valencia"
+      ],
+      "answer": "Desde hace tres años vivo en Valencia"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase con el conector correcto.",
+      "words": [
+        "No",
+        "tengo",
+        "mucho",
+        "tiempo",
+        "pero",
+        "intento",
+        "quedar",
+        "con",
+        "mis",
+        "amigos"
+      ],
+      "answer": "No tengo mucho tiempo pero intento quedar con mis amigos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No tengo mucho tiempo, pero intento quedar con mis amigos."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe dos frases sobre tu trayectoria. Incluye «actualmente» y «desde hace».",
+      "answer": "Respuesta libre: comprobar que se usan correctamente «actualmente» y «desde hace»."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuéntale a NIKA a qué te dedicas, qué haces en tu tiempo libre y qué te gustaría cambiar de tu rutina. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar claridad, conectores y uso del vocabulario del tema."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el testimonio sobre la trayectoria profesional. ¿Qué le permitió descubrir sus primeras colaboraciones?",
+      "options": [
+        "Qué tareas y sectores encajaban mejor con sus capacidades",
+        "Que quería abandonar la comunicación",
+        "Que prefería trabajar siempre por su cuenta",
+        "Que no necesitaba seguir formándose"
+      ],
+      "answer": "Qué tareas y sectores encajaban mejor con sus capacidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando terminé la universidad, tenía bastante claro que quería trabajar en el ámbito de la comunicación, pero no sabía exactamente en qué puesto. Durante los primeros meses envié currículos a empresas muy distintas y acepté algunas colaboraciones poco estables. No era la situación ideal, aunque me permitió conocer varios sectores y descubrir qué tipo de tareas se me daban mejor. Al cabo de un año entré en una empresa de formación. Empecé encargándome de tareas administrativas, pero poco a poco fui asumiendo responsabilidades relacionadas con la creación de contenidos. Mi jefa se dio cuenta de que se me daba bien explicar ideas complejas de una manera sencilla y me propuso participar en el diseño de unos materiales para un curso nuevo. Aquella experiencia fue decisiva. Desde entonces me he especializado en contenidos educativos y, aunque sigo teniendo días bastante intensos, siento que mi trabajo tiene sentido. Lo que más me ha costado ha sido aprender a poner límites. Al principio decía que sí a todos los encargos porque quería demostrar que era capaz de hacerlo todo. Con el tiempo entendí que aceptar más tareas de las que podía asumir no me hacía más profesional, sino menos eficaz. Ahora intento negociar los plazos, pedir aclaraciones cuando algo no está bien definido y reservar tiempo para seguir formándome. Todavía me queda mucho por aprender, pero ya no considero que cambiar de dirección sea un fracaso. A veces, precisamente, es la manera de acercarte a lo que realmente quieres hacer."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Por qué su jefa le propuso participar en los materiales del curso?",
+      "options": [
+        "Porque sabía explicar ideas complejas con claridad",
+        "Porque quería cambiar de departamento",
+        "Porque tenía experiencia como administrativa",
+        "Porque necesitaban reducir los plazos"
+      ],
+      "answer": "Porque sabía explicar ideas complejas con claridad",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando terminé la universidad, tenía bastante claro que quería trabajar en el ámbito de la comunicación, pero no sabía exactamente en qué puesto. Durante los primeros meses envié currículos a empresas muy distintas y acepté algunas colaboraciones poco estables. No era la situación ideal, aunque me permitió conocer varios sectores y descubrir qué tipo de tareas se me daban mejor. Al cabo de un año entré en una empresa de formación. Empecé encargándome de tareas administrativas, pero poco a poco fui asumiendo responsabilidades relacionadas con la creación de contenidos. Mi jefa se dio cuenta de que se me daba bien explicar ideas complejas de una manera sencilla y me propuso participar en el diseño de unos materiales para un curso nuevo. Aquella experiencia fue decisiva. Desde entonces me he especializado en contenidos educativos y, aunque sigo teniendo días bastante intensos, siento que mi trabajo tiene sentido. Lo que más me ha costado ha sido aprender a poner límites. Al principio decía que sí a todos los encargos porque quería demostrar que era capaz de hacerlo todo. Con el tiempo entendí que aceptar más tareas de las que podía asumir no me hacía más profesional, sino menos eficaz. Ahora intento negociar los plazos, pedir aclaraciones cuando algo no está bien definido y reservar tiempo para seguir formándome. Todavía me queda mucho por aprender, pero ya no considero que cambiar de dirección sea un fracaso. A veces, precisamente, es la manera de acercarte a lo que realmente quieres hacer."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué ha cambiado en su manera de trabajar?",
+      "options": [
+        "Ahora negocia plazos y aclara las tareas antes de aceptarlas",
+        "Acepta todos los encargos para demostrar su capacidad",
+        "Ha dejado de formarse para tener más tiempo",
+        "Prefiere volver a las tareas administrativas"
+      ],
+      "answer": "Ahora negocia plazos y aclara las tareas antes de aceptarlas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando terminé la universidad, tenía bastante claro que quería trabajar en el ámbito de la comunicación, pero no sabía exactamente en qué puesto. Durante los primeros meses envié currículos a empresas muy distintas y acepté algunas colaboraciones poco estables. No era la situación ideal, aunque me permitió conocer varios sectores y descubrir qué tipo de tareas se me daban mejor. Al cabo de un año entré en una empresa de formación. Empecé encargándome de tareas administrativas, pero poco a poco fui asumiendo responsabilidades relacionadas con la creación de contenidos. Mi jefa se dio cuenta de que se me daba bien explicar ideas complejas de una manera sencilla y me propuso participar en el diseño de unos materiales para un curso nuevo. Aquella experiencia fue decisiva. Desde entonces me he especializado en contenidos educativos y, aunque sigo teniendo días bastante intensos, siento que mi trabajo tiene sentido. Lo que más me ha costado ha sido aprender a poner límites. Al principio decía que sí a todos los encargos porque quería demostrar que era capaz de hacerlo todo. Con el tiempo entendí que aceptar más tareas de las que podía asumir no me hacía más profesional, sino menos eficaz. Ahora intento negociar los plazos, pedir aclaraciones cuando algo no está bien definido y reservar tiempo para seguir formándome. Todavía me queda mucho por aprender, pero ya no considero que cambiar de dirección sea un fracaso. A veces, precisamente, es la manera de acercarte a lo que realmente quieres hacer."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo testimonio. Al principio, ¿cómo interpretaba el hablante las dificultades?",
+      "options": [
+        "Como una posible señal de que se había equivocado al mudarse",
+        "Como oportunidades que debía aprovechar",
+        "Como problemas que su familia resolvería",
+        "Como algo normal que no le preocupaba"
+      ],
+      "answer": "Como una posible señal de que se había equivocado al mudarse",
+      "stimulus": {
+        "kind": "tts",
+        "value": "A menudo se habla de la independencia como si consistiera únicamente en vivir solo o tener ingresos propios. Sin embargo, mi experiencia ha sido algo distinta. Me mudé a otra ciudad por motivos de trabajo hace cuatro años y, al principio, interpretaba cualquier dificultad como una señal de que me había equivocado. Si tenía un problema con el alquiler, si no entendía un trámite o si pasaba un fin de semana sin hacer planes, pensaba que quizá habría sido mejor quedarme donde estaba. Con el tiempo empecé a distinguir entre los problemas prácticos y la sensación de echar de menos mi vida anterior. Los primeros se podían resolver: preguntando, buscando información o pidiendo ayuda a alguien que conociera la ciudad. Lo segundo requería más paciencia. Tuve que construir nuevas rutinas, conocer gente sin esperar que las amistades surgieran de un día para otro y aceptar que algunas semanas serían más solitarias que otras. También aprendí a mantener el contacto con mi familia sin depender de ellos para cada decisión. No creo que independizarse signifique no necesitar a nadie. De hecho, una de las cosas más importantes que he aprendido es a pedir ayuda a tiempo. Para mí, ser independiente consiste más bien en responsabilizarse de las propias decisiones y asumir sus consecuencias, sin dejar de contar con los demás cuando hace falta."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué diferencia establece entre los problemas prácticos y echar de menos su vida anterior?",
+      "options": [
+        "Los prácticos podían resolverse con acciones concretas; lo emocional requería paciencia",
+        "Ambos desaparecieron cuando encontró trabajo",
+        "Los prácticos eran imposibles de resolver sin familia",
+        "Echar de menos su vida anterior era una señal de fracaso"
+      ],
+      "answer": "Los prácticos podían resolverse con acciones concretas; lo emocional requería paciencia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "A menudo se habla de la independencia como si consistiera únicamente en vivir solo o tener ingresos propios. Sin embargo, mi experiencia ha sido algo distinta. Me mudé a otra ciudad por motivos de trabajo hace cuatro años y, al principio, interpretaba cualquier dificultad como una señal de que me había equivocado. Si tenía un problema con el alquiler, si no entendía un trámite o si pasaba un fin de semana sin hacer planes, pensaba que quizá habría sido mejor quedarme donde estaba. Con el tiempo empecé a distinguir entre los problemas prácticos y la sensación de echar de menos mi vida anterior. Los primeros se podían resolver: preguntando, buscando información o pidiendo ayuda a alguien que conociera la ciudad. Lo segundo requería más paciencia. Tuve que construir nuevas rutinas, conocer gente sin esperar que las amistades surgieran de un día para otro y aceptar que algunas semanas serían más solitarias que otras. También aprendí a mantener el contacto con mi familia sin depender de ellos para cada decisión. No creo que independizarse signifique no necesitar a nadie. De hecho, una de las cosas más importantes que he aprendido es a pedir ayuda a tiempo. Para mí, ser independiente consiste más bien en responsabilizarse de las propias decisiones y asumir sus consecuencias, sin dejar de contar con los demás cuando hace falta."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según el hablante, ¿qué significa ser independiente?",
+      "options": [
+        "Responsabilizarse de las decisiones sin renunciar a pedir ayuda",
+        "No necesitar nunca a otras personas",
+        "Vivir lejos de la familia y evitar el contacto",
+        "Resolver todos los problemas sin consultar a nadie"
+      ],
+      "answer": "Responsabilizarse de las decisiones sin renunciar a pedir ayuda",
+      "stimulus": {
+        "kind": "tts",
+        "value": "A menudo se habla de la independencia como si consistiera únicamente en vivir solo o tener ingresos propios. Sin embargo, mi experiencia ha sido algo distinta. Me mudé a otra ciudad por motivos de trabajo hace cuatro años y, al principio, interpretaba cualquier dificultad como una señal de que me había equivocado. Si tenía un problema con el alquiler, si no entendía un trámite o si pasaba un fin de semana sin hacer planes, pensaba que quizá habría sido mejor quedarme donde estaba. Con el tiempo empecé a distinguir entre los problemas prácticos y la sensación de echar de menos mi vida anterior. Los primeros se podían resolver: preguntando, buscando información o pidiendo ayuda a alguien que conociera la ciudad. Lo segundo requería más paciencia. Tuve que construir nuevas rutinas, conocer gente sin esperar que las amistades surgieran de un día para otro y aceptar que algunas semanas serían más solitarias que otras. También aprendí a mantener el contacto con mi familia sin depender de ellos para cada decisión. No creo que independizarse signifique no necesitar a nadie. De hecho, una de las cosas más importantes que he aprendido es a pedir ayuda a tiempo. Para mí, ser independiente consiste más bien en responsabilizarse de las propias decisiones y asumir sus consecuencias, sin dejar de contar con los demás cuando hace falta."
+      }
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "nika:0",
+    "exercises:7",
+    "exercises:8",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "This is a content pilot, not a complete 60-lesson import package.",
+    "Do not overwrite production day 1: existing student progress is keyed by day and exercise index.",
+    "Run only in an isolated test course/database after renderer and validator checks.",
+    "Confirm order tasks render shuffled tappable word tiles and support replay, reset, and check."
+  ],
+  "dialogues": [
+    [
+      [
+        "¿A qué te dedicas actualmente?",
+        "Чем ты сейчас занимаешься?"
+      ],
+      [
+        "Trabajo como diseñadora en un estudio pequeño, aunque últimamente estoy colaborando con una editorial. Me encargo sobre todo de preparar materiales visuales y revisar que todo encaje con la identidad de cada proyecto.",
+        "Я работаю дизайнером в небольшой студии, хотя в последнее время сотрудничаю с издательством. В основном я занимаюсь подготовкой визуальных материалов и проверяю, чтобы всё соответствовало стилю каждого проекта."
+      ],
+      [
+        "¿Y siempre has querido dedicarte al diseño o llegaste a ello un poco por casualidad?",
+        "Ты всегда хотела заниматься дизайном или пришла к этому случайно?"
+      ],
+      [
+        "La verdad es que al principio estudié Comunicación Audiovisual porque me interesaban el cine y la fotografía. Durante las prácticas descubrí que disfrutaba mucho más creando materiales gráficos que trabajando detrás de una cámara.",
+        "Честно говоря, сначала я изучала аудиовизуальные коммуникации, потому что меня интересовали кино и фотография. Во время практики я поняла, что мне гораздо больше нравится создавать графические материалы, чем работать за камерой."
+      ],
+      [
+        "¿Te resultó fácil cambiar de rumbo?",
+        "Тебе было легко сменить направление?"
+      ],
+      [
+        "No demasiado. Me daba miedo empezar de cero y, además, no tenía claro si podría ganarme la vida con ello. Aun así, hice varios cursos por mi cuenta y preparé un pequeño portafolio.",
+        "Не совсем. Я боялась начинать с нуля и, кроме того, не была уверена, что смогу этим зарабатывать. Но всё же я прошла несколько курсов самостоятельно и подготовила небольшое портфолио."
+      ],
+      [
+        "¿Y cómo conseguiste tu primer empleo?",
+        "А как ты получила первую работу?"
+      ],
+      [
+        "Una antigua compañera me habló de una vacante. Al principio era un puesto temporal, pero acabaron ofreciéndome un contrato más estable porque ya conocía los proyectos y me llevaba bien con el equipo.",
+        "Бывшая коллега рассказала мне о вакансии. Сначала это была временная должность, но в итоге мне предложили более стабильный контракт, потому что я уже знала проекты и хорошо ладила с командой."
+      ],
+      [
+        "¿Qué es lo que más te gusta de tu trabajo?",
+        "Что тебе больше всего нравится в работе?"
+      ],
+      [
+        "Que cada encargo plantea un problema distinto. Eso sí, a veces los plazos son bastante ajustados y tengo que organizarme muy bien para no descuidar mi vida personal.",
+        "То, что каждый заказ ставит передо мной новую задачу. Правда, иногда сроки довольно сжатые, и мне приходится очень хорошо организовывать время, чтобы не забывать о личной жизни."
+      ],
+      [
+        "¿Te ves haciendo lo mismo dentro de cinco años?",
+        "Ты видишь себя занимающейся тем же через пять лет?"
+      ],
+      [
+        "No exactamente. Me gustaría especializarme en diseño editorial y, si las circunstancias lo permiten, trabajar con clientes de otros países. De momento prefiero adquirir experiencia y no precipitarme.",
+        "Не совсем. Я хотела бы специализироваться на книжном дизайне и, если обстоятельства позволят, работать с клиентами из других стран. Пока я предпочитаю набраться опыта и не торопиться."
+      ]
+    ],
+    [
+      [
+        "¿Cómo consigues compaginar el trabajo con los estudios?",
+        "Как тебе удаётся совмещать работу и учёбу?"
+      ],
+      [
+        "No siempre lo consigo, para qué voy a engañarte. Hay semanas en las que salgo de trabajar con la cabeza llena y lo último que me apetece es ponerme delante de los apuntes.",
+        "Не всегда получается, чего уж скрывать. Бывают недели, когда я ухожу с работы с головой, полной мыслей, и меньше всего мне хочется садиться за конспекты."
+      ],
+      [
+        "Entonces, ¿te planteas dejar el máster?",
+        "То есть ты подумываешь бросить магистратуру?"
+      ],
+      [
+        "Lo he pensado alguna vez, sobre todo cuando se juntan las entregas. Pero sé que me interesa terminarlo, así que intento no tomar decisiones en caliente.",
+        "Иногда я об этом думала, особенно когда совпадают сроки сдачи работ. Но я знаю, что хочу закончить обучение, поэтому стараюсь не принимать решения сгоряча."
+      ],
+      [
+        "¿Tienes algún método para organizarte?",
+        "У тебя есть какой-нибудь способ всё организовать?"
+      ],
+      [
+        "Planifico la semana los domingos y marco tres prioridades al día como máximo. Antes hacía listas interminables y luego me frustraba al ver que no llegaba a todo.",
+        "По воскресеньям я планирую неделю и отмечаю не больше трёх приоритетов на день. Раньше я составляла бесконечные списки, а потом расстраивалась, когда не успевала всё."
+      ],
+      [
+        "¿Y qué haces cuando surge algo imprevisto?",
+        "А что ты делаешь, когда возникает что-то непредвиденное?"
+      ],
+      [
+        "Procuro dejar algunos huecos libres. No siempre es posible, claro, pero he aprendido que una agenda demasiado apretada acaba pasándome factura.",
+        "Я стараюсь оставлять немного свободного времени. Конечно, это не всегда возможно, но я поняла, что слишком плотный график в итоге мне дорого обходится."
+      ],
+      [
+        "¿Has tenido que renunciar a alguna afición?",
+        "Тебе пришлось отказаться от какого-нибудь увлечения?"
+      ],
+      [
+        "Durante una temporada dejé de tocar el violín porque pensaba que no tenía tiempo. Después me di cuenta de que precisamente necesitaba esa actividad para desconectar.",
+        "Какое-то время я перестала играть на скрипке, потому что думала, что у меня нет времени. Потом я поняла, что мне как раз нужно это занятие, чтобы отвлекаться."
+      ],
+      [
+        "¿Y ahora has conseguido recuperar ese hábito?",
+        "А сейчас ты смогла вернуть эту привычку?"
+      ],
+      [
+        "Sí, aunque de una manera más realista. En vez de obligarme a practicar una hora todos los días, intento tocar veinte minutos cuando puedo. Así lo disfruto y no lo vivo como otra obligación.",
+        "Да, хотя и в более реалистичном формате. Вместо того чтобы заставлять себя заниматься по часу каждый день, я стараюсь играть по двадцать минут, когда получается. Так я получаю удовольствие и не воспринимаю это как ещё одну обязанность."
+      ]
+    ],
+    [
+      [
+        "¿Te ha cambiado mucho la vida desde que te mudaste?",
+        "Сильно ли изменилась твоя жизнь после переезда?"
+      ],
+      [
+        "Bastante, sobre todo en lo relacionado con la independencia. Antes tenía a mi familia cerca y podía contar con ellos para cualquier cosa; ahora tengo que resolver muchos asuntos por mi cuenta.",
+        "Довольно сильно, особенно в том, что касается самостоятельности. Раньше семья была рядом, и я могла обратиться к ним по любому поводу; теперь мне приходится решать многие вопросы самой."
+      ],
+      [
+        "¿Y no echas de menos tenerlos cerca?",
+        "А ты не скучаешь по тому, что они рядом?"
+      ],
+      [
+        "Claro que sí. Hay días en los que me gustaría pasarme por casa de mis padres sin tener que organizar un viaje. Sin embargo, también valoro mucho haber aprendido a desenvolverme sola.",
+        "Конечно, скучаю. Бывают дни, когда мне хотелось бы просто зайти к родителям, не планируя поездку. Но я также очень ценю то, что научилась самостоятельно справляться с делами."
+      ],
+      [
+        "¿Qué fue lo que más te costó al principio?",
+        "Что было самым трудным вначале?"
+      ],
+      [
+        "Los trámites y las pequeñas decisiones cotidianas. Parece una tontería, pero al llegar no sabía dónde comprar ciertas cosas, cómo pedir una cita o a quién acudir si tenía un problema con el piso.",
+        "Бумажная волокита и повседневные мелкие решения. Кажется ерундой, но по приезде я не знала, где покупать некоторые вещи, как записаться на приём и к кому обращаться, если возникала проблема с квартирой."
+      ],
+      [
+        "¿Te arrepientes de haberte ido?",
+        "Ты жалеешь, что уехала?"
+      ],
+      [
+        "No diría eso. Ha habido momentos complicados y todavía hay cosas que me gustaría mejorar, pero siento que he ganado confianza. Ahora, cuando aparece una dificultad, no pienso automáticamente que no voy a ser capaz de resolverla.",
+        "Я бы так не сказала. Были сложные моменты, и кое-что я всё ещё хотела бы улучшить, но мне кажется, что я стала увереннее. Теперь, когда появляется трудность, я уже не думаю автоматически, что не смогу с ней справиться."
+      ],
+      [
+        "¿Qué consejo le darías a alguien que está pensando en mudarse?",
+        "Какой совет ты бы дала человеку, который думает о переезде?"
+      ],
+      [
+        "Que se informe bien y haga números, pero que no espere a tenerlo todo controlado. Hay que ser prudente, desde luego, aunque también aceptar que algunas cosas solo se aprenden cuando ya estás allí.",
+        "Я бы посоветовала хорошо всё изучить и посчитать расходы, но не ждать, пока всё будет под контролем. Осторожность, конечно, важна, но нужно также принять, что некоторым вещам учишься только после переезда."
+      ]
+    ]
+  ]
+}

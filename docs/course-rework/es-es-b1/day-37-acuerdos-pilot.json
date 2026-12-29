@@ -1,0 +1,347 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 37,
+  "title": "Acuerdos",
+  "format": "mova-universal-v1",
+  "purpose": "Negociar condiciones y acuerdos.",
+  "goals": [
+    "Negociar condiciones y acuerdos.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Si + presente, presente / futuro / imperativo: si reservamos hoy, ahorraremos. Expresiones: siempre que, con tal de que + subjuntivo.",
+  "vocabulary": [
+    [
+      "acordar",
+      "договариваться"
+    ],
+    [
+      "condición",
+      "условие"
+    ],
+    [
+      "compromiso",
+      "обязательство"
+    ],
+    [
+      "descuento",
+      "скидка"
+    ],
+    [
+      "negociar",
+      "вести переговоры"
+    ],
+    [
+      "cláusula",
+      "пункт договора"
+    ],
+    [
+      "propuesta",
+      "предложение"
+    ],
+    [
+      "contrapartida",
+      "встречное условие"
+    ],
+    [
+      "pactar",
+      "заключать соглашение"
+    ],
+    [
+      "concesión",
+      "уступка"
+    ]
+  ],
+  "reading": "Una asociación quiere alquilar una sala para sus actividades. La administración ofrece un descuento si se reserva durante tres meses. La asociación acepta, siempre que pueda cancelar una fecha con antelación. Ambas partes acuerdan revisar las condiciones al finalizar el periodo inicial.",
+  "dialogues": [
+    [
+      [
+        "¿Aceptarías reservar tres meses?",
+        null
+      ],
+      [
+        "Sí, si nos hacen un descuento y podemos cambiar una fecha.",
+        null
+      ],
+      [
+        "¿Qué condición añadirías?",
+        null
+      ],
+      [
+        "Siempre que avisemos con una semana de antelación, podremos modificar la reserva.",
+        null
+      ]
+    ],
+    [
+      [
+        "Necesitamos acordar el precio del alquiler.",
+        "Нам нужно согласовать стоимость аренды."
+      ],
+      [
+        "Podemos aceptar esa cantidad si incluye el mantenimiento.",
+        "Мы можем согласиться на эту сумму, если обслуживание включено."
+      ],
+      [
+        "El mantenimiento se factura aparte.",
+        "Обслуживание оплачивается отдельно."
+      ],
+      [
+        "Entonces propondría reducir el precio mensual.",
+        "Тогда я бы предложил(а) снизить ежемесячную цену."
+      ],
+      [
+        "Podría consultarlo con la administración.",
+        "Я мог(ла) бы обсудить это с администрацией."
+      ],
+      [
+        "De acuerdo, esperamos su respuesta antes de firmar.",
+        "Хорошо, дождёмся ответа, прежде чем подписывать."
+      ]
+    ],
+    [
+      [
+        "¿Podrías entregar el informe el jueves?",
+        "Ты мог(ла) бы сдать отчёт в четверг?"
+      ],
+      [
+        "Podría hacerlo si recibo los datos hoy.",
+        "Я мог(ла) бы сделать это, если получу данные сегодня."
+      ],
+      [
+        "Te los enviaré antes de las cinco.",
+        "Я отправлю их до пяти."
+      ],
+      [
+        "Entonces me comprometo a terminar el borrador mañana.",
+        "Тогда я обязуюсь закончить черновик завтра."
+      ],
+      [
+        "¿Revisamos juntos la versión final?",
+        "Проверим финальную версию вместе?"
+      ],
+      [
+        "Sí, así evitamos malentendidos.",
+        "Да, так избежим недоразумений."
+      ]
+    ],
+    [
+      [
+        "¿Qué condiciones son imprescindibles para ti?",
+        "Какие условия для тебя обязательны?"
+      ],
+      [
+        "Necesito flexibilidad de horario y una fecha de revisión.",
+        "Мне нужны гибкий график и дата пересмотра условий."
+      ],
+      [
+        "Podemos ofrecer flexibilidad dos días por semana.",
+        "Можем предложить гибкость два дня в неделю."
+      ],
+      [
+        "Me parece razonable, siempre que lo dejemos por escrito.",
+        "Мне кажется разумным, если мы зафиксируем это письменно."
+      ],
+      [
+        "Prepararé un documento con los puntos acordados.",
+        "Я подготовлю документ с согласованными пунктами."
+      ],
+      [
+        "Lo revisamos y después lo firmamos.",
+        "Проверим его, а потом подпишем."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Acuerdos». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Aceptarías",
+        "reservar",
+        "tres",
+        "meses"
+      ],
+      "answer": "Aceptarías reservar tres meses",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Aceptarías reservar tres meses?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Sí",
+        "si",
+        "nos",
+        "hacen",
+        "un",
+        "descuento",
+        "y",
+        "podemos",
+        "cambiar",
+        "una",
+        "fecha"
+      ],
+      "answer": "Sí si nos hacen un descuento y podemos cambiar una fecha",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Sí, si nos hacen un descuento y podemos cambiar una fecha."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Negociar condiciones y acuerdos»?",
+      "options": [
+        "Si + presente, presente / futuro / imperativo: si reservamos hoy, ahorraremos",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Si + presente, presente / futuro / imperativo: si reservamos hoy, ahorraremos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con acuerdos",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con acuerdos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Siempre que avisemos con una semana de antelación, podremos modificar la reserva.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Siempre que avisemos con una semana de antelación, podremos modificar la reserva."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Acuerdos». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Acuerdos». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «договариваться»?",
+      "options": [
+        "acordar",
+        "condición",
+        "compromiso"
+      ],
+      "answer": "acordar"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué ayuda a encontrar alternativas en una negociación?",
+      "options": [
+        "Aclarar necesidades y dejar las condiciones por escrito",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Aclarar necesidades y dejar las condiciones por escrito",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Negociar un acuerdo consiste en buscar condiciones que las partes puedan aceptar y cumplir. Para empezar, cada persona debe explicar qué necesita y qué aspectos considera imprescindibles. Si las expectativas no están claras, es fácil interpretar una propuesta de manera distinta. Por eso conviene formular preguntas y resumir los puntos principales antes de tomar una decisión. También ayuda separar las posiciones de los intereses. Una persona puede pedir un precio más bajo, pero quizá su preocupación principal sea mantener un presupuesto estable. Otra puede rechazar una fecha porque necesita tiempo para organizar a su equipo. Cuando se comprenden las razones, aparecen alternativas que no eran evidentes al principio. En una negociación es habitual hacer concesiones, pero no todas tienen el mismo valor para cada parte. Podemos aceptar un plazo más largo si recibimos mejores condiciones de pago, por ejemplo. Lo importante es que las concesiones sean realistas y no creen obligaciones imposibles de cumplir. Los acuerdos importantes deben quedar por escrito, con fechas, responsabilidades y procedimientos para resolver cambios. Antes de firmar, conviene revisar el documento y preguntar por cualquier expresión que no esté clara. También es útil fijar una fecha para evaluar cómo funciona lo acordado. Un buen acuerdo no significa que todos obtengan exactamente lo que querían. Significa que las condiciones son comprensibles, equilibradas y sostenibles. La confianza aumenta cuando las personas cumplen sus compromisos y comunican con antelación cualquier dificultad. Negociar con respeto permite proteger los intereses propios sin ignorar las necesidades de la otra parte. Cuando una condición no puede aceptarse, es preferible explicar el motivo y proponer otra opción en lugar de rechazarla sin más."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Por qué conviene separar posiciones e intereses?",
+      "options": [
+        "Identificar los intereses y los límites de cada parte",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Identificar los intereses y los límites de cada parte",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Negociar un acuerdo consiste en buscar condiciones que las partes puedan aceptar y cumplir. Para empezar, cada persona debe explicar qué necesita y qué aspectos considera imprescindibles. Si las expectativas no están claras, es fácil interpretar una propuesta de manera distinta. Por eso conviene formular preguntas y resumir los puntos principales antes de tomar una decisión. También ayuda separar las posiciones de los intereses. Una persona puede pedir un precio más bajo, pero quizá su preocupación principal sea mantener un presupuesto estable. Otra puede rechazar una fecha porque necesita tiempo para organizar a su equipo. Cuando se comprenden las razones, aparecen alternativas que no eran evidentes al principio. En una negociación es habitual hacer concesiones, pero no todas tienen el mismo valor para cada parte. Podemos aceptar un plazo más largo si recibimos mejores condiciones de pago, por ejemplo. Lo importante es que las concesiones sean realistas y no creen obligaciones imposibles de cumplir. Los acuerdos importantes deben quedar por escrito, con fechas, responsabilidades y procedimientos para resolver cambios. Antes de firmar, conviene revisar el documento y preguntar por cualquier expresión que no esté clara. También es útil fijar una fecha para evaluar cómo funciona lo acordado. Un buen acuerdo no significa que todos obtengan exactamente lo que querían. Significa que las condiciones son comprensibles, equilibradas y sostenibles. La confianza aumenta cuando las personas cumplen sus compromisos y comunican con antelación cualquier dificultad. Negociar con respeto permite proteger los intereses propios sin ignorar las necesidades de la otra parte. Cuando una condición no puede aceptarse, es preferible explicar el motivo y proponer otra opción en lugar de rechazarla sin más."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué detectó la responsable antes de firmar?",
+      "options": [
+        "Definir responsabilidades y revisar el documento",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Definir responsabilidades y revisar el documento",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una asociación cultural necesitaba una sala para impartir talleres durante varios meses. La administración del edificio ofreció un precio reducido si la asociación reservaba el espacio por un periodo de tres meses. La propuesta parecía interesante, pero el grupo no podía garantizar que utilizaría todas las fechas. En la primera reunión, la asociación pidió la posibilidad de cancelar una sesión con varios días de antelación. La administración explicó que necesitaba cubrir los gastos de mantenimiento y no podía devolver todo el importe. Después de revisar los costes, ambas partes propusieron una alternativa: permitir un cambio de fecha sin coste y ofrecer una devolución parcial cuando la cancelación se comunicara con suficiente tiempo. También acordaron quién se encargaría de abrir la sala, limpiar después de cada actividad y revisar el equipo. Antes de firmar, una de las responsables leyó el documento y detectó que no aparecía el horario de acceso. Lo añadieron para evitar confusiones. Finalmente, establecieron una reunión al terminar el primer mes para valorar si las condiciones funcionaban. El acuerdo no satisfacía todas las preferencias de cada parte, pero ofrecía seguridad y flexibilidad. La asociación podía organizar sus actividades y la administración tenía una previsión de ingresos. La experiencia mostró que negociar no consiste en insistir hasta que la otra parte ceda. Es más productivo identificar las necesidades, explicar los límites y buscar opciones que permitan cumplir los compromisos. Dejar los detalles por escrito también evita que una conversación cordial se convierta más tarde en un desacuerdo. Una vez firmado el documento, cada parte debe conservar una copia y comunicar cualquier dificultad antes de que afecte al cumplimiento del acuerdo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué hizo posible un acuerdo equilibrado?",
+      "options": [
+        "Buscar condiciones realistas que ambas partes puedan cumplir",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Buscar condiciones realistas que ambas partes puedan cumplir",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una asociación cultural necesitaba una sala para impartir talleres durante varios meses. La administración del edificio ofreció un precio reducido si la asociación reservaba el espacio por un periodo de tres meses. La propuesta parecía interesante, pero el grupo no podía garantizar que utilizaría todas las fechas. En la primera reunión, la asociación pidió la posibilidad de cancelar una sesión con varios días de antelación. La administración explicó que necesitaba cubrir los gastos de mantenimiento y no podía devolver todo el importe. Después de revisar los costes, ambas partes propusieron una alternativa: permitir un cambio de fecha sin coste y ofrecer una devolución parcial cuando la cancelación se comunicara con suficiente tiempo. También acordaron quién se encargaría de abrir la sala, limpiar después de cada actividad y revisar el equipo. Antes de firmar, una de las responsables leyó el documento y detectó que no aparecía el horario de acceso. Lo añadieron para evitar confusiones. Finalmente, establecieron una reunión al terminar el primer mes para valorar si las condiciones funcionaban. El acuerdo no satisfacía todas las preferencias de cada parte, pero ofrecía seguridad y flexibilidad. La asociación podía organizar sus actividades y la administración tenía una previsión de ingresos. La experiencia mostró que negociar no consiste en insistir hasta que la otra parte ceda. Es más productivo identificar las necesidades, explicar los límites y buscar opciones que permitan cumplir los compromisos. Dejar los detalles por escrito también evita que una conversación cordial se convierta más tarde en un desacuerdo. Una vez firmado el documento, cada parte debe conservar una copia y comunicar cualquier dificultad antes de que afecte al cumplimiento del acuerdo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre acuerdos. Describe una situación, explica qué información necesitas y propone pasos concretos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre acuerdos. Explica cómo actuarías, justifica tus decisiones y considera una posible dificultad."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

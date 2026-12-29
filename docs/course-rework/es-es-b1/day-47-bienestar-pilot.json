@@ -1,0 +1,198 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 47,
+  "title": "Bienestar",
+  "format": "mova-universal-v1",
+  "purpose": "Expresar emociones, preocupaciones y apoyo.",
+  "goals": [
+    "Expresar emociones, preocupaciones y apoyo.",
+    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
+    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Me preocupa que / me alegra que / me molesta que + subjuntivo. Me siento + adjetivo; estar + adjetivo describe un estado.",
+  "vocabulary": [
+    [
+      "bienestar",
+      "благополучие"
+    ],
+    [
+      "agobio",
+      "стресс"
+    ],
+    [
+      "desbordado",
+      "перегруженный"
+    ],
+    [
+      "desahogarse",
+      "выговориться"
+    ],
+    [
+      "ánimo",
+      "настроение"
+    ],
+    [
+      "agotamiento",
+      "истощение"
+    ],
+    [
+      "autoestima",
+      "самооценка"
+    ],
+    [
+      "serenidad",
+      "спокойствие"
+    ],
+    [
+      "desconectar",
+      "отвлекаться"
+    ],
+    [
+      "afrontar",
+      "справляться"
+    ]
+  ],
+  "reading": "Últimamente, varias personas del equipo se sienten desbordadas por la cantidad de tareas. La responsable ha propuesto revisar los horarios y repartir mejor el trabajo. También ha recordado que descansar no es perder el tiempo: ayuda a recuperar la concentración y afrontar los problemas con más serenidad.",
+  "dialogues": [
+    [
+      [
+        "¿Cómo te has sentido esta semana?",
+        null
+      ],
+      [
+        "Un poco desbordado. Me preocupa que no esté descansando lo suficiente.",
+        null
+      ],
+      [
+        "¿Qué te ayudaría?",
+        null
+      ],
+      [
+        "Me vendría bien desconectar después del trabajo y organizar mejor las tareas.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Bienestar». Explica tus ideas, utiliza el vocabulario del tema y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback sobre coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y utiliza vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Cómo",
+        "te",
+        "has",
+        "sentido",
+        "esta",
+        "semana"
+      ],
+      "answer": "Cómo te has sentido esta semana",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Cómo te has sentido esta semana?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Un",
+        "poco",
+        "desbordado",
+        "Me",
+        "preocupa",
+        "que",
+        "no",
+        "esté",
+        "descansando",
+        "lo",
+        "suficiente"
+      ],
+      "answer": "Un poco desbordado Me preocupa que no esté descansando lo suficiente",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un poco desbordado. Me preocupa que no esté descansando lo suficiente."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué opción refleja la estructura de «Expresar emociones, preocupaciones y apoyo»?",
+      "options": [
+        "Me preocupa que / me alegra que / me molesta que + subjuntivo. Me siento + adjetivo; estar + adjetivo describe un estado.",
+        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
+        "Evitar conectores y marcadores discursivos"
+      ],
+      "answer": "Me preocupa que / me alegra que / me molesta que + subjuntivo. Me siento + adjetivo; estar + adjetivo describe un estado."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "options": [
+        "Últimamente, varias personas del equipo se sienten desbordadas por la cantidad de tareas.",
+        "La lectura trata un asunto completamente distinto.",
+        "El texto afirma lo contrario de su idea principal."
+      ],
+      "answer": "Últimamente, varias personas del equipo se sienten desbordadas por la cantidad de tareas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «bienestar»?",
+      "options": [
+        "благополучие",
+        "стресс",
+        "перегруженный"
+      ],
+      "answer": "благополучие"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 80–100 palabras sobre «Bienestar». Incluye una situación concreta, dos detalles y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Bienestar». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
+      "options": [
+        "Reformular la idea con otras palabras",
+        "Dejar de hablar sin explicar nada",
+        "Cambiar al tema sin relación"
+      ],
+      "answer": "Reformular la idea con otras palabras"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
+      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}

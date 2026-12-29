@@ -1,0 +1,429 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 3,
+  "title": "Hábitos",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de rutinas, frecuencia y hábitos que ayudan a organizar el día.",
+  "goals": [
+    "Describir una rutina entre semana y durante el fin de semana.",
+    "Usar soler + infinitivo y expresiones de frecuencia.",
+    "Comparar hábitos actuales con hábitos anteriores."
+  ],
+  "grammar": "Soler + infinitivo expresa una acción habitual: suelo, sueles, suele, solemos, soléis, suelen. Para indicar frecuencia: a menudo, con frecuencia, de vez en cuando, casi nunca. Ejemplo: Entre semana suelo madrugar, pero los domingos me echo una siesta.",
+  "vocabulary": [
+    [
+      "madrugar",
+      "рано вставать"
+    ],
+    [
+      "desconectar",
+      "отключаться"
+    ],
+    [
+      "procurar",
+      "стараться"
+    ],
+    [
+      "rutina",
+      "распорядок"
+    ],
+    [
+      "entre semana",
+      "в будни"
+    ],
+    [
+      "dar un paseo",
+      "гулять"
+    ],
+    [
+      "aprovechar el tiempo",
+      "использовать время"
+    ],
+    [
+      "costumbre",
+      "привычка"
+    ],
+    [
+      "descanso",
+      "отдых"
+    ],
+    [
+      "a menudo",
+      "часто"
+    ],
+    [
+      "trasnochar",
+      "поздно ложиться"
+    ],
+    [
+      "organizarse",
+      "организовываться"
+    ],
+    [
+      "mantener una rutina",
+      "поддерживать распорядок"
+    ],
+    [
+      "de vez en cuando",
+      "время от времени"
+    ],
+    [
+      "acostarse temprano",
+      "рано ложиться спать"
+    ],
+    [
+      "levantarse",
+      "вставать"
+    ],
+    [
+      "echarse una siesta",
+      "вздремнуть"
+    ],
+    [
+      "hacer ejercicio",
+      "заниматься спортом"
+    ],
+    [
+      "llevar una vida sana",
+      "вести здоровый образ жизни"
+    ],
+    [
+      "dejar algo para mañana",
+      "откладывать на завтра"
+    ],
+    [
+      "cumplir un horario",
+      "соблюдать расписание"
+    ],
+    [
+      "tomarse un descanso",
+      "делать перерыв"
+    ]
+  ],
+  "dialogues": [
+    [
+      [
+        "¿Has cambiado mucho tus rutinas últimamente?",
+        "Ты сильно изменил(а) свой распорядок в последнее время?"
+      ],
+      [
+        "Sí, sobre todo desde que empecé a trabajar desde casa algunos días. Antes me levantaba con el tiempo justo y desayunaba delante del ordenador; ahora intento salir a dar un paseo antes de empezar.",
+        "Да, особенно с тех пор, как я стала иногда работать из дома. Раньше я вставала в последний момент и завтракала перед компьютером; теперь стараюсь выйти погулять до начала работы."
+      ],
+      [
+        "¿Y consigues mantener esa costumbre todos los días?",
+        "И тебе удаётся придерживаться этой привычки каждый день?"
+      ],
+      [
+        "No, ni mucho menos. Cuando tengo una reunión temprano, no me da tiempo. Pero he dejado de pensar que, si no lo hago a diario, ya no sirve de nada.",
+        "Нет, далеко не каждый день. Когда у меня рано встреча, я не успеваю. Но я перестала думать, что если не делаю это ежедневно, то всё бессмысленно."
+      ],
+      [
+        "¿Qué otra cosa has intentado cambiar?",
+        "Что ещё ты пыталась изменить?"
+      ],
+      [
+        "He reducido el tiempo que paso mirando el móvil por la noche. Me costaba desconectar y al final me acostaba mucho más tarde de lo que quería.",
+        "Я сократила время, которое провожу в телефоне по вечерам. Мне было трудно отключиться, и в итоге я ложилась гораздо позже, чем хотела."
+      ],
+      [
+        "¿Te ha funcionado?",
+        "Это помогло?"
+      ],
+      [
+        "Bastante. No siempre lo consigo, pero duermo mejor y por la mañana estoy menos cansada. Creo que lo importante es buscar un hábito realista, no intentar cambiarlo todo de golpe.",
+        "Вполне. Не всегда получается, но я лучше сплю и утром меньше устаю. Думаю, главное — найти реалистичную привычку, а не пытаться изменить всё сразу."
+      ]
+    ],
+    [
+      [
+        "En casa tenemos horarios bastante distintos. ¿Cómo os organizáis?",
+        "У нас дома довольно разные графики. Как вы организуетесь?"
+      ],
+      [
+        "Al principio era un desastre. Yo suelo madrugar y mi compañero trabaja mejor por la noche, así que nos molestaban cosas que al otro le parecían normales.",
+        "Сначала был полный хаос. Я обычно рано встаю, а мой партнёр лучше работает по ночам, поэтому нас раздражали вещи, которые другому казались нормальными."
+      ],
+      [
+        "¿Y cómo llegasteis a un acuerdo?",
+        "И как вы пришли к соглашению?"
+      ],
+      [
+        "Hablamos de las tareas concretas y dejamos de discutir sobre quién tenía la rutina correcta. Ahora repartimos las responsabilidades según el horario de cada uno.",
+        "Мы обсудили конкретные обязанности и перестали спорить о том, чей распорядок правильный. Теперь распределяем обязанности в зависимости от графика каждого."
+      ],
+      [
+        "¿No os cuesta encontrar tiempo para estar juntos?",
+        "Вам не трудно находить время побыть вместе?"
+      ],
+      [
+        "A veces sí. Por eso reservamos un par de momentos a la semana para cenar sin pantallas o salir a dar una vuelta. Si esperamos a que surja tiempo libre, normalmente no surge.",
+        "Иногда трудно. Поэтому мы выделяем пару вечеров в неделю, чтобы поужинать без экранов или прогуляться. Если ждать, пока свободное время само появится, обычно оно не появляется."
+      ],
+      [
+        "¿Qué habéis aprendido de esa experiencia?",
+        "Чему вы научились благодаря этому опыту?"
+      ],
+      [
+        "Que convivir no significa hacer todo igual. Es más útil explicar lo que uno necesita y negociar que intentar imponer una rutina al otro.",
+        "Что жить вместе — не значит делать всё одинаково. Гораздо полезнее объяснять свои потребности и договариваться, чем навязывать другому свой распорядок."
+      ]
+    ],
+    [
+      [
+        "Dices que quieres hacer más ejercicio, pero siempre tienes algo que hacer.",
+        "Ты говоришь, что хочешь больше заниматься спортом, но у тебя всегда находятся дела."
+      ],
+      [
+        "Es verdad. Me apunté al gimnasio hace dos meses y al principio iba casi todos los días. Después empecé a poner excusas porque salía tarde del trabajo.",
+        "Это правда. Два месяца назад я записалась в спортзал и сначала ходила почти каждый день. Потом начала находить отговорки, потому что поздно уходила с работы."
+      ],
+      [
+        "¿No será que te marcaste un objetivo demasiado ambicioso?",
+        "Может, ты поставила себе слишком амбициозную цель?"
+      ],
+      [
+        "Puede ser. Quería entrenar una hora diaria, pero no era realista. Ahora intento caminar media hora y hacer una sesión más larga el fin de semana.",
+        "Возможно. Я хотела тренироваться по часу каждый день, но это было нереалистично. Теперь стараюсь гулять по полчаса и проводить одну более длинную тренировку в выходные."
+      ],
+      [
+        "¿Y notas alguna diferencia?",
+        "И замечаешь разницу?"
+      ],
+      [
+        "Sí, porque ya no lo vivo como una obligación imposible. Además, si un día no puedo salir, no abandono el plan entero; simplemente lo retomo al día siguiente.",
+        "Да, потому что больше не воспринимаю это как невыполнимую обязанность. К тому же, если однажды не могу выйти, я не бросаю весь план, а просто продолжаю на следующий день."
+      ],
+      [
+        "Entonces, ¿qué consejo darías a alguien que quiere cambiar sus hábitos?",
+        "Какой совет ты бы дала человеку, который хочет изменить привычки?"
+      ],
+      [
+        "Que empiece por algo pequeño y concreto. Es mejor mantener una costumbre sencilla durante meses que hacer un esfuerzo enorme durante una semana y dejarlo.",
+        "Начать с чего-то небольшого и конкретного. Лучше поддерживать простую привычку месяцами, чем неделю делать огромные усилия и бросить."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "¿Cómo es un día normal entre semana para ti?",
+    "instructions": "Habla con un estudiante B1 sobre rutinas. Pregunta por frecuencia, horarios y cambios de hábitos. Practica soler + infinitivo y vosotros cuando corresponda. Corrige con explicaciones breves en ruso."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Entre",
+        "semana",
+        "suelo",
+        "madrugar",
+        "para",
+        "aprovechar",
+        "la",
+        "mañana"
+      ],
+      "answer": "Entre semana suelo madrugar para aprovechar la mañana",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Entre semana suelo madrugar para aprovechar la mañana."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Antes",
+        "de",
+        "trabajar",
+        "doy",
+        "un",
+        "paseo",
+        "y",
+        "desayuno",
+        "tranquilamente"
+      ],
+      "answer": "Antes de trabajar doy un paseo y desayuno tranquilamente",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Antes de trabajar doy un paseo y desayuno tranquilamente."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Los",
+        "domingos",
+        "procuro",
+        "desconectar",
+        "del",
+        "móvil"
+      ],
+      "answer": "Los domingos procuro desconectar del móvil",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Los domingos procuro desconectar del móvil."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Antes",
+        "trasnochaba",
+        "mucho",
+        "pero",
+        "ahora",
+        "me",
+        "acuesto",
+        "temprano"
+      ],
+      "answer": "Antes trasnochaba mucho pero ahora me acuesto temprano",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Antes trasnochaba mucho, pero ahora me acuesto temprano."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Nosotros ___ hacer ejercicio tres veces por semana.",
+      "options": [
+        "solemos",
+        "soléis",
+        "suelen"
+      ],
+      "answer": "solemos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Vosotros ___ acostaros tarde los fines de semana?",
+      "options": [
+        "sueles",
+        "soléis",
+        "suelen"
+      ],
+      "answer": "soléis"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEntre semana suelo madrugar. Antes de empezar a trabajar doy un paseo y después desayuno tranquilamente. Intento organizarme para no dejarlo todo para última hora. Los domingos procuro desconectar del móvil y, de vez en cuando, me echo una siesta. Antes trasnochaba mucho más, pero ahora prefiero acostarme temprano.\n¿Qué ha cambiado en sus hábitos?",
+      "options": [
+        "Ahora se acuesta antes",
+        "Ahora trabaja los domingos",
+        "Ha dejado de pasear",
+        "Desayuna más tarde"
+      ],
+      "answer": "Ahora se acuesta antes"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe cinco frases sobre tus hábitos. Incluye soler + infinitivo y dos expresiones de frecuencia.",
+      "answer": "Respuesta libre: cinco frases con soler y expresiones de frecuencia."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuéntale a NIKA cómo es tu rutina ideal. Compara tus hábitos entre semana y los fines de semana. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar soler + infinitivo, frecuencia y coherencia."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer testimonio. ¿Qué cambio introdujo la persona en su rutina?",
+      "options": [
+        "Preparar algunas cosas la noche anterior y salir a pasear",
+        "Trabajar más horas por la noche",
+        "Eliminar todos los descansos",
+        "Planificar cada minuto del día"
+      ],
+      "answer": "Preparar algunas cosas la noche anterior y salir a pasear",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante mucho tiempo pensé que para llevar una vida organizada tenía que planificar cada minuto. Me levantaba temprano, preparaba una lista enorme de tareas y me enfadaba conmigo misma cuando no conseguía terminarla. Entre semana solía trabajar hasta tarde y, aunque tenía la sensación de aprovechar el tiempo, casi nunca encontraba un momento para descansar. Un día una compañera me preguntó por qué siempre parecía tener prisa. Me hizo gracia, pero después me di cuenta de que tenía razón. Decidí cambiar algunas costumbres: empecé a preparar la ropa y la comida la noche anterior, dejé de mirar el móvil nada más despertarme y reservé un rato para dar un paseo. No cambié toda mi rutina de golpe. De hecho, al principio me costaba mantener incluso esos pequeños cambios. Sin embargo, después de varias semanas noté que empezaba el día con menos estrés. Ahora sigo teniendo bastantes cosas que hacer, pero intento distinguir entre lo urgente y lo importante. También he aprendido que descansar no es perder el tiempo. Si duermo poco varios días seguidos, me cuesta concentrarme y termino tardando más en completar las tareas. Por eso, cuando alguien me pregunta cuál es mi secreto para organizarme, suelo contestar que no tengo ninguno: simplemente intento crear hábitos que pueda mantener sin sentir que mi vida se ha convertido en una carrera."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión saca la persona sobre el descanso?",
+      "options": [
+        "Descansar ayuda a concentrarse y no es perder el tiempo",
+        "Descansar solo es posible cuando no hay trabajo",
+        "Dormir menos permite terminar antes las tareas",
+        "Las rutinas deben ser idénticas todos los días"
+      ],
+      "answer": "Descansar ayuda a concentrarse y no es perder el tiempo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante mucho tiempo pensé que para llevar una vida organizada tenía que planificar cada minuto. Me levantaba temprano, preparaba una lista enorme de tareas y me enfadaba conmigo misma cuando no conseguía terminarla. Entre semana solía trabajar hasta tarde y, aunque tenía la sensación de aprovechar el tiempo, casi nunca encontraba un momento para descansar. Un día una compañera me preguntó por qué siempre parecía tener prisa. Me hizo gracia, pero después me di cuenta de que tenía razón. Decidí cambiar algunas costumbres: empecé a preparar la ropa y la comida la noche anterior, dejé de mirar el móvil nada más despertarme y reservé un rato para dar un paseo. No cambié toda mi rutina de golpe. De hecho, al principio me costaba mantener incluso esos pequeños cambios. Sin embargo, después de varias semanas noté que empezaba el día con menos estrés. Ahora sigo teniendo bastantes cosas que hacer, pero intento distinguir entre lo urgente y lo importante. También he aprendido que descansar no es perder el tiempo. Si duermo poco varios días seguidos, me cuesta concentrarme y termino tardando más en completar las tareas. Por eso, cuando alguien me pregunta cuál es mi secreto para organizarme, suelo contestar que no tengo ninguno: simplemente intento crear hábitos que pueda mantener sin sentir que mi vida se ha convertido en una carrera."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo testimonio. ¿Cómo resolvió la pareja sus diferencias de horario?",
+      "options": [
+        "Repartiendo tareas según sus horarios y reservando tiempo juntos",
+        "Obligándose a adoptar el mismo horario",
+        "Dejando de hacer actividades juntos",
+        "Evitando hablar de sus necesidades"
+      ],
+      "answer": "Repartiendo tareas según sus horarios y reservando tiempo juntos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En nuestra casa nunca hemos tenido exactamente los mismos horarios. Mi pareja suele acostarse tarde porque trabaja mejor por la noche, mientras que yo prefiero madrugar y terminar las tareas importantes antes de comer. Durante los primeros meses discutíamos bastante por cosas pequeñas: quién tenía que preparar el desayuno, a qué hora podíamos poner la lavadora o cuándo era mejor hacer la compra. Los dos pensábamos que nuestra manera de organizarnos era la más lógica. Al final decidimos sentarnos y hablar de lo que necesitaba cada uno. Descubrimos que no hacía falta compartir todas las costumbres para convivir bien. Acordamos repartir las tareas según nuestros horarios y reservar dos momentos a la semana para hacer algo juntos. También dejamos de interpretar cualquier cambio de plan como una falta de consideración. Si uno llega tarde, avisa; si el otro necesita descansar, lo dice con claridad. Todavía hay días en los que no conseguimos coordinarnos, pero ahora procuramos no convertir un pequeño inconveniente en una discusión. Lo curioso es que, al dejar de intentar que el otro adoptara nuestra rutina, empezamos a organizarnos mucho mejor. Creo que una buena convivencia no depende de hacer todo de la misma manera, sino de negociar hábitos que respeten el tiempo y las necesidades de ambos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué idea resume mejor el segundo testimonio?",
+      "options": [
+        "La convivencia requiere negociar hábitos y respetar necesidades",
+        "Una buena pareja siempre comparte las mismas costumbres",
+        "Los desacuerdos pequeños deben ignorarse",
+        "Es mejor organizarse sin consultar al otro"
+      ],
+      "answer": "La convivencia requiere negociar hábitos y respetar necesidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En nuestra casa nunca hemos tenido exactamente los mismos horarios. Mi pareja suele acostarse tarde porque trabaja mejor por la noche, mientras que yo prefiero madrugar y terminar las tareas importantes antes de comer. Durante los primeros meses discutíamos bastante por cosas pequeñas: quién tenía que preparar el desayuno, a qué hora podíamos poner la lavadora o cuándo era mejor hacer la compra. Los dos pensábamos que nuestra manera de organizarnos era la más lógica. Al final decidimos sentarnos y hablar de lo que necesitaba cada uno. Descubrimos que no hacía falta compartir todas las costumbres para convivir bien. Acordamos repartir las tareas según nuestros horarios y reservar dos momentos a la semana para hacer algo juntos. También dejamos de interpretar cualquier cambio de plan como una falta de consideración. Si uno llega tarde, avisa; si el otro necesita descansar, lo dice con claridad. Todavía hay días en los que no conseguimos coordinarnos, pero ahora procuramos no convertir un pequeño inconveniente en una discusión. Lo curioso es que, al dejar de intentar que el otro adoptara nuestra rutina, empezamos a organizarnos mucho mejor. Creo que una buena convivencia no depende de hacer todo de la misma manera, sino de negociar hábitos que respeten el tiempo y las necesidades de ambos."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume uno de los testimonios y explica qué hábito o decisión te parece más útil. Justifica tu opinión con dos razones.",
+      "answer": "Respuesta libre: resumen fiel, opinión y dos razones."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Compara tus hábitos con los de una persona cercana. Explica qué diferencias tenéis, qué problemas provocan y cómo podríais llegar a un acuerdo. Puedes hablar o escribir.",
+      "answer": "Respuesta libre: comparación desarrollada, frecuencia, conectores y propuestas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}

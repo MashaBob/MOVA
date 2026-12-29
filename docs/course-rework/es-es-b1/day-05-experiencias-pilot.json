@@ -1,0 +1,408 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 5,
+  "title": "Experiencias",
+  "format": "mova-universal-v1",
+  "purpose": "Relatar experiencias y viajes terminados con una secuencia clara, incluyendo dificultades y soluciones.",
+  "goals": [
+    "Narrar un viaje o experiencia terminada.",
+    "Usar el indefinido, incluidos verbos irregulares frecuentes.",
+    "Explicar un imprevisto y cómo se resolvió."
+  ],
+  "grammar": "El indefinido presenta acciones terminadas en un periodo cerrado: ayer, el año pasado, en 2024. Formas irregulares: tuve, estuve, hice, pude, puse, vine, dije, traje; ser/ir: fui. Atención a la secuencia: primero reservé, luego perdí el tren y finalmente encontré alojamiento.",
+  "vocabulary": [
+    [
+      "ruta",
+      "маршрут"
+    ],
+    [
+      "alojamiento",
+      "жильё"
+    ],
+    [
+      "perder el tren",
+      "опоздать на поезд"
+    ],
+    [
+      "encontrar",
+      "найти"
+    ],
+    [
+      "estación",
+      "вокзал"
+    ],
+    [
+      "trayecto",
+      "путь"
+    ],
+    [
+      "imprevisto",
+      "непредвиденное событие"
+    ],
+    [
+      "reservar",
+      "бронировать"
+    ],
+    [
+      "recorrer",
+      "объехать, пройти"
+    ],
+    [
+      "equipaje",
+      "багаж"
+    ],
+    [
+      "conseguir",
+      "добиться, получить"
+    ],
+    [
+      "extraviar",
+      "потерять"
+    ],
+    [
+      "regresar",
+      "возвращаться"
+    ],
+    [
+      "apuntarse a",
+      "записаться на"
+    ],
+    [
+      "quedarse sin",
+      "остаться без"
+    ]
+  ],
+  "reading": "El año pasado hice una ruta por Galicia con dos amigos. El segundo día perdimos el tren en Santiago porque nos confundimos de andén. Primero intentamos cambiar los billetes, pero ya no quedaban plazas. Al final encontramos alojamiento cerca de la estación y aprovechamos la tarde para recorrer el casco antiguo. El imprevisto nos obligó a cambiar los planes, aunque el viaje salió mejor de lo esperado.",
+  "dialogues": [
+    [
+      [
+        "¿Qué tal fue vuestro viaje por el norte?",
+        "Как прошла ваша поездка на север?"
+      ],
+      [
+        "Muy bien en general, aunque el segundo día tuvimos un imprevisto. El tren que queríamos coger no circulaba por unas obras y casi perdemos una visita que teníamos reservada.",
+        "В целом очень хорошо, хотя на второй день возникла непредвиденная ситуация. Поезд, на который мы хотели сесть, не ходил из-за ремонтных работ, и мы чуть не пропустили забронированную экскурсию."
+      ],
+      [
+        "¿Y qué hicisteis al final?",
+        "И что вы в итоге сделали?"
+      ],
+      [
+        "Primero preguntamos en la estación y después comparamos varias opciones. Acabamos cogiendo un autobús, que tardó más, pero nos permitió llegar a tiempo.",
+        "Сначала мы спросили на вокзале, а потом сравнили несколько вариантов. В итоге сели на автобус: он ехал дольше, но позволил нам приехать вовремя."
+      ],
+      [
+        "¿No os dio rabia tener que cambiar los planes?",
+        "Вас не разозлило, что пришлось менять планы?"
+      ],
+      [
+        "Al principio sí, porque habíamos organizado todo con detalle. Luego conocimos a una pareja que nos recomendó otro pueblo y decidimos improvisar un poco.",
+        "Сначала да, потому что мы всё подробно спланировали. Потом познакомились с парой, которая посоветовала нам другой городок, и решили немного импровизировать."
+      ],
+      [
+        "¿Volverías a organizar un viaje de esa manera?",
+        "Ты бы снова организовал поездку таким образом?"
+      ],
+      [
+        "Sí, pero dejaría más tiempo entre una actividad y otra. Tener un plan ayuda, aunque también hay que aceptar que no todo depende de nosotros.",
+        "Да, но оставил бы больше времени между мероприятиями. План помогает, хотя нужно также принимать, что не всё зависит от нас."
+      ]
+    ],
+    [
+      [
+        "¿De verdad te fuiste de viaje sola?",
+        "Ты действительно поехала путешествовать одна?"
+      ],
+      [
+        "Sí. Llevaba mucho tiempo pensándolo, pero siempre encontraba una excusa para aplazarlo. Al final compré el billete y decidí no darle más vueltas.",
+        "Да. Я давно об этом думала, но всегда находила повод отложить. В конце концов купила билет и решила больше не раздумывать."
+      ],
+      [
+        "¿No te sentiste sola al llegar?",
+        "Ты не чувствовала себя одинокой по приезде?"
+      ],
+      [
+        "Un poco al principio, sobre todo cuando tuve problemas para llegar al alojamiento. Pero pregunté a varias personas y terminé descubriendo sitios que no habría encontrado siguiendo una guía.",
+        "Немного вначале, особенно когда у меня возникли трудности с дорогой до жилья. Но я спросила нескольких людей и в итоге нашла места, которые не обнаружила бы по путеводителю."
+      ],
+      [
+        "¿Qué fue lo más difícil?",
+        "Что было самым трудным?"
+      ],
+      [
+        "Aceptar que no podía controlar todos los detalles. La habitación no estaba lista y llovió dos días, pero aprendí a cambiar de plan sin estropearme el viaje.",
+        "Принять, что я не могу контролировать каждую деталь. Номер был не готов, и два дня шёл дождь, но я научилась менять планы, не портя себе поездку."
+      ],
+      [
+        "¿Lo repetirías?",
+        "Ты бы повторила?"
+      ],
+      [
+        "Sin duda. Volví con más confianza y con ganas de conocer otros lugares. Además, descubrí que viajar sola no impide conocer gente.",
+        "Без сомнения. Я вернулась более уверенной и с желанием увидеть другие места. Кроме того, поняла, что путешествие в одиночку не мешает знакомиться с людьми."
+      ]
+    ],
+    [
+      [
+        "¿Cuál ha sido el viaje que más recuerdas?",
+        "Какую поездку ты вспоминаешь чаще всего?"
+      ],
+      [
+        "Uno que hice hace unos años a Galicia. Perdimos una conexión, tuvimos que cambiar el alojamiento y llegamos bastante tarde al destino.",
+        "Одну поездку в Галисию несколько лет назад. Мы пропустили пересадку, нам пришлось менять жильё, и мы приехали довольно поздно."
+      ],
+      [
+        "Suena a una experiencia bastante incómoda.",
+        "Звучит как довольно неприятный опыт."
+      ],
+      [
+        "En aquel momento sí lo fue. Estábamos cansados y discutimos porque cada uno proponía una solución distinta. Después nos sentamos, revisamos las opciones y decidimos qué era lo más práctico.",
+        "В тот момент так и было. Мы устали и спорили, потому что каждый предлагал своё решение. Потом мы сели, изучили варианты и решили, что практичнее всего."
+      ],
+      [
+        "¿Qué aprendiste de aquello?",
+        "Чему ты научился благодаря этому?"
+      ],
+      [
+        "Que, cuando surge un problema, conviene parar un momento antes de reaccionar. También aprendí a comprobar mejor los horarios y a guardar los datos de las reservas.",
+        "Что когда возникает проблема, полезно на минуту остановиться, прежде чем реагировать. Ещё я научился лучше проверять расписание и сохранять данные бронирований."
+      ],
+      [
+        "¿Te ha servido esa experiencia en otros viajes?",
+        "Этот опыт пригодился тебе в других поездках?"
+      ],
+      [
+        "Sí. Ahora preparo lo importante, pero no intento prever absolutamente todo. Si algo sale mal, busco alternativas en lugar de dar el día por perdido.",
+        "Да. Теперь я готовлю самое важное, но не пытаюсь предусмотреть абсолютно всё. Если что-то идёт не так, я ищу альтернативы, а не считаю день испорченным."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Cuéntame una experiencia de viaje en la que algo no salió como esperabas.",
+    "instructions": "Practica narración de experiencias terminadas. Pregunta por fechas, secuencia, decisiones y consecuencias. Reutiliza indefinido irregular; corrige en ruso cuando ayude. Español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "El",
+        "año",
+        "pasado",
+        "hice",
+        "una",
+        "ruta",
+        "por",
+        "Galicia",
+        "con",
+        "dos",
+        "amigos"
+      ],
+      "answer": "El año pasado hice una ruta por Galicia con dos amigos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El año pasado hice una ruta por Galicia con dos amigos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Perdimos",
+        "el",
+        "tren",
+        "porque",
+        "nos",
+        "confundimos",
+        "de",
+        "andén"
+      ],
+      "answer": "Perdimos el tren porque nos confundimos de andén",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Perdimos el tren porque nos confundimos de andén."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Intentamos",
+        "cambiar",
+        "los",
+        "billetes",
+        "pero",
+        "ya",
+        "no",
+        "quedaban",
+        "plazas"
+      ],
+      "answer": "Intentamos cambiar los billetes pero ya no quedaban plazas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Intentamos cambiar los billetes, pero ya no quedaban plazas."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Al",
+        "final",
+        "encontramos",
+        "alojamiento",
+        "cerca",
+        "de",
+        "la",
+        "estación"
+      ],
+      "answer": "Al final encontramos alojamiento cerca de la estación",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Al final encontramos alojamiento cerca de la estación."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Ayer no ___ llegar a tiempo porque hubo una avería.",
+      "options": [
+        "pude",
+        "podía",
+        "he podido"
+      ],
+      "answer": "pude",
+      "explanation": "Ayer delimita un periodo terminado; usamos indefinido."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué ___ vosotros durante el viaje?",
+      "options": [
+        "hicisteis",
+        "hacéis",
+        "habíais"
+      ],
+      "answer": "hicisteis"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEl año pasado hice una ruta por Galicia con dos amigos. El segundo día perdimos el tren en Santiago porque nos confundimos de andén. Primero intentamos cambiar los billetes, pero ya no quedaban plazas. Al final encontramos alojamiento cerca de la estación.\n¿Por qué perdieron el tren?",
+      "options": [
+        "Se confundieron de andén",
+        "El tren se averió",
+        "Llegaron a otra ciudad",
+        "No tenían billetes"
+      ],
+      "answer": "Se confundieron de andén"
+    },
+    {
+      "kind": "write",
+      "prompt": "Relata un viaje o una experiencia terminada. Incluye al menos tres verbos irregulares en indefinido y explica cómo resolviste un problema.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Narra una experiencia inesperada. NIKA te preguntará qué ocurrió primero, qué hiciste y qué aprendiste. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer relato. ¿Qué causó el cambio de planes?",
+      "options": [
+        "El tren no circulaba por unas obras",
+        "Perdieron los pasaportes",
+        "El alojamiento estaba cerrado",
+        "Se canceló la visita guiada"
+      ],
+      "answer": "El tren no circulaba por unas obras",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El verano pasado organicé un viaje por el norte de España con dos amigos. Habíamos reservado los alojamientos con bastante antelación, pero no habíamos comprobado bien las conexiones de transporte entre los pueblos. El primer día todo salió según lo previsto. Sin embargo, a la mañana siguiente llegamos a la estación y descubrimos que el tren que queríamos coger no circulaba por unas obras. Al principio nos pusimos nerviosos porque teníamos una visita guiada reservada y no sabíamos si llegaríamos a tiempo. Preguntamos en información, miramos varias alternativas y finalmente decidimos coger un autobús hasta la ciudad más cercana. El trayecto fue más largo de lo que esperábamos, pero pudimos llegar antes de que empezara la visita. Lo curioso es que, durante el viaje en autobús, conocimos a una pareja que nos recomendó un pueblo que no aparecía en nuestra ruta. Al día siguiente cambiamos los planes y pasamos allí una tarde estupenda. Cuando regresamos, nos dimos cuenta de que el imprevisto había sido una de las mejores partes del viaje. Desde entonces, cuando organizo una escapada, intento dejar cierto margen para los cambios. Está bien tener un itinerario, pero no conviene convertirlo en una obligación que impida disfrutar de lo que aparece por el camino."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué consecuencia positiva tuvo el imprevisto?",
+      "options": [
+        "Descubrieron un pueblo que no tenían previsto visitar",
+        "Consiguieron un billete de avión gratis",
+        "Pudieron quedarse más días en el hotel",
+        "No tuvieron que cambiar ningún plan"
+      ],
+      "answer": "Descubrieron un pueblo que no tenían previsto visitar",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El verano pasado organicé un viaje por el norte de España con dos amigos. Habíamos reservado los alojamientos con bastante antelación, pero no habíamos comprobado bien las conexiones de transporte entre los pueblos. El primer día todo salió según lo previsto. Sin embargo, a la mañana siguiente llegamos a la estación y descubrimos que el tren que queríamos coger no circulaba por unas obras. Al principio nos pusimos nerviosos porque teníamos una visita guiada reservada y no sabíamos si llegaríamos a tiempo. Preguntamos en información, miramos varias alternativas y finalmente decidimos coger un autobús hasta la ciudad más cercana. El trayecto fue más largo de lo que esperábamos, pero pudimos llegar antes de que empezara la visita. Lo curioso es que, durante el viaje en autobús, conocimos a una pareja que nos recomendó un pueblo que no aparecía en nuestra ruta. Al día siguiente cambiamos los planes y pasamos allí una tarde estupenda. Cuando regresamos, nos dimos cuenta de que el imprevisto había sido una de las mejores partes del viaje. Desde entonces, cuando organizo una escapada, intento dejar cierto margen para los cambios. Está bien tener un itinerario, pero no conviene convertirlo en una obligación que impida disfrutar de lo que aparece por el camino."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo relato. ¿Qué hizo la viajera cuando su habitación no estaba preparada?",
+      "options": [
+        "Dejó la maleta y fue a una cafetería a pedir recomendaciones",
+        "Canceló el viaje y volvió al aeropuerto",
+        "Esperó todo el día en recepción",
+        "Llamó a su familia para que la recogiera"
+      ],
+      "answer": "Dejó la maleta y fue a una cafetería a pedir recomendaciones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Hace dos años hice un viaje sola por primera vez. Había pensado mucho en la posibilidad de hacerlo, pero siempre encontraba una razón para posponerlo: que era caro, que no conocía el destino o que quizá me aburriría. Al final compré el billete casi sin avisar a nadie y preparé una ruta sencilla de cuatro días. El primer día me equivoqué de salida en el aeropuerto y tardé bastante en encontrar el transporte al centro. Después, al llegar al alojamiento, descubrí que mi habitación todavía no estaba preparada. Me sentí frustrada porque quería aprovechar cada minuto, pero la persona de recepción me explicó que podía dejar la maleta y volver más tarde. Aproveché para tomar algo en una cafetería y preguntar a una camarera qué lugares merecía la pena visitar fuera de las zonas turísticas. Gracias a esa conversación descubrí un mercado local y una pequeña librería donde pasé varias horas. El viaje no fue perfecto: llovió dos días y perdí un paraguas que acababa de comprar. Sin embargo, regresé con la sensación de que podía desenvolverme en situaciones nuevas. Aprendí que viajar sola no significa estar aislada, sino tener que tomar decisiones y estar más abierta a hablar con personas desconocidas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué aprendió la viajera de su primera experiencia viajando sola?",
+      "options": [
+        "Que podía tomar decisiones y desenvolverse en situaciones nuevas",
+        "Que era mejor no hablar con desconocidos",
+        "Que debía planificar cada minuto",
+        "Que viajar sola siempre resulta aburrido"
+      ],
+      "answer": "Que podía tomar decisiones y desenvolverse en situaciones nuevas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Hace dos años hice un viaje sola por primera vez. Había pensado mucho en la posibilidad de hacerlo, pero siempre encontraba una razón para posponerlo: que era caro, que no conocía el destino o que quizá me aburriría. Al final compré el billete casi sin avisar a nadie y preparé una ruta sencilla de cuatro días. El primer día me equivoqué de salida en el aeropuerto y tardé bastante en encontrar el transporte al centro. Después, al llegar al alojamiento, descubrí que mi habitación todavía no estaba preparada. Me sentí frustrada porque quería aprovechar cada minuto, pero la persona de recepción me explicó que podía dejar la maleta y volver más tarde. Aproveché para tomar algo en una cafetería y preguntar a una camarera qué lugares merecía la pena visitar fuera de las zonas turísticas. Gracias a esa conversación descubrí un mercado local y una pequeña librería donde pasé varias horas. El viaje no fue perfecto: llovió dos días y perdí un paraguas que acababa de comprar. Sin embargo, regresé con la sensación de que podía desenvolverme en situaciones nuevas. Aprendí que viajar sola no significa estar aislada, sino tener que tomar decisiones y estar más abierta a hablar con personas desconocidas."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Relata un viaje en el que surgió un imprevisto. Explica qué opciones valoraste, qué decidiste y cuál fue el resultado.",
+      "answer": "Respuesta libre: resumen fiel, opinión y dos razones."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Compara viajar solo y viajar acompañado. Presenta ventajas, inconvenientes y una experiencia que apoye tu opinión.",
+      "answer": "Respuesta libre: comparación desarrollada, frecuencia, conectores y propuestas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}

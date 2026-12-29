@@ -1,0 +1,346 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 22,
+  "title": "Cocina y recetas",
+  "format": "mova-universal-v1",
+  "purpose": "Explicar una receta con orden, precisión y pronombres de objeto directo e indirecto.",
+  "goals": [
+    "Explicar una receta con orden, precisión y pronombres de objeto directo e indirecto.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Los pronombres de objeto directo son lo/la/los/las; el indirecto, le/les. Cuando aparecen juntos, el indirecto pasa a se: Se la he explicado. Con imperativo afirmativo se unen al verbo: córtalas, añadidlo; con negativo van delante: no las cortes, no lo añadáis. Usa primero el referente completo si hay riesgo de ambigüedad.",
+  "vocabulary": [
+    [
+      "trocear",
+      "нарезать"
+    ],
+    [
+      "hervir",
+      "варить"
+    ],
+    [
+      "escurrir",
+      "откидывать на дуршлаг"
+    ],
+    [
+      "saltear",
+      "обжаривать"
+    ],
+    [
+      "rehogar",
+      "тушить на слабом огне"
+    ],
+    [
+      "masa",
+      "тесто"
+    ],
+    [
+      "espesar",
+      "загущать"
+    ],
+    [
+      "aliñar",
+      "заправлять"
+    ],
+    [
+      "remover",
+      "помешивать"
+    ],
+    [
+      "añadir",
+      "добавлять"
+    ],
+    [
+      "reservar",
+      "откладывать"
+    ],
+    [
+      "quedar tierno",
+      "стать мягким"
+    ]
+  ],
+  "reading": "Para preparar una tortilla de patatas jugosa, primero pela las patatas y córtalas en rodajas finas. Después, échalas en una sartén con aceite a fuego medio y remuévelas de vez en cuando. Cuando estén tiernas, escúrrelas y reserva un poco de aceite. Bate los huevos, mézclalos con las patatas y deja reposar la mezcla unos minutos. Por último, cuaja la tortilla por ambos lados. Si la prefieres poco hecha, no la dejes demasiado tiempo al fuego.",
+  "dialogues": [
+    [
+      [
+        "¿Me explicas cómo haces la salsa?",
+        "Не объяснишь, как ты готовишь соус?"
+      ],
+      [
+        "Claro. Primero pico las verduras y luego las sofrío.",
+        "Конечно. Сначала нарезаю овощи, потом обжариваю."
+      ],
+      [
+        "¿Y cuándo añades las especias?",
+        "А когда добавляешь специи?"
+      ],
+      [
+        "Se las añado al final para que no pierdan aroma.",
+        "Добавляю их в конце, чтобы они не потеряли аромат."
+      ]
+    ],
+    [
+      [
+        "¿Cómo consigues que el arroz quede suelto?",
+        "Как сделать, чтобы рис получился рассыпчатым?"
+      ],
+      [
+        "Primero lo enjuago y después respeto la proporción de agua indicada.",
+        "Сначала промываю его, а потом соблюдаю указанное количество воды."
+      ],
+      [
+        "¿Lo remueves mientras se cocina?",
+        "Ты перемешиваешь его во время приготовления?"
+      ],
+      [
+        "No demasiado; lo dejo a fuego bajo y tapado.",
+        "Не слишком часто; оставляю на слабом огне под крышкой."
+      ],
+      [
+        "¿Y al final?",
+        "А в конце?"
+      ],
+      [
+        "Lo dejo reposar unos minutos antes de servirlo.",
+        "Перед подачей даю ему постоять несколько минут."
+      ]
+    ],
+    [
+      [
+        "La receta dice que hay que hornear la masa.",
+        "В рецепте сказано, что тесто нужно выпекать."
+      ],
+      [
+        "¿A qué temperatura?",
+        "При какой температуре?"
+      ],
+      [
+        "A ciento ochenta grados, pero mi horno calienta mucho.",
+        "При ста восьмидесяти градусах, но моя духовка сильно нагревается."
+      ],
+      [
+        "Entonces comprueba el punto antes del tiempo indicado.",
+        "Тогда проверь готовность раньше указанного времени."
+      ],
+      [
+        "¿Puedo sustituir la mantequilla?",
+        "Можно заменить сливочное масло?"
+      ],
+      [
+        "Depende de la textura que quieras conseguir; conviene probar una pequeña cantidad.",
+        "Зависит от желаемой текстуры; лучше сначала попробовать небольшое количество."
+      ]
+    ],
+    [
+      [
+        "¿Qué vamos a preparar para la cena?",
+        "Что будем готовить на ужин?"
+      ],
+      [
+        "Una ensalada templada y una sopa de verduras.",
+        "Тёплый салат и овощной суп."
+      ],
+      [
+        "¿Has comprobado si tenemos todos los ingredientes?",
+        "Ты проверил(а), все ли ингредиенты у нас есть?"
+      ],
+      [
+        "Nos falta caldo, así que podemos prepararlo con verduras.",
+        "Нам не хватает бульона, поэтому можем приготовить его из овощей."
+      ],
+      [
+        "¿Cuánto tardaremos?",
+        "Сколько времени это займёт?"
+      ],
+      [
+        "Si cortamos todo antes, terminaremos más rápido.",
+        "Если заранее всё нарежем, закончим быстрее."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Presenta una receta familiar o inventada. NIKA pregunta por cantidades, orden, tiempos y alternativas. Pide que sustituyas ingredientes y aclares a qué se refieren los pronombres.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "explicas",
+        "cómo",
+        "haces",
+        "la",
+        "salsa"
+      ],
+      "answer": "Me explicas cómo haces la salsa",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Me explicas cómo haces la salsa?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Y",
+        "cuándo",
+        "añades",
+        "las",
+        "especias"
+      ],
+      "answer": "Y cuándo añades las especias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Y cuándo añades las especias?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Presenta una receta familiar o inventada. NIKA pregunta por cantidades, orden, tiempos y alternativas. Pide que sustituyas ingredientes y aclares a qué se refieren los pronombres. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué se recomienda hacer antes de tomar una decisión?",
+      "options": [
+        "Comprobar la información y aclarar las dudas",
+        "Actuar basándose en suposiciones",
+        "Ignorar las instrucciones"
+      ],
+      "answer": "Comprobar la información y aclarar las dudas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cocinar siguiendo una receta parece una actividad sencilla, pero requiere interpretar instrucciones, organizar los tiempos y adaptar algunos pasos a los utensilios disponibles. Antes de empezar, conviene leer la receta completa y comprobar que se tienen todos los ingredientes. Si falta algo, es mejor decidir con antelación si puede sustituirse o si el resultado cambiará demasiado. También ayuda preparar los utensilios y medir las cantidades antes de encender el fuego. En muchas recetas, el orden importa: algunos ingredientes necesitan más tiempo de cocción y otros deben añadirse al final para conservar su textura. Por ejemplo, las verduras duras pueden requerir unos minutos adicionales, mientras que las hierbas frescas suelen incorporarse justo antes de servir. La temperatura es otro factor importante. Un horno puede calentar de manera distinta a otro, por lo que conviene observar el alimento y no depender únicamente del reloj. Si una preparación se seca, quizá haya faltado líquido o el fuego haya sido demasiado fuerte. Si queda demasiado líquida, puede necesitar más tiempo o una técnica diferente. La cocina también exige atención a la higiene y a la conservación de los alimentos. Hay que lavarse las manos, separar los productos crudos de los ya preparados y guardar las sobras en condiciones adecuadas. Cuando se cocina para otras personas, es importante preguntar por alergias y preferencias antes de elegir el menú. Preparar una comida no consiste solo en seguir pasos mecánicos: implica tomar decisiones, observar cambios y aprender de los resultados. Con práctica, una receta deja de ser una lista rígida y se convierte en una guía que permite desarrollar criterio propio."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud ayuda a evitar malentendidos?",
+      "options": [
+        "Explicar la situación con claridad y verificar los datos",
+        "Dar por hecho que todos conocen los detalles",
+        "Evitar hacer preguntas"
+      ],
+      "answer": "Explicar la situación con claridad y verificar los datos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cocinar siguiendo una receta parece una actividad sencilla, pero requiere interpretar instrucciones, organizar los tiempos y adaptar algunos pasos a los utensilios disponibles. Antes de empezar, conviene leer la receta completa y comprobar que se tienen todos los ingredientes. Si falta algo, es mejor decidir con antelación si puede sustituirse o si el resultado cambiará demasiado. También ayuda preparar los utensilios y medir las cantidades antes de encender el fuego. En muchas recetas, el orden importa: algunos ingredientes necesitan más tiempo de cocción y otros deben añadirse al final para conservar su textura. Por ejemplo, las verduras duras pueden requerir unos minutos adicionales, mientras que las hierbas frescas suelen incorporarse justo antes de servir. La temperatura es otro factor importante. Un horno puede calentar de manera distinta a otro, por lo que conviene observar el alimento y no depender únicamente del reloj. Si una preparación se seca, quizá haya faltado líquido o el fuego haya sido demasiado fuerte. Si queda demasiado líquida, puede necesitar más tiempo o una técnica diferente. La cocina también exige atención a la higiene y a la conservación de los alimentos. Hay que lavarse las manos, separar los productos crudos de los ya preparados y guardar las sobras en condiciones adecuadas. Cuando se cocina para otras personas, es importante preguntar por alergias y preferencias antes de elegir el menú. Preparar una comida no consiste solo en seguir pasos mecánicos: implica tomar decisiones, observar cambios y aprender de los resultados. Con práctica, una receta deja de ser una lista rígida y se convierte en una guía que permite desarrollar criterio propio."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué permitió resolver el problema?",
+      "options": [
+        "Una comunicación ordenada y la revisión de la información",
+        "Una discusión sin datos",
+        "Esperar sin contactar con nadie"
+      ],
+      "answer": "Una comunicación ordenada y la revisión de la información",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un taller de cocina, los participantes recibieron la misma receta y tuvieron que preparar el plato utilizando los ingredientes disponibles en casa. La actividad pretendía mostrar que seguir instrucciones no significa obtener siempre un resultado idéntico. Primero, la profesora pidió que leyeran el texto completo y señalaran las palabras que describían acciones: cortar, mezclar, hervir, añadir y dejar reposar. Después, cada grupo organizó los pasos y calculó cuánto tiempo necesitaba. Un equipo descubrió que no tenía el tipo de harina indicado y preguntó si podía utilizar otra. La profesora explicó que la sustitución podía modificar la textura, por lo que convenía ajustar la cantidad de líquido y observar la masa. Otro grupo tenía un horno antiguo que no mantenía una temperatura constante. Decidieron comprobar el alimento con más frecuencia y anotar los cambios. Durante la preparación, algunos participantes añadieron todos los ingredientes al mismo tiempo y el resultado quedó demasiado blando. En vez de repetir la receta sin pensar, analizaron qué paso había provocado el problema. Al final, cada equipo presentó su plato y explicó qué había cambiado. La profesora valoró no solo el sabor, sino también la capacidad de describir el proceso y justificar las decisiones. Los participantes comprendieron que una receta ofrece una estructura, pero cocinar requiere atención, paciencia y flexibilidad. También hablaron de la importancia de mantener limpias las superficies, comprobar la frescura de los ingredientes y evitar la contaminación cruzada cuando se preparan alimentos para personas con alergias. El taller terminó con una conclusión práctica: antes de improvisar, hay que entender qué función cumple cada ingrediente y cada paso."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del segundo audio?",
+      "options": [
+        "Escuchar, comprobar y explicar los siguientes pasos",
+        "Prometer una solución sin confirmarla",
+        "No conservar documentos"
+      ],
+      "answer": "Escuchar, comprobar y explicar los siguientes pasos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un taller de cocina, los participantes recibieron la misma receta y tuvieron que preparar el plato utilizando los ingredientes disponibles en casa. La actividad pretendía mostrar que seguir instrucciones no significa obtener siempre un resultado idéntico. Primero, la profesora pidió que leyeran el texto completo y señalaran las palabras que describían acciones: cortar, mezclar, hervir, añadir y dejar reposar. Después, cada grupo organizó los pasos y calculó cuánto tiempo necesitaba. Un equipo descubrió que no tenía el tipo de harina indicado y preguntó si podía utilizar otra. La profesora explicó que la sustitución podía modificar la textura, por lo que convenía ajustar la cantidad de líquido y observar la masa. Otro grupo tenía un horno antiguo que no mantenía una temperatura constante. Decidieron comprobar el alimento con más frecuencia y anotar los cambios. Durante la preparación, algunos participantes añadieron todos los ingredientes al mismo tiempo y el resultado quedó demasiado blando. En vez de repetir la receta sin pensar, analizaron qué paso había provocado el problema. Al final, cada equipo presentó su plato y explicó qué había cambiado. La profesora valoró no solo el sabor, sino también la capacidad de describir el proceso y justificar las decisiones. Los participantes comprendieron que una receta ofrece una estructura, pero cocinar requiere atención, paciencia y flexibilidad. También hablaron de la importancia de mantener limpias las superficies, comprobar la frescura de los ingredientes y evitar la contaminación cruzada cuando se preparan alimentos para personas con alergias. El taller terminó con una conclusión práctica: antes de improvisar, hay que entender qué función cumple cada ingrediente y cada paso."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre cocina y recetas. Describe una situación, explica qué información necesitas y propone una solución clara."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre cocina y recetas. Explica una experiencia o situación posible, expresa tus preferencias y justifica tu opinión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": "Pilot content only; not approved for production import.,Preserve production lesson data and student progress.,Validate in isolated preview; browser QA required before release.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
+}

@@ -1,0 +1,356 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 28,
+  "title": "Dudas y fiabilidad",
+  "format": "mova-universal-v1",
+  "purpose": "Expresar certeza, duda y desacuerdo y evaluar la fiabilidad de una información.",
+  "goals": [
+    "Expresar certeza, duda y desacuerdo y evaluar la fiabilidad de una información.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Creo que / estoy seguro de que + indicativo afirman una idea; no creo que / dudo que + subjuntivo expresan duda o rechazo. No es lo mismo no creo que venga (dudo de que venga) que creo que no viene (afirmo su ausencia). Quizá(s) y tal vez admiten indicativo o subjuntivo según el grado de certeza. Añade fórmulas para verificar: Según la fuente..., ¿Está confirmado?",
+  "vocabulary": [
+    [
+      "fiable",
+      "надёжный"
+    ],
+    [
+      "fuente",
+      "источник"
+    ],
+    [
+      "contrastar",
+      "сопоставлять"
+    ],
+    [
+      "desmentir",
+      "опровергать"
+    ],
+    [
+      "rumor",
+      "слух"
+    ],
+    [
+      "dato",
+      "данные"
+    ],
+    [
+      "prueba",
+      "доказательство"
+    ],
+    [
+      "estar convencido",
+      "быть убеждённым"
+    ],
+    [
+      "poner en duda",
+      "ставить под сомнение"
+    ],
+    [
+      "difundir",
+      "распространять"
+    ],
+    [
+      "verificar",
+      "проверять"
+    ],
+    [
+      "carecer de",
+      "не иметь"
+    ]
+  ],
+  "reading": "En un grupo de vecinos circula un mensaje que asegura que el agua del barrio dejará de llegar durante tres días. Algunas personas lo reenvían inmediatamente, pero otras dudan de que la información sea cierta. Una vecina consulta la web del ayuntamiento y comprueba que solo habrá un corte breve en una calle concreta. El mensaje original mezclaba un aviso antiguo con datos actuales. El grupo decide no difundir nada sin contrastar la fuente.",
+  "dialogues": [
+    [
+      [
+        "He leído que van a cortar el agua tres días.",
+        "Я прочитал, что отключат воду на три дня."
+      ],
+      [
+        "No creo que sea correcto; el aviso no es oficial.",
+        "Не думаю, что это верно: сообщение неофициальное."
+      ],
+      [
+        "Según la web del ayuntamiento, solo afectará a una calle.",
+        "Согласно сайту мэрии, это затронет только одну улицу."
+      ],
+      [
+        "Entonces conviene que compartamos el enlace oficial.",
+        "Тогда стоит поделиться официальной ссылкой."
+      ]
+    ],
+    [
+      [
+        "¿Has comprobado si la información es actual?",
+        "Ты проверил(а), актуальна ли информация?"
+      ],
+      [
+        "No todavía; la publicación no indica la fecha.",
+        "Пока нет; в публикации не указана дата."
+      ],
+      [
+        "Entonces no conviene compartirla como si fuera cierta.",
+        "Тогда не стоит распространять её как достоверную."
+      ],
+      [
+        "Voy a buscar el comunicado original.",
+        "Я поищу первоначальное сообщение."
+      ],
+      [
+        "Comprueba también quién lo ha publicado.",
+        "Проверь также, кто это опубликовал."
+      ],
+      [
+        "De acuerdo, te envío el enlace cuando lo encuentre.",
+        "Хорошо, пришлю ссылку, когда найду."
+      ]
+    ],
+    [
+      [
+        "Dicen que han cambiado las normas del trámite.",
+        "Говорят, что правила процедуры изменились."
+      ],
+      [
+        "¿Quién lo ha confirmado?",
+        "Кто это подтвердил?"
+      ],
+      [
+        "He visto varios comentarios, pero ninguna fuente oficial.",
+        "Я видел(а) несколько комментариев, но ни одного официального источника."
+      ],
+      [
+        "Puede que sea un rumor.",
+        "Возможно, это слух."
+      ],
+      [
+        "Voy a llamar para asegurarme antes de preparar los documentos.",
+        "Я позвоню, чтобы убедиться, прежде чем готовить документы."
+      ],
+      [
+        "Buena idea; así evitamos perder tiempo.",
+        "Хорошая идея; так мы не потеряем время."
+      ]
+    ],
+    [
+      [
+        "¿Te parece fiable esta oferta?",
+        "Тебе кажется надёжным это предложение?"
+      ],
+      [
+        "Tengo dudas porque promete resultados demasiado rápidos.",
+        "Я сомневаюсь, потому что обещает слишком быстрые результаты."
+      ],
+      [
+        "¿Aparecen las condiciones y el precio final?",
+        "Указаны ли условия и окончательная цена?"
+      ],
+      [
+        "No, solo piden que deje mis datos.",
+        "Нет, только просят оставить мои данные."
+      ],
+      [
+        "Mejor buscar opiniones independientes y leer la letra pequeña.",
+        "Лучше поискать независимые отзывы и прочитать мелкий шрифт."
+      ],
+      [
+        "Sí, no voy a aceptar nada hasta comprobarlo.",
+        "Да, я ничего не приму, пока не проверю."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "NIKA te muestra titulares y mensajes dudosos ficticios. Decide qué información falta, qué fuente consultarías y cómo expresarías dudas sin afirmar algo que no sabes.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "He",
+        "leído",
+        "que",
+        "van",
+        "a",
+        "cortar",
+        "el",
+        "agua",
+        "tres",
+        "días"
+      ],
+      "answer": "He leído que van a cortar el agua tres días",
+      "stimulus": {
+        "kind": "tts",
+        "value": "He leído que van a cortar el agua tres días."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "",
+        "el",
+        "aviso",
+        "no",
+        "es",
+        "oficial"
+      ],
+      "answer": " el aviso no es oficial",
+      "stimulus": {
+        "kind": "tts",
+        "value": " el aviso no es oficial."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "NIKA te muestra titulares y mensajes dudosos ficticios. Decide qué información falta, qué fuente consultarías y cómo expresarías dudas sin afirmar algo que no sabes. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué elementos deben comprobarse en una publicación?",
+      "options": [
+        "Comprobar la fuente, la fecha y los datos originales",
+        "Confiar en una imagen llamativa",
+        "Compartir primero y verificar después"
+      ],
+      "answer": "Comprobar la fuente, la fecha y los datos originales",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Recibimos información por muchos canales: páginas web, redes sociales, mensajes privados, vídeos y conversaciones. La rapidez con la que circulan las noticias puede ser útil, pero también facilita que se compartan datos incompletos o incorrectos. Antes de confiar en una publicación, conviene comprobar varios elementos. El primero es la fuente: quién ha creado el contenido y qué experiencia o responsabilidad tiene sobre el tema. El segundo es la fecha. Una noticia antigua puede volver a circular y parecer reciente, aunque las circunstancias hayan cambiado. También es importante distinguir entre un dato confirmado, una opinión y una posibilidad. Expresiones como «podría ocurrir» no significan lo mismo que «ha ocurrido». Si el contenido incluye cifras, nombres o declaraciones, merece la pena buscar el documento original y comparar la información con otras fuentes independientes. Las imágenes tampoco garantizan que una historia sea verdadera, porque pueden estar fuera de contexto o pertenecer a otro acontecimiento. En asuntos prácticos, como trámites, pagos o servicios públicos, lo más seguro suele ser consultar la página oficial o contactar directamente con la institución. No siempre encontraremos una respuesta inmediata. En ese caso, es mejor reconocer que todavía no sabemos algo que completar los huecos con suposiciones. Compartir una corrección también es una responsabilidad: si hemos difundido un dato equivocado, podemos explicar el error y facilitar la fuente correcta. La fiabilidad no depende de que una publicación parezca profesional, sino de que sus afirmaciones puedan comprobarse. Desarrollar este hábito requiere unos minutos, pero evita decisiones precipitadas y reduce la difusión de rumores."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué hizo la vecina para resolver la confusión?",
+      "options": [
+        "Consultar una fuente oficial y corregir el mensaje",
+        "Reenviar el aviso a más grupos",
+        "Comprar productos sin confirmar el corte"
+      ],
+      "answer": "Consultar una fuente oficial y corregir el mensaje",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Recibimos información por muchos canales: páginas web, redes sociales, mensajes privados, vídeos y conversaciones. La rapidez con la que circulan las noticias puede ser útil, pero también facilita que se compartan datos incompletos o incorrectos. Antes de confiar en una publicación, conviene comprobar varios elementos. El primero es la fuente: quién ha creado el contenido y qué experiencia o responsabilidad tiene sobre el tema. El segundo es la fecha. Una noticia antigua puede volver a circular y parecer reciente, aunque las circunstancias hayan cambiado. También es importante distinguir entre un dato confirmado, una opinión y una posibilidad. Expresiones como «podría ocurrir» no significan lo mismo que «ha ocurrido». Si el contenido incluye cifras, nombres o declaraciones, merece la pena buscar el documento original y comparar la información con otras fuentes independientes. Las imágenes tampoco garantizan que una historia sea verdadera, porque pueden estar fuera de contexto o pertenecer a otro acontecimiento. En asuntos prácticos, como trámites, pagos o servicios públicos, lo más seguro suele ser consultar la página oficial o contactar directamente con la institución. No siempre encontraremos una respuesta inmediata. En ese caso, es mejor reconocer que todavía no sabemos algo que completar los huecos con suposiciones. Compartir una corrección también es una responsabilidad: si hemos difundido un dato equivocado, podemos explicar el error y facilitar la fuente correcta. La fiabilidad no depende de que una publicación parezca profesional, sino de que sus afirmaciones puedan comprobarse. Desarrollar este hábito requiere unos minutos, pero evita decisiones precipitadas y reduce la difusión de rumores."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué permite conocer mejor una ciudad?",
+      "options": [
+        "Combinar transporte, paseos y participación local",
+        "Visitar únicamente los monumentos famosos",
+        "Evitar hablar con los vecinos"
+      ],
+      "answer": "Combinar transporte, paseos y participación local",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una comunidad de vecinos recibió un mensaje que anunciaba un corte de agua durante tres días. El texto se compartió rápidamente en varios grupos y algunas familias empezaron a comprar grandes cantidades de agua embotellada. Sin embargo, el mensaje no incluía el nombre de la empresa responsable ni un enlace a un aviso oficial. Una vecina decidió comprobar la información antes de reenviarla. Buscó la página del ayuntamiento y encontró una nota sobre trabajos de mantenimiento, pero las fechas y las calles afectadas eran diferentes. Después llamó al servicio de atención para confirmar los detalles. Le explicaron que el corte duraría unas horas y afectaría únicamente a una zona concreta. La vecina publicó el enlace oficial y aclaró que el mensaje anterior contenía información incorrecta. Algunas personas agradecieron la comprobación; otras se molestaron porque ya habían cambiado sus planes. En la siguiente reunión, los vecinos acordaron no presentar como confirmados los mensajes que no tuvieran una fuente identificable. También decidieron incluir la fecha y el enlace original cuando compartieran avisos importantes. El problema mostró que incluso una persona bien intencionada puede difundir un rumor si no verifica los datos. Además, permitió comprender que corregir una información no consiste solo en decir que es falsa. Es necesario explicar qué parte no coincide, aportar pruebas y evitar ridiculizar a quienes la creyeron. Una comunidad informada no es aquella en la que nadie se equivoca, sino aquella en la que las personas comprueban, preguntan y corrigen con respeto. Ese método resulta útil tanto para noticias locales como para ofertas comerciales, recomendaciones de salud o cambios administrativos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué ayudó a Clara a adaptarse al barrio?",
+      "options": [
+        "Conocer los servicios y participar en actividades del barrio",
+        "Elegir una vivienda solo por su tamaño",
+        "Usar siempre el mismo transporte"
+      ],
+      "answer": "Conocer los servicios y participar en actividades del barrio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una comunidad de vecinos recibió un mensaje que anunciaba un corte de agua durante tres días. El texto se compartió rápidamente en varios grupos y algunas familias empezaron a comprar grandes cantidades de agua embotellada. Sin embargo, el mensaje no incluía el nombre de la empresa responsable ni un enlace a un aviso oficial. Una vecina decidió comprobar la información antes de reenviarla. Buscó la página del ayuntamiento y encontró una nota sobre trabajos de mantenimiento, pero las fechas y las calles afectadas eran diferentes. Después llamó al servicio de atención para confirmar los detalles. Le explicaron que el corte duraría unas horas y afectaría únicamente a una zona concreta. La vecina publicó el enlace oficial y aclaró que el mensaje anterior contenía información incorrecta. Algunas personas agradecieron la comprobación; otras se molestaron porque ya habían cambiado sus planes. En la siguiente reunión, los vecinos acordaron no presentar como confirmados los mensajes que no tuvieran una fuente identificable. También decidieron incluir la fecha y el enlace original cuando compartieran avisos importantes. El problema mostró que incluso una persona bien intencionada puede difundir un rumor si no verifica los datos. Además, permitió comprender que corregir una información no consiste solo en decir que es falsa. Es necesario explicar qué parte no coincide, aportar pruebas y evitar ridiculizar a quienes la creyeron. Una comunidad informada no es aquella en la que nadie se equivoca, sino aquella en la que las personas comprueban, preguntan y corrigen con respeto. Ese método resulta útil tanto para noticias locales como para ofertas comerciales, recomendaciones de salud o cambios administrativos."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre dudas y fiabilidad. Explica una situación, presenta tu opinión y propone una solución o unos pasos concretos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre dudas y fiabilidad. Describe una experiencia o situación posible, justifica tu opinión y responde a una pregunta que podría hacerte otra persona."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

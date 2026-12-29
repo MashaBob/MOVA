@@ -1,0 +1,352 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 24,
+  "title": "Cambios y devoluciones",
+  "format": "mova-universal-v1",
+  "purpose": "Explicar un problema de consumo, negociar una solución y comprender avisos impersonales.",
+  "goals": [
+    "Explicar un problema de consumo, negociar una solución y comprender avisos impersonales.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "La pasiva refleja se forma con se + verbo en tercera persona y concuerda con el sujeto: Se admite el cambio; Se aceptan devoluciones. Se impersonal no concuerda y suele llevar complemento de persona con a: Se atiende a los clientes. Para reclamar, combina hechos, pruebas y petición concreta: El producto llegó dañado; solicito que lo sustituyan.",
+  "vocabulary": [
+    [
+      "tique",
+      "чек"
+    ],
+    [
+      "reembolso",
+      "возврат денег"
+    ],
+    [
+      "defectuoso",
+      "неисправный"
+    ],
+    [
+      "garantía",
+      "гарантия"
+    ],
+    [
+      "embalaje",
+      "упаковка"
+    ],
+    [
+      "plazo",
+      "срок"
+    ],
+    [
+      "reclamación",
+      "жалоба"
+    ],
+    [
+      "hoja de reclamaciones",
+      "бланк жалобы"
+    ],
+    [
+      "abonar",
+      "возмещать"
+    ],
+    [
+      "comprobante",
+      "подтверждение"
+    ],
+    [
+      "desperfecto",
+      "повреждение"
+    ],
+    [
+      "tramitar",
+      "оформлять"
+    ]
+  ],
+  "reading": "En la tienda se admiten devoluciones durante treinta días, siempre que se presente el tique y el artículo conserve su embalaje. Sin embargo, una clienta ha recibido unos auriculares que no funcionan. En atención al cliente le explican que se revisará el producto y que, si se confirma el defecto, se ofrecerá un reemplazo o un reembolso. La clienta prefiere un reembolso porque ya ha comprado otro modelo. Solicita que le indiquen el plazo y que le entreguen un justificante.",
+  "dialogues": [
+    [
+      [
+        "He comprado estos auriculares y no funcionan.",
+        "Я купила эти наушники, и они не работают."
+      ],
+      [
+        "¿Conserva el tique y el embalaje?",
+        "У вас сохранились чек и упаковка?"
+      ],
+      [
+        "Sí. Preferiría que me devolvieran el importe, si es posible.",
+        "Да. Я бы предпочла возврат денег, если это возможно."
+      ],
+      [
+        "De acuerdo. Se tramitará la devolución y se le enviará un comprobante.",
+        "Хорошо. Возврат оформят, и вам отправят подтверждение."
+      ]
+    ],
+    [
+      [
+        "Quisiera devolver estos zapatos.",
+        "Я хотел(а) бы вернуть эти туфли."
+      ],
+      [
+        "¿Podría mostrarme el recibo, por favor?",
+        "Не могли бы вы показать чек?"
+      ],
+      [
+        "Sí, los compré hace cuatro días y no los he usado.",
+        "Да, я купил(а) их четыре дня назад и не носил(а)."
+      ],
+      [
+        "¿El motivo es que la talla no le queda bien?",
+        "Причина в том, что размер не подошёл?"
+      ],
+      [
+        "Exactamente. Preferiría cambiarlos por otro número.",
+        "Именно. Я бы предпочёл(ла) обменять их на другой размер."
+      ],
+      [
+        "Vamos a comprobar si tenemos disponibilidad.",
+        "Давайте проверим наличие."
+      ]
+    ],
+    [
+      [
+        "El producto llegó con una pieza rota.",
+        "Товар пришёл со сломанной деталью."
+      ],
+      [
+        "Lamentamos lo ocurrido. ¿Tiene fotografías del paquete?",
+        "Нам жаль. У вас есть фотографии упаковки?"
+      ],
+      [
+        "Sí, hice fotos al abrirlo.",
+        "Да, я сфотографировал(а), когда открывал(а) посылку."
+      ],
+      [
+        "¿Prefiere un reemplazo o un reembolso?",
+        "Вы предпочитаете замену или возврат денег?"
+      ],
+      [
+        "Primero quisiera saber cuánto tardaría el reemplazo.",
+        "Сначала хотел(а) бы узнать, сколько займёт замена."
+      ],
+      [
+        "Puedo consultar el plazo y darle una respuesta por escrito.",
+        "Я могу уточнить срок и дать вам письменный ответ."
+      ]
+    ],
+    [
+      [
+        "Me han cobrado dos veces el mismo pedido.",
+        "С меня дважды списали деньги за один заказ."
+      ],
+      [
+        "Vamos a revisar los movimientos y el número de pedido.",
+        "Давайте проверим операции и номер заказа."
+      ],
+      [
+        "Aquí tiene el comprobante bancario.",
+        "Вот подтверждение из банка."
+      ],
+      [
+        "Gracias. Abriremos una incidencia para comprobar el cargo.",
+        "Спасибо. Мы откроем обращение, чтобы проверить списание."
+      ],
+      [
+        "¿Me darán un número de seguimiento?",
+        "Мне дадут номер обращения?"
+      ],
+      [
+        "Sí, podrá consultar el estado con ese número.",
+        "Да, по этому номеру вы сможете проверять статус."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Simula una reclamación por un producto defectuoso. Presenta pruebas, explica qué solución prefieres y responde a una alternativa de la tienda. NIKA comprueba que argumentas sin perder la cortesía.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "He",
+        "comprado",
+        "estos",
+        "auriculares",
+        "y",
+        "no",
+        "funcionan"
+      ],
+      "answer": "He comprado estos auriculares y no funcionan",
+      "stimulus": {
+        "kind": "tts",
+        "value": "He comprado estos auriculares y no funcionan."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Sí",
+        "Preferiría",
+        "que",
+        "me",
+        "devolvieran",
+        "el",
+        "importe",
+        "si",
+        "es",
+        "posible"
+      ],
+      "answer": "Sí Preferiría que me devolvieran el importe si es posible",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Sí. Preferiría que me devolvieran el importe, si es posible."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Simula una reclamación por un producto defectuoso. Presenta pruebas, explica qué solución prefieres y responde a una alternativa de la tienda. NIKA comprueba que argumentas sin perder la cortesía. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué se recomienda hacer antes de tomar una decisión?",
+      "options": [
+        "Comprobar la información y aclarar las dudas",
+        "Actuar basándose en suposiciones",
+        "Ignorar las instrucciones"
+      ],
+      "answer": "Comprobar la información y aclarar las dudas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Comprar un producto no siempre termina cuando se realiza el pago. A veces la talla no es adecuada, el artículo no funciona como se esperaba o el pedido llega con algún daño. En esas situaciones, conocer las condiciones de cambio y devolución ayuda a resolver el problema sin discusiones innecesarias. Lo primero es conservar el comprobante de compra y revisar la política del establecimiento. Los plazos, las condiciones del producto y las opciones disponibles pueden variar según la tienda y el tipo de artículo. Por eso, no conviene asumir que todos los comercios aplican las mismas reglas. Si el producto presenta un defecto, es útil describirlo con precisión y aportar fotografías cuando la compra se hizo por internet. También hay que distinguir entre solicitar un cambio por preferencia personal y comunicar que el artículo llegó dañado o no corresponde con lo anunciado. En ambos casos, hablar con claridad facilita la gestión. Si la respuesta no resuelve la situación, se puede pedir que expliquen el procedimiento de reclamación y que proporcionen un número de seguimiento. Es importante guardar los mensajes y documentos relacionados con el caso. En una compra digital, revisar la dirección de entrega, la confirmación del pedido y los movimientos de pago puede ayudar a identificar dónde se produjo el error. La persona que atiende la solicitud debe escuchar, comprobar los datos y explicar los pasos siguientes sin prometer algo que no está confirmado. Una reclamación bien presentada no necesita un tono agresivo: basta con explicar los hechos, indicar qué solución se solicita y aportar la información necesaria. De esa manera, ambas partes pueden centrarse en resolver el problema."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud ayuda a evitar malentendidos?",
+      "options": [
+        "Explicar la situación con claridad y verificar los datos",
+        "Dar por hecho que todos conocen los detalles",
+        "Evitar hacer preguntas"
+      ],
+      "answer": "Explicar la situación con claridad y verificar los datos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Comprar un producto no siempre termina cuando se realiza el pago. A veces la talla no es adecuada, el artículo no funciona como se esperaba o el pedido llega con algún daño. En esas situaciones, conocer las condiciones de cambio y devolución ayuda a resolver el problema sin discusiones innecesarias. Lo primero es conservar el comprobante de compra y revisar la política del establecimiento. Los plazos, las condiciones del producto y las opciones disponibles pueden variar según la tienda y el tipo de artículo. Por eso, no conviene asumir que todos los comercios aplican las mismas reglas. Si el producto presenta un defecto, es útil describirlo con precisión y aportar fotografías cuando la compra se hizo por internet. También hay que distinguir entre solicitar un cambio por preferencia personal y comunicar que el artículo llegó dañado o no corresponde con lo anunciado. En ambos casos, hablar con claridad facilita la gestión. Si la respuesta no resuelve la situación, se puede pedir que expliquen el procedimiento de reclamación y que proporcionen un número de seguimiento. Es importante guardar los mensajes y documentos relacionados con el caso. En una compra digital, revisar la dirección de entrega, la confirmación del pedido y los movimientos de pago puede ayudar a identificar dónde se produjo el error. La persona que atiende la solicitud debe escuchar, comprobar los datos y explicar los pasos siguientes sin prometer algo que no está confirmado. Una reclamación bien presentada no necesita un tono agresivo: basta con explicar los hechos, indicar qué solución se solicita y aportar la información necesaria. De esa manera, ambas partes pueden centrarse en resolver el problema."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué permitió resolver el problema?",
+      "options": [
+        "Una comunicación ordenada y la revisión de la información",
+        "Una discusión sin datos",
+        "Esperar sin contactar con nadie"
+      ],
+      "answer": "Una comunicación ordenada y la revisión de la información",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando un pedido llegó incompleto, Daniel escribió al servicio de atención al cliente inmediatamente. Al principio estaba enfadado porque había pagado por varios artículos y faltaba uno. Sin embargo, antes de enviar el mensaje revisó la confirmación de compra y comprobó que el producto aparecía en la lista. Después fotografió el paquete y guardó la etiqueta de envío. En su mensaje indicó el número del pedido, la fecha de entrega y el artículo que no había recibido. También explicó qué solución prefería: que enviaran la pieza que faltaba o, si no estaba disponible, que devolvieran el importe correspondiente. La primera respuesta fue automática y no resolvió la duda. Daniel esperó el plazo indicado y volvió a escribir, esta vez adjuntando los documentos. Una persona del equipo revisó el caso y confirmó que el paquete había salido del almacén con un error de preparación. Le ofrecieron dos alternativas y le explicaron cuánto tardaría cada una. Daniel eligió el reenvío porque necesitaba completar el conjunto. Durante el proceso recibió un número de seguimiento y pudo consultar el estado sin llamar varias veces. La experiencia le enseñó que conservar los comprobantes y explicar los hechos de manera ordenada puede ahorrar tiempo. También comprendió que las empresas deben ofrecer información comprensible y no obligar al cliente a repetir los mismos datos en cada contacto. Cuando el paquete llegó, comprobó el contenido y confirmó que el problema estaba resuelto. No había sido una experiencia perfecta, pero la comunicación clara permitió llegar a una solución razonable."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del segundo audio?",
+      "options": [
+        "Escuchar, comprobar y explicar los siguientes pasos",
+        "Prometer una solución sin confirmarla",
+        "No conservar documentos"
+      ],
+      "answer": "Escuchar, comprobar y explicar los siguientes pasos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando un pedido llegó incompleto, Daniel escribió al servicio de atención al cliente inmediatamente. Al principio estaba enfadado porque había pagado por varios artículos y faltaba uno. Sin embargo, antes de enviar el mensaje revisó la confirmación de compra y comprobó que el producto aparecía en la lista. Después fotografió el paquete y guardó la etiqueta de envío. En su mensaje indicó el número del pedido, la fecha de entrega y el artículo que no había recibido. También explicó qué solución prefería: que enviaran la pieza que faltaba o, si no estaba disponible, que devolvieran el importe correspondiente. La primera respuesta fue automática y no resolvió la duda. Daniel esperó el plazo indicado y volvió a escribir, esta vez adjuntando los documentos. Una persona del equipo revisó el caso y confirmó que el paquete había salido del almacén con un error de preparación. Le ofrecieron dos alternativas y le explicaron cuánto tardaría cada una. Daniel eligió el reenvío porque necesitaba completar el conjunto. Durante el proceso recibió un número de seguimiento y pudo consultar el estado sin llamar varias veces. La experiencia le enseñó que conservar los comprobantes y explicar los hechos de manera ordenada puede ahorrar tiempo. También comprendió que las empresas deben ofrecer información comprensible y no obligar al cliente a repetir los mismos datos en cada contacto. Cuando el paquete llegó, comprobó el contenido y confirmó que el problema estaba resuelto. No había sido una experiencia perfecta, pero la comunicación clara permitió llegar a una solución razonable."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre cambios y devoluciones. Describe una situación, explica qué información necesitas y propone una solución clara."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre cambios y devoluciones. Explica una experiencia o situación posible, expresa tus preferencias y justifica tu opinión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": "Pilot content only; not approved for production import.,Preserve production lesson data and student progress.,Validate in isolated preview; browser QA required before release.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
+}

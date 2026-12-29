@@ -1,0 +1,346 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 40,
+  "title": "Trámites",
+  "format": "mova-universal-v1",
+  "purpose": "Comprender instrucciones en oficinas públicas.",
+  "goals": [
+    "Comprender instrucciones en oficinas públicas.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Se impersonal y pasiva refleja: se atiende con cita; se entregan los documentos. Concordancia en plural cuando el sujeto es plural.",
+  "vocabulary": [
+    [
+      "empadronamiento",
+      "регистрация по месту жительства"
+    ],
+    [
+      "solicitud",
+      "заявление"
+    ],
+    [
+      "trámite",
+      "процедура"
+    ],
+    [
+      "certificado",
+      "справка"
+    ],
+    [
+      "vigente",
+      "действующий"
+    ],
+    [
+      "padrón",
+      "реестр жителей"
+    ],
+    [
+      "resguardo",
+      "подтверждение"
+    ],
+    [
+      "renovación",
+      "продление"
+    ],
+    [
+      "requisito",
+      "требование"
+    ],
+    [
+      "compulsar",
+      "заверять копию"
+    ]
+  ],
+  "reading": "Para realizar el trámite, se debe pedir cita previa y presentar un documento de identidad vigente. En esta oficina se revisan las solicitudes y se entregan los resguardos. Si falta algún documento, se informa al solicitante por correo electrónico para que pueda completar el expediente.",
+  "dialogues": [
+    [
+      [
+        "¿Cómo se solicita el certificado?",
+        null
+      ],
+      [
+        "Se pide cita previa y se presenta la documentación.",
+        null
+      ],
+      [
+        "¿Qué ocurre si falta un papel?",
+        null
+      ],
+      [
+        "Se comunica al solicitante para que complete la solicitud.",
+        null
+      ]
+    ],
+    [
+      [
+        "¿Necesito pedir cita para presentar la solicitud?",
+        "Мне нужно записаться, чтобы подать заявление?"
+      ],
+      [
+        "Sí, debe solicitarla a través de la página oficial.",
+        "Да, вам нужно записаться через официальный сайт."
+      ],
+      [
+        "¿Qué documentos tengo que llevar?",
+        "Какие документы нужно принести?"
+      ],
+      [
+        "Un documento de identidad vigente y el formulario completo.",
+        "Действующий документ, удостоверяющий личность, и заполненную форму."
+      ],
+      [
+        "¿Me darán un justificante?",
+        "Мне выдадут подтверждение?"
+      ],
+      [
+        "Sí, guárdelo porque incluye el número de expediente.",
+        "Да, сохраните его, потому что там указан номер дела."
+      ]
+    ],
+    [
+      [
+        "Me han enviado un correo diciendo que falta un documento.",
+        "Мне прислали письмо, что не хватает документа."
+      ],
+      [
+        "¿Indica cómo puedes entregarlo?",
+        "Там указано, как его можно предоставить?"
+      ],
+      [
+        "Sí, puedo adjuntarlo en la sede electrónica.",
+        "Да, я могу приложить его на электронном портале."
+      ],
+      [
+        "Comprueba el formato y el plazo antes de enviarlo.",
+        "Проверь формат и срок перед отправкой."
+      ],
+      [
+        "¿Tengo que pedir otra cita?",
+        "Мне нужно записываться ещё раз?"
+      ],
+      [
+        "Si el aviso no lo especifica, consulta con la oficina.",
+        "Если в уведомлении это не указано, уточни в учреждении."
+      ]
+    ],
+    [
+      [
+        "No entiendo esta parte del formulario.",
+        "Я не понимаю эту часть формы."
+      ],
+      [
+        "Podemos leer las instrucciones y buscar un ejemplo oficial.",
+        "Можем прочитать инструкции и найти официальный пример."
+      ],
+      [
+        "¿Puedo dejar el apartado en blanco?",
+        "Можно оставить этот раздел пустым?"
+      ],
+      [
+        "No lo hagas sin confirmarlo; podría retrasar el trámite.",
+        "Не делай этого без подтверждения; это может задержать процедуру."
+      ],
+      [
+        "Voy a preguntar antes de presentar la solicitud.",
+        "Я спрошу, прежде чем подавать заявление."
+      ],
+      [
+        "Es lo mejor para evitar errores.",
+        "Это лучший способ избежать ошибок."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Trámites». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Cómo",
+        "se",
+        "solicita",
+        "el",
+        "certificado"
+      ],
+      "answer": "Cómo se solicita el certificado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Cómo se solicita el certificado?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Se",
+        "pide",
+        "cita",
+        "previa",
+        "y",
+        "se",
+        "presenta",
+        "la",
+        "documentación"
+      ],
+      "answer": "Se pide cita previa y se presenta la documentación",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Se pide cita previa y se presenta la documentación."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Comprender instrucciones en oficinas públicas»?",
+      "options": [
+        "Se impersonal y pasiva refleja: se atiende con cita; se entregan los documentos",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Se impersonal y pasiva refleja: se atiende con cita; se entregan los documentos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con trámites",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con trámites"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Se comunica al solicitante para que complete la solicitud.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Se comunica al solicitante para que complete la solicitud."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Trámites». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Trámites». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «регистрация по месту жительства»?",
+      "options": [
+        "empadronamiento",
+        "solicitud",
+        "trámite"
+      ],
+      "answer": "empadronamiento"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué hay que comprobar antes de acudir a una oficina?",
+      "options": [
+        "Consultar requisitos y comprobar la información oficial",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Consultar requisitos y comprobar la información oficial",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Realizar un trámite administrativo puede resultar complicado cuando no conocemos el procedimiento o el vocabulario de la oficina. Antes de acudir, conviene consultar la página oficial para saber si es necesario pedir cita, qué documentos hay que presentar y si existen formularios específicos. Es importante comprobar que la información esté actualizada, porque los requisitos y los horarios pueden cambiar. También debemos revisar la fecha de validez de los documentos y preparar copias cuando se indiquen. Si la solicitud se presenta por internet, hay que comprobar el formato de los archivos, el tamaño permitido y el modo de identificarse. No conviene enviar documentos personales a una dirección que no podamos verificar. Durante la atención, podemos pedir que nos expliquen una instrucción si no la entendemos. Es mejor hacer una pregunta concreta que completar un apartado de manera incorrecta. Al entregar la solicitud, normalmente se recibe un justificante o número de expediente. Guardarlo permite consultar el estado del trámite y demostrar que se presentó la documentación. Si la oficina detecta que falta algo, debe indicar qué documento se necesita y cómo puede entregarse. En ese caso, hay que prestar atención al plazo y utilizar el canal señalado. Cuando una instrucción no está clara, lo más prudente es contactar con la oficina antes de enviar información adicional. Los procedimientos pueden parecer lentos, pero organizar los documentos y seguir las indicaciones reduce errores y visitas innecesarias. La paciencia también es importante: algunos expedientes requieren revisión y no se resuelven inmediatamente. Conservar los avisos y anotar las fechas ayuda a mantener el control del proceso."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué se debe hacer si una instrucción no está clara?",
+      "options": [
+        "Revisar formato, plazo y canal de entrega",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Revisar formato, plazo y canal de entrega",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Realizar un trámite administrativo puede resultar complicado cuando no conocemos el procedimiento o el vocabulario de la oficina. Antes de acudir, conviene consultar la página oficial para saber si es necesario pedir cita, qué documentos hay que presentar y si existen formularios específicos. Es importante comprobar que la información esté actualizada, porque los requisitos y los horarios pueden cambiar. También debemos revisar la fecha de validez de los documentos y preparar copias cuando se indiquen. Si la solicitud se presenta por internet, hay que comprobar el formato de los archivos, el tamaño permitido y el modo de identificarse. No conviene enviar documentos personales a una dirección que no podamos verificar. Durante la atención, podemos pedir que nos expliquen una instrucción si no la entendemos. Es mejor hacer una pregunta concreta que completar un apartado de manera incorrecta. Al entregar la solicitud, normalmente se recibe un justificante o número de expediente. Guardarlo permite consultar el estado del trámite y demostrar que se presentó la documentación. Si la oficina detecta que falta algo, debe indicar qué documento se necesita y cómo puede entregarse. En ese caso, hay que prestar atención al plazo y utilizar el canal señalado. Cuando una instrucción no está clara, lo más prudente es contactar con la oficina antes de enviar información adicional. Los procedimientos pueden parecer lentos, pero organizar los documentos y seguir las indicaciones reduce errores y visitas innecesarias. La paciencia también es importante: algunos expedientes requieren revisión y no se resuelven inmediatamente. Conservar los avisos y anotar las fechas ayuda a mantener el control del proceso."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Cómo completó Daniel el expediente?",
+      "options": [
+        "Guardar el justificante y el número de expediente",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Guardar el justificante y el número de expediente",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Daniel necesitaba renovar un documento y decidió revisar los requisitos antes de acudir a la oficina. En la página oficial encontró una lista de documentos y un sistema para solicitar cita previa. Preparó el formulario, comprobó la vigencia de su identificación y guardó una copia digital de cada archivo. El día de la cita llegó con tiempo, pero al revisar la solicitud, la empleada observó que faltaba un justificante. Daniel pensó que tendría que empezar de nuevo, aunque la funcionaria le explicó que podía completar el expediente por vía electrónica. Le indicó el formato permitido, el apartado donde debía adjuntar el documento y el plazo disponible. Antes de salir, Daniel pidió que le confirmaran el número de expediente y guardó el resguardo. Más tarde recibió un correo con instrucciones adicionales. Como no estaba seguro de si debía enviar también una copia impresa, llamó al teléfono oficial de atención. Le confirmaron que bastaba con adjuntar el archivo en la sede electrónica. Daniel lo hizo y recibió un aviso de recepción. Durante los días siguientes consultó el estado del expediente utilizando el número que aparecía en el justificante. La resolución tardó más de lo que esperaba, pero pudo comprobar que la solicitud seguía en revisión. La experiencia le enseñó que leer los requisitos, conservar los comprobantes y preguntar antes de actuar evita errores. También comprendió que no todos los avisos significan que una solicitud haya sido rechazada. A veces la administración necesita información adicional para continuar el proceso. Mantener los documentos organizados le permitió responder dentro del plazo y seguir el trámite sin tener que repetir todos los pasos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué le ayudó a seguir el estado de su solicitud?",
+      "options": [
+        "Preguntar antes de enviar documentos que no se han solicitado",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Preguntar antes de enviar documentos que no se han solicitado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Daniel necesitaba renovar un documento y decidió revisar los requisitos antes de acudir a la oficina. En la página oficial encontró una lista de documentos y un sistema para solicitar cita previa. Preparó el formulario, comprobó la vigencia de su identificación y guardó una copia digital de cada archivo. El día de la cita llegó con tiempo, pero al revisar la solicitud, la empleada observó que faltaba un justificante. Daniel pensó que tendría que empezar de nuevo, aunque la funcionaria le explicó que podía completar el expediente por vía electrónica. Le indicó el formato permitido, el apartado donde debía adjuntar el documento y el plazo disponible. Antes de salir, Daniel pidió que le confirmaran el número de expediente y guardó el resguardo. Más tarde recibió un correo con instrucciones adicionales. Como no estaba seguro de si debía enviar también una copia impresa, llamó al teléfono oficial de atención. Le confirmaron que bastaba con adjuntar el archivo en la sede electrónica. Daniel lo hizo y recibió un aviso de recepción. Durante los días siguientes consultó el estado del expediente utilizando el número que aparecía en el justificante. La resolución tardó más de lo que esperaba, pero pudo comprobar que la solicitud seguía en revisión. La experiencia le enseñó que leer los requisitos, conservar los comprobantes y preguntar antes de actuar evita errores. También comprendió que no todos los avisos significan que una solicitud haya sido rechazada. A veces la administración necesita información adicional para continuar el proceso. Mantener los documentos organizados le permitió responder dentro del plazo y seguir el trámite sin tener que repetir todos los pasos."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre trámites. Describe una situación, explica qué información necesitas y propone pasos concretos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre trámites. Explica cómo actuarías, justifica tus decisiones y considera una posible dificultad."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

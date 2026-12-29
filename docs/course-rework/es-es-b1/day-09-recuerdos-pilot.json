@@ -1,0 +1,414 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 9,
+  "title": "Recuerdos",
+  "format": "mova-universal-v1",
+  "purpose": "Reconstruir una secuencia pasada y explicar qué había ocurrido antes de un acontecimiento.",
+  "goals": [
+    "Usar el pluscuamperfecto para ordenar dos hechos pasados.",
+    "Explicar causas de una confusión o un retraso.",
+    "Narrar una experiencia desde distintos puntos de vista."
+  ],
+  "grammar": "Pluscuamperfecto: había/habías/había/habíamos/habíais/habían + participio. Expresa una acción anterior a otra acción pasada: Cuando llegamos, la función ya había empezado. Contraste: Cuando llegué (indefinido), mi amiga ya había guardado (pluscuamperfecto) la entrada. Participios irregulares: dicho, hecho, visto, escrito, puesto, vuelto, abierto, roto.",
+  "vocabulary": [
+    [
+      "función",
+      "спектакль"
+    ],
+    [
+      "entrada",
+      "билет"
+    ],
+    [
+      "guardar",
+      "сохранять"
+    ],
+    [
+      "darse cuenta de",
+      "осознавать"
+    ],
+    [
+      "asiento",
+      "место"
+    ],
+    [
+      "acudir",
+      "приходить"
+    ],
+    [
+      "retrasarse",
+      "опаздывать"
+    ],
+    [
+      "previamente",
+      "предварительно"
+    ],
+    [
+      "anticiparse",
+      "предусмотреть заранее"
+    ],
+    [
+      "comprobar",
+      "проверять"
+    ],
+    [
+      "extraviarse",
+      "теряться"
+    ],
+    [
+      "acordarse de",
+      "вспоминать"
+    ],
+    [
+      "taquilla",
+      "касса"
+    ],
+    [
+      "quedarse sin entrada",
+      "остаться без билета"
+    ],
+    [
+      "haber reservado",
+      "забронировать заранее"
+    ]
+  ],
+  "reading": "Cuando llegué al teatro, la función ya había empezado. Mi amiga había guardado mi entrada, pero yo no recordaba en qué fila estaba nuestro asiento. Mientras buscaba el mensaje de confirmación, me di cuenta de que había entrado por la puerta equivocada. Por suerte, un acomodador me indicó cómo llegar a la sala antes del descanso.",
+  "dialogues": [
+    [
+      [
+        "¿Te acuerdas de aquella vez que llegamos tarde al teatro?",
+        "Помнишь, как мы опоздали в театр?"
+      ],
+      [
+        "Claro. Cuando llegamos, la función ya había empezado y yo me había dejado las entradas en casa. Menos mal que las habías guardado en el correo.",
+        "Конечно. Когда мы приехали, спектакль уже начался, а я оставил(а) билеты дома. Хорошо, что ты сохранил(а) их в почте."
+      ],
+      [
+        "Lo curioso es que yo también había confundido la hora.",
+        "Забавно, что я тоже перепутал(а) время."
+      ],
+      [
+        "Por eso estuvimos dando vueltas sin entender por qué no entraba nadie. Al final preguntamos a un empleado y nos explicó que ya habían cerrado las puertas.",
+        "Поэтому мы ходили кругами, не понимая, почему никто не входит. В итоге сотрудник объяснил, что двери уже закрыли."
+      ],
+      [
+        "¿Cómo lo solucionamos?",
+        "Как мы решили проблему?"
+      ],
+      [
+        "Fuimos a taquilla y conseguimos cambiar las entradas para el día siguiente. Tuvimos suerte porque quedaban dos asientos juntos.",
+        "Мы пошли в кассу и поменяли билеты на следующий день. Нам повезло, что оставались два места рядом."
+      ],
+      [
+        "¿Desde entonces compruebas la hora?",
+        "С тех пор проверяешь время?"
+      ],
+      [
+        "Dos veces. Y guardo las entradas en dos sitios distintos, por si acaso.",
+        "Дважды. И сохраняю билеты в двух местах на всякий случай."
+      ]
+    ],
+    [
+      [
+        "¿Has vuelto a hablar con Clara después del malentendido?",
+        "Ты снова говорил(а) с Кларой после недоразумения?"
+      ],
+      [
+        "Sí. Pensaba que había cancelado el plan sin avisarla, pero yo le había enviado un mensaje que nunca llegó.",
+        "Да. Она думала, что я отменил(а) планы, не предупредив её, но я отправил(а) сообщение, которое так и не дошло."
+      ],
+      [
+        "¿Cuándo os disteis cuenta?",
+        "Когда вы это поняли?"
+      ],
+      [
+        "Unos días después, cuando nos encontramos y revisamos el teléfono. Vimos que el mensaje se había quedado sin enviar.",
+        "Через несколько дней, когда мы встретились и проверили телефон. Мы увидели, что сообщение не отправилось."
+      ],
+      [
+        "¿Te costó recuperar la confianza?",
+        "Тебе было трудно восстановить доверие?"
+      ],
+      [
+        "Un poco. Los dos habíamos interpretado la situación de la peor manera. Después hablamos con calma y acordamos preguntar antes de sacar conclusiones.",
+        "Немного. Мы оба истолковали ситуацию в худшую сторону. Потом спокойно поговорили и договорились спрашивать, прежде чем делать выводы."
+      ],
+      [
+        "¿Crees que ahora está aclarado?",
+        "Думаешь, теперь всё прояснилось?"
+      ],
+      [
+        "Sí. No podemos cambiar lo ocurrido, pero podemos evitar que otro malentendido crezca por falta de comunicación.",
+        "Да. Мы не можем изменить произошедшее, но можем не допустить, чтобы новое недоразумение разрослось из-за отсутствия общения."
+      ]
+    ],
+    [
+      [
+        "¿Por qué te acordaste de aquel viaje?",
+        "Почему ты вспомнил(а) ту поездку?"
+      ],
+      [
+        "He encontrado unas fotografías que había guardado en una carpeta antigua. Al verlas, me he acordado de cosas que casi había olvidado.",
+        "Я нашёл(ла) фотографии в старой папке. Увидев их, вспомнил(а) то, что почти забыл(а)."
+      ],
+      [
+        "¿Habías viajado con las mismas personas?",
+        "Ты путешествовал(а) с теми же людьми?"
+      ],
+      [
+        "Sí, pero hacía años que no nos veíamos todos juntos. Entonces todavía estudiábamos y teníamos menos responsabilidades.",
+        "Да, но мы уже много лет не собирались вместе. Тогда мы ещё учились и у нас было меньше обязанностей."
+      ],
+      [
+        "¿Qué te sorprendió al mirar las fotos?",
+        "Что тебя удивило, когда ты посмотрел(а) фотографии?"
+      ],
+      [
+        "Que recordaba algunos lugares de otra manera. También me di cuenta de que habíamos improvisado mucho más de lo que pensaba.",
+        "Что некоторые места я помнил(а) иначе. Ещё понял(а), что мы импровизировали гораздо больше, чем я думал(а)."
+      ],
+      [
+        "¿Te gustaría repetirlo?",
+        "Хотел(а) бы повторить?"
+      ],
+      [
+        "Sí, aunque sé que no sería igual. Ahora tenemos otras prioridades, pero sería bonito compartir unos días otra vez.",
+        "Да, хотя понимаю, что всё было бы иначе. Сейчас у нас другие приоритеты, но было бы здорово снова провести вместе несколько дней."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Cuéntame una ocasión en la que llegaste tarde y algo ya había ocurrido.",
+    "instructions": "Practica secuenciación en el pasado. Pregunta qué había pasado antes, qué ocurrió después y qué consecuencias tuvo. Contrasta pluscuamperfecto e indefinido; correcciones concisas en ruso y español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Cuando",
+        "llegué",
+        "al",
+        "teatro",
+        "la",
+        "función",
+        "ya",
+        "había",
+        "empezado"
+      ],
+      "answer": "Cuando llegué al teatro la función ya había empezado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando llegué al teatro la función ya había empezado."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Mi",
+        "amiga",
+        "había",
+        "guardado",
+        "mi",
+        "entrada",
+        "pero",
+        "yo",
+        "no",
+        "recordaba",
+        "la",
+        "fila"
+      ],
+      "answer": "Mi amiga había guardado mi entrada pero yo no recordaba la fila",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mi amiga había guardado mi entrada, pero yo no recordaba la fila."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "di",
+        "cuenta",
+        "de",
+        "que",
+        "había",
+        "entrado",
+        "por",
+        "la",
+        "puerta",
+        "equivocada"
+      ],
+      "answer": "Me di cuenta de que había entrado por la puerta equivocada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me di cuenta de que había entrado por la puerta equivocada."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Cuando llegamos a la estación, el tren ya ___.",
+      "options": [
+        "había salido",
+        "salió",
+        "ha salido"
+      ],
+      "answer": "había salido"
+    },
+    {
+      "kind": "choice",
+      "prompt": "No encontré las llaves porque las ___ en otra chaqueta.",
+      "options": [
+        "había dejado",
+        "dejé",
+        "he dejado"
+      ],
+      "answer": "había dejado"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nCuando llegué al teatro, la función ya había empezado. Mi amiga había guardado mi entrada, pero yo no recordaba en qué fila estaba nuestro asiento. Mientras buscaba el mensaje de confirmación, me di cuenta de que había entrado por la puerta equivocada.\n¿Qué había hecho la amiga?",
+      "options": [
+        "Había guardado la entrada",
+        "Había comprado otra entrada",
+        "Había salido del teatro",
+        "Había cambiado de asiento"
+      ],
+      "answer": "Había guardado la entrada"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Por",
+        "suerte",
+        "un",
+        "acomodador",
+        "me",
+        "indicó",
+        "cómo",
+        "llegar",
+        "a",
+        "la",
+        "sala"
+      ],
+      "answer": "Por suerte un acomodador me indicó cómo llegar a la sala",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Por suerte un acomodador me indicó cómo llegar a la sala."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Cuenta una situación en la que algo ya había pasado cuando llegaste. Usa al menos tres formas del pluscuamperfecto.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Relata una confusión o un retraso. NIKA te preguntará qué había ocurrido antes y cómo lo descubriste. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Por qué el narrador perdió el tren?",
+      "options": [
+        "Entró por un acceso más alejado y no comprobó el andén",
+        "El tren se canceló",
+        "No tenía billete",
+        "La estación cerró"
+      ],
+      "answer": "Entró por un acceso más alejado y no comprobó el andén",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando llegué a la estación aquella tarde, el tren ya había salido. Había salido de casa con tiempo, pero antes de llegar al andén me había detenido para comprar agua. No me había dado cuenta de que la estación tenía dos accesos y había entrado por el que estaba más lejos de mi vía. Cuando vi el panel, el número del tren ya había desaparecido. Al principio pensé que había leído mal la hora, así que comprobé el billete y pregunté a un empleado. Me confirmó que el tren había salido hacía cinco minutos. Como tenía una reunión importante al día siguiente, no podía esperar al siguiente servicio de la mañana. Fui a la taquilla y expliqué lo ocurrido. La persona que me atendió me ofreció una plaza en otro tren que salía desde una estación cercana, pero para llegar allí tenía que coger un autobús. Consulté el horario, compré el billete y llamé a la persona con la que había quedado para avisar de que llegaría más tarde. Al final conseguí llegar esa misma noche. Lo que más recuerdo no es haber perdido el tren, sino haber supuesto que conocía la estación sin comprobar los detalles. Desde entonces reviso el acceso, el andén y el horario antes de salir."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué dificultad aparece en el primer testimonio?",
+      "options": [
+        "La situación exige reorganizarse y comunicar con claridad",
+        "Todo sale exactamente como estaba previsto",
+        "Nadie necesita tomar decisiones",
+        "El protagonista abandona la tarea"
+      ],
+      "answer": "La situación exige reorganizarse y comunicar con claridad",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando llegué a la estación aquella tarde, el tren ya había salido. Había salido de casa con tiempo, pero antes de llegar al andén me había detenido para comprar agua. No me había dado cuenta de que la estación tenía dos accesos y había entrado por el que estaba más lejos de mi vía. Cuando vi el panel, el número del tren ya había desaparecido. Al principio pensé que había leído mal la hora, así que comprobé el billete y pregunté a un empleado. Me confirmó que el tren había salido hacía cinco minutos. Como tenía una reunión importante al día siguiente, no podía esperar al siguiente servicio de la mañana. Fui a la taquilla y expliqué lo ocurrido. La persona que me atendió me ofreció una plaza en otro tren que salía desde una estación cercana, pero para llegar allí tenía que coger un autobús. Consulté el horario, compré el billete y llamé a la persona con la que había quedado para avisar de que llegaría más tarde. Al final conseguí llegar esa misma noche. Lo que más recuerdo no es haber perdido el tren, sino haber supuesto que conocía la estación sin comprobar los detalles. Desde entonces reviso el acceso, el andén y el horario antes de salir."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué descubrieron al revisar los mensajes antiguos?",
+      "options": [
+        "La avería ocurrió la segunda noche y luego improvisaron una excursión",
+        "Nunca fueron allí",
+        "El propietario canceló todo",
+        "Todos recordaban lo mismo"
+      ],
+      "answer": "La avería ocurrió la segunda noche y luego improvisaron una excursión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una reunión familiar, cada persona suele recordar los mismos acontecimientos de una manera diferente. Hace poco, mis primos y yo empezamos a hablar de unas vacaciones que habíamos pasado juntos cuando éramos adolescentes. Yo recordaba que habíamos llegado a una casa rural y que, al poco tiempo, se había estropeado la calefacción. Mi primo estaba convencido de que el problema había ocurrido la última noche, mientras que mi hermana decía que ya habíamos pasado frío desde el primer día. Al principio discutimos por detalles que parecían insignificantes, pero después encontramos unas fotografías y varios mensajes antiguos. Al revisarlos, descubrimos que la calefacción había dejado de funcionar la segunda noche y que el propietario había enviado a un técnico al día siguiente. También vimos que nosotros habíamos aprovechado la espera para organizar una excursión improvisada. Lo curioso es que ninguno recordaba ese detalle. La conversación me hizo pensar que la memoria no funciona como una grabación exacta: seleccionamos algunos momentos, olvidamos otros y, con el tiempo, completamos los espacios con nuestras propias interpretaciones. Por eso, cuando contamos una historia compartida, merece la pena escuchar cómo la recuerdan los demás."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión se desprende del segundo testimonio?",
+      "options": [
+        "Conviene analizar la situación y actuar con criterio",
+        "Lo mejor es ocultar los problemas",
+        "Los imprevistos siempre se pueden evitar",
+        "Solo importa terminar rápido"
+      ],
+      "answer": "Conviene analizar la situación y actuar con criterio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una reunión familiar, cada persona suele recordar los mismos acontecimientos de una manera diferente. Hace poco, mis primos y yo empezamos a hablar de unas vacaciones que habíamos pasado juntos cuando éramos adolescentes. Yo recordaba que habíamos llegado a una casa rural y que, al poco tiempo, se había estropeado la calefacción. Mi primo estaba convencido de que el problema había ocurrido la última noche, mientras que mi hermana decía que ya habíamos pasado frío desde el primer día. Al principio discutimos por detalles que parecían insignificantes, pero después encontramos unas fotografías y varios mensajes antiguos. Al revisarlos, descubrimos que la calefacción había dejado de funcionar la segunda noche y que el propietario había enviado a un técnico al día siguiente. También vimos que nosotros habíamos aprovechado la espera para organizar una excursión improvisada. Lo curioso es que ninguno recordaba ese detalle. La conversación me hizo pensar que la memoria no funciona como una grabación exacta: seleccionamos algunos momentos, olvidamos otros y, con el tiempo, completamos los espacios con nuestras propias interpretaciones. Por eso, cuando contamos una historia compartida, merece la pena escuchar cómo la recuerdan los demás."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume uno de los audios y explica qué decisión te parece más acertada. Justifica tu opinión con detalles del texto.",
+      "answer": "Respuesta libre: resumen fiel, valoración y justificación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuenta una experiencia parecida. Explica el contexto, el problema, las opciones que valoraste y el resultado. Puedes hablar o escribir.",
+      "answer": "Respuesta libre: narración desarrollada, conectores y reflexión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}

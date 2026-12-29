@@ -1,0 +1,358 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 26,
+  "title": "Deseos y celebraciones",
+  "format": "mova-universal-v1",
+  "purpose": "Expresar deseos, peticiones y expectativas diferenciando sujetos iguales y distintos.",
+  "goals": [
+    "Expresar deseos, peticiones y expectativas diferenciando sujetos iguales y distintos.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Con querer, esperar, desear y preferir: si el sujeto es el mismo, infinitivo (Quiero descansar); si cambia, que + subjuntivo (Quiero que descanses). Ojalá + subjuntivo expresa deseo: Ojalá podáis venir. Para deseos sobre hechos pasados se usa ojalá + pluscuamperfecto de subjuntivo: Ojalá hubieras venido. En invitaciones, suaviza propuestas con ¿Te apetece...? y ¿Os vendría bien...?",
+  "vocabulary": [
+    [
+      "invitar",
+      "приглашать"
+    ],
+    [
+      "celebrar",
+      "праздновать"
+    ],
+    [
+      "apetecer",
+      "хотеться"
+    ],
+    [
+      "confirmar asistencia",
+      "подтвердить присутствие"
+    ],
+    [
+      "organizar",
+      "организовывать"
+    ],
+    [
+      "poner de acuerdo",
+      "согласовать"
+    ],
+    [
+      "ilusionarse",
+      "радоваться"
+    ],
+    [
+      "brindar",
+      "произносить тост"
+    ],
+    [
+      "quedar",
+      "договориться"
+    ],
+    [
+      "venirse arriba",
+      "воодушевиться"
+    ],
+    [
+      "tener ganas de",
+      "хотеть"
+    ],
+    [
+      "por si acaso",
+      "на всякий случай"
+    ]
+  ],
+  "reading": "Para celebrar su cumpleaños, Irene quiere organizar una comida en casa. Le apetece que sus amigos traigan algún plato, pero no quiere que nadie se sienta obligado. Espera que puedan venir todos, aunque sabe que algunos trabajan ese sábado. Ha creado un grupo para ponerse de acuerdo con el horario y las preferencias. Ojalá haga buen tiempo, porque le gustaría terminar la tarde en la terraza.",
+  "dialogues": [
+    [
+      [
+        "¿Te apetece venir a comer el sábado?",
+        "Хочешь прийти на обед в субботу?"
+      ],
+      [
+        "¡Claro! Ojalá pueda quedarme toda la tarde.",
+        "Конечно! Надеюсь, смогу остаться на весь день."
+      ],
+      [
+        "Me gustaría que trajeras algo para compartir, si te viene bien.",
+        "Мне бы хотелось, чтобы ты принёс что-нибудь к общему столу, если тебе удобно."
+      ],
+      [
+        "Perfecto. Confirmaré cuando sepa el horario.",
+        "Отлично. Подтвержу, когда узнаю время."
+      ]
+    ],
+    [
+      [
+        "¿Qué te gustaría hacer para tu cumpleaños?",
+        "Что бы ты хотела сделать на день рождения?"
+      ],
+      [
+        "Me gustaría organizar una comida tranquila con la familia.",
+        "Мне бы хотелось устроить спокойный обед с семьёй."
+      ],
+      [
+        "Ojalá haga buen tiempo para comer en la terraza.",
+        "Надеюсь, будет хорошая погода, чтобы поесть на террасе."
+      ],
+      [
+        "Podríamos preparar algo entre todos.",
+        "Мы могли бы приготовить что-нибудь все вместе."
+      ],
+      [
+        "Me parece bien, siempre que repartamos las tareas.",
+        "Хорошо, если только мы распределим обязанности."
+      ],
+      [
+        "Entonces mañana confirmamos quién trae cada cosa.",
+        "Тогда завтра подтвердим, кто что принесёт."
+      ]
+    ],
+    [
+      [
+        "¿Has pensado qué regalarle a Paula?",
+        "Ты подумал(а), что подарить Пауле?"
+      ],
+      [
+        "Quería comprarle algo especial, pero no sé qué necesita.",
+        "Я хотел(а) купить что-то особенное, но не знаю, что ей нужно."
+      ],
+      [
+        "¿Y si le regalamos una experiencia?",
+        "А если подарим ей впечатление?"
+      ],
+      [
+        "Me encantaría que pudiéramos ir todos al concierto.",
+        "Мне бы очень хотелось, чтобы мы все сходили на концерт."
+      ],
+      [
+        "Voy a consultar las fechas antes de reservar.",
+        "Я уточню даты перед бронированием."
+      ],
+      [
+        "Perfecto, así evitamos cambiar los planes después.",
+        "Отлично, так избежим изменения планов потом."
+      ]
+    ],
+    [
+      [
+        "¿Vas a venir a la celebración del sábado?",
+        "Ты придёшь на празднование в субботу?"
+      ],
+      [
+        "Sí, aunque llegaré un poco más tarde.",
+        "Да, хотя приеду немного позже."
+      ],
+      [
+        "No pasa nada; ojalá puedas quedarte hasta el final.",
+        "Ничего страшного; надеюсь, ты сможешь остаться до конца."
+      ],
+      [
+        "Me gustaría ayudar con la decoración.",
+        "Мне хотелось бы помочь с украшением."
+      ],
+      [
+        "Estupendo, necesitamos preparar la sala antes de las seis.",
+        "Отлично, нам нужно подготовить зал до шести."
+      ],
+      [
+        "Cuenta conmigo; te escribiré cuando salga de casa.",
+        "Рассчитывай на меня; напишу, когда выйду из дома."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Organiza una celebración con NIKA. Invita a distintas personas, expresa deseos, acepta o rechaza propuestas y negocia detalles con tacto. Alterna infinitivo y subjuntivo según el sujeto.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Te",
+        "apetece",
+        "venir",
+        "a",
+        "comer",
+        "el",
+        "sábado"
+      ],
+      "answer": "Te apetece venir a comer el sábado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Te apetece venir a comer el sábado?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "gustaría",
+        "que",
+        "trajeras",
+        "algo",
+        "para",
+        "compartir",
+        "si",
+        "te",
+        "viene",
+        "bien"
+      ],
+      "answer": "Me gustaría que trajeras algo para compartir si te viene bien",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me gustaría que trajeras algo para compartir, si te viene bien."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Organiza una celebración con NIKA. Invita a distintas personas, expresa deseos, acepta o rechaza propuestas y negocia detalles con tacto. Alterna infinitivo y subjuntivo según el sujeto. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué ayuda a organizar una celebración?",
+      "options": [
+        "Confirmar a los invitados y repartir las tareas",
+        "Comprar regalos caros para todos",
+        "Evitar hablar del presupuesto"
+      ],
+      "answer": "Confirmar a los invitados y repartir las tareas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Organizar una celebración parece sencillo hasta que empiezan a aparecer los detalles. Primero hay que decidir qué tipo de encuentro se quiere preparar y cuántas personas podrán asistir. Una comida familiar, por ejemplo, no necesita la misma planificación que una fiesta grande. Conviene hablar con los invitados con tiempo, porque algunas personas trabajan, viven lejos o tienen otros compromisos. También es útil preguntar si alguien tiene alguna necesidad alimentaria o prefiere no participar en determinadas actividades. Cuando se prepara el presupuesto, es mejor calcular una cantidad realista y reservar una pequeña parte para los imprevistos. No hace falta comprarlo todo: repartir las tareas puede hacer que la preparación resulte más agradable. Una persona puede encargarse de la música, otra de la comida y otra de confirmar el lugar. Si se trata de un regalo compartido, es importante acordar cuánto aportará cada participante para evitar situaciones incómodas. Durante la celebración, los planes pueden cambiar. Quizá llueva, alguien llegue tarde o una actividad no salga como estaba prevista. En esos casos, mantener una actitud flexible suele ser más eficaz que enfadarse. Lo esencial es que los invitados se sientan bien recibidos y que la persona homenajeada disfrute del momento. Después, agradecer la ayuda y recoger el espacio también forman parte de la organización. Una celebración memorable no depende necesariamente del dinero ni de una decoración espectacular. A menudo se recuerda por las conversaciones, la atención a los pequeños detalles y la sensación de haber compartido tiempo con personas importantes. Por eso merece la pena planificar lo necesario y dejar espacio para la espontaneidad."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud evita que una fecha especial se convierta en una fuente de presión?",
+      "options": [
+        "Expresar preferencias y mantener expectativas realistas",
+        "Exigir que todos sigan la misma tradición",
+        "Interpretar una ausencia como falta de cariño"
+      ],
+      "answer": "Expresar preferencias y mantener expectativas realistas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Organizar una celebración parece sencillo hasta que empiezan a aparecer los detalles. Primero hay que decidir qué tipo de encuentro se quiere preparar y cuántas personas podrán asistir. Una comida familiar, por ejemplo, no necesita la misma planificación que una fiesta grande. Conviene hablar con los invitados con tiempo, porque algunas personas trabajan, viven lejos o tienen otros compromisos. También es útil preguntar si alguien tiene alguna necesidad alimentaria o prefiere no participar en determinadas actividades. Cuando se prepara el presupuesto, es mejor calcular una cantidad realista y reservar una pequeña parte para los imprevistos. No hace falta comprarlo todo: repartir las tareas puede hacer que la preparación resulte más agradable. Una persona puede encargarse de la música, otra de la comida y otra de confirmar el lugar. Si se trata de un regalo compartido, es importante acordar cuánto aportará cada participante para evitar situaciones incómodas. Durante la celebración, los planes pueden cambiar. Quizá llueva, alguien llegue tarde o una actividad no salga como estaba prevista. En esos casos, mantener una actitud flexible suele ser más eficaz que enfadarse. Lo esencial es que los invitados se sientan bien recibidos y que la persona homenajeada disfrute del momento. Después, agradecer la ayuda y recoger el espacio también forman parte de la organización. Una celebración memorable no depende necesariamente del dinero ni de una decoración espectacular. A menudo se recuerda por las conversaciones, la atención a los pequeños detalles y la sensación de haber compartido tiempo con personas importantes. Por eso merece la pena planificar lo necesario y dejar espacio para la espontaneidad."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué conviene hacer antes de reaccionar?",
+      "options": [
+        "Identificar la emoción y explicar las necesidades",
+        "Responder inmediatamente sin pensar",
+        "Atribuir intenciones sin preguntar"
+      ],
+      "answer": "Identificar la emoción y explicar las necesidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando se acerca una fecha especial, muchas personas sienten ilusión y, al mismo tiempo, cierta presión. Quieren que todo salga bien, que los invitados estén contentos y que el encuentro sea diferente de cualquier otro día. Sin embargo, las expectativas demasiado altas pueden convertir una ocasión agradable en una fuente de estrés. Una buena estrategia consiste en distinguir entre lo imprescindible y lo que sería simplemente bonito tener. Si el objetivo es reunirse con amigos, quizá no sea necesario alquilar un local caro ni preparar un menú complicado. También conviene expresar los deseos con claridad. En lugar de esperar que los demás adivinen qué tipo de regalo o celebración nos gustaría, podemos explicar nuestras preferencias sin exigir que se cumplan. A veces la familia tiene tradiciones distintas y no todos desean participar de la misma manera. Escuchar esas diferencias ayuda a encontrar acuerdos. Por ejemplo, se puede organizar una comida breve y dejar la tarde libre para quienes tengan otros planes. Si alguien no puede asistir, es mejor no interpretar automáticamente su ausencia como falta de cariño. Puede haber razones personales, económicas o laborales que desconocemos. Las celebraciones también son oportunidades para agradecer, pedir disculpas o recuperar el contacto con personas a las que vemos poco. Un mensaje sincero puede tener más valor que un regalo costoso. Al final, cada persona decide qué significado quiere dar a una fecha especial. Lo importante es crear un ambiente respetuoso, disfrutar de lo posible y recordar que ninguna celebración tiene que ser perfecta para resultar significativa."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué medida ayuda a gestionar un cambio en un equipo?",
+      "options": [
+        "Escuchar las preocupaciones y ofrecer información clara",
+        "Exigir entusiasmo desde el primer momento",
+        "Evitar responder a las preguntas"
+      ],
+      "answer": "Escuchar las preocupaciones y ofrecer información clara",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando se acerca una fecha especial, muchas personas sienten ilusión y, al mismo tiempo, cierta presión. Quieren que todo salga bien, que los invitados estén contentos y que el encuentro sea diferente de cualquier otro día. Sin embargo, las expectativas demasiado altas pueden convertir una ocasión agradable en una fuente de estrés. Una buena estrategia consiste en distinguir entre lo imprescindible y lo que sería simplemente bonito tener. Si el objetivo es reunirse con amigos, quizá no sea necesario alquilar un local caro ni preparar un menú complicado. También conviene expresar los deseos con claridad. En lugar de esperar que los demás adivinen qué tipo de regalo o celebración nos gustaría, podemos explicar nuestras preferencias sin exigir que se cumplan. A veces la familia tiene tradiciones distintas y no todos desean participar de la misma manera. Escuchar esas diferencias ayuda a encontrar acuerdos. Por ejemplo, se puede organizar una comida breve y dejar la tarde libre para quienes tengan otros planes. Si alguien no puede asistir, es mejor no interpretar automáticamente su ausencia como falta de cariño. Puede haber razones personales, económicas o laborales que desconocemos. Las celebraciones también son oportunidades para agradecer, pedir disculpas o recuperar el contacto con personas a las que vemos poco. Un mensaje sincero puede tener más valor que un regalo costoso. Al final, cada persona decide qué significado quiere dar a una fecha especial. Lo importante es crear un ambiente respetuoso, disfrutar de lo posible y recordar que ninguna celebración tiene que ser perfecta para resultar significativa."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre deseos y celebraciones. Explica una situación, presenta tu opinión y propone una solución o unos pasos concretos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre deseos y celebraciones. Describe una experiencia o situación posible, justifica tu opinión y responde a una pregunta que podría hacerte otra persona."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

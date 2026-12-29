@@ -1,0 +1,202 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 60,
+  "title": "Evaluación final",
+  "format": "mova-universal-v1",
+  "purpose": "Integrar las competencias comunicativas del nivel B1.",
+  "goals": [
+    "Integrar las competencias comunicativas del nivel B1.",
+    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
+    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Integra narración, opinión, hipótesis, petición, comparación y conversación. Prioriza claridad, coherencia, adecuación del registro y capacidad de reformular.",
+  "vocabulary": [
+    [
+      "progreso",
+      "прогресс"
+    ],
+    [
+      "objetivo",
+      "цель"
+    ],
+    [
+      "autonomía",
+      "самостоятельность"
+    ],
+    [
+      "superar",
+      "преодолевать"
+    ],
+    [
+      "aprendizaje",
+      "обучение"
+    ],
+    [
+      "consolidar",
+      "закреплять"
+    ],
+    [
+      "competencia",
+      "компетенция"
+    ],
+    [
+      "desenvolverse",
+      "справляться"
+    ],
+    [
+      "autoevaluación",
+      "самооценка"
+    ],
+    [
+      "constancia",
+      "постоянство"
+    ]
+  ],
+  "reading": "El año pasado me mudé a una ciudad nueva y al principio me costaba comunicarme. Poco a poco fui ganando confianza: empecé a participar en actividades, hice amistades y aprendí a resolver gestiones cotidianas. Aunque todavía cometo errores, ahora puedo explicar mis opiniones, contar experiencias y desenvolverme en muchas situaciones. Espero que mi español siga mejorando.",
+  "dialogues": [
+    [
+      [
+        "¿Qué puedes hacer ahora que antes te resultaba difícil?",
+        null
+      ],
+      [
+        "Ahora puedo explicar mis opiniones y resolver gestiones cotidianas con más autonomía.",
+        null
+      ],
+      [
+        "¿Qué quieres mejorar todavía?",
+        null
+      ],
+      [
+        "Quiero ganar fluidez y espero que siga ampliando mi vocabulario.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Evaluación final». Explica tus ideas, utiliza el vocabulario del tema y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback sobre coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y utiliza vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Qué",
+        "puedes",
+        "hacer",
+        "ahora",
+        "que",
+        "antes",
+        "te",
+        "resultaba",
+        "difícil"
+      ],
+      "answer": "Qué puedes hacer ahora que antes te resultaba difícil",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué puedes hacer ahora que antes te resultaba difícil?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Ahora",
+        "puedo",
+        "explicar",
+        "mis",
+        "opiniones",
+        "y",
+        "resolver",
+        "gestiones",
+        "cotidianas",
+        "con",
+        "más",
+        "autonomía"
+      ],
+      "answer": "Ahora puedo explicar mis opiniones y resolver gestiones cotidianas con más autonomía",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Ahora puedo explicar mis opiniones y resolver gestiones cotidianas con más autonomía."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué opción refleja la estructura de «Integrar las competencias comunicativas del nivel B1»?",
+      "options": [
+        "Integra narración, opinión, hipótesis, petición, comparación y conversación. Prioriza claridad, coherencia, adecuación del registro y capacidad de reformular.",
+        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
+        "Evitar conectores y marcadores discursivos"
+      ],
+      "answer": "Integra narración, opinión, hipótesis, petición, comparación y conversación. Prioriza claridad, coherencia, adecuación del registro y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "options": [
+        "El año pasado me mudé a una ciudad nueva y al principio me costaba comunicarme.",
+        "La lectura trata un asunto completamente distinto.",
+        "El texto afirma lo contrario de su idea principal."
+      ],
+      "answer": "El año pasado me mudé a una ciudad nueva y al principio me costaba comunicarme."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «progreso»?",
+      "options": [
+        "прогресс",
+        "цель",
+        "самостоятельность"
+      ],
+      "answer": "прогресс"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 80–100 palabras sobre «Evaluación final». Incluye una situación concreta, dos detalles y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Evaluación final». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
+      "options": [
+        "Reformular la idea con otras palabras",
+        "Dejar de hablar sin explicar nada",
+        "Cambiar al tema sin relación"
+      ],
+      "answer": "Reformular la idea con otras palabras"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
+      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}

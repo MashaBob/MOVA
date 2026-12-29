@@ -1,0 +1,351 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 21,
+  "title": "En la farmacia",
+  "format": "mova-universal-v1",
+  "purpose": "Pedir productos, comprender instrucciones y advertencias y aclarar dudas.",
+  "goals": [
+    "Explicar qué necesitas y describir un problema sin diagnosticarlo.",
+    "Comprender imperativo negativo y estructuras de obligación/prohibición.",
+    "Pedir que reformulen una instrucción y confirmar que la has entendido."
+  ],
+  "grammar": "El imperativo negativo se forma con no + presente de subjuntivo: no tomes, no comáis, no salgas. En instrucciones impersonales aparecen se debe / no se debe + infinitivo y hay que / no hay que + infinitivo. Para advertencias: no lo mezcles con..., evita tomar..., mantén fuera del alcance de los niños. En la farmacia conviene preguntar por dosis, frecuencia, contraindicaciones y compatibilidad, y confirmar las indicaciones con el profesional.",
+  "vocabulary": [
+    [
+      "prospecto",
+      "инструкция-вкладыш"
+    ],
+    [
+      "dosis",
+      "доза"
+    ],
+    [
+      "receta",
+      "рецепт"
+    ],
+    [
+      "pomada",
+      "мазь"
+    ],
+    [
+      "efecto secundario",
+      "побочный эффект"
+    ],
+    [
+      "contraindicación",
+      "противопоказание"
+    ],
+    [
+      "caducidad",
+      "срок годности"
+    ],
+    [
+      "farmacéutico/a",
+      "фармацевт"
+    ],
+    [
+      "comprimido",
+      "таблетка"
+    ],
+    [
+      "cada ocho horas",
+      "каждые восемь часов"
+    ],
+    [
+      "uso externo",
+      "для наружного применения"
+    ],
+    [
+      "sin receta",
+      "без рецепта"
+    ]
+  ],
+  "reading": "Una persona entra en la farmacia para preguntar por una crema que le han recomendado en una consulta. La farmacéutica le explica que debe leer el prospecto y respetar la frecuencia indicada. Le advierte: «No la utilices sobre heridas abiertas y no la combines con otros productos sin consultarnos». El cliente pregunta cuánto tiempo puede usarla y qué debe hacer si nota irritación. La farmacéutica le recomienda que deje de utilizarla y consulte con un profesional si aparece una reacción inesperada.",
+  "dialogues": [
+    [
+      [
+        "Busco una crema para una irritación. ¿Necesito receta?",
+        "Я ищу крем от раздражения. Нужен рецепт?"
+      ],
+      [
+        "Depende del producto. ¿Se la ha recomendado un profesional?",
+        "Зависит от средства. Вам его рекомендовал специалист?"
+      ],
+      [
+        "Sí. ¿Podría explicarme cómo debo utilizarla?",
+        "Да. Не могли бы вы объяснить, как им пользоваться?"
+      ],
+      [
+        "Lea el prospecto y no supere la frecuencia indicada. Si tiene dudas, consúltenos.",
+        "Прочитайте инструкцию и не превышайте указанную частоту. Если будут вопросы, обратитесь к нам."
+      ]
+    ],
+    [
+      [
+        "¿Tienes algo para aliviar la garganta?",
+        "У вас есть что-нибудь от боли в горле?"
+      ],
+      [
+        "Puedo explicarte las opciones disponibles, pero necesito saber si tienes alergias o tomas otros medicamentos.",
+        "Я могу объяснить доступные варианты, но сначала нужно узнать, есть ли аллергии и принимаешь ли ты другие лекарства."
+      ],
+      [
+        "Soy alérgica a algunos componentes y prefiero comprobarlo.",
+        "У меня аллергия на некоторые компоненты, и я предпочитаю всё проверить."
+      ],
+      [
+        "En ese caso, revisemos el prospecto y consulta con un profesional si tienes dudas.",
+        "Тогда изучим инструкцию, а если останутся сомнения, проконсультируйся со специалистом."
+      ],
+      [
+        "¿Puedo tomarlo con comida?",
+        "Можно принимать это с едой?"
+      ],
+      [
+        "La indicación depende del producto; sigue la información del envase y la orientación sanitaria.",
+        "Это зависит от препарата; следуй инструкции на упаковке и рекомендациям медработника."
+      ]
+    ],
+    [
+      [
+        "Me han recomendado una crema, pero no recuerdo el nombre.",
+        "Мне посоветовали крем, но я не помню название."
+      ],
+      [
+        "¿Tienes la receta o una foto de la caja?",
+        "У тебя есть рецепт или фотография упаковки?"
+      ],
+      [
+        "Tengo una foto del mensaje del médico.",
+        "У меня есть фото сообщения от врача."
+      ],
+      [
+        "Vamos a comprobar exactamente qué producto indica.",
+        "Давайте точно проверим, какой препарат там указан."
+      ],
+      [
+        "¿Hay alguna alternativa si no está disponible?",
+        "Есть ли альтернатива, если его нет?"
+      ],
+      [
+        "Podemos consultarlo con el farmacéutico antes de sustituirlo.",
+        "Можно уточнить у фармацевта, прежде чем заменять его."
+      ]
+    ],
+    [
+      [
+        "¿Cada cuánto debo revisar la fecha de caducidad?",
+        "Как часто нужно проверять срок годности?"
+      ],
+      [
+        "Conviene comprobarla antes de usar cualquier producto.",
+        "Лучше проверять его перед использованием любого препарата."
+      ],
+      [
+        "¿Y dónde debo guardarlo?",
+        "А где его хранить?"
+      ],
+      [
+        "Depende de las instrucciones; algunos productos necesitan condiciones especiales.",
+        "Зависит от инструкции: некоторым препаратам нужны особые условия."
+      ],
+      [
+        "Voy a leer el envase con atención.",
+        "Я внимательно прочитаю упаковку."
+      ],
+      [
+        "Buena idea, y no compartas medicamentos sin indicación profesional.",
+        "Хорошая идея, и не делись лекарствами без рекомендации специалиста."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Roleplay en una farmacia. El alumno explica qué busca, pregunta por receta, modo de uso, advertencias y qué hacer ante una reacción. NIKA debe comprobar comprensión y pedir al alumno que reformule las instrucciones.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la advertencia.",
+      "words": [
+        "No",
+        "superes",
+        "la",
+        "dosis",
+        "indicada"
+      ],
+      "answer": "No superes la dosis indicada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No superes la dosis indicada."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la instrucción.",
+      "words": [
+        "No",
+        "la",
+        "combines",
+        "con",
+        "otros",
+        "productos"
+      ],
+      "answer": "No la combines con otros productos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No la combines con otros productos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Vosotros: No ___ el prospecto antes de usarlo.",
+      "options": [
+        "olvidéis",
+        "olvidáis",
+        "olvidad"
+      ],
+      "answer": "olvidéis"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Para expresar una prohibición impersonal: ___ mezclar estos productos.",
+      "options": [
+        "No se debe",
+        "No se deben que",
+        "No debe que"
+      ],
+      "answer": "No se debe"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué pregunta sirve para aclarar la frecuencia?",
+      "options": [
+        "¿Cada cuánto tiempo debo aplicarla?",
+        "¿De qué color es la farmacia?",
+        "¿Quién ha comprado el edificio?"
+      ],
+      "answer": "¿Cada cuánto tiempo debo aplicarla?"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué debe hacer el cliente si aparece una reacción inesperada, según el texto?",
+      "options": [
+        "Dejar de utilizarla y consultar con un profesional",
+        "Duplicar la cantidad",
+        "Ignorarla siempre"
+      ],
+      "answer": "Dejar de utilizarla y consultar con un profesional"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe cinco preguntas que harías en una farmacia para asegurarte de que has entendido cómo utilizar un producto. Incluye dosis, frecuencia y advertencias.",
+      "answer": "Respuesta libre: valorar preguntas concretas y vocabulario."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Simula una conversación en una farmacia. Al final, resume las instrucciones con tus propias palabras y pide confirmación. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar interacción y reformulación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: No ___ el producto después de la fecha de caducidad.",
+      "options": [
+        "utilices",
+        "utilizas",
+        "utilizarás"
+      ],
+      "answer": "utilices"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué se recomienda hacer antes de tomar una decisión?",
+      "options": [
+        "Comprobar la información y aclarar las dudas",
+        "Actuar basándose en suposiciones",
+        "Ignorar las instrucciones"
+      ],
+      "answer": "Comprobar la información y aclarar las dudas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando una persona entra en una farmacia, puede necesitar algo más que comprar un producto. A veces busca información sobre cómo utilizarlo, qué precauciones debe tener en cuenta o si existe una presentación diferente. Por eso, explicar bien la situación resulta importante. En una farmacia, el personal puede ofrecer información sobre productos sin receta y orientar al cliente para que consulte con un profesional sanitario cuando la pregunta requiere una valoración médica. No conviene elegir un medicamento únicamente porque haya funcionado a otra persona. Las alergias, otros tratamientos y las características individuales pueden cambiar la recomendación. También es fundamental leer el prospecto y respetar las indicaciones del envase. Si una persona no entiende una instrucción, debe pedir que se la expliquen antes de utilizar el producto. Un ejemplo frecuente es la conservación: algunos artículos necesitan mantenerse a una temperatura determinada, mientras que otros deben protegerse de la humedad o de la luz. La fecha de caducidad también merece atención. Guardar un producto durante mucho tiempo no significa que siga siendo adecuado. En caso de duda, lo mejor es preguntar en la farmacia y no utilizarlo por intuición. Durante una consulta, ayuda describir con claridad qué se necesita, desde cuándo existe el problema y qué otros productos se están utilizando, sin ocultar información relevante. Si aparecen síntomas intensos, una reacción inesperada o una situación urgente, es necesario buscar atención sanitaria adecuada. La comunicación clara permite evitar confusiones y tomar decisiones más seguras. En definitiva, la farmacia es un lugar donde también se aprende a leer instrucciones, comprobar datos y reconocer cuándo una pregunta debe trasladarse a un profesional de salud."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud ayuda a evitar malentendidos?",
+      "options": [
+        "Explicar la situación con claridad y verificar los datos",
+        "Dar por hecho que todos conocen los detalles",
+        "Evitar hacer preguntas"
+      ],
+      "answer": "Explicar la situación con claridad y verificar los datos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando una persona entra en una farmacia, puede necesitar algo más que comprar un producto. A veces busca información sobre cómo utilizarlo, qué precauciones debe tener en cuenta o si existe una presentación diferente. Por eso, explicar bien la situación resulta importante. En una farmacia, el personal puede ofrecer información sobre productos sin receta y orientar al cliente para que consulte con un profesional sanitario cuando la pregunta requiere una valoración médica. No conviene elegir un medicamento únicamente porque haya funcionado a otra persona. Las alergias, otros tratamientos y las características individuales pueden cambiar la recomendación. También es fundamental leer el prospecto y respetar las indicaciones del envase. Si una persona no entiende una instrucción, debe pedir que se la expliquen antes de utilizar el producto. Un ejemplo frecuente es la conservación: algunos artículos necesitan mantenerse a una temperatura determinada, mientras que otros deben protegerse de la humedad o de la luz. La fecha de caducidad también merece atención. Guardar un producto durante mucho tiempo no significa que siga siendo adecuado. En caso de duda, lo mejor es preguntar en la farmacia y no utilizarlo por intuición. Durante una consulta, ayuda describir con claridad qué se necesita, desde cuándo existe el problema y qué otros productos se están utilizando, sin ocultar información relevante. Si aparecen síntomas intensos, una reacción inesperada o una situación urgente, es necesario buscar atención sanitaria adecuada. La comunicación clara permite evitar confusiones y tomar decisiones más seguras. En definitiva, la farmacia es un lugar donde también se aprende a leer instrucciones, comprobar datos y reconocer cuándo una pregunta debe trasladarse a un profesional de salud."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué permitió resolver el problema?",
+      "options": [
+        "Una comunicación ordenada y la revisión de la información",
+        "Una discusión sin datos",
+        "Esperar sin contactar con nadie"
+      ],
+      "answer": "Una comunicación ordenada y la revisión de la información",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una farmacia de barrio, el equipo decidió preparar una pequeña guía para las personas que acudían con dudas sobre productos de uso cotidiano. No querían sustituir la consulta médica ni dar recomendaciones generales para cualquier situación. Su objetivo era explicar cómo leer la información del envase y qué datos conviene comprobar antes de comprar. La guía incluía ejemplos sobre la fecha de caducidad, las condiciones de conservación y la importancia de informar sobre alergias conocidas. También recordaba que dos productos con nombres parecidos pueden tener composiciones diferentes. Una mañana, un cliente llegó con una fotografía borrosa de una caja y pidió algo equivalente. La farmacéutica le explicó que no era prudente elegir una alternativa sin identificar primero el producto exacto. Le pidió que buscara la receta o una imagen más clara y, si era necesario, que confirmara el nombre con el profesional que lo había indicado. El cliente agradeció la explicación porque pensaba que todas las presentaciones eran iguales. Más tarde, otra persona preguntó si podía guardar un producto en el baño. La farmacéutica le recomendó revisar las instrucciones, ya que la humedad y la temperatura pueden influir en algunos artículos. Al final del día, el equipo observó que muchas dudas se resolvían cuando las personas tenían tiempo para explicar lo que necesitaban y recibían respuestas claras. Por eso colocaron la guía cerca del mostrador y animaron a los clientes a preguntar sin vergüenza. Comprendieron que una atención responsable no consiste en responder deprisa a todo, sino en identificar qué información falta y cuándo hace falta consultar a un profesional sanitario."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del segundo audio?",
+      "options": [
+        "Escuchar, comprobar y explicar los siguientes pasos",
+        "Prometer una solución sin confirmarla",
+        "No conservar documentos"
+      ],
+      "answer": "Escuchar, comprobar y explicar los siguientes pasos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una farmacia de barrio, el equipo decidió preparar una pequeña guía para las personas que acudían con dudas sobre productos de uso cotidiano. No querían sustituir la consulta médica ni dar recomendaciones generales para cualquier situación. Su objetivo era explicar cómo leer la información del envase y qué datos conviene comprobar antes de comprar. La guía incluía ejemplos sobre la fecha de caducidad, las condiciones de conservación y la importancia de informar sobre alergias conocidas. También recordaba que dos productos con nombres parecidos pueden tener composiciones diferentes. Una mañana, un cliente llegó con una fotografía borrosa de una caja y pidió algo equivalente. La farmacéutica le explicó que no era prudente elegir una alternativa sin identificar primero el producto exacto. Le pidió que buscara la receta o una imagen más clara y, si era necesario, que confirmara el nombre con el profesional que lo había indicado. El cliente agradeció la explicación porque pensaba que todas las presentaciones eran iguales. Más tarde, otra persona preguntó si podía guardar un producto en el baño. La farmacéutica le recomendó revisar las instrucciones, ya que la humedad y la temperatura pueden influir en algunos artículos. Al final del día, el equipo observó que muchas dudas se resolvían cuando las personas tenían tiempo para explicar lo que necesitaban y recibían respuestas claras. Por eso colocaron la guía cerca del mostrador y animaron a los clientes a preguntar sin vergüenza. Comprendieron que una atención responsable no consiste en responder deprisa a todo, sino en identificar qué información falta y cuándo hace falta consultar a un profesional sanitario."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre farmacia y salud cotidiana. Describe una situación, explica qué información necesitas y propone una solución clara."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre farmacia y salud cotidiana. Explica una experiencia o situación posible, expresa tus preferencias y justifica tu opinión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": "Pilot content only; not approved for production import.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Validate in an isolated test course and test browser rendering, audio, scoring and persistence.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
+}

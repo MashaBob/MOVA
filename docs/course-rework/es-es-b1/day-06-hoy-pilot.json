@@ -1,0 +1,411 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 6,
+  "title": "Hoy",
+  "format": "mova-universal-v1",
+  "purpose": "Informar de tareas recientes y pendientes, diferenciando experiencias conectadas con el presente.",
+  "goals": [
+    "Contar lo que has hecho hoy o esta semana.",
+    "Usar el pretérito perfecto con marcadores temporales habituales en España.",
+    "Explicar qué queda pendiente y qué ya se ha resuelto."
+  ],
+  "grammar": "Pretérito perfecto: haber en presente + participio. En el español peninsular suele aparecer con periodos no terminados: hoy, esta mañana, esta semana, este año. Marcadores: ya, todavía no, aún, últimamente. Irregulares: hecho, dicho, visto, escrito, puesto, vuelto, abierto, resuelto. Contraste: Ayer envié el informe / Hoy he enviado el informe.",
+  "vocabulary": [
+    [
+      "informe",
+      "отчёт"
+    ],
+    [
+      "enviar",
+      "отправлять"
+    ],
+    [
+      "correo",
+      "электронное письмо"
+    ],
+    [
+      "pendiente",
+      "незавершённый"
+    ],
+    [
+      "plazo",
+      "срок"
+    ],
+    [
+      "reunión",
+      "совещание"
+    ],
+    [
+      "entregar",
+      "сдавать"
+    ],
+    [
+      "revisar",
+      "проверять"
+    ],
+    [
+      "gestionar",
+      "управлять"
+    ],
+    [
+      "resolver",
+      "решать"
+    ],
+    [
+      "ponerse al día",
+      "наверстывать"
+    ],
+    [
+      "quedar pendiente",
+      "оставаться нерешённым"
+    ],
+    [
+      "llevar al día",
+      "держать в актуальном состоянии"
+    ],
+    [
+      "adjuntar",
+      "прикреплять"
+    ],
+    [
+      "aplazar",
+      "переносить"
+    ]
+  ],
+  "reading": "Esta mañana he enviado tres correos y he hablado con mi jefe. También he revisado el presupuesto, pero todavía no he terminado el informe. La reunión de esta tarde se ha aplazado y eso me ha permitido ponerme al día con varias tareas. Esta semana hemos tenido bastante trabajo, aunque ya hemos resuelto los asuntos más urgentes.",
+  "dialogues": [
+    [
+      [
+        "¿Has terminado el informe?",
+        "Ты закончил(а) отчёт?"
+      ],
+      [
+        "He revisado los datos y he enviado la propuesta, pero todavía no he preparado el resumen para mañana.",
+        "Я проверил(а) данные и отправил(а) предложение, но ещё не подготовил(а) резюме на завтра."
+      ],
+      [
+        "¿Qué te falta exactamente?",
+        "Что именно осталось?"
+      ],
+      [
+        "Tengo que explicar dos cambios de esta semana y justificar por qué hemos aplazado una parte del proyecto.",
+        "Мне нужно объяснить два изменения за эту неделю и обосновать перенос части проекта."
+      ],
+      [
+        "¿Has hablado con el equipo técnico?",
+        "Ты говорил(а) с технической командой?"
+      ],
+      [
+        "Sí, me han confirmado que el problema principal ya está resuelto, aunque siguen haciendo pruebas.",
+        "Да, мне подтвердили, что основная проблема уже решена, хотя проверки продолжаются."
+      ],
+      [
+        "¿Podrás enviarlo hoy?",
+        "Сможешь отправить сегодня?"
+      ],
+      [
+        "Creo que sí, pero prefiero revisar la información antes. Ya tuvimos un malentendido por un dato incorrecto y no quiero repetirlo.",
+        "Думаю, да, но предпочитаю проверить информацию. У нас уже было недоразумение из-за неверных данных, и я не хочу повторения."
+      ]
+    ],
+    [
+      [
+        "¿Qué tal ha ido la semana?",
+        "Как прошла неделя?"
+      ],
+      [
+        "Ha sido intensa. Dos compañeros han estado de baja y he asumido tareas que normalmente no me corresponden.",
+        "Она была напряжённой. Двое коллег были на больничном, и я взял(а) на себя задачи, которые обычно не входят в мои обязанности."
+      ],
+      [
+        "¿Has podido hablar con tu responsable?",
+        "Ты смог(ла) поговорить с руководителем?"
+      ],
+      [
+        "Sí. Le he explicado que puedo ayudar unos días, pero que no es razonable mantener ese ritmo varias semanas.",
+        "Да. Я объяснил(а), что могу помочь несколько дней, но поддерживать такой темп несколько недель неразумно."
+      ],
+      [
+        "¿Te ha costado decirlo?",
+        "Тебе было трудно это сказать?"
+      ],
+      [
+        "Un poco. No quería parecer que me quejaba, así que propuse prioridades concretas y una forma de repartir el trabajo.",
+        "Немного. Я не хотел(а) выглядеть жалующимся, поэтому предложил(а) конкретные приоритеты и способ распределить работу."
+      ],
+      [
+        "¿Qué queda pendiente?",
+        "Что осталось?"
+      ],
+      [
+        "Actualizar el calendario y responder dos correos. Eso puede esperar a mañana; hoy voy a salir a mi hora.",
+        "Обновить календарь и ответить на два письма. Это может подождать до завтра; сегодня я уйду вовремя."
+      ]
+    ],
+    [
+      [
+        "¿Has leído el mensaje del proveedor?",
+        "Ты прочитал(а) сообщение поставщика?"
+      ],
+      [
+        "Sí. Ha cambiado las condiciones de entrega, pero todavía no ha explicado el motivo.",
+        "Да. Он изменил условия доставки, но пока не объяснил причину."
+      ],
+      [
+        "¿Qué dice el contrato?",
+        "Что сказано в договоре?"
+      ],
+      [
+        "Lo hemos comprobado y el plazo original sigue vigente. Le hemos escrito para pedir una aclaración.",
+        "Мы проверили, и первоначальный срок всё ещё действует. Мы написали ему, чтобы попросить разъяснение."
+      ],
+      [
+        "¿Y si no contesta?",
+        "А если он не ответит?"
+      ],
+      [
+        "Mañana volveremos a llamarlo. Mientras tanto, he preparado una alternativa por si tenemos que buscar otro proveedor.",
+        "Завтра снова позвоним. Тем временем я подготовил(а) запасной вариант, если придётся искать другого поставщика."
+      ],
+      [
+        "¿No es precipitado?",
+        "Это не слишком поспешно?"
+      ],
+      [
+        "No. No hemos cancelado nada; simplemente queremos estar preparados y no perder tiempo si surge un problema.",
+        "Нет. Мы ничего не отменили; просто хотим быть готовы и не терять время, если возникнет проблема."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "¿Qué has hecho hoy y qué tienes todavía pendiente?",
+    "instructions": "Practica una actualización de tareas recientes. Pide detalles y prioridades; contrasta hoy/esta semana con ayer/la semana pasada. Usa español peninsular y corrige en ruso de forma concisa."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Esta",
+        "mañana",
+        "he",
+        "enviado",
+        "tres",
+        "correos",
+        "y",
+        "he",
+        "hablado",
+        "con",
+        "mi",
+        "jefe"
+      ],
+      "answer": "Esta mañana he enviado tres correos y he hablado con mi jefe",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Esta mañana he enviado tres correos y he hablado con mi jefe."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Todavía",
+        "no",
+        "he",
+        "terminado",
+        "el",
+        "informe",
+        "pero",
+        "ya",
+        "he",
+        "preparado",
+        "los",
+        "datos"
+      ],
+      "answer": "Todavía no he terminado el informe pero ya he preparado los datos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Todavía no he terminado el informe, pero ya he preparado los datos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "La",
+        "reunión",
+        "de",
+        "esta",
+        "tarde",
+        "se",
+        "ha",
+        "aplazado",
+        "hasta",
+        "mañana"
+      ],
+      "answer": "La reunión de esta tarde se ha aplazado hasta mañana",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La reunión de esta tarde se ha aplazado hasta mañana."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Esta",
+        "semana",
+        "hemos",
+        "tenido",
+        "bastante",
+        "trabajo"
+      ],
+      "answer": "Esta semana hemos tenido bastante trabajo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Esta semana hemos tenido bastante trabajo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Esta semana ___ tres reuniones con el equipo.",
+      "options": [
+        "hemos tenido",
+        "tuvimos",
+        "teníamos"
+      ],
+      "answer": "hemos tenido"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Ayer ___ el informe y lo envié al cliente.",
+      "options": [
+        "he terminado",
+        "terminé",
+        "terminaba"
+      ],
+      "answer": "terminé"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEsta mañana he enviado tres correos y he hablado con mi jefe. También he revisado el presupuesto, pero todavía no he terminado el informe. La reunión de esta tarde se ha aplazado.\n¿Qué sigue pendiente?",
+      "options": [
+        "Terminar el informe",
+        "Enviar los correos",
+        "Hablar con el jefe",
+        "Revisar el presupuesto"
+      ],
+      "answer": "Terminar el informe"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una actualización breve de tu día: tres cosas que has hecho y dos que todavía no has hecho.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Imagina que informas a tu equipo al final de la mañana. Explica qué has hecho, qué queda pendiente y qué prioridades tienes. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué acordó presentar el equipo al cliente?",
+      "options": [
+        "Presentar dos alternativas realistas",
+        "Cancelar el proyecto",
+        "Prometer una entrega imposible",
+        "No informar al cliente"
+      ],
+      "answer": "Presentar dos alternativas realistas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Esta semana ha sido especialmente complicada en la oficina. El lunes hemos recibido una solicitud urgente de un cliente que quiere adelantar la entrega de un proyecto. Al revisar el calendario nos hemos dado cuenta de que varias tareas dependían de un equipo externo que todavía no ha terminado su parte. Hemos hablado con sus responsables y nos han explicado que necesitan dos días más. Por eso hemos reorganizado las prioridades y hemos decidido qué elementos podemos entregar primero. Hoy he preparado una propuesta con dos opciones: mantener la fecha original y entregar el proyecto completo, o adelantar una versión provisional con algunas funciones pendientes. Antes de enviarla he consultado a mis compañeros, porque no quería tomar una decisión que afectara a su carga de trabajo sin contar con ellos. Finalmente hemos acordado presentar las dos alternativas al cliente y explicar con claridad las ventajas y los inconvenientes de cada una. Todavía no hemos recibido su respuesta, así que no sabemos qué opción elegirá. Lo que sí hemos conseguido es evitar prometer algo que no podemos garantizar. Esta experiencia me ha recordado que informar de los avances no consiste únicamente en enumerar las tareas terminadas; también hay que explicar los obstáculos, reconocer lo que queda pendiente y proponer pasos realistas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué dificultad aparece en el primer testimonio?",
+      "options": [
+        "La situación exige reorganizarse y comunicar con claridad",
+        "Todo sale exactamente como estaba previsto",
+        "Nadie necesita tomar decisiones",
+        "El protagonista abandona la tarea"
+      ],
+      "answer": "La situación exige reorganizarse y comunicar con claridad",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Esta semana ha sido especialmente complicada en la oficina. El lunes hemos recibido una solicitud urgente de un cliente que quiere adelantar la entrega de un proyecto. Al revisar el calendario nos hemos dado cuenta de que varias tareas dependían de un equipo externo que todavía no ha terminado su parte. Hemos hablado con sus responsables y nos han explicado que necesitan dos días más. Por eso hemos reorganizado las prioridades y hemos decidido qué elementos podemos entregar primero. Hoy he preparado una propuesta con dos opciones: mantener la fecha original y entregar el proyecto completo, o adelantar una versión provisional con algunas funciones pendientes. Antes de enviarla he consultado a mis compañeros, porque no quería tomar una decisión que afectara a su carga de trabajo sin contar con ellos. Finalmente hemos acordado presentar las dos alternativas al cliente y explicar con claridad las ventajas y los inconvenientes de cada una. Todavía no hemos recibido su respuesta, así que no sabemos qué opción elegirá. Lo que sí hemos conseguido es evitar prometer algo que no podemos garantizar. Esta experiencia me ha recordado que informar de los avances no consiste únicamente en enumerar las tareas terminadas; también hay que explicar los obstáculos, reconocer lo que queda pendiente y proponer pasos realistas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué anota el narrador antes de apagar el ordenador?",
+      "options": [
+        "Lo terminado, lo pendiente y la primera tarea siguiente",
+        "Solo los errores",
+        "Todos los mensajes recibidos",
+        "Las tareas de otros"
+      ],
+      "answer": "Lo terminado, lo pendiente y la primera tarea siguiente",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Al terminar la jornada, muchas personas repasan mentalmente todo lo que no han conseguido hacer. A mí me ocurría lo mismo. Aunque había trabajado durante horas, me iba a casa con la sensación de que el día había sido un fracaso porque quedaban mensajes sin contestar o documentos por revisar. Hace unos meses empecé a cerrar la jornada de otra manera. Antes de apagar el ordenador, anoto qué he terminado, qué sigue pendiente y cuál será la primera tarea del día siguiente. También marco lo que depende de otras personas, porque no tiene sentido asumir como un fallo propio algo que todavía está esperando una respuesta externa. Este pequeño hábito me ha ayudado a distinguir entre una tarea urgente y otra que simplemente me gustaría quitarme de encima. Además, he aprendido a comunicar los retrasos con antelación. Si veo que no voy a llegar a un plazo, prefiero avisar y explicar la situación en lugar de esperar hasta el último momento. No siempre es fácil reconocer que necesitamos más tiempo, pero suele ser mejor que entregar un trabajo incompleto. Ahora termino el día con una visión más clara de lo que he conseguido y de lo que tendré que hacer después."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión se desprende del segundo testimonio?",
+      "options": [
+        "Conviene analizar la situación y actuar con criterio",
+        "Lo mejor es ocultar los problemas",
+        "Los imprevistos siempre se pueden evitar",
+        "Solo importa terminar rápido"
+      ],
+      "answer": "Conviene analizar la situación y actuar con criterio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Al terminar la jornada, muchas personas repasan mentalmente todo lo que no han conseguido hacer. A mí me ocurría lo mismo. Aunque había trabajado durante horas, me iba a casa con la sensación de que el día había sido un fracaso porque quedaban mensajes sin contestar o documentos por revisar. Hace unos meses empecé a cerrar la jornada de otra manera. Antes de apagar el ordenador, anoto qué he terminado, qué sigue pendiente y cuál será la primera tarea del día siguiente. También marco lo que depende de otras personas, porque no tiene sentido asumir como un fallo propio algo que todavía está esperando una respuesta externa. Este pequeño hábito me ha ayudado a distinguir entre una tarea urgente y otra que simplemente me gustaría quitarme de encima. Además, he aprendido a comunicar los retrasos con antelación. Si veo que no voy a llegar a un plazo, prefiero avisar y explicar la situación en lugar de esperar hasta el último momento. No siempre es fácil reconocer que necesitamos más tiempo, pero suele ser mejor que entregar un trabajo incompleto. Ahora termino el día con una visión más clara de lo que he conseguido y de lo que tendré que hacer después."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume uno de los audios y explica qué decisión te parece más acertada. Justifica tu opinión con detalles del texto.",
+      "answer": "Respuesta libre: resumen fiel, valoración y justificación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuenta una experiencia parecida. Explica el contexto, el problema, las opciones que valoraste y el resultado. Puedes hablar o escribir.",
+      "answer": "Respuesta libre: narración desarrollada, conectores y reflexión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}

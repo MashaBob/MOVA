@@ -1,0 +1,343 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 36,
+  "title": "Eventos",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de planes futuros y organizar eventos.",
+  "goals": [
+    "Hablar de planes futuros y organizar eventos.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Cuando / en cuanto / hasta que + subjuntivo para referirse al futuro: cuando lleguéis, avisadme. Con hechos habituales se usa indicativo.",
+  "vocabulary": [
+    [
+      "recinto",
+      "площадка"
+    ],
+    [
+      "aforo",
+      "вместимость"
+    ],
+    [
+      "entrada",
+      "билет"
+    ],
+    [
+      "actuación",
+      "выступление"
+    ],
+    [
+      "organizar",
+      "организовывать"
+    ],
+    [
+      "cartelera",
+      "афиша"
+    ],
+    [
+      "entrada anticipada",
+      "предварительный билет"
+    ],
+    [
+      "aplazamiento",
+      "перенос"
+    ],
+    [
+      "asistente",
+      "участник"
+    ],
+    [
+      "programación",
+      "программа"
+    ]
+  ],
+  "reading": "El sábado se celebrará un festival en el recinto municipal. Las puertas se abrirán a las seis y la primera actuación empezará una hora después. En cuanto termine el concierto principal, el personal indicará las salidas. Si llueve, la organización anunciará el aplazamiento en su página web.",
+  "dialogues": [
+    [
+      [
+        "¿Cuándo nos vemos en el festival?",
+        null
+      ],
+      [
+        "Cuando lleguéis, mandadme un mensaje.",
+        null
+      ],
+      [
+        "¿Y si se aplaza?",
+        null
+      ],
+      [
+        "En cuanto publiquen la nueva fecha, os aviso.",
+        null
+      ]
+    ],
+    [
+      [
+        "¿A qué hora empieza el festival?",
+        "Во сколько начинается фестиваль?"
+      ],
+      [
+        "La primera actuación está prevista para las siete.",
+        "Первое выступление запланировано на семь."
+      ],
+      [
+        "¿Y si llueve?",
+        "А если пойдёт дождь?"
+      ],
+      [
+        "La organización publicará cualquier cambio en su página.",
+        "Организаторы опубликуют любые изменения на своём сайте."
+      ],
+      [
+        "¿Podemos llevar comida?",
+        "Можно ли приносить еду?"
+      ],
+      [
+        "Mejor comprobar las normas antes de salir.",
+        "Лучше проверить правила перед выходом."
+      ]
+    ],
+    [
+      [
+        "¿Has comprado ya las entradas?",
+        "Ты уже купил(а) билеты?"
+      ],
+      [
+        "Sí, pero todavía no sé si podremos llegar a tiempo.",
+        "Да, но пока не знаю, успеем ли мы."
+      ],
+      [
+        "Podemos quedar cerca de la entrada principal.",
+        "Можем встретиться возле главного входа."
+      ],
+      [
+        "Perfecto, te enviaré mi ubicación cuando llegue.",
+        "Отлично, отправлю тебе своё местоположение, когда приеду."
+      ],
+      [
+        "¿Y si hay mucha cola?",
+        "А если будет большая очередь?"
+      ],
+      [
+        "Entramos juntos y preguntamos al personal.",
+        "Зайдём вместе и спросим сотрудников."
+      ]
+    ],
+    [
+      [
+        "¿Qué actividad te interesa más?",
+        "Какое мероприятие тебя интересует больше всего?"
+      ],
+      [
+        "Me gustaría asistir al taller y después escuchar música.",
+        "Мне хотелось бы посетить мастер-класс, а потом послушать музыку."
+      ],
+      [
+        "¿Has reservado plaza en el taller?",
+        "Ты записался(лась) на мастер-класс?"
+      ],
+      [
+        "Todavía no; voy a consultar si quedan plazas.",
+        "Пока нет; уточню, остались ли места."
+      ],
+      [
+        "Avísame si necesitas que te ayude.",
+        "Дай знать, если понадобится помощь."
+      ],
+      [
+        "Gracias, así podremos organizar la tarde.",
+        "Спасибо, так мы сможем организовать вечер."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Eventos». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Cuándo",
+        "nos",
+        "vemos",
+        "en",
+        "el",
+        "festival"
+      ],
+      "answer": "Cuándo nos vemos en el festival",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Cuándo nos vemos en el festival?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Cuando",
+        "lleguéis",
+        "mandadme",
+        "un",
+        "mensaje"
+      ],
+      "answer": "Cuando lleguéis mandadme un mensaje",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando lleguéis, mandadme un mensaje."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Hablar de planes futuros y organizar eventos»?",
+      "options": [
+        "Cuando / en cuanto / hasta que + subjuntivo para referirse al futuro: cuando lleguéis, avisadme",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Cuando / en cuanto / hasta que + subjuntivo para referirse al futuro: cuando lleguéis, avisadme"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con eventos",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con eventos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "En cuanto publiquen la nueva fecha, os aviso.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "En cuanto publiquen la nueva fecha, os aviso."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Eventos». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Eventos». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «площадка»?",
+      "options": [
+        "recinto",
+        "aforo",
+        "entrada"
+      ],
+      "answer": "recinto"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué deben confirmar los responsables antes de anunciar un evento?",
+      "options": [
+        "Confirmar las condiciones de acceso y preparar alternativas",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Confirmar las condiciones de acceso y preparar alternativas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Organizar un evento público requiere coordinar muchas tareas que a menudo pasan desapercibidas para los asistentes. Antes de anunciar una actividad, los responsables deben confirmar el lugar, la fecha, el horario y las condiciones de acceso. También necesitan calcular cuántas personas pueden participar sin superar la capacidad del recinto. Si se venden entradas, conviene explicar con claridad qué incluyen, cómo se pueden conseguir y qué ocurre en caso de cancelación. La comunicación debe mantenerse actualizada, porque un cambio de última hora puede afectar al transporte, al personal y a los participantes. En eventos al aire libre, por ejemplo, es importante preparar una alternativa si llueve o hace demasiado calor. Los organizadores pueden informar de los cambios mediante la página oficial, mensajes a los inscritos y avisos en el propio recinto. Durante la actividad, el personal debe conocer las salidas, los puntos de información y el procedimiento para atender a quien necesite ayuda. Los visitantes también pueden colaborar: respetar las indicaciones, llegar con tiempo y consultar las normas antes de llevar comida u objetos especiales. Después del evento, recoger opiniones permite detectar problemas y mejorar la siguiente edición. No todas las sugerencias podrán aplicarse, pero es útil explicar qué cambios se harán y por qué. Un evento bien organizado no depende únicamente de un programa atractivo. Necesita información fiable, responsabilidades claras y capacidad para reaccionar ante situaciones inesperadas. Cuando los asistentes saben dónde encontrar ayuda y qué hacer si cambia el plan, disfrutan de la actividad con más tranquilidad. Además, es recomendable que los participantes consulten el programa antes de desplazarse y que guarden el contacto de la organización por si necesitan ayuda."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué deben hacer los visitantes antes de llevar objetos o comida?",
+      "options": [
+        "Comprobar las normas y la información oficial",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Comprobar las normas y la información oficial",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Organizar un evento público requiere coordinar muchas tareas que a menudo pasan desapercibidas para los asistentes. Antes de anunciar una actividad, los responsables deben confirmar el lugar, la fecha, el horario y las condiciones de acceso. También necesitan calcular cuántas personas pueden participar sin superar la capacidad del recinto. Si se venden entradas, conviene explicar con claridad qué incluyen, cómo se pueden conseguir y qué ocurre en caso de cancelación. La comunicación debe mantenerse actualizada, porque un cambio de última hora puede afectar al transporte, al personal y a los participantes. En eventos al aire libre, por ejemplo, es importante preparar una alternativa si llueve o hace demasiado calor. Los organizadores pueden informar de los cambios mediante la página oficial, mensajes a los inscritos y avisos en el propio recinto. Durante la actividad, el personal debe conocer las salidas, los puntos de información y el procedimiento para atender a quien necesite ayuda. Los visitantes también pueden colaborar: respetar las indicaciones, llegar con tiempo y consultar las normas antes de llevar comida u objetos especiales. Después del evento, recoger opiniones permite detectar problemas y mejorar la siguiente edición. No todas las sugerencias podrán aplicarse, pero es útil explicar qué cambios se harán y por qué. Un evento bien organizado no depende únicamente de un programa atractivo. Necesita información fiable, responsabilidades claras y capacidad para reaccionar ante situaciones inesperadas. Cuando los asistentes saben dónde encontrar ayuda y qué hacer si cambia el plan, disfrutan de la actividad con más tranquilidad. Además, es recomendable que los participantes consulten el programa antes de desplazarse y que guarden el contacto de la organización por si necesitan ayuda."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Cómo gestionó el equipo el cambio de sala?",
+      "options": [
+        "Actualizar los canales y ofrecer opciones a los inscritos",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Actualizar los canales y ofrecer opciones a los inscritos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El centro cultural de una ciudad preparó una jornada con talleres, música y actividades para familias. Las inscripciones se abrieron un mes antes y la organización publicó el programa con los horarios y las condiciones de acceso. Una semana después, el responsable del espacio informó de que una de las salas estaría cerrada por reparaciones. El equipo tuvo que cambiar la ubicación de dos talleres y reducir el número de plazas de una actividad. En lugar de esperar al día del evento, contactaron con las personas inscritas y les ofrecieron elegir entre una nueva hora o la devolución del importe. También actualizaron el programa en la página oficial y colocaron avisos en la entrada. El sábado por la mañana empezó a llover, así que trasladaron las actividades infantiles al interior. Algunos visitantes no habían visto el aviso y se dirigieron al patio. Los voluntarios les explicaron el cambio y les acompañaron hasta la nueva sala. Al terminar, el equipo revisó las incidencias. Comprobó que la información había llegado a la mayoría, pero que los avisos en el recinto podían ser más visibles. También decidió asignar a una persona la actualización de todos los canales para evitar que aparecieran horarios diferentes. La jornada salió adelante porque el equipo tenía alternativas y comunicó los cambios con rapidez. La experiencia demostró que planificar no significa prever absolutamente todo, sino prepararse para tomar decisiones y mantener informadas a las personas afectadas. Al día siguiente, los responsables pueden comparar las opiniones recibidas, revisar los incidentes y preparar una lista de mejoras para futuras actividades."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué mejora decidió aplicar la organización?",
+      "options": [
+        "Coordinar cambios y mantener informados a los asistentes",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Coordinar cambios y mantener informados a los asistentes",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El centro cultural de una ciudad preparó una jornada con talleres, música y actividades para familias. Las inscripciones se abrieron un mes antes y la organización publicó el programa con los horarios y las condiciones de acceso. Una semana después, el responsable del espacio informó de que una de las salas estaría cerrada por reparaciones. El equipo tuvo que cambiar la ubicación de dos talleres y reducir el número de plazas de una actividad. En lugar de esperar al día del evento, contactaron con las personas inscritas y les ofrecieron elegir entre una nueva hora o la devolución del importe. También actualizaron el programa en la página oficial y colocaron avisos en la entrada. El sábado por la mañana empezó a llover, así que trasladaron las actividades infantiles al interior. Algunos visitantes no habían visto el aviso y se dirigieron al patio. Los voluntarios les explicaron el cambio y les acompañaron hasta la nueva sala. Al terminar, el equipo revisó las incidencias. Comprobó que la información había llegado a la mayoría, pero que los avisos en el recinto podían ser más visibles. También decidió asignar a una persona la actualización de todos los canales para evitar que aparecieran horarios diferentes. La jornada salió adelante porque el equipo tenía alternativas y comunicó los cambios con rapidez. La experiencia demostró que planificar no significa prever absolutamente todo, sino prepararse para tomar decisiones y mantener informadas a las personas afectadas. Al día siguiente, los responsables pueden comparar las opiniones recibidas, revisar los incidentes y preparar una lista de mejoras para futuras actividades."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre eventos. Describe una situación, explica qué información necesitas y propone pasos concretos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre eventos. Explica cómo actuarías, justifica tus decisiones y considera una posible dificultad."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

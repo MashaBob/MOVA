@@ -1,0 +1,350 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 35,
+  "title": "Ecología",
+  "format": "mova-universal-v1",
+  "purpose": "Explicar objetivos y medidas ambientales.",
+  "goals": [
+    "Explicar objetivos y medidas ambientales.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Para que + subjuntivo cuando cambia el sujeto: instalamos puntos limpios para que los vecinos reciclen. Para + infinitivo si el sujeto es el mismo.",
+  "vocabulary": [
+    [
+      "residuo",
+      "отход"
+    ],
+    [
+      "reciclar",
+      "перерабатывать"
+    ],
+    [
+      "contaminación",
+      "загрязнение"
+    ],
+    [
+      "ahorrar",
+      "экономить"
+    ],
+    [
+      "medio ambiente",
+      "окружающая среда"
+    ],
+    [
+      "sequía",
+      "засуха"
+    ],
+    [
+      "vertido",
+      "сброс отходов"
+    ],
+    [
+      "reutilizar",
+      "использовать повторно"
+    ],
+    [
+      "emisión",
+      "выброс"
+    ],
+    [
+      "sostenible",
+      "устойчивый"
+    ]
+  ],
+  "reading": "El ayuntamiento ha puesto en marcha un plan para reducir los residuos. Se han instalado contenedores para que los vecinos separen papel, vidrio y envases. Además, se repararán las fuentes públicas para ahorrar agua. La campaña pretende que los comercios utilicen menos embalajes y que los ciudadanos adopten hábitos sostenibles.",
+  "dialogues": [
+    [
+      [
+        "¿Qué medida propondrías en tu barrio?",
+        null
+      ],
+      [
+        "Pondría más puntos de reciclaje para que la gente separase los residuos.",
+        null
+      ],
+      [
+        "¿Y para ahorrar agua?",
+        null
+      ],
+      [
+        "Informaría a los vecinos para que detecten las fugas.",
+        null
+      ]
+    ],
+    [
+      [
+        "¿Qué medida propondrías en tu barrio?",
+        "Какую меру ты бы предложил(а) в своём районе?"
+      ],
+      [
+        "Pondría más puntos de reciclaje para que la gente separase los residuos.",
+        "Я бы установил(а) больше пунктов переработки, чтобы люди сортировали отходы."
+      ],
+      [
+        "¿Y para ahorrar agua?",
+        "А для экономии воды?"
+      ],
+      [
+        "Informaría a los vecinos para que detectaran las fugas.",
+        "Я бы информировал(а) жителей, чтобы они замечали утечки."
+      ],
+      [
+        "¿Crees que basta con campañas informativas?",
+        "Думаешь, информационных кампаний достаточно?"
+      ],
+      [
+        "No; también hacen falta servicios accesibles y seguimiento.",
+        "Нет; нужны также доступные услуги и контроль."
+      ]
+    ],
+    [
+      [
+        "La factura de electricidad ha subido mucho.",
+        "Счёт за электричество сильно вырос."
+      ],
+      [
+        "Podríamos revisar el consumo y cambiar algunas bombillas.",
+        "Можем проверить расход и заменить некоторые лампочки."
+      ],
+      [
+        "¿Serviría instalar paneles solares?",
+        "Помогла бы установка солнечных панелей?"
+      ],
+      [
+        "Quizá, pero primero habría que estudiar el coste y la orientación del tejado.",
+        "Возможно, но сначала нужно изучить стоимость и ориентацию крыши."
+      ],
+      [
+        "También podríamos reducir el uso del aire acondicionado.",
+        "Мы также могли бы сократить использование кондиционера."
+      ],
+      [
+        "Sí, siempre que mantengamos una temperatura adecuada.",
+        "Да, если будем поддерживать подходящую температуру."
+      ]
+    ],
+    [
+      [
+        "¿Separáis los residuos en casa?",
+        "Вы сортируете отходы дома?"
+      ],
+      [
+        "Sí, aunque no siempre sabemos dónde llevar cada material.",
+        "Да, хотя мы не всегда знаем, куда сдавать каждый материал."
+      ],
+      [
+        "Podemos consultar las normas del municipio.",
+        "Можем посмотреть правила муниципалитета."
+      ],
+      [
+        "¿Y qué hacemos con los aparatos electrónicos?",
+        "А что делать с электронными устройствами?"
+      ],
+      [
+        "Hay puntos de recogida especiales para esos residuos.",
+        "Для таких отходов есть специальные пункты приёма."
+      ],
+      [
+        "Perfecto, así evitamos tirarlos con la basura normal.",
+        "Отлично, так мы не будем выбрасывать их с обычным мусором."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Ecología». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "medida",
+        "propondrías",
+        "en",
+        "tu",
+        "barrio"
+      ],
+      "answer": "Qué medida propondrías en tu barrio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué medida propondrías en tu barrio?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Pondría",
+        "más",
+        "puntos",
+        "de",
+        "reciclaje",
+        "para",
+        "que",
+        "la",
+        "gente",
+        "separase",
+        "los",
+        "residuos"
+      ],
+      "answer": "Pondría más puntos de reciclaje para que la gente separase los residuos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Pondría más puntos de reciclaje para que la gente separase los residuos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Explicar objetivos y medidas ambientales»?",
+      "options": [
+        "Para que + subjuntivo cuando cambia el sujeto: instalamos puntos limpios para que los vecinos reciclen",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Para que + subjuntivo cuando cambia el sujeto: instalamos puntos limpios para que los vecinos reciclen"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con ecología",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con ecología"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Informaría a los vecinos para que detecten las fugas.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Informaría a los vecinos para que detecten las fugas."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Ecología». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Ecología». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «отход»?",
+      "options": [
+        "residuo",
+        "reciclar",
+        "contaminación"
+      ],
+      "answer": "residuo"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué necesitan las medidas de reciclaje?",
+      "options": [
+        "Contar con recogida adecuada y normas claras",
+        "Pedir a los vecinos que resuelvan todo solos",
+        "Aplicar medidas sin revisar su efecto"
+      ],
+      "answer": "Contar con recogida adecuada y normas claras",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Los problemas ambientales están relacionados con muchas decisiones de la vida cotidiana, pero también con la planificación de las ciudades, las empresas y los servicios públicos. Separar los residuos, reutilizar objetos y reducir los envases puede disminuir la cantidad de basura que termina en los vertederos. Sin embargo, estas acciones necesitan sistemas de recogida adecuados y normas fáciles de entender. Si los contenedores están lejos o no se explica qué materiales aceptan, muchas personas tendrán dificultades para participar. El consumo de agua es otro asunto importante. Reparar una fuga, utilizar electrodomésticos eficientes y evitar desperdiciar agua al limpiar son medidas sencillas. En épocas de sequía, las comunidades también deben revisar cómo se utiliza el agua en la agricultura, la industria y los espacios públicos. Ahorrar energía puede reducir tanto los gastos como las emisiones contaminantes. Mejorar el aislamiento de los edificios, aprovechar la luz natural y utilizar transporte público son algunas posibilidades. No obstante, no todas las familias tienen los mismos recursos para realizar cambios costosos. Por eso las políticas ambientales deben considerar la accesibilidad y ofrecer apoyo cuando sea necesario. También es fundamental evaluar los resultados. Una campaña puede parecer exitosa porque muchas personas participan, pero conviene comprobar si realmente disminuyen los residuos o el consumo. Los datos ayudan a decidir qué medidas funcionan y cuáles necesitan modificaciones. Cuidar el medio ambiente no depende de una acción aislada ni de responsabilizar únicamente a los ciudadanos. Requiere cooperación entre instituciones, empresas y vecinos. Los cambios duraderos suelen comenzar con objetivos realistas, información clara y seguimiento constante."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Por qué las políticas ambientales deben considerar la accesibilidad?",
+      "options": [
+        "Ofrecer apoyo y considerar los recursos de las familias",
+        "Aplicar medidas sin revisar su efecto",
+        "Culpar a un solo grupo sin investigar"
+      ],
+      "answer": "Ofrecer apoyo y considerar los recursos de las familias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Los problemas ambientales están relacionados con muchas decisiones de la vida cotidiana, pero también con la planificación de las ciudades, las empresas y los servicios públicos. Separar los residuos, reutilizar objetos y reducir los envases puede disminuir la cantidad de basura que termina en los vertederos. Sin embargo, estas acciones necesitan sistemas de recogida adecuados y normas fáciles de entender. Si los contenedores están lejos o no se explica qué materiales aceptan, muchas personas tendrán dificultades para participar. El consumo de agua es otro asunto importante. Reparar una fuga, utilizar electrodomésticos eficientes y evitar desperdiciar agua al limpiar son medidas sencillas. En épocas de sequía, las comunidades también deben revisar cómo se utiliza el agua en la agricultura, la industria y los espacios públicos. Ahorrar energía puede reducir tanto los gastos como las emisiones contaminantes. Mejorar el aislamiento de los edificios, aprovechar la luz natural y utilizar transporte público son algunas posibilidades. No obstante, no todas las familias tienen los mismos recursos para realizar cambios costosos. Por eso las políticas ambientales deben considerar la accesibilidad y ofrecer apoyo cuando sea necesario. También es fundamental evaluar los resultados. Una campaña puede parecer exitosa porque muchas personas participan, pero conviene comprobar si realmente disminuyen los residuos o el consumo. Los datos ayudan a decidir qué medidas funcionan y cuáles necesitan modificaciones. Cuidar el medio ambiente no depende de una acción aislada ni de responsabilizar únicamente a los ciudadanos. Requiere cooperación entre instituciones, empresas y vecinos. Los cambios duraderos suelen comenzar con objetivos realistas, información clara y seguimiento constante."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Cómo investigaron los vecinos el problema?",
+      "options": [
+        "Registrar los lugares y hablar con comercios y servicios",
+        "Culpar a un solo grupo sin investigar",
+        "Pedir a los vecinos que resuelvan todo solos"
+      ],
+      "answer": "Registrar los lugares y hablar con comercios y servicios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un barrio cercano a un río, los vecinos empezaron a observar más residuos en las orillas después de los fines de semana. Al principio, algunas personas pensaron que el problema se debía únicamente a quienes visitaban la zona. Sin embargo, un grupo decidió investigar antes de proponer soluciones. Durante varias semanas registraron los lugares donde se acumulaba más basura y hablaron con los comercios y los servicios de limpieza. Descubrieron que había pocas papeleras, que algunos contenedores se llenaban demasiado pronto y que no existían señales claras sobre la recogida de residuos especiales. El ayuntamiento organizó una reunión y presentó un plan con varias medidas. Se instalarían contenedores adicionales, se modificarían los horarios de recogida y se colocarían carteles para explicar cómo separar los materiales. Los comercios podrían solicitar recipientes reutilizables para reducir los envases de un solo uso. Además, los voluntarios organizarían jornadas de limpieza, aunque se aclaró que esa actividad no sustituiría el trabajo de los servicios municipales. Después de tres meses, el grupo comparó los registros con los datos iniciales. La cantidad de residuos visibles había disminuido en algunos puntos, pero seguían apareciendo problemas cerca de una zona de aparcamiento. Los vecinos propusieron mejorar la iluminación y revisar la frecuencia de recogida. La experiencia mostró que una solución ambiental necesita observación, colaboración y evaluación. También enseñó que culpar a un solo grupo no ayuda a comprender todas las causas. Cuando las personas comparten información y participan en decisiones concretas, resulta más fácil mantener los cambios. El objetivo no era conseguir un barrio perfecto de inmediato, sino avanzar con medidas que pudieran mantenerse a largo plazo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué demostró la experiencia del barrio?",
+      "options": [
+        "Investigar las causas y evaluar las medidas con colaboración",
+        "Pedir a los vecinos que resuelvan todo solos",
+        "Aplicar medidas sin revisar su efecto"
+      ],
+      "answer": "Investigar las causas y evaluar las medidas con colaboración",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un barrio cercano a un río, los vecinos empezaron a observar más residuos en las orillas después de los fines de semana. Al principio, algunas personas pensaron que el problema se debía únicamente a quienes visitaban la zona. Sin embargo, un grupo decidió investigar antes de proponer soluciones. Durante varias semanas registraron los lugares donde se acumulaba más basura y hablaron con los comercios y los servicios de limpieza. Descubrieron que había pocas papeleras, que algunos contenedores se llenaban demasiado pronto y que no existían señales claras sobre la recogida de residuos especiales. El ayuntamiento organizó una reunión y presentó un plan con varias medidas. Se instalarían contenedores adicionales, se modificarían los horarios de recogida y se colocarían carteles para explicar cómo separar los materiales. Los comercios podrían solicitar recipientes reutilizables para reducir los envases de un solo uso. Además, los voluntarios organizarían jornadas de limpieza, aunque se aclaró que esa actividad no sustituiría el trabajo de los servicios municipales. Después de tres meses, el grupo comparó los registros con los datos iniciales. La cantidad de residuos visibles había disminuido en algunos puntos, pero seguían apareciendo problemas cerca de una zona de aparcamiento. Los vecinos propusieron mejorar la iluminación y revisar la frecuencia de recogida. La experiencia mostró que una solución ambiental necesita observación, colaboración y evaluación. También enseñó que culpar a un solo grupo no ayuda a comprender todas las causas. Cuando las personas comparten información y participan en decisiones concretas, resulta más fácil mantener los cambios. El objetivo no era conseguir un barrio perfecto de inmediato, sino avanzar con medidas que pudieran mantenerse a largo plazo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre ecología. Presenta tu postura, justifica tus ideas y considera al menos una perspectiva diferente."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre ecología. Expón argumentos, responde a una posible objeción y formula una conclusión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

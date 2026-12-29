@@ -1,0 +1,193 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 57,
+  "title": "DELE: lectura y escritura",
+  "format": "mova-universal-v1",
+  "purpose": "Identificar propósito, destinatario y registro en textos.",
+  "goals": [
+    "Identificar propósito, destinatario y registro en textos.",
+    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
+    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "En lectura: localiza propósito, destinatario, idea principal e inferencias. En escritura: organiza párrafos y usa conectores pertinentes; adapta el registro.",
+  "vocabulary": [
+    [
+      "enunciado",
+      "условие задания"
+    ],
+    [
+      "propósito",
+      "цель"
+    ],
+    [
+      "destacar",
+      "выделять"
+    ],
+    [
+      "redactar",
+      "составлять текст"
+    ],
+    [
+      "coherencia",
+      "связность"
+    ],
+    [
+      "destinatario",
+      "адресат"
+    ],
+    [
+      "inferir",
+      "делать вывод"
+    ],
+    [
+      "fragmento",
+      "отрывок"
+    ],
+    [
+      "estructura",
+      "структура"
+    ],
+    [
+      "pertinente",
+      "уместный"
+    ]
+  ],
+  "reading": "La biblioteca municipal informa de que permanecerá cerrada durante dos semanas por obras de mejora. Los préstamos cuya fecha de devolución coincida con ese periodo se ampliarán automáticamente. Para consultas urgentes, los usuarios podrán escribir al servicio de atención. El aviso está dirigido a los socios y pretende evitar desplazamientos innecesarios.",
+  "dialogues": [
+    [
+      [
+        "¿A quién va dirigido el aviso?",
+        null
+      ],
+      [
+        "A los usuarios de la biblioteca.",
+        null
+      ],
+      [
+        "¿Qué deben hacer quienes tengan que devolver un libro durante el cierre?",
+        null
+      ],
+      [
+        "No tienen que hacer nada: el plazo se ampliará automáticamente.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «DELE: lectura y escritura». Explica tus ideas, utiliza el vocabulario del tema y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback sobre coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y utiliza vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "A",
+        "quién",
+        "va",
+        "dirigido",
+        "el",
+        "aviso"
+      ],
+      "answer": "A quién va dirigido el aviso",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿A quién va dirigido el aviso?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "A",
+        "los",
+        "usuarios",
+        "de",
+        "la",
+        "biblioteca"
+      ],
+      "answer": "A los usuarios de la biblioteca",
+      "stimulus": {
+        "kind": "tts",
+        "value": "A los usuarios de la biblioteca."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué opción refleja la estructura de «Identificar propósito, destinatario y registro en textos»?",
+      "options": [
+        "En lectura: localiza propósito, destinatario, idea principal e inferencias. En escritura: organiza párrafos y usa conectores pertinentes; adapta el registro.",
+        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
+        "Evitar conectores y marcadores discursivos"
+      ],
+      "answer": "En lectura: localiza propósito, destinatario, idea principal e inferencias. En escritura: organiza párrafos y usa conectores pertinentes; adapta el registro."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "options": [
+        "La biblioteca municipal informa de que permanecerá cerrada durante dos semanas por obras de mejora.",
+        "La lectura trata un asunto completamente distinto.",
+        "El texto afirma lo contrario de su idea principal."
+      ],
+      "answer": "La biblioteca municipal informa de que permanecerá cerrada durante dos semanas por obras de mejora."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «enunciado»?",
+      "options": [
+        "условие задания",
+        "цель",
+        "выделять"
+      ],
+      "answer": "условие задания"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 80–100 palabras sobre «DELE: lectura y escritura». Incluye una situación concreta, dos detalles y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «DELE: lectura y escritura». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
+      "options": [
+        "Reformular la idea con otras palabras",
+        "Dejar de hablar sin explicar nada",
+        "Cambiar al tema sin relación"
+      ],
+      "answer": "Reformular la idea con otras palabras"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
+      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}

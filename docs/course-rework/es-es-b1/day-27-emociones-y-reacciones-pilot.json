@@ -1,0 +1,353 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 27,
+  "title": "Emociones y reacciones",
+  "format": "mova-universal-v1",
+  "purpose": "Describir reacciones emocionales y distinguir subjuntivo en subordinadas de valoración.",
+  "goals": [
+    "Describir reacciones emocionales y distinguir subjuntivo en subordinadas de valoración.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Con verbos y expresiones de emoción usamos que + subjuntivo cuando el sujeto cambia: Me alegra que estés aquí; Me preocupa que no hayan llamado. Si el sujeto coincide, usamos infinitivo: Me alegra verte. El perfecto de subjuntivo expresa anterioridad: Me alegra que hayas venido. Matiza la intensidad con me sorprende, me da rabia, me tranquiliza, me hace ilusión.",
+  "vocabulary": [
+    [
+      "alivio",
+      "облегчение"
+    ],
+    [
+      "decepción",
+      "разочарование"
+    ],
+    [
+      "orgullo",
+      "гордость"
+    ],
+    [
+      "vergüenza",
+      "стыд"
+    ],
+    [
+      "inquietud",
+      "тревога"
+    ],
+    [
+      "dar rabia",
+      "злить"
+    ],
+    [
+      "hacer ilusión",
+      "радовать"
+    ],
+    [
+      "quedarse de piedra",
+      "остолбенеть"
+    ],
+    [
+      "sentirse orgulloso",
+      "гордиться"
+    ],
+    [
+      "tranquilizar",
+      "успокаивать"
+    ],
+    [
+      "desahogarse",
+      "выговориться"
+    ],
+    [
+      "reacción",
+      "реакция"
+    ]
+  ],
+  "reading": "A Marcos le hace ilusión que su hermana haya conseguido una beca, aunque le da pena que se vaya a estudiar fuera. Sus padres están orgullosos de que haya trabajado tanto para conseguirlo. A ella le preocupa que la familia se quede sola, pero también le entusiasma empezar una etapa nueva. Durante la cena hablan de sus emociones sin intentar ocultarlas y acuerdan mantenerse en contacto con videollamadas.",
+  "dialogues": [
+    [
+      [
+        "Me alegra que hayas conseguido la beca.",
+        "Я рад, что ты получила стипендию."
+      ],
+      [
+        "A mí me da pena que te vayas tan lejos.",
+        "Мне грустно, что ты уезжаешь так далеко."
+      ],
+      [
+        "Es normal que tengas sentimientos contradictorios.",
+        "Нормально, что у тебя противоречивые чувства."
+      ],
+      [
+        "Me tranquiliza que lo entendáis.",
+        "Меня успокаивает, что вы это понимаете."
+      ]
+    ],
+    [
+      [
+        "Te noto preocupado. ¿Ha pasado algo?",
+        "Ты выглядишь обеспокоенным. Что-то случилось?"
+      ],
+      [
+        "Me ha sorprendido la noticia y necesito tiempo para asimilarla.",
+        "Новость меня удивила, и мне нужно время, чтобы её осмыслить."
+      ],
+      [
+        "Es comprensible que te sientas así.",
+        "Понятно, что ты так себя чувствуешь."
+      ],
+      [
+        "Me tranquiliza poder hablarlo contigo.",
+        "Меня успокаивает, что я могу поговорить об этом с тобой."
+      ],
+      [
+        "No tienes que resolverlo todo hoy.",
+        "Тебе не нужно решать всё сегодня."
+      ],
+      [
+        "Gracias, intentaré ordenar mis ideas primero.",
+        "Спасибо, сначала постараюсь привести мысли в порядок."
+      ]
+    ],
+    [
+      [
+        "¿Te molestó lo que dije antes?",
+        "Тебя задело то, что я сказал(а) раньше?"
+      ],
+      [
+        "Un poco, porque pensé que no habías tenido en cuenta mi opinión.",
+        "Немного, потому что мне показалось, что ты не учёл(ла) моё мнение."
+      ],
+      [
+        "No era mi intención hacerte sentir así.",
+        "Я не хотел(а), чтобы ты так себя почувствовал(а)."
+      ],
+      [
+        "Lo sé, pero prefiero que me preguntes antes de decidir.",
+        "Знаю, но предпочитаю, чтобы ты спрашивал(а) меня до принятия решения."
+      ],
+      [
+        "Tienes razón; procuraré hacerlo la próxima vez.",
+        "Ты прав(а); в следующий раз постараюсь так и сделать."
+      ],
+      [
+        "Me alegra que podamos hablarlo sin discutir.",
+        "Я рада, что мы можем обсудить это без ссоры."
+      ]
+    ],
+    [
+      [
+        "¿Cómo reaccionaste cuando te dieron la noticia?",
+        "Как ты отреагировал(а), когда тебе сообщили новость?"
+      ],
+      [
+        "Al principio me quedé en blanco, luego sentí mucha alegría.",
+        "Сначала я растерялся(лась), потом почувствовал(а) большую радость."
+      ],
+      [
+        "Es normal que hayas tenido emociones distintas.",
+        "Нормально, что у тебя были разные эмоции."
+      ],
+      [
+        "Me daba miedo contárselo a mi familia.",
+        "Я боялся(лась) рассказать об этом семье."
+      ],
+      [
+        "¿Y qué ocurrió cuando se lo dijiste?",
+        "И что произошло, когда ты им рассказал(а)?"
+      ],
+      [
+        "Me escucharon y eso me hizo sentir mucho más tranquilo.",
+        "Они меня выслушали, и мне стало гораздо спокойнее."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Describe una noticia que te haya provocado emociones mezcladas. NIKA pregunta qué sientes, por qué y qué te ayudaría. Practica me alegra que + subjuntivo y me alegra + infinitivo.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "alegra",
+        "que",
+        "hayas",
+        "conseguido",
+        "la",
+        "beca"
+      ],
+      "answer": "Me alegra que hayas conseguido la beca",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me alegra que hayas conseguido la beca."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Es",
+        "normal",
+        "que",
+        "tengas",
+        "sentimientos",
+        "contradictorios"
+      ],
+      "answer": "Es normal que tengas sentimientos contradictorios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Es normal que tengas sentimientos contradictorios."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Describe una noticia que te haya provocado emociones mezcladas. NIKA pregunta qué sientes, por qué y qué te ayudaría. Practica me alegra que + subjuntivo y me alegra + infinitivo. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué conviene hacer antes de reaccionar?",
+      "options": [
+        "Identificar la emoción y explicar las necesidades",
+        "Responder inmediatamente sin pensar",
+        "Atribuir intenciones sin preguntar"
+      ],
+      "answer": "Identificar la emoción y explicar las necesidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Las emociones influyen en la manera en que interpretamos lo que ocurre a nuestro alrededor. Una misma situación puede provocar alegría, preocupación o enfado dependiendo de nuestras experiencias y expectativas. Por eso, antes de reaccionar, resulta útil identificar qué estamos sintiendo. A veces decimos que estamos enfadados cuando en realidad estamos decepcionados, cansados o asustados. Poner nombre a la emoción permite explicar mejor lo que necesitamos. También ayuda distinguir entre un hecho y la interpretación que hacemos de él. Si una persona no responde a un mensaje, sabemos que todavía no ha contestado; no sabemos necesariamente que esté enfadada o que quiera evitar la conversación. Cuando damos por cierta una explicación sin comprobarla, podemos crear un conflicto que no existía. En una conversación difícil, conviene hablar desde la propia experiencia: «me preocupó que cambiaras el plan sin avisar» resulta menos acusador que «nunca tienes en cuenta a nadie». Escuchar la respuesta de la otra persona no significa renunciar a nuestra opinión. Significa permitir que aporte información y que explique su punto de vista. Si la tensión aumenta, hacer una pausa puede ser una decisión responsable. No obstante, posponer una conversación no debería convertirse en una manera de evitarla para siempre. También es importante aceptar que no todas las emociones desaparecen inmediatamente. Algunas necesitan tiempo, descanso o apoyo. Pedir ayuda a alguien de confianza puede ofrecer una perspectiva distinta. Aprender a gestionar las reacciones no consiste en estar siempre tranquilo ni en ocultar lo que sentimos. Consiste en expresarlo de una forma que no haga daño innecesario y que permita buscar soluciones."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué medida ayuda a gestionar un cambio en un equipo?",
+      "options": [
+        "Escuchar las preocupaciones y ofrecer información clara",
+        "Exigir entusiasmo desde el primer momento",
+        "Evitar responder a las preguntas"
+      ],
+      "answer": "Escuchar las preocupaciones y ofrecer información clara",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Las emociones influyen en la manera en que interpretamos lo que ocurre a nuestro alrededor. Una misma situación puede provocar alegría, preocupación o enfado dependiendo de nuestras experiencias y expectativas. Por eso, antes de reaccionar, resulta útil identificar qué estamos sintiendo. A veces decimos que estamos enfadados cuando en realidad estamos decepcionados, cansados o asustados. Poner nombre a la emoción permite explicar mejor lo que necesitamos. También ayuda distinguir entre un hecho y la interpretación que hacemos de él. Si una persona no responde a un mensaje, sabemos que todavía no ha contestado; no sabemos necesariamente que esté enfadada o que quiera evitar la conversación. Cuando damos por cierta una explicación sin comprobarla, podemos crear un conflicto que no existía. En una conversación difícil, conviene hablar desde la propia experiencia: «me preocupó que cambiaras el plan sin avisar» resulta menos acusador que «nunca tienes en cuenta a nadie». Escuchar la respuesta de la otra persona no significa renunciar a nuestra opinión. Significa permitir que aporte información y que explique su punto de vista. Si la tensión aumenta, hacer una pausa puede ser una decisión responsable. No obstante, posponer una conversación no debería convertirse en una manera de evitarla para siempre. También es importante aceptar que no todas las emociones desaparecen inmediatamente. Algunas necesitan tiempo, descanso o apoyo. Pedir ayuda a alguien de confianza puede ofrecer una perspectiva distinta. Aprender a gestionar las reacciones no consiste en estar siempre tranquilo ni en ocultar lo que sentimos. Consiste en expresarlo de una forma que no haga daño innecesario y que permita buscar soluciones."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué elementos deben comprobarse en una publicación?",
+      "options": [
+        "Comprobar la fuente, la fecha y los datos originales",
+        "Confiar en una imagen llamativa",
+        "Compartir primero y verificar después"
+      ],
+      "answer": "Comprobar la fuente, la fecha y los datos originales",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un equipo de trabajo, una noticia inesperada provocó reacciones muy diferentes. La empresa anunció que cambiaría la distribución de las tareas durante los meses siguientes. Algunas personas se mostraron entusiasmadas porque tendrían la oportunidad de aprender funciones nuevas. Otras sintieron inseguridad, ya que no sabían si podrían adaptarse al cambio. Durante la primera reunión, varios empleados interrumpieron a la responsable para expresar sus preocupaciones. La conversación se volvió tensa y no se aclararon las dudas principales. Al día siguiente, la responsable decidió organizar pequeños encuentros para escuchar a cada grupo. Les pidió que explicaran qué les preocupaba y qué información necesitaban para sentirse preparados. Después resumió las preguntas y se comprometió a responderlas por escrito. También propuso un periodo de formación y revisiones semanales para detectar dificultades. La medida no eliminó todos los temores, pero permitió que las personas comprendieran mejor el proceso. Algunos empleados descubrieron que sus compañeros tenían preocupaciones parecidas, aunque las expresaban de maneras distintas. Otros reconocieron que habían interpretado el silencio de la dirección como una señal negativa, sin disponer de datos suficientes. La experiencia demostró que una reacción emocional merece ser escuchada, pero que las decisiones importantes necesitan información clara. Cuando las personas pueden preguntar, recibir respuestas y participar en la búsqueda de soluciones, aumenta la confianza. Además, reconocer la incertidumbre no es una señal de debilidad. A menudo es el primer paso para prepararse mejor. En lugar de exigir entusiasmo inmediato, los responsables pueden explicar qué se sabe, qué sigue pendiente y cuándo habrá nuevas noticias. Esa transparencia reduce los rumores y facilita una adaptación más realista."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué hizo la vecina para resolver la confusión?",
+      "options": [
+        "Consultar una fuente oficial y corregir el mensaje",
+        "Reenviar el aviso a más grupos",
+        "Comprar productos sin confirmar el corte"
+      ],
+      "answer": "Consultar una fuente oficial y corregir el mensaje",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un equipo de trabajo, una noticia inesperada provocó reacciones muy diferentes. La empresa anunció que cambiaría la distribución de las tareas durante los meses siguientes. Algunas personas se mostraron entusiasmadas porque tendrían la oportunidad de aprender funciones nuevas. Otras sintieron inseguridad, ya que no sabían si podrían adaptarse al cambio. Durante la primera reunión, varios empleados interrumpieron a la responsable para expresar sus preocupaciones. La conversación se volvió tensa y no se aclararon las dudas principales. Al día siguiente, la responsable decidió organizar pequeños encuentros para escuchar a cada grupo. Les pidió que explicaran qué les preocupaba y qué información necesitaban para sentirse preparados. Después resumió las preguntas y se comprometió a responderlas por escrito. También propuso un periodo de formación y revisiones semanales para detectar dificultades. La medida no eliminó todos los temores, pero permitió que las personas comprendieran mejor el proceso. Algunos empleados descubrieron que sus compañeros tenían preocupaciones parecidas, aunque las expresaban de maneras distintas. Otros reconocieron que habían interpretado el silencio de la dirección como una señal negativa, sin disponer de datos suficientes. La experiencia demostró que una reacción emocional merece ser escuchada, pero que las decisiones importantes necesitan información clara. Cuando las personas pueden preguntar, recibir respuestas y participar en la búsqueda de soluciones, aumenta la confianza. Además, reconocer la incertidumbre no es una señal de debilidad. A menudo es el primer paso para prepararse mejor. En lugar de exigir entusiasmo inmediato, los responsables pueden explicar qué se sabe, qué sigue pendiente y cuándo habrá nuevas noticias. Esa transparencia reduce los rumores y facilita una adaptación más realista."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre emociones y reacciones. Explica una situación, presenta tu opinión y propone una solución o unos pasos concretos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre emociones y reacciones. Describe una experiencia o situación posible, justifica tu opinión y responde a una pregunta que podría hacerte otra persona."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

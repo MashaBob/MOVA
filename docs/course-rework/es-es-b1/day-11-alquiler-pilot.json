@@ -1,0 +1,396 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 11,
+  "title": "Alquiler",
+  "format": "mova-universal-v1",
+  "purpose": "Buscar vivienda, comparar anuncios y negociar condiciones de alquiler con precisión.",
+  "goals": [
+    "Describir una vivienda y sus condiciones.",
+    "Usar que, donde y quien en oraciones relativas.",
+    "Expresar necesidades y requisitos al buscar piso."
+  ],
+  "grammar": "Los relativos aportan información sobre un sustantivo: que (personas/cosas), donde (lugar), quien (persona, a menudo tras preposición). Ejemplos: Busco un piso que tenga ascensor. La zona donde trabajo está bien comunicada. La persona con quien comparto piso es muy ordenada. Para requisitos no específicos, es frecuente el subjuntivo: Busco un piso que tenga balcón; tengo un piso que tiene balcón.",
+  "vocabulary": [
+    [
+      "fianza",
+      "залог"
+    ],
+    [
+      "alquiler",
+      "аренда"
+    ],
+    [
+      "casero",
+      "арендодатель"
+    ],
+    [
+      "inquilino",
+      "арендатор"
+    ],
+    [
+      "ascensor",
+      "лифт"
+    ],
+    [
+      "gastos de comunidad",
+      "коммунальные расходы"
+    ],
+    [
+      "contrato",
+      "договор"
+    ],
+    [
+      "amueblado",
+      "меблированный"
+    ],
+    [
+      "compartir piso",
+      "делить квартиру"
+    ],
+    [
+      "suministros",
+      "коммунальные услуги"
+    ],
+    [
+      "mensualidad",
+      "ежемесячный платёж"
+    ],
+    [
+      "luminoso",
+      "светлый"
+    ],
+    [
+      "reformado",
+      "отремонтированный"
+    ],
+    [
+      "zona bien comunicada",
+      "район с хорошим транспортом"
+    ],
+    [
+      " gastos incluidos",
+      "расходы включены"
+    ]
+  ],
+  "reading": "Busco un piso que tenga ascensor y esté cerca del transporte público. La zona donde trabajo está bien comunicada, así que no necesito vivir en pleno centro. Prefiero una vivienda que tenga luz natural y donde se pueda trabajar desde casa. La persona con quien comparto piso ahora se muda en verano, por eso estoy buscando algo antes de que termine el contrato.",
+  "dialogues": [
+    [
+      [
+        "¿Qué tipo de piso estás buscando?",
+        "Какую квартиру ты ищешь?"
+      ],
+      [
+        "Busco uno que tenga ascensor y esté bien comunicado.",
+        "Ищу такую, чтобы был лифт и хорошее транспортное сообщение."
+      ],
+      [
+        "¿Te importa vivir fuera del centro?",
+        "Тебе важно жить не в центре?"
+      ],
+      [
+        "No, siempre que haya transporte y los gastos estén claros.",
+        "Нет, главное, чтобы был транспорт и расходы были понятны."
+      ]
+    ],
+    [
+      [
+        "¿Has encontrado ya un piso?",
+        "Ты уже нашёл(ла) квартиру?"
+      ],
+      [
+        "He visitado tres, pero uno tenía humedades y otro estaba lejos del trabajo.",
+        "Я посмотрел(а) три, но в одном была сырость, а другой находился далеко от работы."
+      ],
+      [
+        "¿Y el tercero?",
+        "А третий?"
+      ],
+      [
+        "Me gustó, aunque el propietario quiere dos meses de fianza y un aval.",
+        "Он мне понравился, хотя хозяин хочет залог за два месяца и поручителя."
+      ],
+      [
+        "¿Has leído el contrato con calma?",
+        "Ты внимательно прочитал(а) договор?"
+      ],
+      [
+        "Sí. Hay una cláusula sobre las reparaciones que quiero aclarar antes de firmar.",
+        "Да. Есть пункт о ремонте, который я хочу уточнить до подписания."
+      ]
+    ],
+    [
+      [
+        "¿Qué tal fue la visita al apartamento?",
+        "Как прошёл осмотр квартиры?"
+      ],
+      [
+        "La cocina es pequeña, pero entra mucha luz y hay transporte cerca.",
+        "Кухня маленькая, зато много света и рядом транспорт."
+      ],
+      [
+        "¿Preguntaste por los gastos?",
+        "Ты спросил(а) о расходах?"
+      ],
+      [
+        "Sí, la comunidad está incluida, pero el agua y la electricidad se pagan aparte.",
+        "Да, обслуживание дома включено, но вода и электричество оплачиваются отдельно."
+      ],
+      [
+        "Entonces calcula el coste mensual completo.",
+        "Тогда рассчитай полную ежемесячную стоимость."
+      ],
+      [
+        "Eso haré. No quiero decidir solo por el precio del anuncio.",
+        "Так и сделаю. Не хочу выбирать только по цене в объявлении."
+      ]
+    ],
+    [
+      [
+        "El casero dice que tenemos que pintar el salón.",
+        "Хозяин говорит, что мы должны покрасить гостиную."
+      ],
+      [
+        "¿Estaba así cuando entraste?",
+        "Она уже была такой, когда ты въехал(а)?"
+      ],
+      [
+        "Sí, y aparece en las fotos del inventario.",
+        "Да, и это видно на фотографиях в описи."
+      ],
+      [
+        "En ese caso, documenta el estado y habla con él por escrito.",
+        "Тогда зафиксируй состояние и поговори с ним письменно."
+      ],
+      [
+        "Le enviaré las fotos y pediré que revise esa condición.",
+        "Я отправлю ему фотографии и попрошу пересмотреть это условие."
+      ],
+      [
+        "Mejor resolverlo ahora que discutir al final del contrato.",
+        "Лучше решить это сейчас, чем спорить в конце договора."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Busca un piso para compartir. Explica qué características son imprescindibles y cuáles son negociables.",
+    "instructions": "Simula una conversación con una inmobiliaria o un posible compañero de piso. Haz preguntas sobre fianza, gastos, contrato y condiciones. Practica relativas y requisitos con subjuntivo. Corrige brevemente en ruso; español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Busco",
+        "un",
+        "piso",
+        "que",
+        "tenga",
+        "ascensor",
+        "y",
+        "esté",
+        "cerca",
+        "del",
+        "transporte",
+        "público"
+      ],
+      "answer": "Busco un piso que tenga ascensor y esté cerca del transporte público",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Busco un piso que tenga ascensor y esté cerca del transporte público."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "La",
+        "zona",
+        "donde",
+        "trabajo",
+        "está",
+        "bien",
+        "comunicada"
+      ],
+      "answer": "La zona donde trabajo está bien comunicada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La zona donde trabajo está bien comunicada."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Prefiero",
+        "una",
+        "vivienda",
+        "donde",
+        "se",
+        "pueda",
+        "trabajar",
+        "desde",
+        "casa"
+      ],
+      "answer": "Prefiero una vivienda donde se pueda trabajar desde casa",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Prefiero una vivienda donde se pueda trabajar desde casa."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Busco una habitación que ___ cerca de la universidad.",
+      "options": [
+        "esté",
+        "está",
+        "estuvo"
+      ],
+      "answer": "esté",
+      "explanation": "Es una búsqueda no específica; el subjuntivo expresa una característica deseada."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Este es el piso que ___ un balcón muy luminoso.",
+      "options": [
+        "tiene",
+        "tenga",
+        "tuviera"
+      ],
+      "answer": "tiene",
+      "explanation": "Se refiere a un piso concreto que ya se identifica; indicativo."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nBusco un piso que tenga ascensor y esté cerca del transporte público. La zona donde trabajo está bien comunicada, así que no necesito vivir en pleno centro. Prefiero una vivienda que tenga luz natural y donde se pueda trabajar desde casa.\n¿Qué característica no es imprescindible para la persona?",
+      "options": [
+        "Vivir en pleno centro",
+        "Tener transporte público cerca",
+        "Tener luz natural",
+        "Poder trabajar desde casa"
+      ],
+      "answer": "Vivir en pleno centro"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "La",
+        "persona",
+        "con",
+        "quien",
+        "comparto",
+        "piso",
+        "ahora",
+        "se",
+        "muda",
+        "en",
+        "verano"
+      ],
+      "answer": "La persona con quien comparto piso ahora se muda en verano",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La persona con quien comparto piso ahora se muda en verano."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta un mensaje a una inmobiliaria. Describe el piso que buscas, tu presupuesto y tres condiciones imprescindibles.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Haz una llamada simulada para preguntar por un piso. NIKA será la persona de la inmobiliaria y te pedirá que aclares tus requisitos. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué aprendió la protagonista sobre la decisión principal?",
+      "options": [
+        "Que debía comprobar las condiciones y aclarar las dudas antes de comprometerse",
+        "Que era mejor decidir únicamente por la primera impresión",
+        "Que no hacía falta leer los documentos"
+      ],
+      "answer": "Que debía comprobar las condiciones y aclarar las dudas antes de comprometerse",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Lucía decidió mudarse, pensó que lo más difícil sería encontrar una vivienda que pudiera pagar. Después de varias semanas de búsqueda, comprendió que el precio anunciado era solo una parte de la decisión. En algunas visitas descubrió que el edificio no tenía ascensor; en otras, que el transporte público dejaba de funcionar demasiado pronto. También encontró anuncios con fotografías atractivas que no mostraban los problemas de humedad o el ruido de la calle. Por eso preparó una lista de preguntas antes de visitar cada piso. Quería saber cuánto costaban los servicios, si la comunidad estaba incluida, qué cantidad pedían como fianza y quién debía encargarse de las reparaciones. Una tarde visitó un apartamento luminoso cerca de una estación de metro. El propietario parecía amable y le aseguró que el contrato era estándar. Sin embargo, al leerlo en casa, Lucía encontró una cláusula que le atribuía cualquier reparación, incluso las relacionadas con instalaciones antiguas. No quiso discutir sin información, así que consultó a una asociación de inquilinos y pidió una explicación por escrito. Le confirmaron que debía aclarar el alcance de esa cláusula antes de firmar. Al día siguiente habló con el propietario. Él aceptó modificar el texto y añadir un inventario con fotografías del estado de la vivienda. Lucía también pidió que constaran los pequeños desperfectos que ya existían. Finalmente firmó, pero no porque el piso fuera perfecto: lo hizo porque conocía las condiciones y había conseguido que quedaran claras. La experiencia le enseñó que una buena decisión no consiste en encontrar una oferta ideal, sino en comprobar los detalles, comparar los gastos y preguntar sin miedo cuando algo no se entiende."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según el primer audio, ¿qué acción ayudó a evitar malentendidos?",
+      "options": [
+        "Dejar los acuerdos y responsabilidades claros por escrito",
+        "Evitar hacer preguntas",
+        "Esperar hasta el último día"
+      ],
+      "answer": "Dejar los acuerdos y responsabilidades claros por escrito",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Lucía decidió mudarse, pensó que lo más difícil sería encontrar una vivienda que pudiera pagar. Después de varias semanas de búsqueda, comprendió que el precio anunciado era solo una parte de la decisión. En algunas visitas descubrió que el edificio no tenía ascensor; en otras, que el transporte público dejaba de funcionar demasiado pronto. También encontró anuncios con fotografías atractivas que no mostraban los problemas de humedad o el ruido de la calle. Por eso preparó una lista de preguntas antes de visitar cada piso. Quería saber cuánto costaban los servicios, si la comunidad estaba incluida, qué cantidad pedían como fianza y quién debía encargarse de las reparaciones. Una tarde visitó un apartamento luminoso cerca de una estación de metro. El propietario parecía amable y le aseguró que el contrato era estándar. Sin embargo, al leerlo en casa, Lucía encontró una cláusula que le atribuía cualquier reparación, incluso las relacionadas con instalaciones antiguas. No quiso discutir sin información, así que consultó a una asociación de inquilinos y pidió una explicación por escrito. Le confirmaron que debía aclarar el alcance de esa cláusula antes de firmar. Al día siguiente habló con el propietario. Él aceptó modificar el texto y añadir un inventario con fotografías del estado de la vivienda. Lucía también pidió que constaran los pequeños desperfectos que ya existían. Finalmente firmó, pero no porque el piso fuera perfecto: lo hizo porque conocía las condiciones y había conseguido que quedaran claras. La experiencia le enseñó que una buena decisión no consiste en encontrar una oferta ideal, sino en comprobar los detalles, comparar los gastos y preguntar sin miedo cuando algo no se entiende."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Cuál fue el principal problema al comienzo?",
+      "options": [
+        "Faltaba organización y comunicación sobre las responsabilidades",
+        "No había suficientes personas interesadas",
+        "El proyecto ya estaba terminado"
+      ],
+      "answer": "Faltaba organización y comunicación sobre las responsabilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Al entrar en su nuevo piso, Andrés estaba tan contento que apenas prestó atención al inventario. El documento describía los muebles, los electrodomésticos y el estado general de las habitaciones, pero él pensó que podía revisarlo después. Durante la primera semana descubrió que el calentador funcionaba de manera irregular y que una ventana no cerraba bien. Avisó al propietario por teléfono, quien le respondió que probablemente se trataba de un problema sencillo. Andrés decidió enviar un mensaje para dejar constancia de la conversación y adjuntó fotografías. También anotó la fecha en que había detectado cada desperfecto. El propietario tardó varios días en contestar, así que Andrés volvió a escribirle con un tono educado y concreto. No quería crear un conflicto, pero tampoco asumir gastos que no le correspondían. Finalmente, un técnico revisó el calentador y confirmó que necesitaba una pieza nueva. La reparación quedó organizada y el propietario aceptó pagarla. La ventana, en cambio, requería una intervención menor que acordaron realizar durante el fin de semana. Andrés comprendió que vivir de alquiler implica responsabilidades para ambas partes. El inquilino debe cuidar la vivienda, comunicar los problemas y respetar las normas; el propietario debe mantener las instalaciones en condiciones adecuadas y cumplir lo acordado. Desde entonces, Andrés guarda el contrato, los recibos y las comunicaciones importantes en una carpeta digital. Cuando sus amigos le preguntan qué deberían hacer antes de alquilar, les recomienda leer cada cláusula, fotografiar el estado del piso y preguntar por todos los gastos. Según él, esos minutos de atención pueden evitar semanas de malentendidos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué solución se adoptó en el segundo audio?",
+      "options": [
+        "Establecer un plan, repartir tareas y revisar los avances",
+        "Cancelar toda colaboración",
+        "Dejar que una sola persona hiciera todo"
+      ],
+      "answer": "Establecer un plan, repartir tareas y revisar los avances",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Al entrar en su nuevo piso, Andrés estaba tan contento que apenas prestó atención al inventario. El documento describía los muebles, los electrodomésticos y el estado general de las habitaciones, pero él pensó que podía revisarlo después. Durante la primera semana descubrió que el calentador funcionaba de manera irregular y que una ventana no cerraba bien. Avisó al propietario por teléfono, quien le respondió que probablemente se trataba de un problema sencillo. Andrés decidió enviar un mensaje para dejar constancia de la conversación y adjuntó fotografías. También anotó la fecha en que había detectado cada desperfecto. El propietario tardó varios días en contestar, así que Andrés volvió a escribirle con un tono educado y concreto. No quería crear un conflicto, pero tampoco asumir gastos que no le correspondían. Finalmente, un técnico revisó el calentador y confirmó que necesitaba una pieza nueva. La reparación quedó organizada y el propietario aceptó pagarla. La ventana, en cambio, requería una intervención menor que acordaron realizar durante el fin de semana. Andrés comprendió que vivir de alquiler implica responsabilidades para ambas partes. El inquilino debe cuidar la vivienda, comunicar los problemas y respetar las normas; el propietario debe mantener las instalaciones en condiciones adecuadas y cumplir lo acordado. Desde entonces, Andrés guarda el contrato, los recibos y las comunicaciones importantes en una carpeta digital. Cuando sus amigos le preguntan qué deberían hacer antes de alquilar, les recomienda leer cada cláusula, fotografiar el estado del piso y preguntar por todos los gastos. Según él, esos minutos de atención pueden evitar semanas de malentendidos."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–130 palabras sobre una experiencia relacionada con alquiler. Explica el problema, las opciones que consideraste y la decisión final. Usa conectores como sin embargo, por eso y aunque."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos: describe una situación relacionada con alquiler, explica qué harías y justifica tu opinión con al menos dos razones."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": "Pilot content only; not a complete 60-lesson package.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Run in an isolated test course after renderer and validator checks.\nAmpliación de revisión: se añadieron dos diálogos bilingües adicionales, dos audios TTS con comprensión auditiva y dos tareas de producción escrita/oral. El contenido queda en la rama de preview; requiere QA del renderizado y del audio."
+}

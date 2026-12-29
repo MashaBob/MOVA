@@ -1,0 +1,353 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 19,
+  "title": "Consejos y recomendaciones",
+  "format": "mova-universal-v1",
+  "purpose": "Dar consejos adecuados al contexto, suavizar sugerencias y comparar alternativas.",
+  "goals": [
+    "Usar yo que tú + condicional y te recomiendo que + subjuntivo.",
+    "Distinguir consejo directo, sugerencia y obligación.",
+    "Justificar una recomendación teniendo en cuenta a la otra persona."
+  ],
+  "grammar": "Para aconsejar de forma cercana: Yo que tú, hablaría con ella. Para una recomendación explícita: Te recomiendo que hables con ella (subjuntivo porque se recomienda una acción). También usamos deberías + infinitivo, convendría + infinitivo y lo mejor sería + infinitivo. La fuerza cambia: tienes que suena más obligatorio; quizá podrías es más suave. Adapta la fórmula a la relación y a la situación.",
+  "vocabulary": [
+    [
+      "agobiarse",
+      "переживать, быть перегруженным"
+    ],
+    [
+      "poner límites",
+      "устанавливать границы"
+    ],
+    [
+      "pedir una prórroga",
+      "попросить отсрочку"
+    ],
+    [
+      "tomarse un descanso",
+      "отдохнуть"
+    ],
+    [
+      "priorizar",
+      "расставить приоритеты"
+    ],
+    [
+      "tener en cuenta",
+      "учитывать"
+    ],
+    [
+      "plantear una alternativa",
+      "предложить альтернативу"
+    ],
+    [
+      "dar margen",
+      "дать время"
+    ],
+    [
+      "ser razonable",
+      "быть разумным"
+    ],
+    [
+      "convendría",
+      "стоило бы"
+    ],
+    [
+      "apoyar",
+      "поддержать"
+    ],
+    [
+      "llegar a un compromiso",
+      "прийти к компромиссу"
+    ]
+  ],
+  "reading": "A Nuria le han ofrecido coordinar un proyecto, pero ya tiene demasiadas tareas. Su compañero le aconseja que hable con su responsable antes de aceptar. También le sugiere que prepare una lista de prioridades y que proponga un plazo realista. Nuria reconoce que le cuesta poner límites, aunque sabe que no podrá hacerlo todo. Al final decide pedir una reunión y explicar qué recursos necesitaría.",
+  "dialogues": [
+    [
+      [
+        "Me han ofrecido coordinar otro proyecto, pero voy saturada.",
+        "Мне предложили координировать ещё один проект, но я перегружена."
+      ],
+      [
+        "Yo que tú, hablaría con tu responsable antes de aceptar.",
+        "На твоём месте я бы поговорил с руководителем, прежде чем соглашаться."
+      ],
+      [
+        "¿Crees que debería pedir más recursos?",
+        "Думаешь, мне стоит попросить больше ресурсов?"
+      ],
+      [
+        "Sí. Te recomiendo que expliques qué necesitas y que propongas un plazo realista.",
+        "Да. Советую объяснить, что тебе нужно, и предложить реалистичный срок."
+      ]
+    ],
+    [
+      [
+        "¿Qué te gustaría conseguir este año?",
+        "Чего ты хотел(а) бы добиться в этом году?"
+      ],
+      [
+        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
+        "Хочу продвинуть личный проект и лучше его организовать."
+      ],
+      [
+        "¿Ya has pensado cómo empezar?",
+        "Ты уже думал(а), с чего начать?"
+      ],
+      [
+        "Sí, voy a dividirlo en etapas y revisar los plazos.",
+        "Да, разделю его на этапы и буду проверять сроки."
+      ],
+      [
+        "¿Y si surge un imprevisto?",
+        "А если возникнет непредвиденная ситуация?"
+      ],
+      [
+        "Tendré una alternativa y ajustaré el plan.",
+        "У меня будет запасной вариант, и я скорректирую план."
+      ]
+    ],
+    [
+      [
+        "¿Crees que cambiará la situación el próximo año?",
+        "Думаешь, ситуация изменится в следующем году?"
+      ],
+      [
+        "Es posible, aunque todavía faltan datos.",
+        "Возможно, хотя пока не хватает данных."
+      ],
+      [
+        "¿Qué podría ocurrir?",
+        "Что может произойти?"
+      ],
+      [
+        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
+        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+      ],
+      [
+        "Entonces no podemos darlo por seguro.",
+        "Значит, нельзя считать это гарантированным."
+      ],
+      [
+        "Exacto; conviene prepararse para más de un escenario.",
+        "Именно, стоит подготовиться к нескольким сценариям."
+      ]
+    ],
+    [
+      [
+        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
+        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+      ],
+      [
+        "Reservaría más tiempo para aprender y descansar.",
+        "Я бы выделил(а) больше времени на учёбу и отдых."
+      ],
+      [
+        "¿Y qué pasaría con tus obligaciones?",
+        "А что было бы с твоими обязанностями?"
+      ],
+      [
+        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
+        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+      ],
+      [
+        "¿Lo probarías aunque no fuera fácil?",
+        "Ты бы попробовал(а), даже если это непросто?"
+      ],
+      [
+        "Sí, empezaría con un cambio pequeño.",
+        "Да, начал(а) бы с небольшого изменения."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "NIKA предлагает три ситуации: exceso de trabajo, desacuerdo con un amigo y preparación de un examen. Da dos consejos por situación, uno directo y otro diplomático, y explica por qué.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye el consejo.",
+      "words": [
+        "Yo",
+        "que",
+        "tú",
+        "hablaría",
+        "con",
+        "tu",
+        "responsable"
+      ],
+      "answer": "Yo que tú hablaría con tu responsable",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Yo que tú, hablaría con tu responsable."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la recomendación.",
+      "words": [
+        "Te",
+        "recomiendo",
+        "que",
+        "pidas",
+        "una",
+        "reunión"
+      ],
+      "answer": "Te recomiendo que pidas una reunión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Te recomiendo que pidas una reunión."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Te aconsejo que ___ con calma antes de decidir.",
+      "options": [
+        "lo pienses",
+        "lo piensas",
+        "pensarlo"
+      ],
+      "answer": "lo pienses"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Yo que tú, no ___ ese compromiso sin revisar la agenda.",
+      "options": [
+        "aceptaría",
+        "acepte",
+        "acepto"
+      ],
+      "answer": "aceptaría"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la sugerencia más diplomática?",
+      "options": [
+        "Quizá podrías comentárselo mañana.",
+        "Tienes que hacerlo ahora mismo.",
+        "Lo haces y punto."
+      ],
+      "answer": "Quizá podrías comentárselo mañana."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto: ¿Qué decide hacer Nuria?",
+      "options": [
+        "Pedir una reunión y explicar qué recursos necesita",
+        "Aceptar todas las tareas sin preguntar",
+        "Dejar el proyecto sin avisar"
+      ],
+      "answer": "Pedir una reunión y explicar qué recursos necesita"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras a un amigo que está agobiado por los estudios. Incluye tres recomendaciones con distintos grados de intensidad.",
+      "answer": "Respuesta libre: valorar registro, subjuntivo y variedad de fórmulas."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Representa con NIKA una conversación en la que aconsejas a alguien que quiere cambiar de trabajo. Pregunta primero por sus circunstancias y ofrece alternativas razonadas.",
+      "answer": "Respuesta personal. Valorar empatía, precisión y adecuación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: Sería mejor que vosotros ___ el problema cuanto antes.",
+      "options": [
+        "hablarais",
+        "hablaríais",
+        "habláis"
+      ],
+      "answer": "hablarais"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué ayudó a tomar una decisión?",
+      "options": [
+        "Analizar las opciones y establecer prioridades",
+        "Actuar sin revisar la información",
+        "Ignorar las necesidades del grupo"
+      ],
+      "answer": "Analizar las opciones y establecer prioridades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando alguien pide consejo, no siempre necesita que otra persona tome la decisión por él. A veces solo quiere ordenar sus ideas, conocer otras perspectivas o comprobar si ha pasado por alto algún detalle. Por eso, antes de recomendar algo, conviene escuchar con atención y preguntar qué espera la persona. No es lo mismo pedir ayuda para elegir un curso que buscar apoyo ante un conflicto laboral. En el primer caso, puede ser útil comparar horarios, contenidos y precios. En el segundo, quizá sea más importante entender qué ocurrió, qué opciones existen y qué consecuencias tendría cada una. Dar consejos también requiere cuidado con el tono. Expresiones como yo que tú, podrías, te recomiendo que o sería conveniente que permiten presentar una sugerencia sin imponerla. Sin embargo, una frase amable no garantiza que el consejo sea adecuado. Es importante reconocer los límites de nuestra experiencia y evitar hablar con seguridad sobre asuntos que no conocemos. Una amiga puede contar cómo organizó una mudanza, pero eso no significa que su método funcione para todas las personas. También hay que respetar que quien recibe el consejo puede elegir otra opción. En una conversación útil, las recomendaciones se acompañan de razones y se dejan abiertas a preguntas. Por ejemplo, en lugar de decir simplemente «deberías cambiar de trabajo», se puede explicar qué aspectos parecen problemáticos y proponer que la persona investigue otras oportunidades antes de decidir. Al final, aconsejar bien consiste en ayudar a pensar, no en controlar el resultado. La responsabilidad de elegir sigue siendo de quien vivirá con las consecuencias."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud se considera importante en el primer audio?",
+      "options": [
+        "Adaptar el plan según las circunstancias",
+        "Mantener cualquier plan aunque no funcione",
+        "Evitar escuchar otras opiniones"
+      ],
+      "answer": "Adaptar el plan según las circunstancias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando alguien pide consejo, no siempre necesita que otra persona tome la decisión por él. A veces solo quiere ordenar sus ideas, conocer otras perspectivas o comprobar si ha pasado por alto algún detalle. Por eso, antes de recomendar algo, conviene escuchar con atención y preguntar qué espera la persona. No es lo mismo pedir ayuda para elegir un curso que buscar apoyo ante un conflicto laboral. En el primer caso, puede ser útil comparar horarios, contenidos y precios. En el segundo, quizá sea más importante entender qué ocurrió, qué opciones existen y qué consecuencias tendría cada una. Dar consejos también requiere cuidado con el tono. Expresiones como yo que tú, podrías, te recomiendo que o sería conveniente que permiten presentar una sugerencia sin imponerla. Sin embargo, una frase amable no garantiza que el consejo sea adecuado. Es importante reconocer los límites de nuestra experiencia y evitar hablar con seguridad sobre asuntos que no conocemos. Una amiga puede contar cómo organizó una mudanza, pero eso no significa que su método funcione para todas las personas. También hay que respetar que quien recibe el consejo puede elegir otra opción. En una conversación útil, las recomendaciones se acompañan de razones y se dejan abiertas a preguntas. Por ejemplo, en lugar de decir simplemente «deberías cambiar de trabajo», se puede explicar qué aspectos parecen problemáticos y proponer que la persona investigue otras oportunidades antes de decidir. Al final, aconsejar bien consiste en ayudar a pensar, no en controlar el resultado. La responsabilidad de elegir sigue siendo de quien vivirá con las consecuencias."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué dificultad se describe?",
+      "options": [
+        "La necesidad de organizarse y revisar distintas posibilidades",
+        "La falta absoluta de objetivos",
+        "La ausencia de cualquier alternativa"
+      ],
+      "answer": "La necesidad de organizarse y revisar distintas posibilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un centro comunitario organizaron una sesión para compartir estrategias que ayudaran a reducir el estrés cotidiano. Los participantes tenían experiencias muy diferentes: algunos trabajaban muchas horas, otros cuidaban de familiares y varios estudiaban mientras mantenían un empleo. La coordinadora comenzó preguntando qué situaciones les resultaban más difíciles. Una persona explicó que aceptaba todas las peticiones porque le daba miedo decepcionar a los demás. Otra dijo que intentaba resolver los problemas inmediatamente y terminaba agotada. En vez de ofrecer una receta única, la coordinadora pidió al grupo que propusiera alternativas realistas. Alguien recomendó aprender a decir que no con educación y explicar cuándo sí podría ayudar. Otra participante sugirió dividir las tareas grandes en pasos pequeños y reservar momentos de descanso. También hablaron de pedir apoyo cuando una situación supera los recursos personales. La coordinadora recordó que los consejos generales no sustituyen la ayuda profesional cuando existe un problema de salud o una dificultad persistente. Después, cada persona eligió una acción concreta para probar durante la semana. Unos decidieron apagar las notificaciones durante una hora de trabajo; otros prepararían las comidas con antelación o caminarían después de comer. En la siguiente reunión compartirían qué había funcionado y qué necesitaba cambiar. La actividad mostró que una recomendación resulta más útil cuando tiene en cuenta la vida real de quien la recibe. No se trata de seguir todas las sugerencias, sino de encontrar una estrategia posible, observar sus efectos y ajustarla sin sentirse culpable por necesitar tiempo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión presenta el segundo audio?",
+      "options": [
+        "Los cambios realistas requieren revisar los resultados",
+        "Una única solución sirve para todo el mundo",
+        "No hace falta ajustar las decisiones"
+      ],
+      "answer": "Los cambios realistas requieren revisar los resultados",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un centro comunitario organizaron una sesión para compartir estrategias que ayudaran a reducir el estrés cotidiano. Los participantes tenían experiencias muy diferentes: algunos trabajaban muchas horas, otros cuidaban de familiares y varios estudiaban mientras mantenían un empleo. La coordinadora comenzó preguntando qué situaciones les resultaban más difíciles. Una persona explicó que aceptaba todas las peticiones porque le daba miedo decepcionar a los demás. Otra dijo que intentaba resolver los problemas inmediatamente y terminaba agotada. En vez de ofrecer una receta única, la coordinadora pidió al grupo que propusiera alternativas realistas. Alguien recomendó aprender a decir que no con educación y explicar cuándo sí podría ayudar. Otra participante sugirió dividir las tareas grandes en pasos pequeños y reservar momentos de descanso. También hablaron de pedir apoyo cuando una situación supera los recursos personales. La coordinadora recordó que los consejos generales no sustituyen la ayuda profesional cuando existe un problema de salud o una dificultad persistente. Después, cada persona eligió una acción concreta para probar durante la semana. Unos decidieron apagar las notificaciones durante una hora de trabajo; otros prepararían las comidas con antelación o caminarían después de comer. En la siguiente reunión compartirían qué había funcionado y qué necesitaba cambiar. La actividad mostró que una recomendación resulta más útil cuando tiene en cuenta la vida real de quien la recibe. No se trata de seguir todas las sugerencias, sino de encontrar una estrategia posible, observar sus efectos y ajustarla sin sentirse culpable por necesitar tiempo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre consejos y recomendaciones. Presenta una situación, compara dos opciones y explica tu decisión o recomendación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre consejos y recomendaciones. Explica tu opinión, incluye una hipótesis o recomendación y justifica tu respuesta."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": "Pilot content only; not approved for production import.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Validate in an isolated test course and test browser rendering, audio, scoring and persistence.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
+}

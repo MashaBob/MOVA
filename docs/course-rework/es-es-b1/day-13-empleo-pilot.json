@@ -1,0 +1,399 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 13,
+  "title": "Empleo",
+  "format": "mova-universal-v1",
+  "purpose": "Presentarse a una entrevista, describir competencias y justificar decisiones profesionales.",
+  "goals": [
+    "Hablar de experiencia, habilidades y objetivos profesionales.",
+    "Distinguir por y para en contextos laborales.",
+    "Responder preguntas de entrevista con ejemplos concretos."
+  ],
+  "grammar": "Para expresa finalidad, destinatario o plazo: Estudio para mejorar; el informe es para la directora; lo necesito para el lunes. Por expresa causa, medio, intercambio o duración aproximada: lo hice por necesidad; te lo envío por correo; trabajo por las mañanas. En entrevistas, estructura respuestas con situación, acción y resultado.",
+  "vocabulary": [
+    [
+      "puesto",
+      "должность"
+    ],
+    [
+      "currículum",
+      "резюме"
+    ],
+    [
+      "entrevista",
+      "собеседование"
+    ],
+    [
+      "salario",
+      "зарплата"
+    ],
+    [
+      "jornada",
+      "рабочий день"
+    ],
+    [
+      "contratar",
+      "нанимать"
+    ],
+    [
+      "despedir",
+      "увольнять"
+    ],
+    [
+      "requisito",
+      "требование"
+    ],
+    [
+      "habilidad",
+      "навык"
+    ],
+    [
+      "vacante",
+      "вакансия"
+    ],
+    [
+      "ascenso",
+      "повышение"
+    ],
+    [
+      "prestación",
+      "пособие"
+    ],
+    [
+      "incorporarse",
+      "приступать к работе"
+    ],
+    [
+      "selección",
+      "отбор"
+    ],
+    [
+      "tener experiencia en",
+      "иметь опыт в"
+    ]
+  ],
+  "reading": "Me presento a una entrevista para conseguir un puesto de coordinadora. He enviado el currículum por correo y me he preparado para hablar de mi experiencia. En mi último empleo organicé el calendario del equipo y conseguimos reducir los retrasos. Busco una empresa donde pueda asumir nuevas responsabilidades y seguir formándome.",
+  "dialogues": [
+    [
+      [
+        "¿Por qué te interesa este puesto?",
+        "Почему тебя интересует эта должность?"
+      ],
+      [
+        "Me interesa porque puedo aportar mi experiencia y aprender nuevas herramientas.",
+        "Потому что могу применить свой опыт и освоить новые инструменты."
+      ],
+      [
+        "¿Qué destacarías de tu último empleo?",
+        "Что бы ты отметил(а) на предыдущей работе?"
+      ],
+      [
+        "Organicé el trabajo del equipo y mejoramos los plazos de entrega.",
+        "Я организовал(а) работу команды, и мы улучшили сроки сдачи."
+      ]
+    ],
+    [
+      [
+        "¿Cómo te fue en la entrevista?",
+        "Как прошло собеседование?"
+      ],
+      [
+        "Bien, aunque me preguntaron por una situación complicada con un cliente.",
+        "Хорошо, хотя меня спросили о сложной ситуации с клиентом."
+      ],
+      [
+        "¿Qué respondiste?",
+        "Что ты ответил(а)?"
+      ],
+      [
+        "Expliqué cómo escuché la queja, busqué una solución y confirmé que el cliente estaba satisfecho.",
+        "Я объяснил(а), как выслушал(а) жалобу, нашёл(ла) решение и убедился(лась), что клиент доволен."
+      ],
+      [
+        "¿Te preguntaron por tus puntos débiles?",
+        "Тебя спрашивали о слабых сторонах?"
+      ],
+      [
+        "Sí. Dije que a veces intento hacerlo todo sola, pero estoy aprendiendo a delegar.",
+        "Да. Сказал(а), что иногда пытаюсь всё делать сам(а), но учусь делегировать."
+      ]
+    ],
+    [
+      [
+        "He visto una oferta que encaja con tu experiencia.",
+        "Я увидел(а) вакансию, которая подходит под твой опыт."
+      ],
+      [
+        "¿Piden disponibilidad inmediata?",
+        "Требуют немедленно приступить?"
+      ],
+      [
+        "No, indican que la incorporación sería el próximo mes.",
+        "Нет, указано, что выход на работу будет в следующем месяце."
+      ],
+      [
+        "¿Y qué funciones tendría?",
+        "А какие будут обязанности?"
+      ],
+      [
+        "Coordinar al equipo, organizar turnos y atender incidencias.",
+        "Координировать команду, составлять графики и решать возникающие проблемы."
+      ],
+      [
+        "Entonces destaca tu experiencia organizando proyectos.",
+        "Тогда подчеркни свой опыт организации проектов."
+      ]
+    ],
+    [
+      [
+        "¿Has hablado con tu responsable sobre el horario?",
+        "Ты поговорил(а) с руководителем о графике?"
+      ],
+      [
+        "Sí. Le expliqué que puedo asumir más tareas, pero necesito prioridades claras.",
+        "Да. Я объяснил(а), что могу взять больше задач, но мне нужны чёткие приоритеты."
+      ],
+      [
+        "¿Cómo reaccionó?",
+        "Как он отреагировал?"
+      ],
+      [
+        "Propuso revisar la carga de trabajo cada viernes.",
+        "Предложил каждую пятницу пересматривать нагрузку."
+      ],
+      [
+        "Eso puede evitar muchos malentendidos.",
+        "Это поможет избежать многих недоразумений."
+      ],
+      [
+        "Exacto. También acordamos dejar las decisiones importantes por escrito.",
+        "Именно. Мы также договорились фиксировать важные решения письменно."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Estás en una entrevista para un puesto que te interesa. Preséntate y explica por qué eres una buena candidata o un buen candidato.",
+    "instructions": "Simula una entrevista B1. Pregunta por experiencia, logros, fortalezas, expectativas y disponibilidad. Pide ejemplos concretos, corrige por/para y ayuda a estructurar respuestas. Español peninsular; explicaciones breves en ruso."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "presento",
+        "a",
+        "una",
+        "entrevista",
+        "para",
+        "conseguir",
+        "un",
+        "puesto",
+        "de",
+        "coordinadora"
+      ],
+      "answer": "Me presento a una entrevista para conseguir un puesto de coordinadora",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me presento a una entrevista para conseguir un puesto de coordinadora."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "He",
+        "enviado",
+        "el",
+        "currículum",
+        "por",
+        "correo",
+        "y",
+        "me",
+        "he",
+        "preparado",
+        "para",
+        "hablar",
+        "de",
+        "mi",
+        "experiencia"
+      ],
+      "answer": "He enviado el currículum por correo y me he preparado para hablar de mi experiencia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "He enviado el currículum por correo y me he preparado para hablar de mi experiencia."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Busco",
+        "una",
+        "empresa",
+        "donde",
+        "pueda",
+        "asumir",
+        "nuevas",
+        "responsabilidades"
+      ],
+      "answer": "Busco una empresa donde pueda asumir nuevas responsabilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Busco una empresa donde pueda asumir nuevas responsabilidades."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "He hecho un curso ___ mejorar mis competencias digitales.",
+      "options": [
+        "para",
+        "por"
+      ],
+      "answer": "para"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Te envío el currículum ___ correo electrónico.",
+      "options": [
+        "por",
+        "para"
+      ],
+      "answer": "por"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEn mi último empleo organicé el calendario del equipo y conseguimos reducir los retrasos. Busco una empresa donde pueda asumir nuevas responsabilidades y seguir formándome.\n¿Qué resultado consiguió en su último empleo?",
+      "options": [
+        "Reducir los retrasos",
+        "Aumentar el presupuesto",
+        "Contratar a diez personas",
+        "Cambiar de oficina"
+      ],
+      "answer": "Reducir los retrasos"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "interesa",
+        "este",
+        "puesto",
+        "porque",
+        "puedo",
+        "aportar",
+        "mi",
+        "experiencia",
+        "y",
+        "seguir",
+        "aprendiendo"
+      ],
+      "answer": "Me interesa este puesto porque puedo aportar mi experiencia y seguir aprendiendo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me interesa este puesto porque puedo aportar mi experiencia y seguir aprendiendo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Prepara una respuesta de entrevista a la pregunta: «Háblame de un logro profesional». Explica la situación, qué hiciste y el resultado.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "NIKA será la entrevistadora. Responde a preguntas sobre tu experiencia, tus puntos fuertes y tus objetivos. Pide aclaraciones si las necesitas. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué aprendió la protagonista sobre la decisión principal?",
+      "options": [
+        "Que debía comprobar las condiciones y aclarar las dudas antes de comprometerse",
+        "Que era mejor decidir únicamente por la primera impresión",
+        "Que no hacía falta leer los documentos"
+      ],
+      "answer": "Que debía comprobar las condiciones y aclarar las dudas antes de comprometerse",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando una empresa publicó una vacante para coordinar un equipo de atención al cliente, Nuria decidió presentar su candidatura. Tenía experiencia resolviendo consultas, organizando turnos y formando a compañeros nuevos, pero nunca había ocupado un puesto de coordinación. Antes de enviar el currículum, leyó la descripción con atención y comparó las funciones con sus experiencias anteriores. En lugar de limitarse a enumerar tareas, preparó ejemplos concretos: explicó cómo había reducido el tiempo de respuesta, cómo había ayudado a resolver un desacuerdo entre compañeros y cómo había organizado el trabajo durante una semana con muchas ausencias. También revisó su carta de presentación para que fuera clara y breve. Durante la entrevista, la responsable de selección le preguntó qué haría si dos miembros del equipo no estuvieran de acuerdo sobre una decisión. Nuria respondió que primero escucharía a cada persona, después comprobaría los objetivos y finalmente buscaría una solución que pudiera explicarse con criterios compartidos. Reconoció que no siempre tendría una respuesta inmediata y que pediría información cuando fuera necesario. Al hablar de sus puntos débiles, comentó que a veces le costaba delegar porque quería asegurarse de que todo saliera bien. Sin embargo, añadió que estaba aprendiendo a distribuir responsabilidades y a revisar resultados sin controlar cada detalle. Al terminar, preguntó por la formación inicial, los horarios y la manera de evaluar el desempeño. Una semana después recibió una oferta. Antes de aceptarla, pidió que le enviaran por escrito las condiciones principales y se tomó un día para revisarlas. Nuria entendió que una entrevista no consiste solo en convencer a la empresa: también permite comprobar si el puesto corresponde a las expectativas y si las condiciones son adecuadas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según el primer audio, ¿qué acción ayudó a evitar malentendidos?",
+      "options": [
+        "Dejar los acuerdos y responsabilidades claros por escrito",
+        "Evitar hacer preguntas",
+        "Esperar hasta el último día"
+      ],
+      "answer": "Dejar los acuerdos y responsabilidades claros por escrito",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando una empresa publicó una vacante para coordinar un equipo de atención al cliente, Nuria decidió presentar su candidatura. Tenía experiencia resolviendo consultas, organizando turnos y formando a compañeros nuevos, pero nunca había ocupado un puesto de coordinación. Antes de enviar el currículum, leyó la descripción con atención y comparó las funciones con sus experiencias anteriores. En lugar de limitarse a enumerar tareas, preparó ejemplos concretos: explicó cómo había reducido el tiempo de respuesta, cómo había ayudado a resolver un desacuerdo entre compañeros y cómo había organizado el trabajo durante una semana con muchas ausencias. También revisó su carta de presentación para que fuera clara y breve. Durante la entrevista, la responsable de selección le preguntó qué haría si dos miembros del equipo no estuvieran de acuerdo sobre una decisión. Nuria respondió que primero escucharía a cada persona, después comprobaría los objetivos y finalmente buscaría una solución que pudiera explicarse con criterios compartidos. Reconoció que no siempre tendría una respuesta inmediata y que pediría información cuando fuera necesario. Al hablar de sus puntos débiles, comentó que a veces le costaba delegar porque quería asegurarse de que todo saliera bien. Sin embargo, añadió que estaba aprendiendo a distribuir responsabilidades y a revisar resultados sin controlar cada detalle. Al terminar, preguntó por la formación inicial, los horarios y la manera de evaluar el desempeño. Una semana después recibió una oferta. Antes de aceptarla, pidió que le enviaran por escrito las condiciones principales y se tomó un día para revisarlas. Nuria entendió que una entrevista no consiste solo en convencer a la empresa: también permite comprobar si el puesto corresponde a las expectativas y si las condiciones son adecuadas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Cuál fue el principal problema al comienzo?",
+      "options": [
+        "Faltaba organización y comunicación sobre las responsabilidades",
+        "No había suficientes personas interesadas",
+        "El proyecto ya estaba terminado"
+      ],
+      "answer": "Faltaba organización y comunicación sobre las responsabilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En el departamento de comunicación de una pequeña empresa, el equipo empezó a recibir más trabajo del que podía completar durante la jornada habitual. Al principio, cada persona intentaba resolver sus tareas sin pedir ayuda. Como consecuencia, algunos mensajes se respondían dos veces, otros quedaban pendientes y las reuniones se alargaban sin que se tomaran decisiones. El responsable, Sergio, pensó que el problema se debía a una falta de esfuerzo, pero una compañera le propuso revisar el proceso antes de exigir más rapidez. Durante una reunión, cada miembro describió sus tareas y señaló dónde perdía tiempo. Descubrieron que varias personas utilizaban documentos diferentes para registrar la misma información y que nadie sabía quién debía aprobar ciertos cambios. Sergio propuso crear un tablero compartido, asignar responsables y establecer prioridades semanales. También acordaron que las urgencias debían identificarse con claridad y que no todo podía considerarse urgente. Durante las primeras semanas hubo resistencia: algunos trabajadores temían perder autonomía y otros no estaban acostumbrados a compartir avances. Sin embargo, el nuevo sistema permitió detectar retrasos antes de que se convirtieran en problemas. El equipo empezó a celebrar reuniones más cortas y a dejar por escrito las decisiones importantes. Sergio también aprendió a preguntar qué obstáculos tenía cada persona en lugar de interpretar cualquier retraso como falta de interés. La productividad mejoró, pero el cambio más valioso fue la comunicación. Los compañeros comprendieron que colaborar no significa repartir tareas de manera mecánica, sino compartir información, negociar prioridades y asumir responsabilidades. Al final del trimestre, la empresa decidió mantener el sistema y ofrecer una breve formación para las nuevas incorporaciones."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué solución se adoptó en el segundo audio?",
+      "options": [
+        "Establecer un plan, repartir tareas y revisar los avances",
+        "Cancelar toda colaboración",
+        "Dejar que una sola persona hiciera todo"
+      ],
+      "answer": "Establecer un plan, repartir tareas y revisar los avances",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En el departamento de comunicación de una pequeña empresa, el equipo empezó a recibir más trabajo del que podía completar durante la jornada habitual. Al principio, cada persona intentaba resolver sus tareas sin pedir ayuda. Como consecuencia, algunos mensajes se respondían dos veces, otros quedaban pendientes y las reuniones se alargaban sin que se tomaran decisiones. El responsable, Sergio, pensó que el problema se debía a una falta de esfuerzo, pero una compañera le propuso revisar el proceso antes de exigir más rapidez. Durante una reunión, cada miembro describió sus tareas y señaló dónde perdía tiempo. Descubrieron que varias personas utilizaban documentos diferentes para registrar la misma información y que nadie sabía quién debía aprobar ciertos cambios. Sergio propuso crear un tablero compartido, asignar responsables y establecer prioridades semanales. También acordaron que las urgencias debían identificarse con claridad y que no todo podía considerarse urgente. Durante las primeras semanas hubo resistencia: algunos trabajadores temían perder autonomía y otros no estaban acostumbrados a compartir avances. Sin embargo, el nuevo sistema permitió detectar retrasos antes de que se convirtieran en problemas. El equipo empezó a celebrar reuniones más cortas y a dejar por escrito las decisiones importantes. Sergio también aprendió a preguntar qué obstáculos tenía cada persona en lugar de interpretar cualquier retraso como falta de interés. La productividad mejoró, pero el cambio más valioso fue la comunicación. Los compañeros comprendieron que colaborar no significa repartir tareas de manera mecánica, sino compartir información, negociar prioridades y asumir responsabilidades. Al final del trimestre, la empresa decidió mantener el sistema y ofrecer una breve formación para las nuevas incorporaciones."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–130 palabras sobre una experiencia relacionada con empleo. Explica el problema, las opciones que consideraste y la decisión final. Usa conectores como sin embargo, por eso y aunque."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos: describe una situación relacionada con empleo, explica qué harías y justifica tu opinión con al menos dos razones."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": "Pilot content only; not a complete 60-lesson package.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Run in an isolated test course after renderer and validator checks.\nAmpliación de revisión: se añadieron dos diálogos bilingües adicionales, dos audios TTS con comprensión auditiva y dos tareas de producción escrita/oral. El contenido queda en la rama de preview; requiere QA del renderizado y del audio."
+}

@@ -1,0 +1,352 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 16,
+  "title": "Planes y proyectos",
+  "format": "mova-universal-v1",
+  "purpose": "Negociar planes futuros, prever dificultades y acordar un plan realista.",
+  "goals": [
+    "Hablar de planes con futuro simple e ir a + infinitivo.",
+    "Expresar condiciones temporales con cuando, en cuanto y hasta que.",
+    "Negociar cambios y compromisos usando vosotros."
+  ],
+  "grammar": "El futuro simple presenta previsiones, promesas o decisiones: El año que viene viajaremos. Ir a + infinitivo suele expresar intención o plan cercano: Vamos a reservar esta tarde. Para acciones futuras después de cuando, en cuanto, hasta que o en cuanto, se usa normalmente presente de subjuntivo: Cuando tengamos los billetes, os avisaremos; no *cuando tendremos*. En una propuesta, podéis combinar futuro y condiciones: Organizaremos la ruta cuando sepamos cuántos vendréis.",
+  "vocabulary": [
+    [
+      "presupuesto",
+      "бюджет"
+    ],
+    [
+      "plazo",
+      "срок"
+    ],
+    [
+      "reservar con antelación",
+      "бронировать заранее"
+    ],
+    [
+      "disponibilidad",
+      "наличие, доступность"
+    ],
+    [
+      "imprevisto",
+      "непредвиденное обстоятельство"
+    ],
+    [
+      "repartirse las tareas",
+      "распределить обязанности"
+    ],
+    [
+      "confirmar asistencia",
+      "подтвердить участие"
+    ],
+    [
+      "hacer una estimación",
+      "сделать оценку"
+    ],
+    [
+      "posponer",
+      "перенести"
+    ],
+    [
+      "tener en cuenta",
+      "учитывать"
+    ],
+    [
+      "quedar pendiente",
+      "оставаться нерешённым"
+    ],
+    [
+      "llegar a un acuerdo",
+      "достичь соглашения"
+    ]
+  ],
+  "reading": "Un grupo de amigos está organizando una escapada a Asturias para septiembre. De momento no reservarán el alojamiento porque todavía no saben cuántos irán. En cuanto todos confirmen su asistencia, compararán precios y elegirán una casa rural. Marta preparará una ruta, mientras que Sergio calculará el presupuesto. Si el tiempo empeora, cambiarán la excursión por una visita a un museo. Han acordado que nadie pagará nada hasta que todos revisen las condiciones.",
+  "dialogues": [
+    [
+      [
+        "¿Cuándo vais a reservar la casa?",
+        "Когда вы собираетесь бронировать дом?"
+      ],
+      [
+        "En cuanto sepamos cuántos somos, compararemos las opciones.",
+        "Как только узнаем, сколько нас будет, сравним варианты."
+      ],
+      [
+        "Yo puedo preparar la ruta, pero necesitaré ayuda con el presupuesto.",
+        "Я могу подготовить маршрут, но мне понадобится помощь с бюджетом."
+      ],
+      [
+        "Perfecto. Os enviaremos el plan cuando esté todo confirmado.",
+        "Отлично. Мы пришлём вам план, когда всё будет подтверждено."
+      ]
+    ],
+    [
+      [
+        "¿Qué te gustaría conseguir este año?",
+        "Чего ты хотел(а) бы добиться в этом году?"
+      ],
+      [
+        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
+        "Хочу продвинуть личный проект и лучше его организовать."
+      ],
+      [
+        "¿Ya has pensado cómo empezar?",
+        "Ты уже думал(а), с чего начать?"
+      ],
+      [
+        "Sí, voy a dividirlo en etapas y revisar los plazos.",
+        "Да, разделю его на этапы и буду проверять сроки."
+      ],
+      [
+        "¿Y si surge un imprevisto?",
+        "А если возникнет непредвиденная ситуация?"
+      ],
+      [
+        "Tendré una alternativa y ajustaré el plan.",
+        "У меня будет запасной вариант, и я скорректирую план."
+      ]
+    ],
+    [
+      [
+        "¿Crees que cambiará la situación el próximo año?",
+        "Думаешь, ситуация изменится в следующем году?"
+      ],
+      [
+        "Es posible, aunque todavía faltan datos.",
+        "Возможно, хотя пока не хватает данных."
+      ],
+      [
+        "¿Qué podría ocurrir?",
+        "Что может произойти?"
+      ],
+      [
+        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
+        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+      ],
+      [
+        "Entonces no podemos darlo por seguro.",
+        "Значит, нельзя считать это гарантированным."
+      ],
+      [
+        "Exacto; conviene prepararse para más de un escenario.",
+        "Именно, стоит подготовиться к нескольким сценариям."
+      ]
+    ],
+    [
+      [
+        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
+        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+      ],
+      [
+        "Reservaría más tiempo para aprender y descansar.",
+        "Я бы выделил(а) больше времени на учёбу и отдых."
+      ],
+      [
+        "¿Y qué pasaría con tus obligaciones?",
+        "А что было бы с твоими обязанностями?"
+      ],
+      [
+        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
+        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+      ],
+      [
+        "¿Lo probarías aunque no fuera fácil?",
+        "Ты бы попробовал(а), даже если это непросто?"
+      ],
+      [
+        "Sí, empezaría con un cambio pequeño.",
+        "Да, начал(а) бы с небольшого изменения."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Organiza con NIKA un viaje de fin de semana. Negocia fechas, presupuesto, transporte y reparto de tareas. Introduce un imprevisto y acuerda una alternativa. Usa futuro y subordinadas temporales.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "En",
+        "cuanto",
+        "confirméis",
+        "la",
+        "fecha",
+        "reservaremos"
+      ],
+      "answer": "En cuanto confirméis la fecha reservaremos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En cuanto confirméis la fecha, reservaremos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Os",
+        "avisaremos",
+        "cuando",
+        "tengamos",
+        "los",
+        "detalles"
+      ],
+      "answer": "Os avisaremos cuando tengamos los detalles",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Os avisaremos cuando tengamos los detalles."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Cuando todos ___, compraremos los billetes.",
+      "options": [
+        "confirmen",
+        "confirmarán",
+        "confirmaban"
+      ],
+      "answer": "confirmen"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Mañana ___ el presupuesto con el resto del grupo.",
+      "options": [
+        "revisaremos",
+        "revisamos ayer",
+        "revisábamos"
+      ],
+      "answer": "revisaremos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresa mejor un plan ya decidido para esta tarde?",
+      "options": [
+        "Vamos a llamar al alojamiento.",
+        "Llamaríamos al alojamiento ayer.",
+        "Habremos llamado cada día."
+      ],
+      "answer": "Vamos a llamar al alojamiento."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué harán si llueve durante la excursión?",
+      "options": [
+        "Cambiarán la ruta por una visita al museo.",
+        "Cancelaron el viaje la semana pasada.",
+        "No saben todavía dónde viven."
+      ],
+      "answer": "Cambiarán la ruta por una visita al museo."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe en el chat del grupo un plan de 90–110 palabras. Incluye fechas, presupuesto, reparto de tareas y dos condiciones con cuando/en cuanto/hasta que.",
+      "answer": "Respuesta libre: valorar claridad, futuro y subjuntivo temporal."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Negocia con NIKA un plan para un evento de grupo. Defiende una propuesta, responde a una objeción y cierra un acuerdo. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar negociación, cortesía y precisión."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: No compraremos nada hasta que todos ___ las condiciones.",
+      "options": [
+        "revisen",
+        "revisarán",
+        "revisaban"
+      ],
+      "answer": "revisen"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué ayudó a tomar una decisión?",
+      "options": [
+        "Analizar las opciones y establecer prioridades",
+        "Actuar sin revisar la información",
+        "Ignorar las necesidades del grupo"
+      ],
+      "answer": "Analizar las opciones y establecer prioridades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Irene decidió poner en marcha un proyecto de talleres de idiomas, tenía muchas ideas, pero todavía no sabía por dónde empezar. Al principio quería organizar clases presenciales, sesiones de conversación y actividades culturales al mismo tiempo. Después de hablar con varias personas, comprendió que intentar hacerlo todo desde el primer día podía complicar el trabajo. Preparó un documento con el objetivo principal, el público al que quería dirigirse y los recursos que necesitaba. También calculó cuánto costaría alquilar una sala, preparar materiales y promocionar las primeras sesiones. Como el presupuesto era limitado, decidió comenzar con un grupo pequeño y utilizar herramientas digitales para coordinar las inscripciones. Dividió el proyecto en cuatro etapas: investigar las necesidades de los alumnos, diseñar un programa inicial, probarlo durante un mes y evaluar los resultados. Para cada etapa estableció una fecha aproximada y una persona responsable. Sin embargo, no quiso convertir el calendario en una obligación imposible de cumplir. Incluyó tiempo adicional para resolver problemas técnicos y cambiar actividades si los participantes lo necesitaban. Durante la preparación, una colaboradora propuso añadir un taller de pronunciación. Irene consideró que era una buena idea, pero explicó que primero debían comprobar si podían mantener la calidad del programa básico. Acordaron recoger opiniones después de las primeras sesiones y decidir entonces. El proyecto empezó con menos actividades de las que Irene había imaginado, pero funcionó de manera estable. Al revisar los resultados, descubrió que los participantes valoraban especialmente la práctica oral y la posibilidad de elegir entre hablar y escribir. Irene entendió que planificar no significa prever cada detalle, sino establecer prioridades, escuchar a las personas implicadas y estar preparada para adaptar el camino sin perder de vista el objetivo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud se considera importante en el primer audio?",
+      "options": [
+        "Adaptar el plan según las circunstancias",
+        "Mantener cualquier plan aunque no funcione",
+        "Evitar escuchar otras opiniones"
+      ],
+      "answer": "Adaptar el plan según las circunstancias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Irene decidió poner en marcha un proyecto de talleres de idiomas, tenía muchas ideas, pero todavía no sabía por dónde empezar. Al principio quería organizar clases presenciales, sesiones de conversación y actividades culturales al mismo tiempo. Después de hablar con varias personas, comprendió que intentar hacerlo todo desde el primer día podía complicar el trabajo. Preparó un documento con el objetivo principal, el público al que quería dirigirse y los recursos que necesitaba. También calculó cuánto costaría alquilar una sala, preparar materiales y promocionar las primeras sesiones. Como el presupuesto era limitado, decidió comenzar con un grupo pequeño y utilizar herramientas digitales para coordinar las inscripciones. Dividió el proyecto en cuatro etapas: investigar las necesidades de los alumnos, diseñar un programa inicial, probarlo durante un mes y evaluar los resultados. Para cada etapa estableció una fecha aproximada y una persona responsable. Sin embargo, no quiso convertir el calendario en una obligación imposible de cumplir. Incluyó tiempo adicional para resolver problemas técnicos y cambiar actividades si los participantes lo necesitaban. Durante la preparación, una colaboradora propuso añadir un taller de pronunciación. Irene consideró que era una buena idea, pero explicó que primero debían comprobar si podían mantener la calidad del programa básico. Acordaron recoger opiniones después de las primeras sesiones y decidir entonces. El proyecto empezó con menos actividades de las que Irene había imaginado, pero funcionó de manera estable. Al revisar los resultados, descubrió que los participantes valoraban especialmente la práctica oral y la posibilidad de elegir entre hablar y escribir. Irene entendió que planificar no significa prever cada detalle, sino establecer prioridades, escuchar a las personas implicadas y estar preparada para adaptar el camino sin perder de vista el objetivo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué dificultad se describe?",
+      "options": [
+        "La necesidad de organizarse y revisar distintas posibilidades",
+        "La falta absoluta de objetivos",
+        "La ausencia de cualquier alternativa"
+      ],
+      "answer": "La necesidad de organizarse y revisar distintas posibilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El equipo de una pequeña editorial llevaba varios meses preparando una plataforma para publicar materiales educativos. La fecha de lanzamiento se acercaba y todos querían terminar cuanto antes. Sin embargo, durante las pruebas aparecieron errores que afectaban al registro de usuarios y al acceso desde algunos teléfonos. El responsable del proyecto, Marcos, tuvo que decidir si mantenían la fecha o anunciaban un retraso. Primero pidió al equipo técnico que explicara qué fallaba y cuánto tiempo necesitaba para corregirlo. Después consultó a quienes preparaban los contenidos y comprobó qué tareas podían continuar sin depender de la plataforma. En lugar de cancelar todo el trabajo, propuso publicar una versión limitada para un grupo de prueba y posponer algunas funciones secundarias. La decisión no gustó a todo el mundo. El departamento de comunicación temía que el cambio pareciera un fracaso, mientras que los programadores consideraban arriesgado abrir el servicio sin suficientes comprobaciones. Marcos organizó una reunión y pidió que cada persona presentara argumentos concretos. Finalmente acordaron explicar con transparencia qué incluía la primera versión y qué mejoras llegarían más adelante. También establecieron un canal para informar de errores y una fecha para revisar los comentarios. El lanzamiento reducido permitió detectar problemas antes de llegar a más usuarios. Algunas funciones se incorporaron después de lo previsto, pero el equipo evitó una interrupción mayor. Marcos concluyó que un proyecto no siempre avanza en línea recta. A veces es necesario cambiar el alcance, negociar prioridades y comunicar las decisiones con claridad. Para él, el éxito no consistía en cumplir una fecha a cualquier precio, sino en ofrecer un resultado útil y sostenible."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión presenta el segundo audio?",
+      "options": [
+        "Los cambios realistas requieren revisar los resultados",
+        "Una única solución sirve para todo el mundo",
+        "No hace falta ajustar las decisiones"
+      ],
+      "answer": "Los cambios realistas requieren revisar los resultados",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El equipo de una pequeña editorial llevaba varios meses preparando una plataforma para publicar materiales educativos. La fecha de lanzamiento se acercaba y todos querían terminar cuanto antes. Sin embargo, durante las pruebas aparecieron errores que afectaban al registro de usuarios y al acceso desde algunos teléfonos. El responsable del proyecto, Marcos, tuvo que decidir si mantenían la fecha o anunciaban un retraso. Primero pidió al equipo técnico que explicara qué fallaba y cuánto tiempo necesitaba para corregirlo. Después consultó a quienes preparaban los contenidos y comprobó qué tareas podían continuar sin depender de la plataforma. En lugar de cancelar todo el trabajo, propuso publicar una versión limitada para un grupo de prueba y posponer algunas funciones secundarias. La decisión no gustó a todo el mundo. El departamento de comunicación temía que el cambio pareciera un fracaso, mientras que los programadores consideraban arriesgado abrir el servicio sin suficientes comprobaciones. Marcos organizó una reunión y pidió que cada persona presentara argumentos concretos. Finalmente acordaron explicar con transparencia qué incluía la primera versión y qué mejoras llegarían más adelante. También establecieron un canal para informar de errores y una fecha para revisar los comentarios. El lanzamiento reducido permitió detectar problemas antes de llegar a más usuarios. Algunas funciones se incorporaron después de lo previsto, pero el equipo evitó una interrupción mayor. Marcos concluyó que un proyecto no siempre avanza en línea recta. A veces es necesario cambiar el alcance, negociar prioridades y comunicar las decisiones con claridad. Para él, el éxito no consistía en cumplir una fecha a cualquier precio, sino en ofrecer un resultado útil y sostenible."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre planes y proyectos. Presenta una situación, compara dos opciones y explica tu decisión o recomendación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre planes y proyectos. Explica tu opinión, incluye una hipótesis o recomendación y justifica tu respuesta."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": "Pilot content only; not approved for production import.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Validate in an isolated test course and test browser rendering, audio, scoring and persistence.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
+}

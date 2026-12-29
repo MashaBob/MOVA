@@ -1,0 +1,196 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 49,
+  "title": "Arte",
+  "format": "mova-universal-v1",
+  "purpose": "Expresar valoraciones sobre obras y exposiciones.",
+  "goals": [
+    "Expresar valoraciones sobre obras y exposiciones.",
+    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
+    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Me parece + adjetivo + que + subjuntivo para valorar una acción: Me parece estupendo que el museo ofrezca visitas gratuitas. Con hechos constatados puede aparecer indicativo.",
+  "vocabulary": [
+    [
+      "exposición",
+      "выставка"
+    ],
+    [
+      "lienzo",
+      "холст"
+    ],
+    [
+      "obra",
+      "произведение"
+    ],
+    [
+      "escultura",
+      "скульптура"
+    ],
+    [
+      "apreciar",
+      "ценить"
+    ],
+    [
+      "grabado",
+      "гравюра"
+    ],
+    [
+      "colección",
+      "коллекция"
+    ],
+    [
+      "corriente",
+      "направление"
+    ],
+    [
+      "patrimonio",
+      "наследие"
+    ],
+    [
+      "contemplar",
+      "созерцать"
+    ]
+  ],
+  "reading": "El museo ha inaugurado una exposición dedicada a artistas jóvenes. La colección reúne pintura, escultura y grabado. A muchos visitantes les parece interesante que se expliquen las técnicas utilizadas. Además, los domingos se organizan visitas gratuitas para acercar el patrimonio a un público más amplio.",
+  "dialogues": [
+    [
+      [
+        "¿Qué tipo de arte te interesa?",
+        null
+      ],
+      [
+        "Me gusta la fotografía, aunque también disfruto contemplando esculturas.",
+        null
+      ],
+      [
+        "¿Qué te parece que los museos sean gratuitos algunos días?",
+        null
+      ],
+      [
+        "Me parece estupendo que ofrezcan esa posibilidad.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Arte». Explica tus ideas, utiliza el vocabulario del tema y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback sobre coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y utiliza vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Qué",
+        "tipo",
+        "de",
+        "arte",
+        "te",
+        "interesa"
+      ],
+      "answer": "Qué tipo de arte te interesa",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué tipo de arte te interesa?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Me",
+        "gusta",
+        "la",
+        "fotografía",
+        "aunque",
+        "también",
+        "disfruto",
+        "contemplando",
+        "esculturas"
+      ],
+      "answer": "Me gusta la fotografía aunque también disfruto contemplando esculturas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me gusta la fotografía, aunque también disfruto contemplando esculturas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué opción refleja la estructura de «Expresar valoraciones sobre obras y exposiciones»?",
+      "options": [
+        "Me parece + adjetivo + que + subjuntivo para valorar una acción: Me parece estupendo que el museo ofrezca visitas gratuitas. Con hechos constatados puede aparecer indicativo.",
+        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
+        "Evitar conectores y marcadores discursivos"
+      ],
+      "answer": "Me parece + adjetivo + que + subjuntivo para valorar una acción: Me parece estupendo que el museo ofrezca visitas gratuitas. Con hechos constatados puede aparecer indicativo."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "options": [
+        "El museo ha inaugurado una exposición dedicada a artistas jóvenes.",
+        "La lectura trata un asunto completamente distinto.",
+        "El texto afirma lo contrario de su idea principal."
+      ],
+      "answer": "El museo ha inaugurado una exposición dedicada a artistas jóvenes."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «exposición»?",
+      "options": [
+        "выставка",
+        "холст",
+        "произведение"
+      ],
+      "answer": "выставка"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 80–100 palabras sobre «Arte». Incluye una situación concreta, dos detalles y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Arte». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
+      "options": [
+        "Reformular la idea con otras palabras",
+        "Dejar de hablar sin explicar nada",
+        "Cambiar al tema sin relación"
+      ],
+      "answer": "Reformular la idea con otras palabras"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
+      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}

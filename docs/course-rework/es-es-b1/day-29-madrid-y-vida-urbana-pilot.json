@@ -1,0 +1,352 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 29,
+  "title": "Madrid y la vida urbana",
+  "format": "mova-universal-v1",
+  "purpose": "Organizar una visita urbana, resolver desplazamientos y combinar tiempos, deseos y recomendaciones.",
+  "goals": [
+    "Organizar una visita urbana, resolver desplazamientos y combinar tiempos, deseos y recomendaciones.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Repasa tiempos y modos en un contexto integrado: Hoy hemos visitado el museo; mañana iremos al Retiro; espero que no llueva. Para pedir indicaciones: ¿Me podría decir cómo llegar? Para instrucciones: sigue recto, girad a la izquierda (vosotros). Usa estar + participio para estados y se impersonal/pasiva refleja en avisos: Se recomienda validar el abono.",
+  "vocabulary": [
+    [
+      "abono transporte",
+      "проездной"
+    ],
+    [
+      "transbordo",
+      "пересадка"
+    ],
+    [
+      "andén",
+      "платформа"
+    ],
+    [
+      "Cercanías",
+      "пригородные электрички"
+    ],
+    [
+      "acera",
+      "тротуар"
+    ],
+    [
+      "peatonal",
+      "пешеходный"
+    ],
+    [
+      "desplazarse",
+      "передвигаться"
+    ],
+    [
+      "hacer transbordo",
+      "пересаживаться"
+    ],
+    [
+      "aforo",
+      "вместимость"
+    ],
+    [
+      "taquilla",
+      "касса"
+    ],
+    [
+      "estar bien comunicado",
+      "иметь хорошее транспортное сообщение"
+    ],
+    [
+      "perderse",
+      "заблудиться"
+    ]
+  ],
+  "reading": "Unos amigos pasan un fin de semana en Madrid. El sábado han visitado el Museo del Prado y han paseado por el Barrio de las Letras. Para el domingo quieren ir al Retiro, pero anuncian lluvia a primera hora. Una amiga propone cambiar el orden y visitar primero un mercado cubierto. Antes de salir, comprueban qué abono les conviene y cuánto tardarán en hacer transbordo. También preguntan cómo llegar andando a la estación.",
+  "dialogues": [
+    [
+      [
+        "¿Sabéis qué línea tenemos que coger?",
+        "Вы знаете, на какую линию нам нужно сесть?"
+      ],
+      [
+        "Coged la línea 2 y bajad en Retiro.",
+        "Садитесь на линию 2 и выходите на Retiro."
+      ],
+      [
+        "¿Y si llueve por la mañana?",
+        "А если утром будет дождь?"
+      ],
+      [
+        "Podemos cambiar el orden, siempre que el mercado esté abierto.",
+        "Можем поменять порядок, если рынок будет открыт."
+      ]
+    ],
+    [
+      [
+        "¿Qué zona de Madrid te apetece conocer?",
+        "Какой район Мадрида тебе хочется посмотреть?"
+      ],
+      [
+        "Me gustaría pasear por Lavapiés y luego ir al centro.",
+        "Мне хотелось бы погулять по Лавапьес, а потом пойти в центр."
+      ],
+      [
+        "Podemos ir en metro, aunque quizá sea más agradable caminar.",
+        "Можем поехать на метро, хотя, возможно, приятнее пройтись пешком."
+      ],
+      [
+        "Depende del tiempo y de cuánto tardemos.",
+        "Зависит от погоды и от того, сколько времени займёт дорога."
+      ],
+      [
+        "He visto una exposición cerca de Atocha.",
+        "Я видел(а) выставку недалеко от Аточи."
+      ],
+      [
+        "Entonces organicemos la ruta alrededor de esa visita.",
+        "Тогда построим маршрут вокруг этого посещения."
+      ]
+    ],
+    [
+      [
+        "¿Has encontrado piso cerca del trabajo?",
+        "Ты нашёл(ла) квартиру недалеко от работы?"
+      ],
+      [
+        "He visto uno bien comunicado, pero es bastante pequeño.",
+        "Я видел(а) одну хорошо расположенную, но она довольно маленькая."
+      ],
+      [
+        "¿Incluye los gastos en el alquiler?",
+        "Коммунальные расходы включены в аренду?"
+      ],
+      [
+        "No lo especifica; tengo que preguntarlo.",
+        "Не указано; нужно спросить."
+      ],
+      [
+        "Comprueba también el transporte por la noche.",
+        "Проверь также транспорт ночью."
+      ],
+      [
+        "Sí, quiero comparar todos los detalles antes de decidir.",
+        "Да, хочу сравнить все детали перед решением."
+      ]
+    ],
+    [
+      [
+        "¿Qué es lo que más te gusta de vivir en la ciudad?",
+        "Что тебе больше всего нравится в городской жизни?"
+      ],
+      [
+        "La variedad de actividades y la facilidad para encontrar servicios.",
+        "Разнообразие занятий и доступность услуг."
+      ],
+      [
+        "¿Y qué cambiarías?",
+        "А что бы ты изменил(а)?"
+      ],
+      [
+        "Mejoraría los espacios verdes y reduciría el ruido.",
+        "Я бы улучшил(а) зелёные зоны и уменьшил(а) шум."
+      ],
+      [
+        "Podríamos participar en la reunión del barrio.",
+        "Мы могли бы поучаствовать в собрании района."
+      ],
+      [
+        "Buena idea; las propuestas concretas pueden ayudar.",
+        "Хорошая идея; конкретные предложения могут помочь."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Planifica un día en Madrid con NIKA. Decide qué visitar, calcula trayectos, pide indicaciones y cambia el plan por un imprevisto. Usa vosotros para dar instrucciones a un grupo.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Sabéis",
+        "qué",
+        "línea",
+        "tenemos",
+        "que",
+        "coger"
+      ],
+      "answer": "Sabéis qué línea tenemos que coger",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Sabéis qué línea tenemos que coger?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Y",
+        "si",
+        "llueve",
+        "por",
+        "la",
+        "mañana"
+      ],
+      "answer": "Y si llueve por la mañana",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Y si llueve por la mañana?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Planifica un día en Madrid con NIKA. Decide qué visitar, calcula trayectos, pide indicaciones y cambia el plan por un imprevisto. Usa vosotros para dar instrucciones a un grupo. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué permite conocer mejor una ciudad?",
+      "options": [
+        "Combinar transporte, paseos y participación local",
+        "Visitar únicamente los monumentos famosos",
+        "Evitar hablar con los vecinos"
+      ],
+      "answer": "Combinar transporte, paseos y participación local",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Madrid es una ciudad con barrios muy diferentes y cada uno ofrece una experiencia particular. En algunas zonas predominan las calles comerciales y los edificios históricos; en otras hay mercados, pequeños talleres, espacios culturales y parques. Para conocer la ciudad, no basta con visitar los lugares más famosos. También resulta interesante observar cómo se mueve la gente, dónde se reúne y qué servicios utiliza en su vida diaria. El transporte público permite desplazarse con relativa facilidad, aunque en horas punta algunas líneas pueden estar bastante llenas. Antes de salir, conviene comprobar las conexiones y calcular un margen de tiempo, sobre todo si hay que cambiar de línea. Caminar es una buena alternativa para distancias cortas, porque permite descubrir plazas y calles que no aparecen en los itinerarios turísticos habituales. La vida urbana, sin embargo, presenta dificultades. El precio de la vivienda puede obligar a muchas personas a vivir lejos de su lugar de trabajo. El ruido, la contaminación y la falta de zonas verdes también influyen en la calidad de vida. Por eso, algunos vecinos participan en asociaciones y reuniones para proponer mejoras. Pueden solicitar más árboles, aceras accesibles, carriles para bicicletas o actividades culturales. Estas iniciativas no siempre producen resultados inmediatos, pero ayudan a crear relaciones entre quienes comparten un barrio. Para una persona recién llegada, aprender a utilizar los servicios locales y conocer las normas de convivencia facilita la adaptación. Saludar a los vecinos, respetar los espacios comunes y preguntar cuando hay dudas son gestos sencillos. Una ciudad no se conoce únicamente por sus monumentos: también se entiende a través de las personas que la habitan y de los problemas que intentan resolver juntas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué ayudó a Clara a adaptarse al barrio?",
+      "options": [
+        "Conocer los servicios y participar en actividades del barrio",
+        "Elegir una vivienda solo por su tamaño",
+        "Usar siempre el mismo transporte"
+      ],
+      "answer": "Conocer los servicios y participar en actividades del barrio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Madrid es una ciudad con barrios muy diferentes y cada uno ofrece una experiencia particular. En algunas zonas predominan las calles comerciales y los edificios históricos; en otras hay mercados, pequeños talleres, espacios culturales y parques. Para conocer la ciudad, no basta con visitar los lugares más famosos. También resulta interesante observar cómo se mueve la gente, dónde se reúne y qué servicios utiliza en su vida diaria. El transporte público permite desplazarse con relativa facilidad, aunque en horas punta algunas líneas pueden estar bastante llenas. Antes de salir, conviene comprobar las conexiones y calcular un margen de tiempo, sobre todo si hay que cambiar de línea. Caminar es una buena alternativa para distancias cortas, porque permite descubrir plazas y calles que no aparecen en los itinerarios turísticos habituales. La vida urbana, sin embargo, presenta dificultades. El precio de la vivienda puede obligar a muchas personas a vivir lejos de su lugar de trabajo. El ruido, la contaminación y la falta de zonas verdes también influyen en la calidad de vida. Por eso, algunos vecinos participan en asociaciones y reuniones para proponer mejoras. Pueden solicitar más árboles, aceras accesibles, carriles para bicicletas o actividades culturales. Estas iniciativas no siempre producen resultados inmediatos, pero ayudan a crear relaciones entre quienes comparten un barrio. Para una persona recién llegada, aprender a utilizar los servicios locales y conocer las normas de convivencia facilita la adaptación. Saludar a los vecinos, respetar los espacios comunes y preguntar cuando hay dudas son gestos sencillos. Una ciudad no se conoce únicamente por sus monumentos: también se entiende a través de las personas que la habitan y de los problemas que intentan resolver juntas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué debe aclarar un grupo antes de empezar?",
+      "options": [
+        "Aclarar el objetivo y comprobar los acuerdos",
+        "Empezar sin repartir responsabilidades",
+        "Evitar resumir las instrucciones"
+      ],
+      "answer": "Aclarar el objetivo y comprobar los acuerdos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Clara se mudó a Madrid por motivos de trabajo y al principio le costó adaptarse al ritmo de la ciudad. Había encontrado un apartamento pequeño, pero estaba bien comunicado con la oficina. Durante las primeras semanas utilizaba el metro para casi todos los desplazamientos y apenas conocía las calles cercanas a su casa. Un sábado decidió salir sin un plan demasiado estricto. Primero fue al mercado del barrio, donde habló con varios comerciantes y descubrió productos que no conocía. Después caminó hasta una biblioteca pública y se apuntó a una actividad cultural gratuita. Allí conoció a dos personas que vivían en la misma zona. Le recomendaron un parque tranquilo y le explicaron qué autobús podía tomar para volver cuando el metro estuviera cerrado. Poco a poco, Clara empezó a sentirse menos visitante y más parte del barrio. También observó algunos problemas: las aceras estaban ocupadas por motos en determinadas calles y faltaban bancos para las personas mayores. En una reunión vecinal escuchó propuestas para mejorar la accesibilidad y decidió apoyar una petición. No esperaba que todo cambiara de inmediato, pero le pareció importante participar. Con el tiempo, comprendió que la calidad de vida no depende solamente de la distancia entre la casa y el trabajo. Influyen también los espacios públicos, la posibilidad de conocer gente, el acceso a la cultura y la sensación de seguridad. Clara sigue utilizando el transporte público, pero ahora combina los trayectos con paseos a pie. Ha aprendido que explorar una ciudad requiere curiosidad y paciencia. Conocer los servicios, preguntar a los vecinos y participar en actividades locales puede transformar una mudanza difícil en una oportunidad para construir una nueva rutina."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué permitió resolver el problema del centro cultural?",
+      "options": [
+        "Comparar alternativas y comunicar los cambios con claridad",
+        "Buscar culpables antes de conocer los hechos",
+        "Ocultar los cambios a los participantes"
+      ],
+      "answer": "Comparar alternativas y comunicar los cambios con claridad",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Clara se mudó a Madrid por motivos de trabajo y al principio le costó adaptarse al ritmo de la ciudad. Había encontrado un apartamento pequeño, pero estaba bien comunicado con la oficina. Durante las primeras semanas utilizaba el metro para casi todos los desplazamientos y apenas conocía las calles cercanas a su casa. Un sábado decidió salir sin un plan demasiado estricto. Primero fue al mercado del barrio, donde habló con varios comerciantes y descubrió productos que no conocía. Después caminó hasta una biblioteca pública y se apuntó a una actividad cultural gratuita. Allí conoció a dos personas que vivían en la misma zona. Le recomendaron un parque tranquilo y le explicaron qué autobús podía tomar para volver cuando el metro estuviera cerrado. Poco a poco, Clara empezó a sentirse menos visitante y más parte del barrio. También observó algunos problemas: las aceras estaban ocupadas por motos en determinadas calles y faltaban bancos para las personas mayores. En una reunión vecinal escuchó propuestas para mejorar la accesibilidad y decidió apoyar una petición. No esperaba que todo cambiara de inmediato, pero le pareció importante participar. Con el tiempo, comprendió que la calidad de vida no depende solamente de la distancia entre la casa y el trabajo. Influyen también los espacios públicos, la posibilidad de conocer gente, el acceso a la cultura y la sensación de seguridad. Clara sigue utilizando el transporte público, pero ahora combina los trayectos con paseos a pie. Ha aprendido que explorar una ciudad requiere curiosidad y paciencia. Conocer los servicios, preguntar a los vecinos y participar en actividades locales puede transformar una mudanza difícil en una oportunidad para construir una nueva rutina."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre Madrid y la vida urbana. Explica una situación, presenta tu opinión y propone una solución o unos pasos concretos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre Madrid y la vida urbana. Describe una experiencia o situación posible, justifica tu opinión y responde a una pregunta que podría hacerte otra persona."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

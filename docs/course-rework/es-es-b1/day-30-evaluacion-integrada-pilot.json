@@ -1,0 +1,351 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 30,
+  "title": "Evaluación integrada: comunicar y resolver",
+  "format": "mova-universal-v1",
+  "purpose": "Integrar tiempos pasados, futuro, condicional, subjuntivo, pronombres y estrategias comunicativas en una tarea final.",
+  "goals": [
+    "Integrar tiempos pasados, futuro, condicional, subjuntivo, pronombres y estrategias comunicativas en una tarea final.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "No hay una única estructura objetivo: elige el tiempo y modo según la intención. Relata hechos terminados (indefinido), experiencias conectadas con el presente (perfecto), contexto (imperfecto) y anterioridad (pluscuamperfecto). Formula planes con futuro, hipótesis con condicional, deseos/dudas/valoraciones con subjuntivo. Integra pronombres de objeto y fórmulas de cortesía. Prioriza claridad y coherencia sobre la acumulación artificial de formas.",
+  "vocabulary": [
+    [
+      "resumir",
+      "резюмировать"
+    ],
+    [
+      "argumentar",
+      "аргументировать"
+    ],
+    [
+      "matizar",
+      "уточнять оттенки"
+    ],
+    [
+      "reformular",
+      "переформулировать"
+    ],
+    [
+      "aclarar",
+      "прояснять"
+    ],
+    [
+      "resolver",
+      "решать"
+    ],
+    [
+      "negociar",
+      "вести переговоры"
+    ],
+    [
+      "justificar",
+      "обосновывать"
+    ],
+    [
+      "proponer",
+      "предлагать"
+    ],
+    [
+      "valorar",
+      "оценивать"
+    ],
+    [
+      "coherencia",
+      "связность"
+    ],
+    [
+      "autocorregirse",
+      "исправлять себя"
+    ]
+  ],
+  "reading": "El viernes pasado, un grupo de compañeros organizó una jornada cultural. Al principio todo salió según lo previsto, pero a media mañana descubrieron que la sala reservada estaba ocupada. Como ya habían invitado a varias personas, tuvieron que buscar una alternativa. Una compañera propuso trasladar las actividades al patio, siempre que no lloviera. Finalmente reorganizaron el programa, avisaron a los asistentes y consiguieron celebrar el encuentro. Hoy han compartido una valoración y han decidido qué mejorarían la próxima vez.",
+  "dialogues": [
+    [
+      [
+        "¿Qué salió mal al principio?",
+        "Что сначала пошло не так?"
+      ],
+      [
+        "La sala estaba ocupada, aunque la habíamos reservado.",
+        "Зал был занят, хотя мы его забронировали."
+      ],
+      [
+        "¿Qué habríais hecho si hubiera llovido?",
+        "Что бы вы сделали, если бы пошёл дождь?"
+      ],
+      [
+        "Habríamos trasladado la jornada a otro espacio, siempre que estuviera disponible.",
+        "Мы бы перенесли мероприятие в другое место, если бы оно было свободно."
+      ]
+    ],
+    [
+      [
+        "Tenemos que organizar la presentación del proyecto.",
+        "Нам нужно организовать презентацию проекта."
+      ],
+      [
+        "Primero deberíamos confirmar el lugar y el horario.",
+        "Сначала нам следует подтвердить место и время."
+      ],
+      [
+        "He recibido dos propuestas, pero una no incluye el equipo técnico.",
+        "Я получил(а) два предложения, но в одном нет технического оборудования."
+      ],
+      [
+        "Entonces comparemos las condiciones antes de elegir.",
+        "Тогда сравним условия, прежде чем выбирать."
+      ],
+      [
+        "También conviene preparar una alternativa por si surge un problema.",
+        "Стоит также подготовить запасной вариант на случай проблемы."
+      ],
+      [
+        "De acuerdo, repartiré las tareas y enviaré un resumen.",
+        "Хорошо, распределю задачи и отправлю краткое резюме."
+      ]
+    ],
+    [
+      [
+        "No estoy seguro de que todos hayan entendido las instrucciones.",
+        "Я не уверен(а), что все поняли инструкции."
+      ],
+      [
+        "Podemos explicarlas de otra manera y poner un ejemplo.",
+        "Можем объяснить их по-другому и привести пример."
+      ],
+      [
+        "Me preocupa que no tengamos suficiente tiempo.",
+        "Я переживаю, что у нас недостаточно времени."
+      ],
+      [
+        "Si priorizamos lo esencial, llegaremos a terminar.",
+        "Если расставим приоритеты, успеем закончить."
+      ],
+      [
+        "¿Y si alguien necesita ayuda adicional?",
+        "А если кому-то понадобится дополнительная помощь?"
+      ],
+      [
+        "Reservaremos unos minutos para resolver dudas.",
+        "Выделим несколько минут на вопросы."
+      ]
+    ],
+    [
+      [
+        "¿Cómo valorarías el resultado del trabajo?",
+        "Как бы ты оценил(а) результат работы?"
+      ],
+      [
+        "En general ha sido positivo, aunque hubo algunos errores.",
+        "В целом результат положительный, хотя были ошибки."
+      ],
+      [
+        "¿Qué podríamos mejorar la próxima vez?",
+        "Что мы могли бы улучшить в следующий раз?"
+      ],
+      [
+        "La comunicación y la comprobación de los datos.",
+        "Коммуникацию и проверку данных."
+      ],
+      [
+        "¿Y qué deberíamos mantener?",
+        "А что стоит сохранить?"
+      ],
+      [
+        "La colaboración y la flexibilidad ante los imprevistos.",
+        "Сотрудничество и гибкость в непредвиденных ситуациях."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Evaluación oral integrada: presenta una experiencia, explica un problema, propone dos soluciones, negocia una decisión y reflexiona sobre el resultado. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Qué",
+        "salió",
+        "mal",
+        "al",
+        "principio"
+      ],
+      "answer": "Qué salió mal al principio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué salió mal al principio?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Qué",
+        "habríais",
+        "hecho",
+        "si",
+        "hubiera",
+        "llovido"
+      ],
+      "answer": "Qué habríais hecho si hubiera llovido",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué habríais hecho si hubiera llovido?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Evaluación oral integrada: presenta una experiencia, explica un problema, propone dos soluciones, negocia una decisión y reflexiona sobre el resultado. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué debe aclarar el grupo antes de empezar?",
+      "options": [
+        "El objetivo, el presupuesto, el horario y las responsabilidades",
+        "Solo el nombre de cada participante",
+        "Únicamente el diseño de los carteles"
+      ],
+      "answer": "El objetivo, el presupuesto, el horario y las responsabilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una tarea de nivel intermedio no basta con conocer palabras y estructuras gramaticales. También es necesario comprender una situación, seleccionar la información importante y comunicar una respuesta adecuada. Imaginemos que un grupo debe organizar una actividad para varias personas. Antes de empezar, necesita aclarar el objetivo, el presupuesto, el horario y las responsabilidades. Si cada participante interpreta las instrucciones de una manera distinta, aparecerán errores y retrasos. Por eso conviene resumir los acuerdos y comprobar que todos los han entendido. Durante la preparación pueden surgir imprevistos: una sala deja de estar disponible, un proveedor cambia las condiciones o una persona no puede asistir. En lugar de buscar culpables inmediatamente, el grupo debe identificar qué ha ocurrido y qué alternativas existen. Una comunicación eficaz combina preguntas concretas, explicaciones claras y escucha activa. También requiere expresar desacuerdos con respeto. Decir «no estoy convencido porque falta confirmar el coste» ofrece una razón que los demás pueden valorar. En cambio, rechazar una propuesta sin explicar por qué dificulta la colaboración. Cuando se dispone de varias opciones, es útil compararlas según criterios comunes, como el precio, el tiempo, la accesibilidad y la fiabilidad. Al final, el equipo debería revisar el resultado. ¿Se alcanzó el objetivo? ¿Qué funcionó bien? ¿Qué habría que cambiar? Esta reflexión permite aprender de los errores sin olvidar los avances. En una evaluación integrada, las respuestas no tienen que ser idénticas para ser correctas. Lo importante es que estén relacionadas con la información disponible, que se expliquen con coherencia y que utilicen un registro apropiado. La precisión, la flexibilidad y la capacidad de justificar una opinión son habilidades fundamentales para comunicarse con autonomía."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué ayuda a comparar varias propuestas de manera justa?",
+      "options": [
+        "Utilizar criterios comunes como precio, tiempo y fiabilidad",
+        "Elegir la primera propuesta recibida",
+        "Decidir según la opinión de una sola persona"
+      ],
+      "answer": "Utilizar criterios comunes como precio, tiempo y fiabilidad",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una tarea de nivel intermedio no basta con conocer palabras y estructuras gramaticales. También es necesario comprender una situación, seleccionar la información importante y comunicar una respuesta adecuada. Imaginemos que un grupo debe organizar una actividad para varias personas. Antes de empezar, necesita aclarar el objetivo, el presupuesto, el horario y las responsabilidades. Si cada participante interpreta las instrucciones de una manera distinta, aparecerán errores y retrasos. Por eso conviene resumir los acuerdos y comprobar que todos los han entendido. Durante la preparación pueden surgir imprevistos: una sala deja de estar disponible, un proveedor cambia las condiciones o una persona no puede asistir. En lugar de buscar culpables inmediatamente, el grupo debe identificar qué ha ocurrido y qué alternativas existen. Una comunicación eficaz combina preguntas concretas, explicaciones claras y escucha activa. También requiere expresar desacuerdos con respeto. Decir «no estoy convencido porque falta confirmar el coste» ofrece una razón que los demás pueden valorar. En cambio, rechazar una propuesta sin explicar por qué dificulta la colaboración. Cuando se dispone de varias opciones, es útil compararlas según criterios comunes, como el precio, el tiempo, la accesibilidad y la fiabilidad. Al final, el equipo debería revisar el resultado. ¿Se alcanzó el objetivo? ¿Qué funcionó bien? ¿Qué habría que cambiar? Esta reflexión permite aprender de los errores sin olvidar los avances. En una evaluación integrada, las respuestas no tienen que ser idénticas para ser correctas. Lo importante es que estén relacionadas con la información disponible, que se expliquen con coherencia y que utilicen un registro apropiado. La precisión, la flexibilidad y la capacidad de justificar una opinión son habilidades fundamentales para comunicarse con autonomía."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Cómo respondió el equipo al problema de la sala?",
+      "options": [
+        "Buscó espacios alternativos y reorganizó las actividades",
+        "Canceló toda la jornada sin avisar",
+        "Esperó a que se solucionara la avería"
+      ],
+      "answer": "Buscó espacios alternativos y reorganizó las actividades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un centro cultural preparó una jornada abierta para presentar sus actividades. El equipo había reservado una sala grande y anunciado el programa en su página web. Dos días antes del encuentro, recibió un aviso de que el espacio no podría utilizarse por una avería. Al principio, varias personas se preocuparon porque ya se habían inscrito muchos participantes. La coordinadora pidió que nadie enviara mensajes contradictorios hasta conocer las alternativas. Una parte del equipo comprobó si había otra sala disponible en el edificio, mientras que otra contactó con los responsables de un centro cercano. También revisaron qué actividades necesitaban equipos especiales y cuáles podían realizarse en un espacio más pequeño. Finalmente encontraron una solución: trasladaron las presentaciones principales al centro vecino y mantuvieron los talleres breves en el edificio original. Enviaron a los inscritos un mensaje con el nuevo mapa, los horarios actualizados y un teléfono de contacto. Durante la jornada, una actividad empezó con retraso, pero el equipo reorganizó el orden sin cancelar ninguna sesión. Al terminar, recogieron las opiniones de los asistentes. La mayoría valoró positivamente la rapidez con la que se había comunicado el cambio, aunque algunas personas señalaron que las indicaciones de acceso podían haber sido más claras. En la reunión posterior, el equipo decidió preparar una lista de espacios alternativos y una plantilla de aviso para futuras incidencias. También acordó asignar a una persona la tarea de verificar que toda la información publicada coincidiera. La experiencia demostró que un plan puede fallar incluso cuando la preparación ha sido cuidadosa. Sin embargo, comprobar los datos, distribuir responsabilidades y explicar los cambios con claridad permite responder de manera eficaz. La evaluación final no se centró solo en el problema, sino también en las decisiones que ayudaron a resolverlo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué mejora decidió introducir el equipo para el futuro?",
+      "options": [
+        "Preparar alternativas y verificar la información publicada",
+        "Evitar recoger opiniones de los asistentes",
+        "Eliminar los datos de contacto"
+      ],
+      "answer": "Preparar alternativas y verificar la información publicada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un centro cultural preparó una jornada abierta para presentar sus actividades. El equipo había reservado una sala grande y anunciado el programa en su página web. Dos días antes del encuentro, recibió un aviso de que el espacio no podría utilizarse por una avería. Al principio, varias personas se preocuparon porque ya se habían inscrito muchos participantes. La coordinadora pidió que nadie enviara mensajes contradictorios hasta conocer las alternativas. Una parte del equipo comprobó si había otra sala disponible en el edificio, mientras que otra contactó con los responsables de un centro cercano. También revisaron qué actividades necesitaban equipos especiales y cuáles podían realizarse en un espacio más pequeño. Finalmente encontraron una solución: trasladaron las presentaciones principales al centro vecino y mantuvieron los talleres breves en el edificio original. Enviaron a los inscritos un mensaje con el nuevo mapa, los horarios actualizados y un teléfono de contacto. Durante la jornada, una actividad empezó con retraso, pero el equipo reorganizó el orden sin cancelar ninguna sesión. Al terminar, recogieron las opiniones de los asistentes. La mayoría valoró positivamente la rapidez con la que se había comunicado el cambio, aunque algunas personas señalaron que las indicaciones de acceso podían haber sido más claras. En la reunión posterior, el equipo decidió preparar una lista de espacios alternativos y una plantilla de aviso para futuras incidencias. También acordó asignar a una persona la tarea de verificar que toda la información publicada coincidiera. La experiencia demostró que un plan puede fallar incluso cuando la preparación ha sido cuidadosa. Sin embargo, comprobar los datos, distribuir responsabilidades y explicar los cambios con claridad permite responder de manera eficaz. La evaluación final no se centró solo en el problema, sino también en las decisiones que ayudaron a resolverlo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre una situación en la que un plan no salió como esperabas. Explica el problema, las decisiones tomadas y qué mejorarías."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre cómo resolverías un imprevisto en un proyecto. Justifica tus decisiones y explica cómo comunicarías los cambios."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
+  ]
+}

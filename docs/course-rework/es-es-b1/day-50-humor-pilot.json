@@ -1,0 +1,195 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 50,
+  "title": "Humor",
+  "format": "mova-universal-v1",
+  "purpose": "Comprender bromas, ironía y dobles sentidos.",
+  "goals": [
+    "Comprender bromas, ironía y dobles sentidos.",
+    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
+    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Estar de broma = bromear; tomar el pelo = engañar en broma; reírse de alguien puede sonar despectivo. El contexto y la entonación cambian el sentido.",
+  "vocabulary": [
+    [
+      "chiste",
+      "шутка"
+    ],
+    [
+      "ironía",
+      "ирония"
+    ],
+    [
+      "gracia",
+      "юмор"
+    ],
+    [
+      "tomar el pelo",
+      "разыгрывать"
+    ],
+    [
+      "estar de broma",
+      "шутить"
+    ],
+    [
+      "ocurrencia",
+      "остроумная мысль"
+    ],
+    [
+      "doble sentido",
+      "двойной смысл"
+    ],
+    [
+      "sarcasmo",
+      "сарказм"
+    ],
+    [
+      "carcajada",
+      "хохот"
+    ],
+    [
+      "reírse de",
+      "смеяться над"
+    ]
+  ],
+  "reading": "En una conversación, Pablo llegó tarde y dijo que el reloj iba demasiado rápido. Sus compañeros se echaron a reír. Después aclaró que estaba de broma y que no pretendía tomarle el pelo a nadie. No todos entendieron la ironía, porque el tono puede cambiar por completo el significado de una frase.",
+  "dialogues": [
+    [
+      [
+        "¿Te gusta el humor irónico?",
+        null
+      ],
+      [
+        "Sí, si hay confianza y nadie se siente ofendido.",
+        null
+      ],
+      [
+        "¿Alguna vez no has entendido una broma?",
+        null
+      ],
+      [
+        "Sí, sobre todo cuando hay un doble sentido o no conozco el contexto.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Humor». Explica tus ideas, utiliza el vocabulario del tema y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback sobre coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y utiliza vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Te",
+        "gusta",
+        "el",
+        "humor",
+        "irónico"
+      ],
+      "answer": "Te gusta el humor irónico",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Te gusta el humor irónico?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Sí",
+        "si",
+        "hay",
+        "confianza",
+        "y",
+        "nadie",
+        "se",
+        "siente",
+        "ofendido"
+      ],
+      "answer": "Sí si hay confianza y nadie se siente ofendido",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Sí, si hay confianza y nadie se siente ofendido."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué opción refleja la estructura de «Comprender bromas, ironía y dobles sentidos»?",
+      "options": [
+        "Estar de broma = bromear; tomar el pelo = engañar en broma; reírse de alguien puede sonar despectivo. El contexto y la entonación cambian el sentido.",
+        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
+        "Evitar conectores y marcadores discursivos"
+      ],
+      "answer": "Estar de broma = bromear; tomar el pelo = engañar en broma; reírse de alguien puede sonar despectivo. El contexto y la entonación cambian el sentido."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "options": [
+        "En una conversación, Pablo llegó tarde y dijo que el reloj iba demasiado rápido.",
+        "La lectura trata un asunto completamente distinto.",
+        "El texto afirma lo contrario de su idea principal."
+      ],
+      "answer": "En una conversación, Pablo llegó tarde y dijo que el reloj iba demasiado rápido."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «chiste»?",
+      "options": [
+        "шутка",
+        "ирония",
+        "юмор"
+      ],
+      "answer": "шутка"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 80–100 palabras sobre «Humor». Incluye una situación concreta, dos detalles y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Humor». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
+      "options": [
+        "Reformular la idea con otras palabras",
+        "Dejar de hablar sin explicar nada",
+        "Cambiar al tema sin relación"
+      ],
+      "answer": "Reformular la idea con otras palabras"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
+      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}

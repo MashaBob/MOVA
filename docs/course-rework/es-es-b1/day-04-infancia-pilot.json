@@ -1,0 +1,417 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 4,
+  "title": "Infancia",
+  "format": "mova-universal-v1",
+  "purpose": "Narrar recuerdos de infancia, describir costumbres pasadas y distinguir el contexto de los acontecimientos.",
+  "goals": [
+    "Describir cómo era la vida durante la infancia.",
+    "Usar el imperfecto para hábitos y descripciones pasadas.",
+    "Narrar una anécdota breve con detalles y reacciones."
+  ],
+  "grammar": "El imperfecto presenta el contexto, las descripciones y los hábitos: jugaba, tenía, iba, era. Contrasta con el indefinido para acciones puntuales que hacen avanzar la historia: Mientras jugaba en el huerto, encontré una caja. Conectores: de pequeño/a, cada verano, solía, un día, de repente.",
+  "vocabulary": [
+    [
+      "infancia",
+      "детство"
+    ],
+    [
+      "huerto",
+      "огород"
+    ],
+    [
+      "veranear",
+      "проводить лето"
+    ],
+    [
+      "recuerdo",
+      "воспоминание"
+    ],
+    [
+      "travesura",
+      "шалость"
+    ],
+    [
+      "criarse",
+      "расти, воспитываться"
+    ],
+    [
+      "vecindario",
+      "соседство, район"
+    ],
+    [
+      "añorar",
+      "скучать по"
+    ],
+    [
+      "escondite",
+      "прятки"
+    ],
+    [
+      "columpio",
+      "качели"
+    ],
+    [
+      "merendar",
+      "полдничать"
+    ],
+    [
+      "tener por costumbre",
+      "иметь привычку"
+    ],
+    [
+      "hacerse amigo de",
+      "подружиться с"
+    ],
+    [
+      "pasar las tardes",
+      "проводить вечера"
+    ],
+    [
+      "estar castigado",
+      "быть наказанным"
+    ]
+  ],
+  "reading": "Cuando era pequeña, pasaba los veranos en un pueblo de Asturias. Mis abuelos tenían un huerto y yo les ayudaba todas las mañanas. Por las tardes jugaba con los niños del vecindario y construíamos escondites detrás de la casa. Un día, mientras buscábamos una pelota, encontramos una caja antigua. No sabíamos qué contenía, así que llamamos a mi abuelo. Dentro había fotografías de cuando él era joven.",
+  "dialogues": [
+    [
+      [
+        "¿Dónde pasabas las vacaciones cuando eras pequeño?",
+        "Где ты проводил каникулы, когда был маленьким?"
+      ],
+      [
+        "Casi siempre en el pueblo de mis abuelos. La casa estaba cerca de la playa y mis primos vivían a dos calles, así que nos veíamos todos los días.",
+        "Почти всегда в деревне у бабушки и дедушки. Дом был рядом с пляжем, а двоюродные братья и сёстры жили в двух улицах, поэтому мы виделись каждый день."
+      ],
+      [
+        "¿Qué hacíais cuando no ibais a la playa?",
+        "Что вы делали, когда не ходили на пляж?"
+      ],
+      [
+        "Inventábamos juegos en el patio, construíamos cabañas y a veces ayudábamos a mi abuelo en el huerto. No teníamos demasiados juguetes, pero nunca nos aburríamos.",
+        "Мы придумывали игры во дворе, строили шалаши и иногда помогали дедушке в огороде. Игрушек у нас было не так много, но нам никогда не было скучно."
+      ],
+      [
+        "¿Recuerdas alguna travesura que os metiera en problemas?",
+        "Помнишь какую-нибудь шалость, из-за которой у вас были неприятности?"
+      ],
+      [
+        "Una vez rompimos una maceta mientras intentábamos construir una cabaña. Creíamos que mi abuelo se enfadaría, pero terminó ayudándonos a recoger los trozos.",
+        "Однажды мы разбили горшок, когда пытались построить шалаш. Мы думали, что дедушка рассердится, но в итоге он помог нам собрать осколки."
+      ],
+      [
+        "¿Te gustaría que los niños de hoy tuvieran una infancia parecida?",
+        "Хотел бы ты, чтобы у современных детей было похожее детство?"
+      ],
+      [
+        "Sí, aunque cada época tiene sus cosas buenas. Me gustaría que tuvieran más tiempo para jugar al aire libre y menos presión por estar siempre entretenidos con una pantalla.",
+        "Да, хотя у каждой эпохи есть свои плюсы. Мне хотелось бы, чтобы у них было больше времени играть на улице и меньше необходимости постоянно развлекаться с экраном."
+      ]
+    ],
+    [
+      [
+        "¿Tú y tu hermano erais muy diferentes de pequeños?",
+        "Вы с братом сильно отличались в детстве?"
+      ],
+      [
+        "Muchísimo. Yo era bastante impulsiva y hablaba con todo el mundo, mientras que él prefería observar y pensar antes de hacer algo.",
+        "Очень сильно. Я была довольно импульсивной и разговаривала со всеми, а он предпочитал наблюдать и думать, прежде чем что-то делать."
+      ],
+      [
+        "¿Nunca os peleabais por esas diferencias?",
+        "Вы никогда не ссорились из-за этих различий?"
+      ],
+      [
+        "Claro que sí. Yo me desesperaba porque él tardaba mucho en decidirse, y a él le molestaba que yo empezara las cosas sin pensar en las consecuencias.",
+        "Конечно, ссорились. Меня выводило из себя, что он долго принимает решения, а его раздражало, что я начинаю что-то, не думая о последствиях."
+      ],
+      [
+        "¿Hay alguna anécdota que demuestre cómo erais?",
+        "Есть история, которая показывает, какими вы были?"
+      ],
+      [
+        "Una vez nos perdimos un poco en un bosque durante unas vacaciones. Yo quería seguir caminando, pero él propuso quedarnos en un sitio visible y esperar a los adultos.",
+        "Однажды мы немного заблудились в лесу во время каникул. Я хотела идти дальше, но он предложил остаться на видном месте и подождать взрослых."
+      ],
+      [
+        "¿Y quién tenía razón?",
+        "И кто оказался прав?"
+      ],
+      [
+        "Él, sin duda. Al poco rato nos encontraron. Desde entonces reconozco que su manera de pensar con calma nos ha salvado de más de un problema.",
+        "Он, без сомнения. Вскоре нас нашли. С тех пор я признаю, что его спокойный подход не раз спасал нас от проблем."
+      ]
+    ],
+    [
+      [
+        "¿Has vuelto al barrio donde creciste?",
+        "Ты возвращался в район, где вырос?"
+      ],
+      [
+        "Sí, hace unos meses. Me sorprendió ver cuánto había cambiado. La tienda donde comprábamos chucherías ahora es una farmacia y el parque parece mucho más pequeño.",
+        "Да, несколько месяцев назад. Меня удивило, как сильно всё изменилось. Магазин, где мы покупали сладости, теперь аптека, а парк кажется намного меньше."
+      ],
+      [
+        "¿Te dio nostalgia?",
+        "Ты почувствовал ностальгию?"
+      ],
+      [
+        "Un poco, pero también me hizo gracia comprobar que algunos recuerdos son más grandes que los lugares reales. De pequeño pensaba que aquel parque era enorme.",
+        "Немного, но мне также было забавно понять, что некоторые воспоминания больше реальных мест. В детстве я думал, что тот парк огромный."
+      ],
+      [
+        "¿Te encontraste con alguien de aquella época?",
+        "Ты встретил кого-нибудь из тех времён?"
+      ],
+      [
+        "Con una vecina que todavía vive allí. Me contó cómo les iba a varios compañeros del colegio y recordamos una excursión en la que nos cayó una tormenta encima.",
+        "С соседкой, которая до сих пор там живёт. Она рассказала, как дела у нескольких одноклассников, и мы вспомнили экскурсию, во время которой на нас обрушилась гроза."
+      ],
+      [
+        "¿Te gustaría vivir allí otra vez?",
+        "Хотел бы ты снова там жить?"
+      ],
+      [
+        "No lo sé. Me encanta volver de visita, pero mi vida ahora está en otro sitio. Prefiero conservar esos recuerdos sin intentar reproducir exactamente aquella etapa.",
+        "Не знаю. Мне нравится приезжать туда в гости, но сейчас моя жизнь в другом месте. Я предпочитаю сохранить воспоминания, не пытаясь в точности повторить тот период."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "¿Qué recuerdo de tu infancia te hace sonreír y por qué?",
+    "instructions": "Conversa sobre recuerdos de infancia. Pide detalles sensoriales, contexto y un acontecimiento concreto. Contrasta imperfecto e indefinido; corrige brevemente en ruso y usa español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Cuando",
+        "era",
+        "pequeña",
+        "pasaba",
+        "los",
+        "veranos",
+        "en",
+        "un",
+        "pueblo",
+        "de",
+        "Asturias"
+      ],
+      "answer": "Cuando era pequeña pasaba los veranos en un pueblo de Asturias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando era pequeña pasaba los veranos en un pueblo de Asturias."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Mis",
+        "abuelos",
+        "tenían",
+        "un",
+        "huerto",
+        "y",
+        "yo",
+        "les",
+        "ayudaba",
+        "todas",
+        "las",
+        "mañanas"
+      ],
+      "answer": "Mis abuelos tenían un huerto y yo les ayudaba todas las mañanas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mis abuelos tenían un huerto y yo les ayudaba todas las mañanas."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Por",
+        "las",
+        "tardes",
+        "jugábamos",
+        "al",
+        "escondite",
+        "con",
+        "los",
+        "niños",
+        "del",
+        "vecindario"
+      ],
+      "answer": "Por las tardes jugábamos al escondite con los niños del vecindario",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Por las tardes jugábamos al escondite con los niños del vecindario."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Un",
+        "día",
+        "encontramos",
+        "una",
+        "caja",
+        "antigua",
+        "detrás",
+        "de",
+        "la",
+        "casa"
+      ],
+      "answer": "Un día encontramos una caja antigua detrás de la casa",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un día encontramos una caja antigua detrás de la casa."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Cuando era pequeño, siempre ___ con mis primos en el patio.",
+      "options": [
+        "jugaba",
+        "jugué",
+        "jugaré"
+      ],
+      "answer": "jugaba",
+      "explanation": "El imperfecto expresa una costumbre repetida en el pasado."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Mientras mi abuelo ___ el huerto, nosotros recogimos manzanas.",
+      "options": [
+        "cuidaba",
+        "cuidó",
+        "ha cuidado"
+      ],
+      "answer": "cuidaba",
+      "explanation": "La acción en imperfecto sirve de contexto para la acción puntual."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nCuando era pequeña, pasaba los veranos en un pueblo de Asturias. Mis abuelos tenían un huerto y yo les ayudaba todas las mañanas. Por las tardes jugaba con los niños del vecindario y construíamos escondites detrás de la casa. Un día, mientras buscábamos una pelota, encontramos una caja antigua.\n¿Qué hacían por las tardes?",
+      "options": [
+        "Construían escondites y jugaban",
+        "Trabajaban en una tienda",
+        "Visitaban un museo",
+        "Veían la televisión"
+      ],
+      "answer": "Construían escondites y jugaban"
+    },
+    {
+      "kind": "write",
+      "prompt": "Cuenta un recuerdo de infancia en 6–8 frases. Incluye dos hábitos en imperfecto y un acontecimiento en indefinido.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuéntale a NIKA cómo era el lugar donde creciste. Después narra una anécdota que recuerdes con detalle. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer recuerdo. ¿Qué ocurrió cuando empezó a llover?",
+      "options": [
+        "Se cayó una tabla y se rompió una maceta",
+        "Se perdieron en el bosque",
+        "Tuvieron que volver del colegio",
+        "Se estropeó el tren"
+      ],
+      "answer": "Se cayó una tabla y se rompió una maceta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando era niño, pasaba casi todas las vacaciones en casa de mis abuelos, en un pueblo pequeño cerca de la costa. La casa era antigua y tenía un patio lleno de plantas; por las mañanas mi abuela preparaba el desayuno mientras mi abuelo salía a comprar el pan. Después solíamos ir a la playa con mis primos. No teníamos teléfonos ni consolas, así que inventábamos juegos con cualquier cosa que encontrábamos. Una tarde, mientras construíamos una cabaña con unas tablas viejas, empezó a llover de repente. Corrimos hacia el cobertizo para guardar nuestras cosas, pero una de las tablas se cayó y rompió una maceta. Pensamos que mi abuelo se enfadaría muchísimo porque cuidaba las plantas con mucho cariño. Sin embargo, cuando se lo contamos, se echó a reír y nos ayudó a recogerlo todo. Aquel día aprendí que los adultos no siempre reaccionan como imaginamos. Ahora, cuando vuelvo al pueblo, algunas calles me parecen más estrechas y la casa mucho más pequeña. Aun así, basta con entrar en el patio para recordar el olor del pan recién hecho y las tardes interminables de verano. No sé si mi infancia fue especialmente diferente de la de otros niños, pero recuerdo que teníamos mucho tiempo para estar juntos y que casi cualquier tarde podía convertirse en una aventura."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué recuerda el narrador con más cariño?",
+      "options": [
+        "El patio, el pan recién hecho y las tardes de verano",
+        "Las tareas escolares y los exámenes",
+        "Las compras en el centro comercial",
+        "Los viajes de trabajo de sus padres"
+      ],
+      "answer": "El patio, el pan recién hecho y las tardes de verano",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando era niño, pasaba casi todas las vacaciones en casa de mis abuelos, en un pueblo pequeño cerca de la costa. La casa era antigua y tenía un patio lleno de plantas; por las mañanas mi abuela preparaba el desayuno mientras mi abuelo salía a comprar el pan. Después solíamos ir a la playa con mis primos. No teníamos teléfonos ni consolas, así que inventábamos juegos con cualquier cosa que encontrábamos. Una tarde, mientras construíamos una cabaña con unas tablas viejas, empezó a llover de repente. Corrimos hacia el cobertizo para guardar nuestras cosas, pero una de las tablas se cayó y rompió una maceta. Pensamos que mi abuelo se enfadaría muchísimo porque cuidaba las plantas con mucho cariño. Sin embargo, cuando se lo contamos, se echó a reír y nos ayudó a recogerlo todo. Aquel día aprendí que los adultos no siempre reaccionan como imaginamos. Ahora, cuando vuelvo al pueblo, algunas calles me parecen más estrechas y la casa mucho más pequeña. Aun así, basta con entrar en el patio para recordar el olor del pan recién hecho y las tardes interminables de verano. No sé si mi infancia fue especialmente diferente de la de otros niños, pero recuerdo que teníamos mucho tiempo para estar juntos y que casi cualquier tarde podía convertirse en una aventura."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo testimonio. ¿Qué diferencia había entre los hermanos?",
+      "options": [
+        "Una era impulsiva y el otro pensaba con calma",
+        "Los dos eran igual de tímidos",
+        "Uno siempre quería quedarse en casa",
+        "Ambos evitaban jugar al aire libre"
+      ],
+      "answer": "Una era impulsiva y el otro pensaba con calma",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mi madre siempre cuenta que de pequeña era muy habladora y que preguntaba por todo. En cambio, mi hermano prefería observar antes de participar. Aunque crecimos en la misma casa, nuestros recuerdos no son exactamente iguales. Yo recuerdo las comidas familiares como momentos divertidos, mientras que él dice que se aburría porque los adultos hablaban de asuntos que no entendía. Un verano fuimos con nuestros padres a una casa rural. Había un bosque cerca y pasábamos las mañanas explorando los caminos. Un día nos alejamos más de la cuenta y no supimos encontrar el sendero de vuelta. No fue una situación peligrosa, pero nos asustamos bastante. Mi hermano, que normalmente era más callado, propuso que nos quedáramos donde estábamos y esperáramos a que nuestros padres nos buscaran. Yo quería seguir andando porque pensaba que así llegaríamos antes. Al final le hice caso y, al cabo de un rato, oímos las voces de mi padre y de la dueña de la casa. Desde entonces mi familia recuerda la historia cada vez que hablamos de nuestras diferencias: yo era más impulsiva y mi hermano, aunque parecía tímido, solía pensar con calma antes de actuar."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué hicieron cuando se dieron cuenta de que se habían alejado del sendero?",
+      "options": [
+        "Se quedaron en un lugar visible y esperaron",
+        "Siguieron caminando sin rumbo",
+        "Buscaron una carretera por su cuenta",
+        "Volvieron a la casa corriendo"
+      ],
+      "answer": "Se quedaron en un lugar visible y esperaron",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mi madre siempre cuenta que de pequeña era muy habladora y que preguntaba por todo. En cambio, mi hermano prefería observar antes de participar. Aunque crecimos en la misma casa, nuestros recuerdos no son exactamente iguales. Yo recuerdo las comidas familiares como momentos divertidos, mientras que él dice que se aburría porque los adultos hablaban de asuntos que no entendía. Un verano fuimos con nuestros padres a una casa rural. Había un bosque cerca y pasábamos las mañanas explorando los caminos. Un día nos alejamos más de la cuenta y no supimos encontrar el sendero de vuelta. No fue una situación peligrosa, pero nos asustamos bastante. Mi hermano, que normalmente era más callado, propuso que nos quedáramos donde estábamos y esperáramos a que nuestros padres nos buscaran. Yo quería seguir andando porque pensaba que así llegaríamos antes. Al final le hice caso y, al cabo de un rato, oímos las voces de mi padre y de la dueña de la casa. Desde entonces mi familia recuerda la historia cada vez que hablamos de nuestras diferencias: yo era más impulsiva y mi hermano, aunque parecía tímido, solía pensar con calma antes de actuar."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Cuenta un recuerdo de infancia y explica qué detalles recuerdas con más claridad. Incluye contexto en imperfecto y acontecimientos en indefinido.",
+      "answer": "Respuesta libre: resumen fiel, opinión y dos razones."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Describe cómo eras de pequeño y compara tu carácter de entonces con el de ahora. Da ejemplos concretos.",
+      "answer": "Respuesta libre: comparación desarrollada, frecuencia, conectores y propuestas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}

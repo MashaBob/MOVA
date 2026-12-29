@@ -1,0 +1,397 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 8,
+  "title": "Viajes",
+  "format": "mova-universal-v1",
+  "purpose": "Planificar viajes y comparar experiencias, duración, itinerarios y formas de desplazarse.",
+  "goals": [
+    "Explicar cuándo empezó una experiencia y cuánto dura.",
+    "Distinguir hace, desde hace, desde y llevar + periodo.",
+    "Negociar un itinerario y justificar decisiones."
+  ],
+  "grammar": "Hace + periodo sitúa un hecho en el pasado: Llegué hace dos días. Desde hace + periodo expresa duración hasta ahora: Vivo aquí desde hace dos años. Desde + fecha/punto inicial: Trabajo aquí desde 2022. Llevar + periodo + gerundio: Llevo dos años estudiando español. No confundas: Hace dos años visité Sevilla (acción terminada) / Hace dos años que vivo aquí (duración actual).",
+  "vocabulary": [
+    [
+      "billete de ida y vuelta",
+      "билет туда и обратно"
+    ],
+    [
+      "andén",
+      "платформа"
+    ],
+    [
+      "alojarse",
+      "останавливаться"
+    ],
+    [
+      "destino",
+      "место назначения"
+    ],
+    [
+      "equipaje de mano",
+      "ручная кладь"
+    ],
+    [
+      "hacer escala",
+      "делать пересадку"
+    ],
+    [
+      "escapada",
+      "короткая поездка"
+    ],
+    [
+      "abono transporte",
+      "проездной"
+    ],
+    [
+      "itinerario",
+      "маршрут"
+    ],
+    [
+      "ventanilla",
+      "окно, место у окна"
+    ],
+    [
+      "pernoctar",
+      "ночевать"
+    ],
+    [
+      "con antelación",
+      "заранее"
+    ],
+    [
+      "desplazarse",
+      "передвигаться"
+    ],
+    [
+      "temporada alta",
+      "высокий сезон"
+    ],
+    [
+      "cancelación",
+      "отмена"
+    ]
+  ],
+  "reading": "Hace tres años visité Sevilla por primera vez. Desde entonces vuelvo cada primavera para disfrutar de sus patios. Este año llevo dos meses organizando una escapada con unos amigos. Queremos recorrer varios pueblos, pero todavía no hemos decidido si alquilar un coche o desplazarnos en tren. Como viajamos en temporada alta, tendremos que reservar el alojamiento con antelación.",
+  "dialogues": [
+    [
+      [
+        "¿Ya habéis decidido el itinerario?",
+        "Вы уже решили маршрут?"
+      ],
+      [
+        "Tenemos una idea general, pero llevamos semanas comparando horarios y precios. Algunos trenes son mucho más caros los viernes.",
+        "У нас есть общий план, но мы уже несколько недель сравниваем расписание и цены. Некоторые поезда по пятницам намного дороже."
+      ],
+      [
+        "¿No os saldría mejor alquilar un coche?",
+        "Может, выгоднее арендовать машину?"
+      ],
+      [
+        "Lo hemos valorado, pero aparcar en el centro es complicado y uno de nosotros no conduce. Además, queremos evitar pasar demasiado tiempo en carretera.",
+        "Мы рассматривали это, но парковаться в центре сложно, и один из нас не водит. Кроме того, мы хотим избежать долгого времени в дороге."
+      ],
+      [
+        "¿Dónde vais a alojaros?",
+        "Где вы остановитесь?"
+      ],
+      [
+        "Cerca de una estación, aunque no necesariamente en pleno centro. Si reservamos con antelación, quizá encontremos algo dentro del presupuesto.",
+        "Рядом со станцией, хотя необязательно в самом центре. Если забронируем заранее, возможно, найдём что-то в рамках бюджета."
+      ],
+      [
+        "¿Habéis reducido el número de paradas?",
+        "Вы сократили количество остановок?"
+      ],
+      [
+        "Sí. Preferimos conocer bien tres lugares que pasar el viaje entero haciendo y deshaciendo maletas.",
+        "Да. Мы предпочитаем хорошо узнать три места, а не провести всю поездку, постоянно собирая и разбирая чемоданы."
+      ]
+    ],
+    [
+      [
+        "¿Cuánto tiempo llevas viviendo fuera de tu ciudad?",
+        "Как давно ты живёшь за пределами своего города?"
+      ],
+      [
+        "Llevo casi cuatro años. Antes viajaba a casa cada dos meses, pero últimamente voy menos porque tengo más responsabilidades.",
+        "Уже почти четыре года. Раньше я ездила домой каждые два месяца, но в последнее время реже из-за обязанностей."
+      ],
+      [
+        "¿Te has acostumbrado a organizar los desplazamientos?",
+        "Ты привыкла организовывать поездки?"
+      ],
+      [
+        "Más o menos. Comparo trenes y autobuses y, si tengo que hacer escala, dejo suficiente tiempo entre trayectos.",
+        "Более или менее. Сравниваю поезда и автобусы и, если нужна пересадка, оставляю достаточно времени."
+      ],
+      [
+        "¿Has perdido alguna conexión?",
+        "Ты когда-нибудь пропускала пересадку?"
+      ],
+      [
+        "Una vez, por confiar en un horario demasiado ajustado. Fui al mostrador, expliqué lo ocurrido y conseguí cambiar el billete pagando una diferencia.",
+        "Однажды из-за слишком плотного расписания. Я подошла к стойке, объяснила ситуацию и смогла поменять билет с доплатой."
+      ],
+      [
+        "¿Ahora dejas más margen?",
+        "Теперь оставляешь больше времени?"
+      ],
+      [
+        "Sí, sobre todo si tengo una cita importante. Ahorrar veinte minutos no compensa el riesgo de perder todo el viaje.",
+        "Да, особенно если у меня важная встреча. Экономия двадцати минут не стоит риска сорвать всю поездку."
+      ]
+    ],
+    [
+      [
+        "¿Prefieres viajar con un itinerario cerrado o improvisar?",
+        "Ты предпочитаешь чёткий маршрут или импровизацию?"
+      ],
+      [
+        "Una mezcla. Reservo el transporte y las primeras noches, pero dejo algunas tardes libres para descubrir sitios nuevos.",
+        "Что-то среднее. Бронирую транспорт и первые ночи, но оставляю свободными несколько вечеров, чтобы открывать новые места."
+      ],
+      [
+        "¿No te preocupa quedarte sin alojamiento?",
+        "Ты не боишься остаться без жилья?"
+      ],
+      [
+        "En temporada alta sí, por eso reservo con antelación. Lo que no planifico es cada comida o cada visita.",
+        "В высокий сезон боюсь, поэтому бронирую заранее. Но я не планирую каждый приём пищи или экскурсию."
+      ],
+      [
+        "¿Y si viajas con alguien que necesita organizarlo todo?",
+        "А если путешествуешь с человеком, которому нужно всё организовать?"
+      ],
+      [
+        "Intento llegar a un acuerdo antes de salir. Fijamos lo imprescindible y dejamos el resto abierto, así nadie siente que renuncia a su manera de viajar.",
+        "Я стараюсь договориться заранее. Определяем обязательное, а остальное оставляем открытым, чтобы никто не чувствовал, что отказывается от своего стиля путешествий."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Organiza una escapada de tres días. ¿Adónde irías, cómo viajarías y qué reservarías?",
+    "instructions": "Simula planificación de viaje con negociación. Pide comparar tren y coche, justificar presupuesto y horarios. Practica hace, desde hace y llevar + gerundio. Español peninsular; correcciones breves en ruso."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Hace",
+        "tres",
+        "años",
+        "visité",
+        "Sevilla",
+        "por",
+        "primera",
+        "vez"
+      ],
+      "answer": "Hace tres años visité Sevilla por primera vez",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Hace tres años visité Sevilla por primera vez."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Desde",
+        "entonces",
+        "vuelvo",
+        "cada",
+        "primavera",
+        "para",
+        "disfrutar",
+        "de",
+        "sus",
+        "patios"
+      ],
+      "answer": "Desde entonces vuelvo cada primavera para disfrutar de sus patios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Desde entonces vuelvo cada primavera para disfrutar de sus patios."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Llevo",
+        "dos",
+        "meses",
+        "organizando",
+        "una",
+        "escapada",
+        "con",
+        "unos",
+        "amigos"
+      ],
+      "answer": "Llevo dos meses organizando una escapada con unos amigos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Llevo dos meses organizando una escapada con unos amigos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Vivo en esta ciudad ___ 2021.",
+      "options": [
+        "desde",
+        "hace",
+        "desde hace"
+      ],
+      "answer": "desde"
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ tres años que estudio español.",
+      "options": [
+        "Hace",
+        "Desde",
+        "Llevo"
+      ],
+      "answer": "Hace"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEste año llevo dos meses organizando una escapada con unos amigos. Queremos recorrer varios pueblos, pero todavía no hemos decidido si alquilar un coche o desplazarnos en tren. Como viajamos en temporada alta, tendremos que reservar el alojamiento con antelación.\n¿Por qué quieren reservar con antelación?",
+      "options": [
+        "Porque viajan en temporada alta",
+        "Porque no tienen documentación",
+        "Porque van a viajar en invierno",
+        "Porque no hay trenes"
+      ],
+      "answer": "Porque viajan en temporada alta"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Si",
+        "encontramos",
+        "buenos",
+        "horarios",
+        "iremos",
+        "en",
+        "tren"
+      ],
+      "answer": "Si encontramos buenos horarios iremos en tren",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Si encontramos buenos horarios iremos en tren."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un itinerario de tres días. Explica cómo te desplazarás, dónde te alojarás y cuánto tiempo llevas preparando el viaje.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Negocia con NIKA un viaje de fin de semana. Tendrás que comparar opciones, defender tu presupuesto y llegar a un acuerdo. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué criterios acordó el grupo para organizar el viaje?",
+      "options": [
+        "Limitar el transporte y elegir actividades prioritarias",
+        "Visitar todas las ciudades",
+        "Elegir siempre lo más caro",
+        "No reservar alojamiento"
+      ],
+      "answer": "Limitar el transporte y elegir actividades prioritarias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Organizar un viaje de varios días parece sencillo hasta que hay que coordinar los horarios, el presupuesto y las preferencias de todas las personas. El año pasado viajé con tres amigos y cada uno tenía una idea diferente. Una persona quería visitar muchas ciudades, otra prefería pasar más tiempo en la naturaleza y la tercera necesitaba controlar los gastos. Al principio intentamos preparar un itinerario que incluyera todas las propuestas, pero enseguida vimos que era imposible. Pasábamos horas comparando alojamientos y conexiones y, aun así, no conseguíamos ponernos de acuerdo. Finalmente decidimos establecer tres criterios: no pasar más de cuatro horas al día en transporte, reservar un alojamiento con cocina y elegir solo dos actividades imprescindibles en cada destino. El resto lo decidiríamos sobre la marcha. También acordamos que cada persona podía proponer una actividad, pero tendría que explicar cuánto costaba y cuánto tiempo necesitábamos. El resultado fue mucho mejor de lo esperado. Visitamos menos lugares de los que habíamos pensado, pero disfrutamos más de cada uno. Además, aprendimos a negociar sin convertir cada diferencia en una discusión. Desde entonces creo que un buen viaje no depende de llenar todos los días de actividades, sino de encontrar un equilibrio entre organización, flexibilidad y expectativas realistas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué dificultad aparece en el primer testimonio?",
+      "options": [
+        "La situación exige reorganizarse y comunicar con claridad",
+        "Todo sale exactamente como estaba previsto",
+        "Nadie necesita tomar decisiones",
+        "El protagonista abandona la tarea"
+      ],
+      "answer": "La situación exige reorganizarse y comunicar con claridad",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Organizar un viaje de varios días parece sencillo hasta que hay que coordinar los horarios, el presupuesto y las preferencias de todas las personas. El año pasado viajé con tres amigos y cada uno tenía una idea diferente. Una persona quería visitar muchas ciudades, otra prefería pasar más tiempo en la naturaleza y la tercera necesitaba controlar los gastos. Al principio intentamos preparar un itinerario que incluyera todas las propuestas, pero enseguida vimos que era imposible. Pasábamos horas comparando alojamientos y conexiones y, aun así, no conseguíamos ponernos de acuerdo. Finalmente decidimos establecer tres criterios: no pasar más de cuatro horas al día en transporte, reservar un alojamiento con cocina y elegir solo dos actividades imprescindibles en cada destino. El resto lo decidiríamos sobre la marcha. También acordamos que cada persona podía proponer una actividad, pero tendría que explicar cuánto costaba y cuánto tiempo necesitábamos. El resultado fue mucho mejor de lo esperado. Visitamos menos lugares de los que habíamos pensado, pero disfrutamos más de cada uno. Además, aprendimos a negociar sin convertir cada diferencia en una discusión. Desde entonces creo que un buen viaje no depende de llenar todos los días de actividades, sino de encontrar un equilibrio entre organización, flexibilidad y expectativas realistas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué debe calcularse además del precio del billete?",
+      "options": [
+        "El coste total, transbordos y tiempo de espera",
+        "Solo el precio anunciado",
+        "El color del autobús",
+        "La hora de comer"
+      ],
+      "answer": "El coste total, transbordos y tiempo de espera",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En los últimos años han cambiado mucho las formas de desplazarse entre ciudades. Los trenes de alta velocidad permiten llegar a algunos destinos en pocas horas, mientras que los autobuses suelen ofrecer tarifas más económicas y conexiones con localidades pequeñas. Sin embargo, comparar únicamente el precio del billete puede llevar a una decisión equivocada. Hay que tener en cuenta cuánto cuesta llegar a la estación, si el trayecto incluye transbordos y cuánto tiempo se pierde esperando. Una amiga eligió una opción muy barata para viajar a una entrevista de trabajo. El autobús salía de madrugada y llegaba a una estación situada a las afueras. Como no había calculado el tiempo necesario para llegar al centro, terminó tomando un taxi y gastó casi lo mismo que habría pagado por un tren directo. Desde entonces revisa el coste total y no solo el precio anunciado. También procura comprar los billetes con antelación, aunque evita las tarifas que no permiten ningún cambio. La flexibilidad puede resultar especialmente útil cuando el viaje depende de una reunión, una conexión o una actividad que no se puede aplazar. En definitiva, la mejor opción no siempre es la más rápida ni la más barata, sino la que se adapta mejor a las circunstancias."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión se desprende del segundo testimonio?",
+      "options": [
+        "Conviene analizar la situación y actuar con criterio",
+        "Lo mejor es ocultar los problemas",
+        "Los imprevistos siempre se pueden evitar",
+        "Solo importa terminar rápido"
+      ],
+      "answer": "Conviene analizar la situación y actuar con criterio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En los últimos años han cambiado mucho las formas de desplazarse entre ciudades. Los trenes de alta velocidad permiten llegar a algunos destinos en pocas horas, mientras que los autobuses suelen ofrecer tarifas más económicas y conexiones con localidades pequeñas. Sin embargo, comparar únicamente el precio del billete puede llevar a una decisión equivocada. Hay que tener en cuenta cuánto cuesta llegar a la estación, si el trayecto incluye transbordos y cuánto tiempo se pierde esperando. Una amiga eligió una opción muy barata para viajar a una entrevista de trabajo. El autobús salía de madrugada y llegaba a una estación situada a las afueras. Como no había calculado el tiempo necesario para llegar al centro, terminó tomando un taxi y gastó casi lo mismo que habría pagado por un tren directo. Desde entonces revisa el coste total y no solo el precio anunciado. También procura comprar los billetes con antelación, aunque evita las tarifas que no permiten ningún cambio. La flexibilidad puede resultar especialmente útil cuando el viaje depende de una reunión, una conexión o una actividad que no se puede aplazar. En definitiva, la mejor opción no siempre es la más rápida ni la más barata, sino la que se adapta mejor a las circunstancias."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume uno de los audios y explica qué decisión te parece más acertada. Justifica tu opinión con detalles del texto.",
+      "answer": "Respuesta libre: resumen fiel, valoración y justificación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuenta una experiencia parecida. Explica el contexto, el problema, las opciones que valoraste y el resultado. Puedes hablar o escribir.",
+      "answer": "Respuesta libre: narración desarrollada, conectores y reflexión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}

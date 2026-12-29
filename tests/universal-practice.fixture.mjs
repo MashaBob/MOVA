@@ -44,7 +44,7 @@ const tab=label=>{
 };
 function click(label,root=current()){
  const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.closest('[hidden]'));
- check(btn&&!btn.disabled,'Blocked button '+label);
+ check(btn&&!btn.disabled,'Blocked button '+label+'; text: '+root.textContent+'; controls: '+[...root.querySelectorAll('button')].map(x=>x.textContent.trim()+':'+x.disabled).join(' | '));
  btn.click();
 }
 const next=()=>click('Далее →',panel());

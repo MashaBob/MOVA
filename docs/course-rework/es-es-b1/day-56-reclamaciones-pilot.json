@@ -1,0 +1,197 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 56,
+  "title": "Reclamaciones",
+  "format": "mova-universal-v1",
+  "purpose": "Presentar una reclamación clara y educada.",
+  "goals": [
+    "Presentar una reclamación clara y educada.",
+    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
+    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Expón hechos, consecuencias y petición. Solicito que + subjuntivo; agradecería que + imperfecto de subjuntivo. Adjunta justificantes y conserva una copia.",
+  "vocabulary": [
+    [
+      "importe",
+      "сумма"
+    ],
+    [
+      "incidencia",
+      "проблема"
+    ],
+    [
+      "reclamación",
+      "претензия"
+    ],
+    [
+      "justificante",
+      "подтверждение"
+    ],
+    [
+      "subsanar",
+      "устранять"
+    ],
+    [
+      "perjuicio",
+      "ущерб"
+    ],
+    [
+      "subsanación",
+      "устранение"
+    ],
+    [
+      "disconformidad",
+      "несогласие"
+    ],
+    [
+      "compensar",
+      "возмещать"
+    ],
+    [
+      "tramitar",
+      "оформлять"
+    ]
+  ],
+  "reading": "El pedido llegó con varios días de retraso y uno de los artículos estaba defectuoso. La clienta escribió al servicio de atención para explicar lo ocurrido. Adjuntó fotografías y el justificante de compra, y solicitó que le devolvieran el importe del producto dañado. También pidió una respuesta por escrito.",
+  "dialogues": [
+    [
+      [
+        "¿Qué harías si recibieras un producto defectuoso?",
+        null
+      ],
+      [
+        "Contactaría con atención al cliente y explicaría la incidencia.",
+        null
+      ],
+      [
+        "¿Qué pedirías?",
+        null
+      ],
+      [
+        "Solicitaría que me devolvieran el importe y adjuntaría el justificante.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Reclamaciones». Explica tus ideas, utiliza el vocabulario del tema y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback sobre coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y utiliza vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Qué",
+        "harías",
+        "si",
+        "recibieras",
+        "un",
+        "producto",
+        "defectuoso"
+      ],
+      "answer": "Qué harías si recibieras un producto defectuoso",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué harías si recibieras un producto defectuoso?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Contactaría",
+        "con",
+        "atención",
+        "al",
+        "cliente",
+        "y",
+        "explicaría",
+        "la",
+        "incidencia"
+      ],
+      "answer": "Contactaría con atención al cliente y explicaría la incidencia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Contactaría con atención al cliente y explicaría la incidencia."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué opción refleja la estructura de «Presentar una reclamación clara y educada»?",
+      "options": [
+        "Expón hechos, consecuencias y petición. Solicito que + subjuntivo; agradecería que + imperfecto de subjuntivo. Adjunta justificantes y conserva una copia.",
+        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
+        "Evitar conectores y marcadores discursivos"
+      ],
+      "answer": "Expón hechos, consecuencias y petición. Solicito que + subjuntivo; agradecería que + imperfecto de subjuntivo. Adjunta justificantes y conserva una copia."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "options": [
+        "El pedido llegó con varios días de retraso y uno de los artículos estaba defectuoso.",
+        "La lectura trata un asunto completamente distinto.",
+        "El texto afirma lo contrario de su idea principal."
+      ],
+      "answer": "El pedido llegó con varios días de retraso y uno de los artículos estaba defectuoso."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «importe»?",
+      "options": [
+        "сумма",
+        "проблема",
+        "претензия"
+      ],
+      "answer": "сумма"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 80–100 palabras sobre «Reclamaciones». Incluye una situación concreta, dos detalles y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Reclamaciones». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
+      "options": [
+        "Reformular la idea con otras palabras",
+        "Dejar de hablar sin explicar nada",
+        "Cambiar al tema sin relación"
+      ],
+      "answer": "Reformular la idea con otras palabras"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
+      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}

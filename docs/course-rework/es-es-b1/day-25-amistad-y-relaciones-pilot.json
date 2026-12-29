@@ -1,0 +1,349 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 25,
+  "title": "Amistad y relaciones",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de relaciones, límites y expectativas usando presente de subjuntivo tras valoraciones y recomendaciones.",
+  "goals": [
+    "Hablar de relaciones, límites y expectativas usando presente de subjuntivo tras valoraciones y recomendaciones.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "El presente de subjuntivo aparece tras valoraciones y expresiones de influencia: Es importante que nos escuchemos; Te pido que respetes mi decisión. Con el mismo sujeto suele usarse infinitivo: Es importante escuchar. Formas irregulares frecuentes: sea, esté, vaya, haya, sepa, dé. Distingue una opinión sobre un hecho (Sé que viene) de una valoración o deseo (Me alegra que venga).",
+  "vocabulary": [
+    [
+      "confianza",
+      "доверие"
+    ],
+    [
+      "apoyar",
+      "поддерживать"
+    ],
+    [
+      "poner límites",
+      "устанавливать границы"
+    ],
+    [
+      "malentendido",
+      "недоразумение"
+    ],
+    [
+      "reconciliarse",
+      "мириться"
+    ],
+    [
+      "escuchar activamente",
+      "активно слушать"
+    ],
+    [
+      "tener en cuenta",
+      "принимать во внимание"
+    ],
+    [
+      "decepcionar",
+      "разочаровывать"
+    ],
+    [
+      "aclarar las cosas",
+      "прояснить ситуацию"
+    ],
+    [
+      "respetar el espacio",
+      "уважать личное пространство"
+    ],
+    [
+      "vínculo",
+      "связь"
+    ],
+    [
+      "comprometerse",
+      "брать обязательства"
+    ]
+  ],
+  "reading": "Después de varios meses de tensión, Clara y su amiga deciden hablar con calma. Clara reconoce que le molestó que cancelara los planes sin avisar, pero también admite que no preguntó qué había ocurrido. Las dos coinciden en que es fundamental que se escuchen sin interrumpirse y que expresen lo que necesitan. Para recuperar la confianza, acuerdan avisarse con tiempo y respetar los compromisos. No esperan resolverlo todo en una tarde, pero quieren que la amistad siga siendo un espacio seguro.",
+  "dialogues": [
+    [
+      [
+        "Me molestó que cancelaras sin avisar.",
+        "Меня задело, что ты отменила планы, не предупредив."
+      ],
+      [
+        "No quería que pensaras que no me importaba.",
+        "Я не хотела, чтобы ты подумала, будто мне всё равно."
+      ],
+      [
+        "Creo que necesitamos hablar antes de sacar conclusiones.",
+        "Думаю, нам нужно поговорить, прежде чем делать выводы."
+      ],
+      [
+        "Estoy de acuerdo. Es importante que nos digamos las cosas con sinceridad.",
+        "Согласна. Важно, чтобы мы говорили друг другу всё искренне."
+      ]
+    ],
+    [
+      [
+        "Hace tiempo que no hablamos con calma.",
+        "Мы давно спокойно не разговаривали."
+      ],
+      [
+        "Es verdad. Últimamente hemos tenido horarios muy distintos.",
+        "Это правда. В последнее время у нас совсем разные графики."
+      ],
+      [
+        "No quiero que pensemos que la amistad se ha enfriado.",
+        "Не хочу, чтобы мы думали, будто наша дружба остыла."
+      ],
+      [
+        "Yo tampoco. Podríamos reservar una tarde al mes para vernos.",
+        "Я тоже. Можем выделить один вечер в месяц, чтобы встречаться."
+      ],
+      [
+        "Me gustaría que habláramos también de las cosas difíciles.",
+        "Мне бы хотелось, чтобы мы говорили и о сложных вещах."
+      ],
+      [
+        "Claro, siempre que podamos escucharnos sin juzgar.",
+        "Конечно, если мы сможем слушать друг друга без осуждения."
+      ]
+    ],
+    [
+      [
+        "Me molestó que cancelaras a última hora.",
+        "Меня задело, что ты отменил(а) встречу в последний момент."
+      ],
+      [
+        "Lo entiendo. Debí avisarte antes; surgió un problema familiar.",
+        "Понимаю. Мне следовало предупредить раньше; возникла семейная проблема."
+      ],
+      [
+        "No me importa que cambies los planes, pero necesito que me lo digas.",
+        "Я не против, если планы меняются, но мне нужно, чтобы ты сообщал(а) об этом."
+      ],
+      [
+        "Tienes razón. La próxima vez te escribiré en cuanto lo sepa.",
+        "Ты прав(а). В следующий раз напишу, как только узнаю."
+      ],
+      [
+        "Gracias por explicarlo.",
+        "Спасибо, что объяснил(а)."
+      ],
+      [
+        "Prefiero que hablemos directamente antes de acumular enfado.",
+        "Я предпочитаю, чтобы мы говорили прямо, прежде чем копить обиду."
+      ]
+    ],
+    [
+      [
+        "¿Cómo sabes que puedes confiar en alguien?",
+        "Как понять, что человеку можно доверять?"
+      ],
+      [
+        "Creo que se nota cuando sus palabras coinciden con sus acciones.",
+        "Думаю, это видно, когда слова совпадают с поступками."
+      ],
+      [
+        "¿Y si comete un error?",
+        "А если он ошибается?"
+      ],
+      [
+        "Todos podemos equivocarnos; lo importante es reconocerlo y reparar el daño.",
+        "Все могут ошибаться; важно признать это и исправить последствия."
+      ],
+      [
+        "¿También hay que poner límites?",
+        "Нужно ли также устанавливать границы?"
+      ],
+      [
+        "Sí, una relación sana permite expresar necesidades y respetar las del otro.",
+        "Да, здоровые отношения позволяют выражать свои потребности и уважать чужие."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Habla con NIKA de un desacuerdo entre amigos. Explica qué te molestó, reconoce la perspectiva de otra persona y propone acuerdos. Usa valoraciones + subjuntivo y límites respetuosos.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "molestó",
+        "que",
+        "cancelaras",
+        "sin",
+        "avisar"
+      ],
+      "answer": "Me molestó que cancelaras sin avisar",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me molestó que cancelaras sin avisar."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Creo",
+        "que",
+        "necesitamos",
+        "hablar",
+        "antes",
+        "de",
+        "sacar",
+        "conclusiones"
+      ],
+      "answer": "Creo que necesitamos hablar antes de sacar conclusiones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Creo que necesitamos hablar antes de sacar conclusiones."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla con NIKA de un desacuerdo entre amigos. Explica qué te molestó, reconoce la perspectiva de otra persona y propone acuerdos. Usa valoraciones + subjuntivo y límites respetuosos. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué se recomienda hacer antes de tomar una decisión?",
+      "options": [
+        "Comprobar la información y aclarar las dudas",
+        "Actuar basándose en suposiciones",
+        "Ignorar las instrucciones"
+      ],
+      "answer": "Comprobar la información y aclarar las dudas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Las amistades cambian con el tiempo. Al principio, muchas relaciones se construyen alrededor de actividades compartidas, como estudiar, trabajar o practicar un deporte. Más adelante, los horarios, las mudanzas y las responsabilidades pueden reducir la frecuencia de los encuentros. Eso no significa necesariamente que la amistad haya desaparecido. A veces basta con encontrar nuevas formas de mantener el contacto y aceptar que cada persona atraviesa etapas distintas. La comunicación es fundamental, sobre todo cuando aparece un malentendido. Si alguien cancela un plan o tarda en responder, es fácil imaginar una explicación negativa sin conocer lo que está ocurriendo. Preguntar directamente suele ser más útil que acumular suposiciones. También es importante expresar las propias necesidades sin convertirlas en exigencias. Una persona puede decir que le gustaría recibir un aviso cuando cambian los planes, mientras que la otra puede explicar sus dificultades para organizarse. Escuchar no significa estar siempre de acuerdo; significa intentar comprender antes de responder. Las relaciones sanas también necesitan límites. Cada persona tiene derecho a reservar tiempo para sí misma, decir que no y decidir qué asuntos desea compartir. La confianza se construye cuando existe coherencia entre las palabras y las acciones, y cuando los errores pueden reconocerse sin humillar a nadie. Por supuesto, no todas las relaciones se mantienen para siempre. Algunas se transforman y otras terminan, incluso cuando hubo afecto. Aceptar ese cambio puede ser doloroso, pero no obliga a negar lo que la relación significó. Cuidar una amistad implica atención, respeto y cierta flexibilidad. No se trata de hablar todos los días, sino de poder contar con una comunicación honesta y de sentir que ambas personas participan en la relación."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud ayuda a evitar malentendidos?",
+      "options": [
+        "Explicar la situación con claridad y verificar los datos",
+        "Dar por hecho que todos conocen los detalles",
+        "Evitar hacer preguntas"
+      ],
+      "answer": "Explicar la situación con claridad y verificar los datos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Las amistades cambian con el tiempo. Al principio, muchas relaciones se construyen alrededor de actividades compartidas, como estudiar, trabajar o practicar un deporte. Más adelante, los horarios, las mudanzas y las responsabilidades pueden reducir la frecuencia de los encuentros. Eso no significa necesariamente que la amistad haya desaparecido. A veces basta con encontrar nuevas formas de mantener el contacto y aceptar que cada persona atraviesa etapas distintas. La comunicación es fundamental, sobre todo cuando aparece un malentendido. Si alguien cancela un plan o tarda en responder, es fácil imaginar una explicación negativa sin conocer lo que está ocurriendo. Preguntar directamente suele ser más útil que acumular suposiciones. También es importante expresar las propias necesidades sin convertirlas en exigencias. Una persona puede decir que le gustaría recibir un aviso cuando cambian los planes, mientras que la otra puede explicar sus dificultades para organizarse. Escuchar no significa estar siempre de acuerdo; significa intentar comprender antes de responder. Las relaciones sanas también necesitan límites. Cada persona tiene derecho a reservar tiempo para sí misma, decir que no y decidir qué asuntos desea compartir. La confianza se construye cuando existe coherencia entre las palabras y las acciones, y cuando los errores pueden reconocerse sin humillar a nadie. Por supuesto, no todas las relaciones se mantienen para siempre. Algunas se transforman y otras terminan, incluso cuando hubo afecto. Aceptar ese cambio puede ser doloroso, pero no obliga a negar lo que la relación significó. Cuidar una amistad implica atención, respeto y cierta flexibilidad. No se trata de hablar todos los días, sino de poder contar con una comunicación honesta y de sentir que ambas personas participan en la relación."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué permitió resolver el problema?",
+      "options": [
+        "Una comunicación ordenada y la revisión de la información",
+        "Una discusión sin datos",
+        "Esperar sin contactar con nadie"
+      ],
+      "answer": "Una comunicación ordenada y la revisión de la información",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un grupo de amigos surgió un conflicto porque dos personas tenían expectativas distintas sobre la frecuencia con la que debían verse. Laura pensaba que, si alguien valoraba la amistad, buscaría tiempo para quedar cada semana. Andrés, en cambio, estaba atravesando una etapa de mucho trabajo y apenas podía organizar sus tardes. Cuando Laura dejó de recibir respuestas rápidas, interpretó el silencio como falta de interés. Andrés se sintió presionado porque cada mensaje parecía convertirse en un reproche. Durante una conversación, una amiga común les propuso explicar cómo se sentían sin acusarse. Laura reconoció que echaba de menos los encuentros y que le preocupaba perder el vínculo. Andrés explicó que no quería alejarse, pero necesitaba más flexibilidad y no siempre podía contestar en el momento. Acordaron avisarse cuando no pudieran cumplir un plan y buscar una actividad sencilla una vez al mes. También decidieron que cualquiera de los dos podía pedir espacio sin que eso se interpretara automáticamente como rechazo. La conversación no resolvió todas las diferencias, pero cambió la manera de abordarlas. Ambos comprendieron que una expectativa no comunicada puede convertirse en una fuente de frustración. Con el tiempo, aprendieron a preguntar antes de sacar conclusiones y a aceptar que el afecto puede expresarse de formas distintas. La experiencia les mostró que mantener una relación requiere hablar de las necesidades, escuchar los límites y asumir la responsabilidad de las propias reacciones. Una amistad no se mide únicamente por la cantidad de mensajes o encuentros, sino también por la confianza y el respeto que se mantienen cuando las circunstancias cambian."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del segundo audio?",
+      "options": [
+        "Escuchar, comprobar y explicar los siguientes pasos",
+        "Prometer una solución sin confirmarla",
+        "No conservar documentos"
+      ],
+      "answer": "Escuchar, comprobar y explicar los siguientes pasos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un grupo de amigos surgió un conflicto porque dos personas tenían expectativas distintas sobre la frecuencia con la que debían verse. Laura pensaba que, si alguien valoraba la amistad, buscaría tiempo para quedar cada semana. Andrés, en cambio, estaba atravesando una etapa de mucho trabajo y apenas podía organizar sus tardes. Cuando Laura dejó de recibir respuestas rápidas, interpretó el silencio como falta de interés. Andrés se sintió presionado porque cada mensaje parecía convertirse en un reproche. Durante una conversación, una amiga común les propuso explicar cómo se sentían sin acusarse. Laura reconoció que echaba de menos los encuentros y que le preocupaba perder el vínculo. Andrés explicó que no quería alejarse, pero necesitaba más flexibilidad y no siempre podía contestar en el momento. Acordaron avisarse cuando no pudieran cumplir un plan y buscar una actividad sencilla una vez al mes. También decidieron que cualquiera de los dos podía pedir espacio sin que eso se interpretara automáticamente como rechazo. La conversación no resolvió todas las diferencias, pero cambió la manera de abordarlas. Ambos comprendieron que una expectativa no comunicada puede convertirse en una fuente de frustración. Con el tiempo, aprendieron a preguntar antes de sacar conclusiones y a aceptar que el afecto puede expresarse de formas distintas. La experiencia les mostró que mantener una relación requiere hablar de las necesidades, escuchar los límites y asumir la responsabilidad de las propias reacciones. Una amistad no se mide únicamente por la cantidad de mensajes o encuentros, sino también por la confianza y el respeto que se mantienen cuando las circunstancias cambian."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre amistad y relaciones. Describe una situación, explica qué información necesitas y propone una solución clara."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre amistad y relaciones. Explica una experiencia o situación posible, expresa tus preferencias y justifica tu opinión."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": "Pilot content only; not approved for production import.,Preserve production lesson data and student progress.,Validate in isolated preview; browser QA required before release.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
+}

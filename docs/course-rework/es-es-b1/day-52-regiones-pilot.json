@@ -1,0 +1,206 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 52,
+  "title": "Regiones",
+  "format": "mova-universal-v1",
+  "purpose": "Describir y contrastar regiones de España.",
+  "goals": [
+    "Describir y contrastar regiones de España.",
+    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
+    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Mientras que / en cambio contrastan; además añade información. El norte es húmedo, mientras que el sureste suele ser más seco.",
+  "vocabulary": [
+    [
+      "comarca",
+      "район"
+    ],
+    [
+      "costa",
+      "побережье"
+    ],
+    [
+      "interior",
+      "внутренняя часть"
+    ],
+    [
+      "húmedo",
+      "влажный"
+    ],
+    [
+      "paisaje",
+      "пейзаж"
+    ],
+    [
+      "cordillera",
+      "горная цепь"
+    ],
+    [
+      "meseta",
+      "плато"
+    ],
+    [
+      "litoral",
+      "побережье"
+    ],
+    [
+      "autonomía",
+      "автономия"
+    ],
+    [
+      "entorno rural",
+      "сельская местность"
+    ]
+  ],
+  "reading": "España presenta paisajes muy variados. En el norte abundan los paisajes verdes y las zonas húmedas, mientras que buena parte del sureste tiene un clima más seco. Además, las regiones del interior cuentan con grandes mesetas y cordilleras. Estas diferencias influyen en la agricultura, la arquitectura y algunas costumbres locales.",
+  "dialogues": [
+    [
+      [
+        "¿Qué diferencias hay entre la costa y el interior?",
+        null
+      ],
+      [
+        "En la costa suele haber más humedad, mientras que algunas zonas del interior son más secas.",
+        null
+      ],
+      [
+        "¿Y qué paisaje prefieres?",
+        null
+      ],
+      [
+        "Me gusta la montaña, aunque también disfruto de los pueblos del litoral.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Regiones». Explica tus ideas, utiliza el vocabulario del tema y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback sobre coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y utiliza vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Qué",
+        "diferencias",
+        "hay",
+        "entre",
+        "la",
+        "costa",
+        "y",
+        "el",
+        "interior"
+      ],
+      "answer": "Qué diferencias hay entre la costa y el interior",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué diferencias hay entre la costa y el interior?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "En",
+        "la",
+        "costa",
+        "suele",
+        "haber",
+        "más",
+        "humedad",
+        "mientras",
+        "que",
+        "algunas",
+        "zonas",
+        "del",
+        "interior",
+        "son",
+        "más",
+        "secas"
+      ],
+      "answer": "En la costa suele haber más humedad mientras que algunas zonas del interior son más secas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En la costa suele haber más humedad, mientras que algunas zonas del interior son más secas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué opción refleja la estructura de «Describir y contrastar regiones de España»?",
+      "options": [
+        "Mientras que / en cambio contrastan; además añade información. El norte es húmedo, mientras que el sureste suele ser más seco.",
+        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
+        "Evitar conectores y marcadores discursivos"
+      ],
+      "answer": "Mientras que / en cambio contrastan; además añade información. El norte es húmedo, mientras que el sureste suele ser más seco."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "options": [
+        "España presenta paisajes muy variados.",
+        "La lectura trata un asunto completamente distinto.",
+        "El texto afirma lo contrario de su idea principal."
+      ],
+      "answer": "España presenta paisajes muy variados."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué significa «comarca»?",
+      "options": [
+        "район",
+        "побережье",
+        "внутренняя часть"
+      ],
+      "answer": "район"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 80–100 palabras sobre «Regiones». Incluye una situación concreta, dos detalles y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Regiones». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
+      "options": [
+        "Reformular la idea con otras palabras",
+        "Dejar de hablar sin explicar nada",
+        "Cambiar al tema sin relación"
+      ],
+      "answer": "Reformular la idea con otras palabras"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
+      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 15,
+  "title": "Repaso de los pasados",
+  "format": "mova-universal-v1",
+  "purpose": "Narrar una experiencia con precisión y explicar qué ocurrió antes, durante y después.",
+  "goals": [
+    "Distinguir experiencia conectada con el presente y periodo terminado.",
+    "Combinar imperfecto, indefinido y pluscuamperfecto en una narración.",
+    "Justificar por qué se elige cada tiempo verbal."
+  ],
+  "grammar": "En español peninsular, el pretérito perfecto compuesto conecta la experiencia con el presente o con un periodo no terminado: Esta semana he hablado con Ana. El indefinido presenta hechos terminados en un periodo cerrado: Ayer hablé con ella. El imperfecto describe el contexto, hábitos o acciones en desarrollo: Vivía en Bilbao cuando la conocí. El pluscuamperfecto expresa anterioridad respecto a otro momento pasado: Cuando llegué, Ana ya se había marchado. No se elige el tiempo por una palabra aislada, sino por la perspectiva del hablante.",
+  "vocabulary": [
+    [
+      "coincidir",
+      "совпадать"
+    ],
+    [
+      "por aquel entonces",
+      "в то время"
+    ],
+    [
+      "darse cuenta de",
+      "осознать"
+    ],
+    [
+      "de repente",
+      "вдруг"
+    ],
+    [
+      "llevarse una sorpresa",
+      "удивиться"
+    ],
+    [
+      "quedar en",
+      "договориться о"
+    ],
+    [
+      "resultar que",
+      "оказаться, что"
+    ],
+    [
+      "a raíz de",
+      "в результате"
+    ],
+    [
+      "hasta entonces",
+      "до тех пор"
+    ],
+    [
+      "echar de menos",
+      "скучать"
+    ],
+    [
+      "aclarar",
+      "прояснить"
+    ],
+    [
+      "reconstruir",
+      "восстановить события"
+    ]
+  ],
+  "reading": "Esta semana he vuelto a hablar con Lucía, una compañera del instituto a la que hacía años que no veía. Ayer quedamos para tomar algo y, mientras esperábamos, nos dimos cuenta de que habíamos trabajado en la misma empresa sin reconocernos. Por aquel entonces yo vivía en Zaragoza y ella acababa de mudarse desde León. Me contó que había cambiado de ciudad porque le ofrecieron un puesto que llevaba tiempo buscando. La conversación fue tan agradable que hemos decidido mantener el contacto.",
+  "dialogues": [
+    [
+      [
+        "¿Cuándo fue la última vez que viste a Lucía?",
+        "¿Cuándo fue la última vez que viste a Lucía?"
+      ],
+      [
+        "Ayer. Hacía años que no coincidíamos y me llevé una sorpresa.",
+        "Вчера. Мы много лет не встречались, и я очень удивился."
+      ],
+      [
+        "¿Os conocíais de antes?",
+        "Вы были знакомы раньше?"
+      ],
+      [
+        "Sí, estudiábamos juntos, pero después cada uno se había ido a una ciudad distinta.",
+        "Да, мы учились вместе, но потом каждый уехал в другой город."
+      ]
+    ],
+    [
+      [
+        "¿Te acuerdas de aquel viaje en el que perdimos el tren?",
+        "Помнишь ту поездку, когда мы опоздали на поезд?"
+      ],
+      [
+        "Claro. Habíamos salido con tiempo, pero la carretera estaba cortada por unas obras.",
+        "Конечно. Мы выехали заранее, но дорогу перекрыли из-за ремонта."
+      ],
+      [
+        "Mientras buscábamos otra ruta, empezó a llover muchísimo.",
+        "Пока мы искали другой маршрут, начался сильный дождь."
+      ],
+      [
+        "Al final encontramos un autobús que nos llevó a la ciudad siguiente.",
+        "В итоге мы нашли автобус, который довёз нас до следующего города."
+      ],
+      [
+        "Y allí pudimos tomar el tren de la tarde.",
+        "И там смогли сесть на вечерний поезд."
+      ],
+      [
+        "Fue agotador, aunque ahora nos hace gracia recordarlo.",
+        "Это было утомительно, хотя сейчас забавно вспоминать."
+      ]
+    ],
+    [
+      [
+        "¿Qué hiciste cuando viste el mensaje?",
+        "Что ты сделал(а), когда увидел(а) сообщение?"
+      ],
+      [
+        "Primero pensé que era una broma porque no había hablado con ella en años.",
+        "Сначала подумал(а), что это шутка, потому что мы не общались много лет."
+      ],
+      [
+        "¿Y después?",
+        "А потом?"
+      ],
+      [
+        "Le contesté y quedamos para tomar un café. Me contó lo que había pasado desde entonces.",
+        "Я ответил(а), и мы договорились выпить кофе. Она рассказала, что произошло за это время."
+      ],
+      [
+        "¿Seguís en contacto?",
+        "Вы продолжаете общаться?"
+      ],
+      [
+        "Sí, desde aquel encuentro nos escribimos de vez en cuando.",
+        "Да, с той встречи мы время от времени переписываемся."
+      ]
+    ],
+    [
+      [
+        "Cuando llegué, la reunión ya había empezado.",
+        "Когда я пришёл(ла), собрание уже началось."
+      ],
+      [
+        "¿No habías mirado la hora?",
+        "Ты не посмотрел(а) время?"
+      ],
+      [
+        "Sí, pero el correo indicaba otra sala y tuve que buscar el aula correcta.",
+        "Посмотрел(а), но в письме была указана другая аудитория, и пришлось искать нужную."
+      ],
+      [
+        "¿Pudiste explicar tu propuesta?",
+        "Ты смог(ла) представить своё предложение?"
+      ],
+      [
+        "Sí. Aunque llegué tarde, me dieron unos minutos al final.",
+        "Да. Хотя я опоздал(а), мне дали несколько минут в конце."
+      ],
+      [
+        "Menos mal que llevabas las notas preparadas.",
+        "Хорошо, что у тебя были подготовлены заметки."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Cuenta un reencuentro o una experiencia inesperada. NIKA debe preguntarte cuándo ocurrió, qué estaba pasando, qué había sucedido antes y cómo te sentiste. Pide que justifiques dos elecciones de tiempo verbal.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Hacía",
+        "años",
+        "que",
+        "no",
+        "nos",
+        "veíamos"
+      ],
+      "answer": "Hacía años que no nos veíamos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Hacía años que no nos veíamos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Cuando",
+        "llegué",
+        "Lucía",
+        "ya",
+        "se",
+        "había",
+        "marchado"
+      ],
+      "answer": "Cuando llegué Lucía ya se había marchado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando llegué, Lucía ya se había marchado."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Esta semana ___ con dos antiguos compañeros.",
+      "options": [
+        "he hablado",
+        "hablé",
+        "hablaba"
+      ],
+      "answer": "he hablado"
+    },
+    {
+      "kind": "choice",
+      "prompt": "De pequeño, mi abuelo siempre ___ historias antes de dormir.",
+      "options": [
+        "contó",
+        "contaba",
+        "ha contado"
+      ],
+      "answer": "contaba"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Cuando empezó la película, nosotros todavía no ___.",
+      "options": [
+        "habíamos llegado",
+        "llegábamos",
+        "hemos llegado"
+      ],
+      "answer": "habíamos llegado"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Por qué cambió Lucía de ciudad?",
+      "options": [
+        "Porque le ofrecieron un puesto que buscaba",
+        "Porque quería volver al instituto",
+        "Porque había perdido el tren"
+      ],
+      "answer": "Porque le ofrecieron un puesto que buscaba"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una anécdota de 100–130 palabras. Incluye el contexto, tres hechos en orden y algo que ya había ocurrido antes. Usa al menos cuatro conectores temporales.",
+      "answer": "Respuesta libre: valorar coherencia temporal, contraste de pasados y conectores."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuenta durante 1–2 minutos una experiencia que recuerdes bien. Puedes hablar o escribir. Después explica por qué has elegido perfecto, indefinido, imperfecto y pluscuamperfecto.",
+      "answer": "Respuesta personal. Valorar narración cohesionada y justificación de tiempos."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase presenta una acción anterior a otra acción pasada?",
+      "options": [
+        "Cuando llegué, ya habían cerrado.",
+        "Cuando llegué, cerraban cada día.",
+        "Cuando llegué, han cerrado."
+      ],
+      "answer": "Cuando llegué, ya habían cerrado."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué permitió reconstruir los recuerdos familiares?",
+      "options": [
+        "Las fotografías antiguas y las historias compartidas",
+        "Un informe oficial",
+        "Una llamada de la escuela"
+      ],
+      "answer": "Las fotografías antiguas y las historias compartidas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante una comida familiar, alguien mencionó una casa de verano que había pertenecido a los abuelos. De repente, todos empezaron a recordar historias diferentes. Mi hermana decía que pasábamos allí cada agosto, mientras que mi primo estaba convencido de que algunos años íbamos en primavera. Para comprobarlo, mi tía sacó una caja con fotografías antiguas. En una imagen aparecíamos junto al jardín, todavía sin la piscina que construyeron mucho después. En otra, mi abuelo enseñaba a los niños a montar en bicicleta. Las fotos despertaron recuerdos que parecían olvidados. Yo recordé una tarde en la que había perdido una llave y todos buscamos durante horas. Al final, mi abuelo la encontró dentro de una maceta, donde yo mismo la había escondido jugando. Mi primo contó otra anécdota: una vez habíamos preparado una sorpresa para la abuela, pero confundimos la fecha de su cumpleaños y llegamos un día antes. Aunque entonces nos dio vergüenza, ahora nos reímos al contarlo. Lo interesante fue descubrir que no todos recordábamos los mismos detalles. Algunas personas recordaban el olor del pan, otras los juegos del patio y otras las conversaciones después de cenar. La memoria no funciona como una grabación exacta; cada persona conserva una parte distinta de lo vivido. Por eso, al reconstruir una historia, conviene distinguir entre lo que vimos, lo que nos contaron y lo que hemos interpretado con el paso del tiempo. Aquella comida terminó convirtiéndose en una conversación larga sobre la familia y los cambios que habíamos vivido. Antes de marcharnos, decidimos digitalizar las fotografías y escribir los nombres y las fechas que todavía recordábamos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué idea sobre la memoria aparece en el primer audio?",
+      "options": [
+        "Cada persona conserva detalles diferentes de una experiencia",
+        "Todos recuerdan los hechos exactamente igual",
+        "Los recuerdos nunca cambian"
+      ],
+      "answer": "Cada persona conserva detalles diferentes de una experiencia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante una comida familiar, alguien mencionó una casa de verano que había pertenecido a los abuelos. De repente, todos empezaron a recordar historias diferentes. Mi hermana decía que pasábamos allí cada agosto, mientras que mi primo estaba convencido de que algunos años íbamos en primavera. Para comprobarlo, mi tía sacó una caja con fotografías antiguas. En una imagen aparecíamos junto al jardín, todavía sin la piscina que construyeron mucho después. En otra, mi abuelo enseñaba a los niños a montar en bicicleta. Las fotos despertaron recuerdos que parecían olvidados. Yo recordé una tarde en la que había perdido una llave y todos buscamos durante horas. Al final, mi abuelo la encontró dentro de una maceta, donde yo mismo la había escondido jugando. Mi primo contó otra anécdota: una vez habíamos preparado una sorpresa para la abuela, pero confundimos la fecha de su cumpleaños y llegamos un día antes. Aunque entonces nos dio vergüenza, ahora nos reímos al contarlo. Lo interesante fue descubrir que no todos recordábamos los mismos detalles. Algunas personas recordaban el olor del pan, otras los juegos del patio y otras las conversaciones después de cenar. La memoria no funciona como una grabación exacta; cada persona conserva una parte distinta de lo vivido. Por eso, al reconstruir una historia, conviene distinguir entre lo que vimos, lo que nos contaron y lo que hemos interpretado con el paso del tiempo. Aquella comida terminó convirtiéndose en una conversación larga sobre la familia y los cambios que habíamos vivido. Antes de marcharnos, decidimos digitalizar las fotografías y escribir los nombres y las fechas que todavía recordábamos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué hizo que Clara reconociera a su antiguo compañero?",
+      "options": [
+        "Una conversación sobre un profesor",
+        "Una fotografía de su familia",
+        "El nombre de una calle"
+      ],
+      "answer": "Una conversación sobre un profesor",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Clara volvió a la ciudad donde había estudiado, esperaba encontrar los mismos lugares de siempre. Sin embargo, al bajar del autobús descubrió que la estación había cambiado por completo. El pequeño café donde solía desayunar ya no existía y en su lugar habían abierto una librería. Caminó por las calles intentando reconocer los edificios. Algunos negocios seguían allí, aunque tenían otros propietarios; otros habían desaparecido. Mientras buscaba la antigua residencia universitaria, se encontró con un compañero al que no veía desde hacía casi diez años. Al principio ninguno reconoció al otro, pero una pregunta sobre un profesor les ayudó a recordar quiénes eran. Se sentaron en una terraza y empezaron a ponerse al día. Él le contó que había trabajado en varios países y que finalmente había regresado para cuidar de su familia. Clara explicó que había cambiado de profesión después de descubrir que quería dedicarse a la educación. Los dos compararon sus recuerdos de aquella época. Recordaban con claridad algunos exámenes y celebraciones, pero no se ponían de acuerdo sobre ciertos detalles de una excursión. Decidieron no discutir por quién tenía razón. En cambio, buscaron fotografías y mensajes antiguos para reconstruir la historia. Al despedirse, Clara comprendió que regresar a un lugar no significa volver al pasado. Las calles pueden parecer familiares, pero las personas han cambiado y cada una ha construido su propio relato. Aquella visita le permitió valorar lo que había aprendido y también aceptar que los recuerdos se transforman. Antes de tomar el autobús, escribió a su antiguo compañero para proponerle otra reunión y prometieron no dejar pasar tantos años."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión sacó Clara al final?",
+      "options": [
+        "Volver a un lugar no significa regresar al pasado",
+        "La ciudad no había cambiado nada",
+        "Era mejor no recordar la universidad"
+      ],
+      "answer": "Volver a un lugar no significa regresar al pasado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Clara volvió a la ciudad donde había estudiado, esperaba encontrar los mismos lugares de siempre. Sin embargo, al bajar del autobús descubrió que la estación había cambiado por completo. El pequeño café donde solía desayunar ya no existía y en su lugar habían abierto una librería. Caminó por las calles intentando reconocer los edificios. Algunos negocios seguían allí, aunque tenían otros propietarios; otros habían desaparecido. Mientras buscaba la antigua residencia universitaria, se encontró con un compañero al que no veía desde hacía casi diez años. Al principio ninguno reconoció al otro, pero una pregunta sobre un profesor les ayudó a recordar quiénes eran. Se sentaron en una terraza y empezaron a ponerse al día. Él le contó que había trabajado en varios países y que finalmente había regresado para cuidar de su familia. Clara explicó que había cambiado de profesión después de descubrir que quería dedicarse a la educación. Los dos compararon sus recuerdos de aquella época. Recordaban con claridad algunos exámenes y celebraciones, pero no se ponían de acuerdo sobre ciertos detalles de una excursión. Decidieron no discutir por quién tenía razón. En cambio, buscaron fotografías y mensajes antiguos para reconstruir la historia. Al despedirse, Clara comprendió que regresar a un lugar no significa volver al pasado. Las calles pueden parecer familiares, pero las personas han cambiado y cada una ha construido su propio relato. Aquella visita le permitió valorar lo que había aprendido y también aceptar que los recuerdos se transforman. Antes de tomar el autobús, escribió a su antiguo compañero para proponerle otra reunión y prometieron no dejar pasar tantos años."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre un recuerdo que compartas con otra persona. Usa pretérito indefinido, imperfecto y pluscuamperfecto para distinguir los momentos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuenta durante 1–2 minutos una experiencia pasada. Explica qué estaba ocurriendo, qué sucedió de repente y qué había pasado antes."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
+  ],
+  "implementationNotes": "Pilot content only; not approved for production import.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Validate in an isolated test course and test browser rendering, audio, scoring and persistence.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos audios TTS extensos con comprensión auditiva y dos tareas de producción escrita/oral. Pendiente QA visual y de audio en preview."
+}
