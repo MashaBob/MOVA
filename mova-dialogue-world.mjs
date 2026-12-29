@@ -50,6 +50,7 @@ export function renderDialogueWorld(parent,{
      }finally{
       retry.disabled=false;
       restart.disabled=!retry.hidden;
+      finishing=null;
      }
     })();
     return finishing;
