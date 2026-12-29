@@ -67,97 +67,151 @@
     [
       [
         "Si pudieras cambiar una cosa de tu rutina, ¿qué harías?",
-        "Если бы ты мог изменить что-то в распорядке, что бы ты сделал?"
+        ""
       ],
       [
-        "Trabajaría menos horas y dedicaría más tiempo a mis proyectos.",
-        "Я бы работал меньше и уделял больше времени своим проектам."
+        "Trabajaría menos horas y dedicaría más tiempo a mis proyectos personales.",
+        ""
       ],
       [
         "¿Y te mudarías a otra ciudad?",
-        "А ты бы переехал в другой город?"
+        ""
       ],
       [
-        "Quizá, pero solo si encontrara un trabajo estable allí.",
-        "Возможно, но только если бы нашёл там стабильную работу."
+        "Quizá, pero solo si encontrara un trabajo estable y tuviera buenas conexiones de transporte.",
+        ""
+      ],
+      [
+        "¿Qué necesitarías para tomar esa decisión?",
+        ""
+      ],
+      [
+        "Compararía el coste de la vivienda, las oportunidades laborales y la calidad de vida.",
+        ""
+      ],
+      [
+        "¿Te daría miedo empezar de cero?",
+        ""
+      ],
+      [
+        "Un poco, aunque también me parece una oportunidad para aprender y conocer gente.",
+        ""
+      ],
+      [
+        "¿Y si no te adaptaras?",
+        ""
+      ],
+      [
+        "Podría volver o buscar otra alternativa. No tendría por qué ser una decisión definitiva.",
+        ""
+      ],
+      [
+        "Entonces no se trata de arriesgarlo todo sin pensar.",
+        ""
+      ],
+      [
+        "Exacto. Me gustaría probar algo nuevo, pero con un plan realista.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué te gustaría conseguir este año?",
-        "Чего ты хотел(а) бы добиться в этом году?"
+        "Si tuvieras un año libre, ¿qué harías?",
+        ""
       ],
       [
-        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
-        "Хочу продвинуть личный проект и лучше его организовать."
+        "Me gustaría viajar despacio y dedicar unos meses a estudiar algo que siempre he pospuesto.",
+        ""
       ],
       [
-        "¿Ya has pensado cómo empezar?",
-        "Ты уже думал(а), с чего начать?"
+        "¿Preferirías visitar muchos países o conocer bien uno?",
+        ""
       ],
       [
-        "Sí, voy a dividirlo en etapas y revisar los plazos.",
-        "Да, разделю его на этапы и буду проверять сроки."
+        "Elegiría menos destinos para poder aprender el idioma y entender mejor la vida cotidiana.",
+        ""
       ],
       [
-        "¿Y si surge un imprevisto?",
-        "А если возникнет непредвиденная ситуация?"
+        "¿Trabajarías durante el viaje?",
+        ""
       ],
       [
-        "Tendré una alternativa y ajustaré el plan.",
-        "У меня будет запасной вариант, и я скорректирую план."
+        "Quizá haría algún proyecto a distancia, siempre que pudiera organizarlo sin perder la experiencia.",
+        ""
+      ],
+      [
+        "¿Qué echarías de menos?",
+        ""
+      ],
+      [
+        "A mi familia y a mis amigos, aunque intentaría mantener el contacto con ellos.",
+        ""
+      ],
+      [
+        "¿Y si surgiera una oportunidad de quedarte más tiempo?",
+        ""
+      ],
+      [
+        "Lo valoraría, pero primero comprobaría las condiciones legales y económicas.",
+        ""
+      ],
+      [
+        "Parece que tienes bastante claro lo que buscas.",
+        ""
+      ],
+      [
+        "Sí, aunque dejaría espacio para cambiar de idea si descubro algo interesante.",
+        ""
       ]
     ],
     [
       [
-        "¿Crees que cambiará la situación el próximo año?",
-        "Думаешь, ситуация изменится в следующем году?"
+        "¿Qué harías si te ofrecieran dirigir un equipo internacional?",
+        ""
       ],
       [
-        "Es posible, aunque todavía faltan datos.",
-        "Возможно, хотя пока не хватает данных."
+        "Me lo pensaría, porque sería una oportunidad interesante, pero también una gran responsabilidad.",
+        ""
       ],
       [
-        "¿Qué podría ocurrir?",
-        "Что может произойти?"
+        "¿Qué te preocuparía más?",
+        ""
       ],
       [
-        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
-        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+        "La comunicación entre personas con horarios y formas de trabajar diferentes.",
+        ""
       ],
       [
-        "Entonces no podemos darlo por seguro.",
-        "Значит, нельзя считать это гарантированным."
+        "¿Cómo resolverías esos problemas?",
+        ""
       ],
       [
-        "Exacto; conviene prepararse para más de un escenario.",
-        "Именно, стоит подготовиться к нескольким сценариям."
-      ]
-    ],
-    [
-      [
-        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
-        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+        "Establecería objetivos claros y acordaría cómo compartir la información.",
+        ""
       ],
       [
-        "Reservaría más tiempo para aprender y descansar.",
-        "Я бы выделил(а) больше времени на учёбу и отдых."
+        "¿Y si alguien no cumpliera los plazos?",
+        ""
       ],
       [
-        "¿Y qué pasaría con tus obligaciones?",
-        "А что было бы с твоими обязанностями?"
+        "Hablaría con esa persona para entender qué ha ocurrido antes de tomar una decisión.",
+        ""
       ],
       [
-        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
-        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+        "¿Te gustaría vivir en otro país?",
+        ""
       ],
       [
-        "¿Lo probarías aunque no fuera fácil?",
-        "Ты бы попробовал(а), даже если это непросто?"
+        "Sí, siempre que pudiera organizar bien la mudanza y mantener una red de apoyo.",
+        ""
       ],
       [
-        "Sí, empezaría con un cambio pequeño.",
-        "Да, начал(а) бы с небольшого изменения."
+        "Entonces aceptarías si las condiciones fueran adecuadas.",
+        ""
+      ],
+      [
+        "Probablemente. Me atrae el reto, pero no quiero decidir sin conocer todos los detalles.",
+        ""
       ]
     ]
   ],
