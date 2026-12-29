@@ -303,8 +303,8 @@
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
     },
     {
-      "kind": "order",
-      "prompt": "Escucha y reconstruye la frase en estilo indirecto.",
+      "kind": "choice",
+      "prompt": "Escucha el primer testimonio. ¿Qué decisión tomó la persona responsable?",
       "words": [
         "Marta",
         "comentó",
@@ -315,11 +315,19 @@
         "la",
         "información."
       ],
-      "answer": "Marta comentó que no había confirmado la información.",
+      "answer": "Comprobar la información y comunicar por escrito qué estaba confirmado",
       "stimulus": {
         "kind": "tts",
-        "value": "Marta comentó que no había confirmado la información."
-      }
+        "value": [
+          "Una asociación vecinal empezó a recibir preguntas sobre el supuesto cierre del centro cultural del barrio. El rumor había aparecido en un grupo de mensajería después de que alguien compartiera una fotografía de varias cajas en la entrada del edificio. En pocas horas, el mensaje se difundió con distintas versiones: unas personas afirmaban que el centro cerraría definitivamente y otras aseguraban que se convertiría en oficinas. La coordinadora de la asociación decidió no reenviar ninguna de esas afirmaciones. Primero llamó al centro y preguntó si había alguna decisión aprobada. Le explicaron que estaban reorganizando dos salas y trasladando material para realizar unas obras de mantenimiento, pero que el servicio seguiría funcionando. La coordinadora pidió que esa información se publicara por escrito, con fechas y detalles, para evitar interpretaciones. También habló con quienes habían compartido el mensaje original. Algunas personas reconocieron que no habían comprobado la fuente y que habían dado por cierta una explicación que les había llegado de un conocido. Otras se molestaron porque pensaban que se estaba ocultando algo. La asociación organizó entonces una reunión abierta en la que el responsable del centro explicó el calendario de las obras, las actividades que cambiarían temporalmente de sala y los canales para consultar cualquier novedad. La situación mostró que un rumor puede crecer cuando faltan datos claros, pero también que corregirlo exige paciencia. No basta con decir que algo es falso: conviene explicar qué se sabe, quién lo ha confirmado y qué aspectos siguen pendientes. Desde entonces, la asociación procura distinguir en sus mensajes entre información confirmada, previsiones y preguntas que todavía no tienen respuesta. Así evita presentar una posibilidad como si fuera una decisión definitiva.",
+          "En una empresa empezó a circular el comentario de que la dirección iba a reducir la plantilla antes de final de año. Nadie sabía quién había iniciado la conversación, pero varias personas repetían que un compañero había visto un documento con una lista de nombres. La preocupación aumentó y algunos empleados dejaron de compartir información por miedo a que sus palabras se interpretaran mal. Una trabajadora decidió hablar con su responsable, no para exigir una explicación inmediata, sino para saber si existía algún comunicado oficial. El responsable reconoció que la empresa estaba revisando sus gastos, aunque aclaró que todavía no se había tomado ninguna decisión sobre los puestos. También pidió que no se difundieran nombres ni detalles personales basados en comentarios sin verificar. Después, recursos humanos envió una nota explicando qué medidas se estaban estudiando y cuándo habría una actualización. La nota no resolvía todas las dudas, pero diferenciaba los hechos confirmados de las posibilidades. En una reunión, varias personas propusieron establecer un canal para enviar preguntas y recibir respuestas comunes. La iniciativa redujo las conversaciones contradictorias y permitió que quienes tenían información directa la compartieran de manera responsable. Una compañera señaló que el silencio inicial había dejado demasiado espacio a las interpretaciones. Otra recordó que no siempre es posible comunicar una decisión antes de que esté tomada, pero sí se puede explicar el proceso y los plazos. El equipo acordó no reenviar capturas ni atribuir declaraciones a personas sin confirmar su origen. También aprendió a utilizar expresiones prudentes: «se está estudiando», «todavía no se ha confirmado» o «la dirección ha explicado que». La experiencia demostró que transmitir información con precisión no elimina la incertidumbre, pero evita añadir confusión y protege la confianza entre compañeros."
+        ]
+      },
+      "options": [
+        "Comprobar la información y comunicar por escrito qué estaba confirmado",
+        "Reenviar el mensaje sin verificarlo",
+        "Afirmar que todas las versiones eran ciertas"
+      ]
     },
     {
       "kind": "choice",
@@ -332,8 +340,8 @@
       "answer": "Dijo que había oído que quizá cerrarían la oficina, aunque no estaba confirmado."
     },
     {
-      "kind": "order",
-      "prompt": "Ordena la frase para expresar que una información no está verificada.",
+      "kind": "choice",
+      "prompt": "Escucha el segundo testimonio. ¿Qué conclusión práctica se desprende de la situación?",
       "words": [
         "Según",
         "me",
@@ -347,11 +355,15 @@
         "que",
         "viene."
       ],
-      "answer": "Según me contaron, el cambio podría producirse el mes que viene.",
+      "answer": "Distinguir los hechos de las posibilidades y utilizar un canal claro de comunicación",
       "stimulus": {
-        "kind": "tts",
-        "value": "Según me contaron, el cambio podría producirse el mes que viene."
-      }
+        "kind": "tts"
+      },
+      "options": [
+        "Distinguir los hechos de las posibilidades y utilizar un canal claro de comunicación",
+        "Atribuir declaraciones sin comprobar su origen",
+        "Evitar responder a cualquier pregunta"
+      ]
     },
     {
       "kind": "choice",
