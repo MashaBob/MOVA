@@ -362,6 +362,7 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
  const gameKeys=visibleKeys.filter(k=>groupFor(k)==='games');
  if(gameKeys.length){
   const menu=e('div','',body);
+  menu.dataset.movaGameMenu='true';
   menu.style.cssText='display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0';
   const names={
    translation:russian?'Перевод':'Traducción',letters:russian?'Собери слово':'Forma la palabra',
