@@ -1,0 +1,205 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 21,
+  "title": "En la farmacia",
+  "format": "mova-universal-v1",
+  "purpose": "Pedir productos, comprender instrucciones y advertencias y aclarar dudas.",
+  "goals": [
+    "Explicar qué necesitas y describir un problema sin diagnosticarlo.",
+    "Comprender imperativo negativo y estructuras de obligación/prohibición.",
+    "Pedir que reformulen una instrucción y confirmar que la has entendido."
+  ],
+  "grammar": "El imperativo negativo se forma con no + presente de subjuntivo: no tomes, no comáis, no salgas. En instrucciones impersonales aparecen se debe / no se debe + infinitivo y hay que / no hay que + infinitivo. Para advertencias: no lo mezcles con..., evita tomar..., mantén fuera del alcance de los niños. En la farmacia conviene preguntar por dosis, frecuencia, contraindicaciones y compatibilidad, y confirmar las indicaciones con el profesional.",
+  "vocabulary": [
+    [
+      "prospecto",
+      "инструкция-вкладыш"
+    ],
+    [
+      "dosis",
+      "доза"
+    ],
+    [
+      "receta",
+      "рецепт"
+    ],
+    [
+      "pomada",
+      "мазь"
+    ],
+    [
+      "efecto secundario",
+      "побочный эффект"
+    ],
+    [
+      "contraindicación",
+      "противопоказание"
+    ],
+    [
+      "caducidad",
+      "срок годности"
+    ],
+    [
+      "farmacéutico/a",
+      "фармацевт"
+    ],
+    [
+      "comprimido",
+      "таблетка"
+    ],
+    [
+      "cada ocho horas",
+      "каждые восемь часов"
+    ],
+    [
+      "uso externo",
+      "для наружного применения"
+    ],
+    [
+      "sin receta",
+      "без рецепта"
+    ]
+  ],
+  "reading": "Una persona entra en la farmacia para preguntar por una crema que le han recomendado en una consulta. La farmacéutica le explica que debe leer el prospecto y respetar la frecuencia indicada. Le advierte: «No la utilices sobre heridas abiertas y no la combines con otros productos sin consultarnos». El cliente pregunta cuánto tiempo puede usarla y qué debe hacer si nota irritación. La farmacéutica le recomienda que deje de utilizarla y consulte con un profesional si aparece una reacción inesperada.",
+  "dialogues": [
+    [
+      [
+        "Busco una crema para una irritación. ¿Necesito receta?",
+        "Я ищу крем от раздражения. Нужен рецепт?"
+      ],
+      [
+        "Depende del producto. ¿Se la ha recomendado un profesional?",
+        "Зависит от средства. Вам его рекомендовал специалист?"
+      ],
+      [
+        "Sí. ¿Podría explicarme cómo debo utilizarla?",
+        "Да. Не могли бы вы объяснить, как им пользоваться?"
+      ],
+      [
+        "Lea el prospecto y no supere la frecuencia indicada. Si tiene dudas, consúltenos.",
+        "Прочитайте инструкцию и не превышайте указанную частоту. Если будут вопросы, обратитесь к нам."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Roleplay en una farmacia. El alumno explica qué busca, pregunta por receta, modo de uso, advertencias y qué hacer ante una reacción. NIKA debe comprobar comprensión y pedir al alumno que reformule las instrucciones.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la advertencia.",
+      "words": [
+        "No",
+        "superes",
+        "la",
+        "dosis",
+        "indicada"
+      ],
+      "answer": "No superes la dosis indicada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No superes la dosis indicada."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la instrucción.",
+      "words": [
+        "No",
+        "la",
+        "combines",
+        "con",
+        "otros",
+        "productos"
+      ],
+      "answer": "No la combines con otros productos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No la combines con otros productos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Vosotros: No ___ el prospecto antes de usarlo.",
+      "options": [
+        "olvidéis",
+        "olvidáis",
+        "olvidad"
+      ],
+      "answer": "olvidéis"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Para expresar una prohibición impersonal: ___ mezclar estos productos.",
+      "options": [
+        "No se debe",
+        "No se deben que",
+        "No debe que"
+      ],
+      "answer": "No se debe"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué pregunta sirve para aclarar la frecuencia?",
+      "options": [
+        "¿Cada cuánto tiempo debo aplicarla?",
+        "¿De qué color es la farmacia?",
+        "¿Quién ha comprado el edificio?"
+      ],
+      "answer": "¿Cada cuánto tiempo debo aplicarla?"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué debe hacer el cliente si aparece una reacción inesperada, según el texto?",
+      "options": [
+        "Dejar de utilizarla y consultar con un profesional",
+        "Duplicar la cantidad",
+        "Ignorarla siempre"
+      ],
+      "answer": "Dejar de utilizarla y consultar con un profesional"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe cinco preguntas que harías en una farmacia para asegurarte de que has entendido cómo utilizar un producto. Incluye dosis, frecuencia y advertencias.",
+      "answer": "Respuesta libre: valorar preguntas concretas y vocabulario."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Simula una conversación en una farmacia. Al final, resume las instrucciones con tus propias palabras y pide confirmación. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar interacción y reformulación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: No ___ el producto después de la fecha de caducidad.",
+      "options": [
+        "utilices",
+        "utilizas",
+        "utilizarás"
+      ],
+      "answer": "utilices"
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
+  ]
+}
