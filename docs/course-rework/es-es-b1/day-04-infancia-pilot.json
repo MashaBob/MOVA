@@ -222,25 +222,6 @@
       "answer": "Construían escondites y jugaban"
     },
     {
-      "kind": "order",
-      "prompt": "Escucha y reconstruye la frase.",
-      "words": [
-        "Mientras",
-        "buscábamos",
-        "una",
-        "pelota",
-        "encontramos",
-        "una",
-        "caja",
-        "antigua"
-      ],
-      "answer": "Mientras buscábamos una pelota encontramos una caja antigua",
-      "stimulus": {
-        "kind": "tts",
-        "value": "Mientras buscábamos una pelota encontramos una caja antigua."
-      }
-    },
-    {
       "kind": "write",
       "prompt": "Cuenta un recuerdo de infancia en 6–8 frases. Incluye dos hábitos en imperfecto y un acontecimiento en indefinido.",
       "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
@@ -264,7 +245,6 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "exercises:9",
     "nika:0"
   ],
   "implementationNotes": [
