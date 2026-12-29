@@ -110,3 +110,20 @@ Current draft inventory: 14 lessons, each with a focused grammar explanation, co
 A structural audit of all 14 JSON drafts passed: format, required fields, layout keys, vocabulary/dialogue pairs, choice options, order token alignment and dictation stimulus types. This is not browser QA and does not validate audio output, scoring or persistence.
 
 Next work: continue reviewing the remaining source lesson themes in batches, build the next drafts with a gradual B1 progression, then create a separate test course/fixture and run browser-level checks. No production rows have been updated.
+
+
+## Expanded B1 pilot: lessons 15–21
+The next seven drafts are now prepared on the isolated content branch:
+- 15: Repaso de los pasados — contrast of perfecto, indefinido, imperfecto and pluscuamperfecto in connected narration.
+- 16: Planes y proyectos — future plans, negotiation and temporal clauses with present subjunctive.
+- 17: Predicciones y probabilidad — present/future conjecture, probability markers and evidence-based inference.
+- 18: Sueños y escenarios hipotéticos — conditional, imperfect subjunctive and hypothetical situations.
+- 19: Consejos y recomendaciones — advice formulas, subjunctive after recommendations and register/softening.
+- 20: Salud y bienestar — symptom description, polite consultation, imperatives and pronoun placement.
+- 21: En la farmacia — instructions, prohibitions, clarification and checking comprehension.
+
+Each lesson contains 9–10 varied exercises, contextual vocabulary with Russian glosses, a reading, a four-turn dialogue, and NIKA interaction guidance. The new batch retains Spain Spanish, including vosotros forms where contextually relevant.
+
+A structural audit was run on all seven JSON files: format/day, exercise count, required fields, vocabulary pairs, dialogue structure, choice answer membership, order-task token alignment and TTS stimulus, plus layout references. One accent/token mismatch in lesson 18 was corrected and rechecked. This remains a structural audit only; browser rendering, audio playback, scoring, NIKA behavior and progress persistence still require isolated browser QA.
+
+Current inventory: 21 of 60 lessons drafted on `course/es-b1-rework-preview`. No production lesson rows have been changed.
