@@ -81,6 +81,84 @@
         "Puede ser. Esperaremos un poco y, si no llega, empezaremos.",
         "Возможно. Немного подождём, а если не придёт, начнём."
       ]
+    ],
+    [
+      [
+        "¿Qué te gustaría conseguir este año?",
+        "Чего ты хотел(а) бы добиться в этом году?"
+      ],
+      [
+        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
+        "Хочу продвинуть личный проект и лучше его организовать."
+      ],
+      [
+        "¿Ya has pensado cómo empezar?",
+        "Ты уже думал(а), с чего начать?"
+      ],
+      [
+        "Sí, voy a dividirlo en etapas y revisar los plazos.",
+        "Да, разделю его на этапы и буду проверять сроки."
+      ],
+      [
+        "¿Y si surge un imprevisto?",
+        "А если возникнет непредвиденная ситуация?"
+      ],
+      [
+        "Tendré una alternativa y ajustaré el plan.",
+        "У меня будет запасной вариант, и я скорректирую план."
+      ]
+    ],
+    [
+      [
+        "¿Crees que cambiará la situación el próximo año?",
+        "Думаешь, ситуация изменится в следующем году?"
+      ],
+      [
+        "Es posible, aunque todavía faltan datos.",
+        "Возможно, хотя пока не хватает данных."
+      ],
+      [
+        "¿Qué podría ocurrir?",
+        "Что может произойти?"
+      ],
+      [
+        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
+        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+      ],
+      [
+        "Entonces no podemos darlo por seguro.",
+        "Значит, нельзя считать это гарантированным."
+      ],
+      [
+        "Exacto; conviene prepararse para más de un escenario.",
+        "Именно, стоит подготовиться к нескольким сценариям."
+      ]
+    ],
+    [
+      [
+        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
+        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+      ],
+      [
+        "Reservaría más tiempo para aprender y descansar.",
+        "Я бы выделил(а) больше времени на учёбу и отдых."
+      ],
+      [
+        "¿Y qué pasaría con tus obligaciones?",
+        "А что было бы с твоими обязанностями?"
+      ],
+      [
+        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
+        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+      ],
+      [
+        "¿Lo probarías aunque no fuera fácil?",
+        "Ты бы попробовал(а), даже если это непросто?"
+      ],
+      [
+        "Sí, empezaría con un cambio pequeño.",
+        "Да, начал(а) бы с небольшого изменения."
+      ]
     ]
   ],
   "nika": {
@@ -181,6 +259,70 @@
         "perderá"
       ],
       "answer": "haya perdido"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué ayudó a tomar una decisión?",
+      "options": [
+        "Analizar las opciones y establecer prioridades",
+        "Actuar sin revisar la información",
+        "Ignorar las necesidades del grupo"
+      ],
+      "answer": "Analizar las opciones y establecer prioridades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En los últimos años, los pronósticos se han convertido en una parte habitual de nuestras decisiones. Consultamos el tiempo antes de salir, revisamos las estimaciones de tráfico y buscamos información sobre posibles cambios en el trabajo o en la economía. Sin embargo, una predicción no es una promesa. Los especialistas utilizan datos, modelos y experiencias anteriores para calcular qué puede ocurrir, pero siempre existe un margen de incertidumbre. Por ejemplo, si el servicio meteorológico anuncia una probabilidad alta de lluvia, eso no significa que vaya a llover en cada calle ni durante todo el día. Significa que, dadas las condiciones observadas, la lluvia es una posibilidad importante. Aprender a interpretar este tipo de información ayuda a evitar conclusiones exageradas. En una empresa, un equipo puede prever que la demanda aumentará durante las vacaciones porque ha observado ese comportamiento en años anteriores. Aun así, conviene preparar distintos escenarios: uno optimista, otro moderado y otro más complicado. De esa manera, la organización puede decidir qué recursos necesita y cómo reaccionará si las circunstancias cambian. Lo mismo ocurre en la vida personal. Si una persona piensa mudarse, puede calcular sus gastos, estudiar el mercado y preguntar por las oportunidades laborales, pero no puede controlar todos los factores. Lo razonable es combinar la información disponible con cierta flexibilidad. También es importante distinguir entre una posibilidad, una probabilidad y una certeza. Expresiones como quizá, es probable que, seguramente o puede que permiten mostrar distintos grados de confianza. Utilizarlas correctamente hace que nuestras opiniones sean más precisas y evita presentar una suposición como si fuera un hecho confirmado."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué actitud se considera importante en el primer audio?",
+      "options": [
+        "Adaptar el plan según las circunstancias",
+        "Mantener cualquier plan aunque no funcione",
+        "Evitar escuchar otras opiniones"
+      ],
+      "answer": "Adaptar el plan según las circunstancias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En los últimos años, los pronósticos se han convertido en una parte habitual de nuestras decisiones. Consultamos el tiempo antes de salir, revisamos las estimaciones de tráfico y buscamos información sobre posibles cambios en el trabajo o en la economía. Sin embargo, una predicción no es una promesa. Los especialistas utilizan datos, modelos y experiencias anteriores para calcular qué puede ocurrir, pero siempre existe un margen de incertidumbre. Por ejemplo, si el servicio meteorológico anuncia una probabilidad alta de lluvia, eso no significa que vaya a llover en cada calle ni durante todo el día. Significa que, dadas las condiciones observadas, la lluvia es una posibilidad importante. Aprender a interpretar este tipo de información ayuda a evitar conclusiones exageradas. En una empresa, un equipo puede prever que la demanda aumentará durante las vacaciones porque ha observado ese comportamiento en años anteriores. Aun así, conviene preparar distintos escenarios: uno optimista, otro moderado y otro más complicado. De esa manera, la organización puede decidir qué recursos necesita y cómo reaccionará si las circunstancias cambian. Lo mismo ocurre en la vida personal. Si una persona piensa mudarse, puede calcular sus gastos, estudiar el mercado y preguntar por las oportunidades laborales, pero no puede controlar todos los factores. Lo razonable es combinar la información disponible con cierta flexibilidad. También es importante distinguir entre una posibilidad, una probabilidad y una certeza. Expresiones como quizá, es probable que, seguramente o puede que permiten mostrar distintos grados de confianza. Utilizarlas correctamente hace que nuestras opiniones sean más precisas y evita presentar una suposición como si fuera un hecho confirmado."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué dificultad se describe?",
+      "options": [
+        "La necesidad de organizarse y revisar distintas posibilidades",
+        "La falta absoluta de objetivos",
+        "La ausencia de cualquier alternativa"
+      ],
+      "answer": "La necesidad de organizarse y revisar distintas posibilidades",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una universidad organizó una jornada para hablar sobre las ciudades del futuro. Los participantes analizaron cómo podrían cambiar el transporte, la vivienda y los espacios públicos durante las próximas décadas. Una investigadora explicó que probablemente aumentarían los servicios compartidos y que algunas zonas tendrían menos coches particulares. Otro especialista señaló que las bicicletas y el transporte público podrían ganar importancia si las ciudades invirtieran en infraestructuras seguras. Sin embargo, nadie afirmó que todas las ciudades fueran a seguir el mismo camino. Las decisiones políticas, la economía local y las necesidades de los habitantes influirían en los resultados. Durante el debate, una estudiante preguntó si la tecnología resolvería los problemas de movilidad. El ponente respondió que las aplicaciones podrían ayudar a organizar rutas y reducir tiempos de espera, pero no sustituirían la planificación urbana ni el mantenimiento de las calles. También hablaron de los riesgos de confiar demasiado en los datos históricos. Una tendencia observada durante varios años puede cambiar cuando aparece una nueva situación. Por eso, los especialistas recomendaron revisar los pronósticos y explicar sus límites. Al final, los asistentes prepararon tres escenarios posibles para su ciudad: uno en el que se ampliaba el transporte público, otro en el que se mantenía la situación actual y un tercero en el que aumentaba el uso de vehículos privados. Compararon las ventajas y consecuencias de cada opción. La jornada no ofreció una respuesta única, pero mostró que pensar en el futuro requiere imaginación y análisis. Una predicción útil no pretende adivinar exactamente lo que ocurrirá; ayuda a prepararse para varias posibilidades."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué conclusión presenta el segundo audio?",
+      "options": [
+        "Los cambios realistas requieren revisar los resultados",
+        "Una única solución sirve para todo el mundo",
+        "No hace falta ajustar las decisiones"
+      ],
+      "answer": "Los cambios realistas requieren revisar los resultados",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una universidad organizó una jornada para hablar sobre las ciudades del futuro. Los participantes analizaron cómo podrían cambiar el transporte, la vivienda y los espacios públicos durante las próximas décadas. Una investigadora explicó que probablemente aumentarían los servicios compartidos y que algunas zonas tendrían menos coches particulares. Otro especialista señaló que las bicicletas y el transporte público podrían ganar importancia si las ciudades invirtieran en infraestructuras seguras. Sin embargo, nadie afirmó que todas las ciudades fueran a seguir el mismo camino. Las decisiones políticas, la economía local y las necesidades de los habitantes influirían en los resultados. Durante el debate, una estudiante preguntó si la tecnología resolvería los problemas de movilidad. El ponente respondió que las aplicaciones podrían ayudar a organizar rutas y reducir tiempos de espera, pero no sustituirían la planificación urbana ni el mantenimiento de las calles. También hablaron de los riesgos de confiar demasiado en los datos históricos. Una tendencia observada durante varios años puede cambiar cuando aparece una nueva situación. Por eso, los especialistas recomendaron revisar los pronósticos y explicar sus límites. Al final, los asistentes prepararon tres escenarios posibles para su ciudad: uno en el que se ampliaba el transporte público, otro en el que se mantenía la situación actual y un tercero en el que aumentaba el uso de vehículos privados. Compararon las ventajas y consecuencias de cada opción. La jornada no ofreció una respuesta única, pero mostró que pensar en el futuro requiere imaginación y análisis. Una predicción útil no pretende adivinar exactamente lo que ocurrirá; ayuda a prepararse para varias posibilidades."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre predicciones y probabilidad. Presenta una situación, compara dos opciones y explica tu decisión o recomendación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre predicciones y probabilidad. Explica tu opinión, incluye una hipótesis o recomendación y justifica tu respuesta."
     }
   ],
   "layout": [
@@ -196,11 +338,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
-  "implementationNotes": [
-    "Pilot content only; not approved for production import.",
-    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
-    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
-  ]
+  "implementationNotes": "Pilot content only; not approved for production import.,Do not overwrite published lessons: student progress is keyed by day and exercise index.,Validate in an isolated test course and test browser rendering, audio, scoring and persistence.\nAmpliación de revisión: tres diálogos bilingües adicionales, dos textos TTS extensos con cuatro tareas de comprensión y dos actividades de producción. Pendiente QA visual y de audio en la interfaz preview."
 }
