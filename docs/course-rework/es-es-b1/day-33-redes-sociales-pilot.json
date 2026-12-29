@@ -255,11 +255,11 @@
       "kind": "choice",
       "prompt": "Escucha el primer audio. ¿Qué conviene revisar antes de publicar una foto?",
       "options": [
-        "Revisar la privacidad y proteger los datos personales",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Comprobar quién aparece y si ha dado su consentimiento",
+        "Compartir la imagen en todas las cuentas",
+        "Utilizar la misma contraseña en todas partes"
       ],
-      "answer": "Revisar la privacidad y proteger los datos personales",
+      "answer": "Comprobar quién aparece y si ha dado su consentimiento",
       "stimulus": {
         "kind": "tts",
         "value": "Las redes sociales permiten compartir noticias, fotografías, opiniones y experiencias con personas que viven en lugares distintos. También facilitan encontrar comunidades con intereses comunes y mantener el contacto cuando no podemos vernos en persona. Sin embargo, publicar contenido implica tomar decisiones sobre privacidad y seguridad. Antes de subir una fotografía, conviene comprobar si aparecen otras personas y si están de acuerdo con que se difunda. También debemos pensar qué información revela el fondo de una imagen: una dirección, un documento o la ubicación habitual pueden quedar expuestos sin que lo notemos. Las opciones de privacidad permiten limitar quién ve las publicaciones, pero es importante revisarlas porque las plataformas pueden modificarlas. Para proteger una cuenta, se recomienda utilizar contraseñas únicas, activar la verificación en dos pasos y desconfiar de los mensajes que solicitan datos personales. Un enlace puede parecer legítimo y, aun así, dirigir a una página falsa. En caso de duda, es mejor acceder al servicio escribiendo su dirección oficial en el navegador. Otro aspecto importante es la huella digital. Aunque borremos una publicación, alguien puede haberla guardado o compartido. Por eso merece la pena pensar antes de publicar y evitar difundir información de otras personas sin permiso. Las redes también pueden generar discusiones rápidas y malentendidos, porque un mensaje escrito no siempre transmite el tono que pretendemos. Antes de responder con enfado, conviene leer de nuevo y pedir aclaraciones. Utilizadas con criterio, estas herramientas ofrecen oportunidades de comunicación. La clave está en conocer sus límites, proteger nuestros datos y respetar la privacidad ajena."
@@ -269,11 +269,11 @@
       "kind": "choice",
       "prompt": "¿Qué medida ayuda a proteger una cuenta?",
       "options": [
-        "Revisar la privacidad y proteger los datos personales",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Usar contraseñas únicas y activar la verificación en dos pasos",
+        "Utilizar la misma contraseña en todas partes",
+        "Responder al enlace para confirmar la identidad"
       ],
-      "answer": "Revisar la privacidad y proteger los datos personales",
+      "answer": "Usar contraseñas únicas y activar la verificación en dos pasos",
       "stimulus": {
         "kind": "tts",
         "value": "Las redes sociales permiten compartir noticias, fotografías, opiniones y experiencias con personas que viven en lugares distintos. También facilitan encontrar comunidades con intereses comunes y mantener el contacto cuando no podemos vernos en persona. Sin embargo, publicar contenido implica tomar decisiones sobre privacidad y seguridad. Antes de subir una fotografía, conviene comprobar si aparecen otras personas y si están de acuerdo con que se difunda. También debemos pensar qué información revela el fondo de una imagen: una dirección, un documento o la ubicación habitual pueden quedar expuestos sin que lo notemos. Las opciones de privacidad permiten limitar quién ve las publicaciones, pero es importante revisarlas porque las plataformas pueden modificarlas. Para proteger una cuenta, se recomienda utilizar contraseñas únicas, activar la verificación en dos pasos y desconfiar de los mensajes que solicitan datos personales. Un enlace puede parecer legítimo y, aun así, dirigir a una página falsa. En caso de duda, es mejor acceder al servicio escribiendo su dirección oficial en el navegador. Otro aspecto importante es la huella digital. Aunque borremos una publicación, alguien puede haberla guardado o compartido. Por eso merece la pena pensar antes de publicar y evitar difundir información de otras personas sin permiso. Las redes también pueden generar discusiones rápidas y malentendidos, porque un mensaje escrito no siempre transmite el tono que pretendemos. Antes de responder con enfado, conviene leer de nuevo y pedir aclaraciones. Utilizadas con criterio, estas herramientas ofrecen oportunidades de comunicación. La clave está en conocer sus límites, proteger nuestros datos y respetar la privacidad ajena."
@@ -283,11 +283,11 @@
       "kind": "choice",
       "prompt": "Escucha el segundo audio. ¿Qué hizo el voluntario ante el mensaje sospechoso?",
       "options": [
-        "Revisar la privacidad y proteger los datos personales",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Entrar directamente en la página oficial sin responder al mensaje",
+        "Responder al enlace para confirmar la identidad",
+        "Compartir la imagen en todas las cuentas"
       ],
-      "answer": "Revisar la privacidad y proteger los datos personales",
+      "answer": "Entrar directamente en la página oficial sin responder al mensaje",
       "stimulus": {
         "kind": "tts",
         "value": "Un club deportivo decidió abrir una cuenta en una red social para informar sobre entrenamientos y actividades. Al principio, varios miembros publicaban fotografías sin consultar a las personas que aparecían en ellas. Una madre pidió que no se compartieran imágenes de su hija y explicó que prefería mantener su identidad fuera de internet. El club revisó entonces sus normas. Acordó solicitar autorización antes de publicar fotos, evitar incluir datos sobre horarios habituales de menores y ofrecer una alternativa para quienes no quisieran aparecer. Además, dos voluntarios recibieron la responsabilidad de revisar los mensajes y comprobar que los enlaces dirigieran a páginas oficiales. Un día llegó un mensaje que imitaba el diseño de la plataforma y pedía la contraseña de la cuenta para evitar un supuesto bloqueo. Uno de los voluntarios sospechó porque el remitente tenía una dirección extraña. En lugar de responder, entró directamente en la página oficial y comprobó que no existía ningún aviso. Después informó al resto del equipo para que nadie pulsara el enlace. La experiencia llevó al club a activar la verificación en dos pasos y guardar los datos de acceso de forma segura. También prepararon una guía breve para las familias sobre privacidad y consentimiento. Comprendieron que gestionar una cuenta no consiste solo en publicar contenido atractivo. Es necesario proteger a las personas, revisar la información y actuar con prudencia ante mensajes inesperados. Las redes podían ayudar a dar visibilidad a las actividades, pero la confianza de los miembros era más importante que conseguir muchas visitas."
@@ -297,11 +297,11 @@
       "kind": "choice",
       "prompt": "¿Qué comprendió el club sobre gestionar una cuenta?",
       "options": [
-        "Revisar la privacidad y proteger los datos personales",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Proteger a las personas y revisar la información compartida",
+        "Compartir la imagen en todas las cuentas",
+        "Utilizar la misma contraseña en todas partes"
       ],
-      "answer": "Revisar la privacidad y proteger los datos personales",
+      "answer": "Proteger a las personas y revisar la información compartida",
       "stimulus": {
         "kind": "tts",
         "value": "Un club deportivo decidió abrir una cuenta en una red social para informar sobre entrenamientos y actividades. Al principio, varios miembros publicaban fotografías sin consultar a las personas que aparecían en ellas. Una madre pidió que no se compartieran imágenes de su hija y explicó que prefería mantener su identidad fuera de internet. El club revisó entonces sus normas. Acordó solicitar autorización antes de publicar fotos, evitar incluir datos sobre horarios habituales de menores y ofrecer una alternativa para quienes no quisieran aparecer. Además, dos voluntarios recibieron la responsabilidad de revisar los mensajes y comprobar que los enlaces dirigieran a páginas oficiales. Un día llegó un mensaje que imitaba el diseño de la plataforma y pedía la contraseña de la cuenta para evitar un supuesto bloqueo. Uno de los voluntarios sospechó porque el remitente tenía una dirección extraña. En lugar de responder, entró directamente en la página oficial y comprobó que no existía ningún aviso. Después informó al resto del equipo para que nadie pulsara el enlace. La experiencia llevó al club a activar la verificación en dos pasos y guardar los datos de acceso de forma segura. También prepararon una guía breve para las familias sobre privacidad y consentimiento. Comprendieron que gestionar una cuenta no consiste solo en publicar contenido atractivo. Es necesario proteger a las personas, revisar la información y actuar con prudencia ante mensajes inesperados. Las redes podían ayudar a dar visibilidad a las actividades, pero la confianza de los miembros era más importante que conseguir muchas visitas."
