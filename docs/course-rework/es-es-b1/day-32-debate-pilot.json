@@ -59,97 +59,151 @@
     [
       [
         "¿Defiendes el teletrabajo todos los días?",
-        null
+        ""
       ],
       [
-        "No del todo. Por un lado ahorra tiempo; por otro, puede aislar.",
-        null
+        "No del todo. Por un lado ahorra tiempo y facilita la conciliación; por otro, puede reducir el contacto con el equipo.",
+        ""
       ],
       [
         "¿Qué solución propones?",
-        null
+        ""
       ],
       [
-        "Un modelo híbrido, siempre que las tareas lo permitan.",
-        null
+        "Un modelo híbrido, siempre que las tareas permitan combinar el trabajo presencial y a distancia.",
+        ""
+      ],
+      [
+        "¿Cómo responderías a quienes prefieren ir a la oficina?",
+        ""
+      ],
+      [
+        "Diría que la coordinación presencial también puede planificarse y que no todas las reuniones requieren estar en el mismo lugar.",
+        ""
+      ],
+      [
+        "¿No crees que algunas personas trabajan peor desde casa?",
+        ""
+      ],
+      [
+        "Es posible, pero depende del espacio, de las responsabilidades y de la capacidad de organizarse.",
+        ""
+      ],
+      [
+        "¿Y qué ocurre con quienes no tienen un lugar adecuado?",
+        ""
+      ],
+      [
+        "La empresa debería estudiar cada caso y no dar por hecho que todo el mundo dispone de las mismas condiciones.",
+        ""
+      ],
+      [
+        "Entonces no existe una fórmula válida para todos.",
+        ""
+      ],
+      [
+        "Exactamente. Lo importante es evaluar los resultados y escuchar al equipo.",
+        ""
       ]
     ],
     [
       [
-        "¿Defiendes el teletrabajo todos los días?",
-        "Ты выступаешь за удалённую работу каждый день?"
+        "Tu argumento no tiene en cuenta el coste de la propuesta.",
+        ""
       ],
       [
-        "No del todo. Por un lado ahorra tiempo; por otro, puede aislar.",
-        "Не совсем. С одной стороны, экономит время, с другой — может изолировать."
-      ],
-      [
-        "¿Qué solución propones?",
-        "Какое решение ты предлагаешь?"
-      ],
-      [
-        "Un modelo híbrido, siempre que las tareas lo permitan.",
-        "Гибридную модель, если только задачи это позволяют."
-      ],
-      [
-        "¿Cómo responderías a quienes prefieren la oficina?",
-        "Что бы ты ответил(а) тем, кто предпочитает офис?"
-      ],
-      [
-        "Que la coordinación presencial también puede planificarse.",
-        "Что личное взаимодействие тоже можно планировать."
-      ]
-    ],
-    [
-      [
-        "Tu argumento no tiene en cuenta el coste.",
-        "Твой аргумент не учитывает стоимость."
-      ],
-      [
-        "Es verdad, pero podemos comparar el coste inicial con el ahorro posterior.",
-        "Верно, но можно сравнить первоначальные затраты с последующей экономией."
+        "Es verdad, pero podemos comparar el gasto inicial con el ahorro que podría producir a medio plazo.",
+        ""
       ],
       [
         "¿Tienes datos que lo confirmen?",
-        "У тебя есть данные, которые это подтверждают?"
+        ""
       ],
       [
-        "He encontrado un informe, aunque habría que revisar su metodología.",
-        "Я нашёл(ла) отчёт, хотя нужно проверить его методологию."
+        "He encontrado un informe, aunque habría que revisar quién lo elaboró y qué metodología utilizó.",
+        ""
       ],
       [
         "Entonces no deberíamos presentarlo como una prueba definitiva.",
-        "Тогда не стоит представлять его как окончательное доказательство."
+        ""
       ],
       [
-        "De acuerdo; lo mencionaré como una referencia.",
-        "Согласен(на); упомяну его как ориентир."
+        "De acuerdo. Lo mencionaré como una referencia y explicaré sus limitaciones.",
+        ""
+      ],
+      [
+        "¿Qué otro dato necesitaríamos?",
+        ""
+      ],
+      [
+        "El coste de mantenimiento y la opinión de las personas que utilizarían el servicio.",
+        ""
+      ],
+      [
+        "¿Y si esos datos contradicen nuestra postura?",
+        ""
+      ],
+      [
+        "Tendríamos que reconsiderarla. Un debate no consiste en defender una idea a cualquier precio.",
+        ""
+      ],
+      [
+        "Me parece importante reconocer los argumentos contrarios.",
+        ""
+      ],
+      [
+        "Sí, porque responder a ellos mejora la calidad de nuestra conclusión.",
+        ""
       ]
     ],
     [
       [
         "¿Cuál es la conclusión de vuestro debate?",
-        "Каков вывод ваших дебатов?"
+        ""
       ],
       [
-        "No hay una respuesta única para todos los casos.",
-        "Нет единого ответа для всех случаев."
+        "No hay una respuesta única para todos los casos, pero sí varios criterios que deberían tenerse en cuenta.",
+        ""
       ],
       [
         "¿Qué punto compartís?",
-        "С каким пунктом вы оба согласны?"
+        ""
       ],
       [
-        "Que las decisiones deben basarse en necesidades y datos.",
-        "Что решения должны основываться на потребностях и данных."
+        "Que las decisiones deben basarse en necesidades reales y datos fiables.",
+        ""
       ],
       [
         "¿Y qué sigue siendo discutible?",
-        "А что остаётся спорным?"
+        ""
       ],
       [
-        "La proporción entre autonomía y trabajo presencial.",
-        "Соотношение самостоятельности и работы в офисе."
+        "La proporción adecuada entre autonomía, coordinación y trabajo presencial.",
+        ""
+      ],
+      [
+        "¿Habéis cambiado de opinión durante la conversación?",
+        ""
+      ],
+      [
+        "He matizado mi postura al escuchar los problemas de quienes tienen menos flexibilidad.",
+        ""
+      ],
+      [
+        "¿Eso significa que has abandonado tu argumento inicial?",
+        ""
+      ],
+      [
+        "No. Sigo defendiendo sus ventajas, pero ahora veo mejor sus límites.",
+        ""
+      ],
+      [
+        "Entonces el debate ha servido para ampliar la perspectiva.",
+        ""
+      ],
+      [
+        "Exacto. No siempre hay que terminar pensando lo mismo para llegar a una conclusión útil.",
+        ""
       ]
     ]
   ],
