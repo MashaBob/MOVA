@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Cómo son las fiestas de tu localidad?",
-        null
+        "¿Has estado alguna vez en las fiestas de San Fermín?",
+        ""
       ],
       [
-        "Son tan animadas como las de otros pueblos, pero tienen algunas costumbres propias.",
-        null
+        "Sí, fui hace dos años con unos amigos, aunque solo estuvimos un par de días.",
+        ""
       ],
       [
-        "¿Hay tantos actos como en la capital?",
-        null
+        "¿Y qué fue lo que más te llamó la atención?",
+        ""
       ],
       [
-        "No, hay menos actividades, aunque la verbena suele durar hasta tarde.",
-        null
+        "La mezcla de visitantes y vecinos. Por la mañana había actos tradicionales y por la noche, conciertos y verbenas.",
+        ""
+      ],
+      [
+        "¿Participasteis en alguna procesión o romería?",
+        ""
+      ],
+      [
+        "Vimos una procesión, pero preferimos no participar porque no conocíamos bien la costumbre.",
+        ""
+      ],
+      [
+        "Me parece buena idea observar primero y preguntar antes de hacer algo que no conoces.",
+        ""
+      ],
+      [
+        "Exacto. Además, un vecino nos explicó el origen de la celebración y entendimos mejor su importancia para el pueblo.",
+        ""
+      ],
+      [
+        "¿Dirías que las fiestas han cambiado con el tiempo?",
+        ""
+      ],
+      [
+        "Sí. Algunas tradiciones se mantienen, pero ahora hay más actividades para familias y se presta atención al ruido y a la seguridad.",
+        ""
+      ],
+      [
+        "Entonces, ¿se puede conservar el folclore y adaptarlo a la vez?",
+        ""
+      ],
+      [
+        "Claro. Una tradición sigue viva precisamente porque la comunidad la cuida y decide cómo transmitirla.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Mi abuela siempre habla de la feria de su pueblo.",
+        ""
+      ],
+      [
+        "¿Era muy diferente de las celebraciones actuales?",
+        ""
+      ],
+      [
+        "Por lo que cuenta, antes duraba menos días y casi todo se organizaba entre vecinos.",
+        ""
+      ],
+      [
+        "¿Y ahora quién se encarga de preparar los actos?",
+        ""
+      ],
+      [
+        "El ayuntamiento coordina el programa, pero las asociaciones locales siguen colaborando muchísimo.",
+        ""
+      ],
+      [
+        "¿Hay alguna costumbre que te gustaría recuperar?",
+        ""
+      ],
+      [
+        "Sí, una comida popular en la plaza. Mi abuela dice que era una ocasión para reunirse con gente a la que no veían durante el año.",
+        ""
+      ],
+      [
+        "Podríais proponerlo a la asociación cultural.",
+        ""
+      ],
+      [
+        "Lo hemos pensado, aunque habría que organizarlo con tiempo y calcular los gastos.",
+        ""
+      ],
+      [
+        "Si se hace, avísame. Me gustaría conocer esa parte de la tradición.",
+        ""
+      ],
+      [
+        "Por supuesto. Y así podrás comparar cómo se festejaba antes y cómo se celebra ahora.",
+        ""
+      ],
+      [
+        "Me parece una forma estupenda de conocer la historia del lugar.",
+        ""
+      ]
+    ],
+    [
+      [
+        "¿Qué recomendarías a alguien que visita una fiesta patronal por primera vez?",
+        ""
+      ],
+      [
+        "Que consulte el programa, llegue con tiempo y pregunte si hay normas especiales para algunos actos.",
+        ""
+      ],
+      [
+        "¿Crees que es importante conocer el significado de las celebraciones?",
+        ""
+      ],
+      [
+        "Sí, porque si solo vas a hacer fotografías puedes perderte lo que representan para la gente del pueblo.",
+        ""
+      ],
+      [
+        "¿Y qué pasa si una costumbre le resulta extraña?",
+        ""
+      ],
+      [
+        "Lo mejor es observar con respeto y no juzgarla sin conocer su origen.",
+        ""
+      ],
+      [
+        "A veces las fiestas parecen iguales desde fuera, pero cada localidad tiene sus particularidades.",
+        ""
+      ],
+      [
+        "Exactamente. Incluso dentro de una misma comarca puede haber diferencias importantes.",
+        ""
+      ],
+      [
+        "¿Participarías en una actividad tradicional aunque no la conocieras?",
+        ""
+      ],
+      [
+        "Sí, siempre que esté abierta a visitantes y alguien me explique qué tengo que hacer.",
+        ""
+      ],
+      [
+        "Entonces, la clave es mostrar interés sin imponer tus propias costumbres.",
+        ""
+      ],
+      [
+        "Eso es. La curiosidad y el respeto permiten disfrutar de la fiesta y aprender de la comunidad.",
+        ""
       ]
     ]
   ],
