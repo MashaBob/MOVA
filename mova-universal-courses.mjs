@@ -178,24 +178,50 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  if(x.kind==='dialogue-mission'){
   if(review){if(!previous)e('p','Sin completar',block);return}
   const stage=e('div','',block);
-  let step=0;
+  let step=0,locked=false;
+  const norm=v=>String(v||'').toLocaleLowerCase().replace(/[ё]/g,'е').replace(/[.,!?;:«»"']/g,'').replace(/\\s+/g,' ').trim();
+  async function advance(){
+   if(locked||!valid()||!stage.isConnected)return;
+   locked=true;
+   const last=step===x.steps.length-1;
+   if(last){
+    const saved=await submit('completed',x.answer);
+    if(!valid()||!stage.isConnected)return;
+    if(saved.status!=='saved'){locked=false;feedback.textContent=ru?'Не удалось сохранить прохождение.':'No se pudo guardar.';return}
+   }
+   if(last){
+    feedback.textContent=ru?'✓ Миссия пройдена':'✓ Misión completada';
+    stage.replaceChildren();
+    b(stage,ru?'Повторить миссию':'Repetir misión',()=>{step=0;locked=false;feedback.textContent='';drawStep()});
+   }else{step++;locked=false;drawStep()}
+  }
+  function checkSpoken(value){
+   if(!valid()||!stage.isConnected)return;
+   if(norm(value)===norm(x.steps[step].answer)){
+    feedback.textContent=ru?'✓ Отлично! Ответ принят.':'✓ ¡Muy bien!';
+    advance();
+   }else feedback.textContent=ru?'Попробуй ещё раз или выбери готовый ответ ниже.':'Inténtalo de nuevo o elige una respuesta.';
+  }
   function drawStep(){
    if(!valid()||!stage.isConnected)return;
    stage.replaceChildren();
-   const s=x.steps[step],last=step===x.steps.length-1,choices=[...new Set(s.options)];
+   const s=x.steps[step],choices=[...new Set(s.options)];
    e('p',(step+1)+' / '+x.steps.length,stage);
    e('p',s.prompt,stage);
    b(stage,'🔊',()=>speak(s.prompt));
+   const voice=e('div','',stage);
+   e('p',ru?'Скажи ответ вслух — или напиши его ниже.':'Responde en voz alta o escribe tu respuesta.',voice);
+   renderSpeech(voice,{isCurrent:valid,locale:engine.locale(course.language),readOnly:false,onAnswer:checkSpoken});
+   const field=e('textarea','',voice);
+   field.placeholder=ru?'Напиши свой ответ здесь':'Escribe tu respuesta aquí';
+   field.style.cssText='width:100%;box-sizing:border-box;min-height:64px';
+   b(voice,ru?'Проверить письменный ответ':'Comprobar respuesta escrita',()=>checkSpoken(field.value));
+   e('p',ru?'Или выбери готовую реплику:':'O elige una respuesta:',stage);
    window.MovaSpecialExercises.missionChoices(stage,{
     options:choices,correct:choices.indexOf(s.answer),shuffle:core.shuffleItems,feedback,
     language:ru?'ru':'es',isCurrent:valid,onAttempt:playback.stop,
-    onSave:async()=>!last||(await submit('completed',x.answer)).status==='saved',
-    onAdvance:()=>{
-     if(!last){step++;drawStep();return}
-     feedback.textContent=ru?'✓ Миссия пройдена':'✓ Misión completada';
-     stage.replaceChildren();
-     b(stage,ru?'Повторить':'Volver a jugar',()=>{step=0;feedback.textContent='';drawStep()});
-    }
+    onSave:async()=>true,
+    onAdvance:advance
    });
   }
   drawStep();
