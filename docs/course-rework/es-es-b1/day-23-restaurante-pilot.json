@@ -66,98 +66,152 @@
   "dialogues": [
     [
       [
-        "Perdone, nos falta una ensalada.",
-        "Извините, нам не принесли салат."
+        "Buenas tardes, tenemos una reserva para dos personas a nombre de Elena.",
+        ""
       ],
       [
-        "Ahora mismo se la traigo. ¿Necesitan algo más?",
-        "Сейчас принесу. Вам ещё что-нибудь нужно?"
+        "Perfecto. ¿Prefieren la terraza o el salón?",
+        ""
       ],
       [
-        "Además, habíamos pedido el plato sin frutos secos. ¿Podrían comprobarlo?",
-        "Кроме того, мы просили блюдо без орехов. Не могли бы вы проверить?"
+        "El salón, si es posible, porque hace fresco.",
+        ""
       ],
       [
-        "Por supuesto. Se lo cambio y le explico el suplemento.",
-        "Конечно. Я заменю его и объясню доплату."
+        "Por supuesto. Les acompaño a la mesa. ¿Tienen alguna preferencia especial?",
+        ""
+      ],
+      [
+        "Quisiéramos una mesa tranquila, si queda alguna disponible.",
+        ""
+      ],
+      [
+        "Voy a comprobarlo. Esta mesa está un poco apartada de la entrada.",
+        ""
+      ],
+      [
+        "Nos viene muy bien, gracias.",
+        ""
+      ],
+      [
+        "Aquí tienen la carta. Enseguida vuelvo para tomar nota.",
+        ""
+      ],
+      [
+        "¿Podría explicarnos qué platos son de temporada?",
+        ""
+      ],
+      [
+        "Claro. Se lo indico y también puedo consultar cualquier ingrediente que les preocupe.",
+        ""
+      ],
+      [
+        "Perfecto, queremos elegir con calma.",
+        ""
+      ],
+      [
+        "Por supuesto. Tómense el tiempo que necesiten.",
+        ""
       ]
     ],
     [
       [
-        "Buenas tardes, tenemos una reserva para dos personas.",
-        "Добрый вечер, у нас бронь на двоих."
+        "Perdone, nos falta una ensalada y el segundo plato ha llegado frío.",
+        ""
       ],
       [
-        "¿A nombre de quién está?",
-        "На чьё имя?"
+        "Lo siento mucho. Voy a comprobar qué ha ocurrido en cocina.",
+        ""
       ],
       [
-        "A nombre de Elena, para las ocho y media.",
-        "На имя Елены, на половину девятого."
+        "Además, habíamos pedido el plato sin frutos secos. ¿Podrían confirmarlo?",
+        ""
       ],
       [
-        "Perfecto. ¿Prefieren la terraza o el salón?",
-        "Отлично. Предпочитаете террасу или зал?"
+        "Por supuesto. No lo consuman todavía; voy a verificar los ingredientes con el equipo de cocina.",
+        ""
       ],
       [
-        "El salón, si es posible, porque hace fresco.",
-        "Зал, если можно, потому что прохладно."
+        "Preferimos que preparen otro si existe alguna duda.",
+        ""
       ],
       [
-        "Por supuesto, les acompaño a la mesa.",
-        "Конечно, провожу вас к столику."
+        "Lo entiendo. Consultaré la ficha del plato y les ofreceré una alternativa segura.",
+        ""
+      ],
+      [
+        "¿Cuánto tardará?",
+        ""
+      ],
+      [
+        "Le informaré en cuanto cocina confirme el tiempo de preparación.",
+        ""
+      ],
+      [
+        "Gracias por tomárselo en serio.",
+        ""
+      ],
+      [
+        "Por supuesto. Es importante comprobar cualquier posible alergia o intolerancia.",
+        ""
+      ],
+      [
+        "¿Podría avisarnos cuando esté listo?",
+        ""
+      ],
+      [
+        "Claro. Mientras tanto, retiraré el plato y hablaré con el encargado.",
+        ""
       ]
     ],
     [
       [
         "¿Podría explicarme qué lleva este plato?",
-        "Не могли бы вы объяснить, что входит в это блюдо?"
+        ""
       ],
       [
         "Lleva verduras asadas, queso y una salsa de hierbas.",
-        "В нём запечённые овощи, сыр и соус с травами."
+        ""
       ],
       [
         "¿Se puede servir sin queso?",
-        "Можно подать без сыра?"
+        ""
       ],
       [
-        "Sí, podemos adaptarlo. ¿Tiene alguna alergia que debamos conocer?",
-        "Да, можем изменить состав. Есть ли аллергия, о которой нам нужно знать?"
+        "Sí, podemos adaptarlo. ¿Hay alguna alergia que debamos conocer?",
+        ""
       ],
       [
-        "Sí, prefiero que lo comprueben con cocina.",
-        "Да, я предпочитаю, чтобы вы уточнили это на кухне."
+        "Sí, prefiero que lo comprueben con cocina antes de confirmar el pedido.",
+        ""
       ],
       [
-        "Claro, lo confirmaré antes de tomar nota.",
-        "Конечно, уточню перед тем, как принять заказ."
-      ]
-    ],
-    [
-      [
-        "La cuenta, por favor.",
-        "Счёт, пожалуйста."
+        "Claro. Consultaré los ingredientes y los posibles contactos entre alimentos.",
+        ""
       ],
       [
-        "Enseguida. ¿Todo ha estado bien?",
-        "Сейчас. Всё было хорошо?"
+        "¿La guarnición también se puede cambiar?",
+        ""
       ],
       [
-        "Sí, aunque el segundo plato llegó un poco frío.",
-        "Да, хотя второе блюдо принесли немного остывшим."
+        "Podemos ofrecerle otra opción, según lo que haya disponible hoy.",
+        ""
       ],
       [
-        "Lo siento. ¿Le gustaría que lo comentara con el encargado?",
-        "Извините. Хотите, я сообщу менеджеру?"
+        "Perfecto. ¿Podría recomendarme algo que no sea muy picante?",
+        ""
       ],
       [
-        "No hace falta, solo quería mencionarlo.",
-        "Не нужно, я просто хотел(а) сказать."
+        "Le sugeriría el pescado al horno; la salsa se sirve aparte.",
+        ""
       ],
       [
-        "Gracias por avisarnos; tendremos en cuenta su comentario.",
-        "Спасибо, что сообщили; мы учтём ваше замечание."
+        "Entonces me quedo con ese plato.",
+        ""
+      ],
+      [
+        "Muy bien. Confirmo la comanda con cocina y vuelvo enseguida.",
+        ""
       ]
     ]
   ],
