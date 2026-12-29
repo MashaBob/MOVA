@@ -1,0 +1,202 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 27,
+  "title": "Emociones y reacciones",
+  "format": "mova-universal-v1",
+  "purpose": "Describir reacciones emocionales y distinguir subjuntivo en subordinadas de valoración.",
+  "goals": [
+    "Describir reacciones emocionales y distinguir subjuntivo en subordinadas de valoración.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Con verbos y expresiones de emoción usamos que + subjuntivo cuando el sujeto cambia: Me alegra que estés aquí; Me preocupa que no hayan llamado. Si el sujeto coincide, usamos infinitivo: Me alegra verte. El perfecto de subjuntivo expresa anterioridad: Me alegra que hayas venido. Matiza la intensidad con me sorprende, me da rabia, me tranquiliza, me hace ilusión.",
+  "vocabulary": [
+    [
+      "alivio",
+      "облегчение"
+    ],
+    [
+      "decepción",
+      "разочарование"
+    ],
+    [
+      "orgullo",
+      "гордость"
+    ],
+    [
+      "vergüenza",
+      "стыд"
+    ],
+    [
+      "inquietud",
+      "тревога"
+    ],
+    [
+      "dar rabia",
+      "злить"
+    ],
+    [
+      "hacer ilusión",
+      "радовать"
+    ],
+    [
+      "quedarse de piedra",
+      "остолбенеть"
+    ],
+    [
+      "sentirse orgulloso",
+      "гордиться"
+    ],
+    [
+      "tranquilizar",
+      "успокаивать"
+    ],
+    [
+      "desahogarse",
+      "выговориться"
+    ],
+    [
+      "reacción",
+      "реакция"
+    ]
+  ],
+  "reading": "A Marcos le hace ilusión que su hermana haya conseguido una beca, aunque le da pena que se vaya a estudiar fuera. Sus padres están orgullosos de que haya trabajado tanto para conseguirlo. A ella le preocupa que la familia se quede sola, pero también le entusiasma empezar una etapa nueva. Durante la cena hablan de sus emociones sin intentar ocultarlas y acuerdan mantenerse en contacto con videollamadas.",
+  "dialogues": [
+    [
+      [
+        "Me alegra que hayas conseguido la beca.",
+        "Я рад, что ты получила стипендию."
+      ],
+      [
+        "A mí me da pena que te vayas tan lejos.",
+        "Мне грустно, что ты уезжаешь так далеко."
+      ],
+      [
+        "Es normal que tengas sentimientos contradictorios.",
+        "Нормально, что у тебя противоречивые чувства."
+      ],
+      [
+        "Me tranquiliza que lo entendáis.",
+        "Меня успокаивает, что вы это понимаете."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Describe una noticia que te haya provocado emociones mezcladas. NIKA pregunta qué sientes, por qué y qué te ayudaría. Practica me alegra que + subjuntivo y me alegra + infinitivo.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "alegra",
+        "que",
+        "hayas",
+        "conseguido",
+        "la",
+        "beca."
+      ],
+      "answer": "Me alegra que hayas conseguido la beca",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me alegra que hayas conseguido la beca."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Es",
+        "normal",
+        "que",
+        "tengas",
+        "sentimientos",
+        "contradictorios."
+      ],
+      "answer": "Es normal que tengas sentimientos contradictorios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Es normal que tengas sentimientos contradictorios."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Describe una noticia que te haya provocado emociones mezcladas. NIKA pregunta qué sientes, por qué y qué te ayudaría. Practica me alegra que + subjuntivo y me alegra + infinitivo. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
