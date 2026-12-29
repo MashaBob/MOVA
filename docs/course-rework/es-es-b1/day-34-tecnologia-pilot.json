@@ -256,11 +256,11 @@
       "kind": "choice",
       "prompt": "Escucha el primer audio. ¿Qué se debe hacer con los resultados de la IA?",
       "options": [
-        "Combinar automatización, formación y supervisión",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Comprobar la información y revisar los resultados",
+        "Confiar en cualquier respuesta generada",
+        "Evitar la formación del personal"
       ],
-      "answer": "Combinar automatización, formación y supervisión",
+      "answer": "Comprobar la información y revisar los resultados",
       "stimulus": {
         "kind": "tts",
         "value": "La tecnología cambia la forma en que trabajamos, aprendemos y nos comunicamos. Algunas herramientas permiten realizar tareas en menos tiempo, mientras que otras crean actividades que antes no existían. La inteligencia artificial, por ejemplo, puede ayudar a resumir documentos, traducir textos o analizar grandes cantidades de información. Sin embargo, sus resultados no siempre son correctos y necesitan revisión. Una respuesta bien redactada puede contener datos inventados o una explicación incompleta. Por eso es importante comprobar la información con fuentes fiables y no compartir datos personales o confidenciales en servicios que no conocemos. La automatización también plantea preguntas sobre el empleo. Es posible que algunas tareas repetitivas desaparezcan o cambien, pero pueden surgir nuevas funciones relacionadas con la supervisión, el mantenimiento y el diseño de sistemas. Para adaptarse, los trabajadores necesitarán formación continua y capacidad para aprender herramientas nuevas. No se trata de aceptar cualquier innovación, sino de valorar qué problema resuelve y qué riesgos introduce. Antes de incorporar una aplicación a una empresa, conviene probarla con tareas concretas, revisar su seguridad y calcular los costes. También hay que considerar a las personas que utilizarán el sistema: una herramienta puede ser eficiente para un equipo y difícil de manejar para otro. La tecnología resulta más útil cuando complementa el criterio humano en lugar de sustituirlo sin reflexión. Mantener una actitud curiosa ayuda a descubrir oportunidades, pero el pensamiento crítico permite decidir cuándo conviene utilizar una solución y cuándo es mejor recurrir a otro método."
@@ -270,11 +270,11 @@
       "kind": "choice",
       "prompt": "¿Qué necesitan los trabajadores para adaptarse a los cambios?",
       "options": [
-        "Combinar automatización, formación y supervisión",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Aprender nuevas herramientas mediante formación continua",
+        "Evitar la formación del personal",
+        "Instalar el programa sin probarlo"
       ],
-      "answer": "Combinar automatización, formación y supervisión",
+      "answer": "Aprender nuevas herramientas mediante formación continua",
       "stimulus": {
         "kind": "tts",
         "value": "La tecnología cambia la forma en que trabajamos, aprendemos y nos comunicamos. Algunas herramientas permiten realizar tareas en menos tiempo, mientras que otras crean actividades que antes no existían. La inteligencia artificial, por ejemplo, puede ayudar a resumir documentos, traducir textos o analizar grandes cantidades de información. Sin embargo, sus resultados no siempre son correctos y necesitan revisión. Una respuesta bien redactada puede contener datos inventados o una explicación incompleta. Por eso es importante comprobar la información con fuentes fiables y no compartir datos personales o confidenciales en servicios que no conocemos. La automatización también plantea preguntas sobre el empleo. Es posible que algunas tareas repetitivas desaparezcan o cambien, pero pueden surgir nuevas funciones relacionadas con la supervisión, el mantenimiento y el diseño de sistemas. Para adaptarse, los trabajadores necesitarán formación continua y capacidad para aprender herramientas nuevas. No se trata de aceptar cualquier innovación, sino de valorar qué problema resuelve y qué riesgos introduce. Antes de incorporar una aplicación a una empresa, conviene probarla con tareas concretas, revisar su seguridad y calcular los costes. También hay que considerar a las personas que utilizarán el sistema: una herramienta puede ser eficiente para un equipo y difícil de manejar para otro. La tecnología resulta más útil cuando complementa el criterio humano en lugar de sustituirlo sin reflexión. Mantener una actitud curiosa ayuda a descubrir oportunidades, pero el pensamiento crítico permite decidir cuándo conviene utilizar una solución y cuándo es mejor recurrir a otro método."
@@ -284,11 +284,11 @@
       "kind": "choice",
       "prompt": "Escucha el segundo audio. ¿Qué descubrió la empresa al probar la herramienta?",
       "options": [
-        "Combinar automatización, formación y supervisión",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Combinar el sistema con formación y revisión de errores",
+        "Instalar el programa sin probarlo",
+        "Confiar en cualquier respuesta generada"
       ],
-      "answer": "Combinar automatización, formación y supervisión",
+      "answer": "Combinar el sistema con formación y revisión de errores",
       "stimulus": {
         "kind": "tts",
         "value": "Una pequeña empresa empezó a utilizar un sistema digital para organizar las solicitudes de sus clientes. Antes, los empleados copiaban los datos manualmente en varias hojas de cálculo y a menudo se producían duplicaciones. La nueva herramienta reunía la información en un solo lugar y enviaba avisos cuando una solicitud llevaba demasiado tiempo sin respuesta. Durante las primeras semanas, el equipo se mostró dividido. Algunas personas aprendieron rápidamente y valoraron el ahorro de tiempo. Otras tuvieron dificultades porque no estaban acostumbradas al programa y temían cometer errores. La dirección decidió organizar sesiones de formación y mantener el procedimiento anterior durante un periodo de transición. También pidió a los empleados que anotaran los problemas que encontraban. Descubrieron que el sistema funcionaba bien para las tareas habituales, pero necesitaba ajustes cuando una solicitud incluía varios servicios. Además, comprobaron que ciertos informes contenían errores si los datos iniciales estaban incompletos. La empresa modificó el formulario de entrada y asignó a una persona la revisión semanal de los resultados. Después de dos meses, el tiempo de gestión había disminuido, aunque seguía siendo necesario revisar manualmente algunos casos. La experiencia enseñó al equipo que instalar una herramienta no garantiza por sí solo una mejora. Es necesario definir el objetivo, formar a las personas, proteger la información y evaluar los resultados. También quedó claro que los empleados podían aportar observaciones que no aparecían en la documentación técnica. La innovación funcionó mejor cuando se combinó la automatización con la experiencia de quienes conocían el trabajo diario."
@@ -298,11 +298,11 @@
       "kind": "choice",
       "prompt": "¿Qué hizo que la innovación funcionara mejor?",
       "options": [
-        "Combinar automatización, formación y supervisión",
-        "Tomar una decisión sin comprobar la información",
-        "Evitar explicar los motivos de la propuesta"
+        "Automatizar tareas sin eliminar el criterio humano",
+        "Confiar en cualquier respuesta generada",
+        "Evitar la formación del personal"
       ],
-      "answer": "Combinar automatización, formación y supervisión",
+      "answer": "Automatizar tareas sin eliminar el criterio humano",
       "stimulus": {
         "kind": "tts",
         "value": "Una pequeña empresa empezó a utilizar un sistema digital para organizar las solicitudes de sus clientes. Antes, los empleados copiaban los datos manualmente en varias hojas de cálculo y a menudo se producían duplicaciones. La nueva herramienta reunía la información en un solo lugar y enviaba avisos cuando una solicitud llevaba demasiado tiempo sin respuesta. Durante las primeras semanas, el equipo se mostró dividido. Algunas personas aprendieron rápidamente y valoraron el ahorro de tiempo. Otras tuvieron dificultades porque no estaban acostumbradas al programa y temían cometer errores. La dirección decidió organizar sesiones de formación y mantener el procedimiento anterior durante un periodo de transición. También pidió a los empleados que anotaran los problemas que encontraban. Descubrieron que el sistema funcionaba bien para las tareas habituales, pero necesitaba ajustes cuando una solicitud incluía varios servicios. Además, comprobaron que ciertos informes contenían errores si los datos iniciales estaban incompletos. La empresa modificó el formulario de entrada y asignó a una persona la revisión semanal de los resultados. Después de dos meses, el tiempo de gestión había disminuido, aunque seguía siendo necesario revisar manualmente algunos casos. La experiencia enseñó al equipo que instalar una herramienta no garantiza por sí solo una mejora. Es necesario definir el objetivo, formar a las personas, proteger la información y evaluar los resultados. También quedó claro que los empleados podían aportar observaciones que no aparecían en la documentación técnica. La innovación funcionó mejor cuando se combinó la automatización con la experiencia de quienes conocían el trabajo diario."
