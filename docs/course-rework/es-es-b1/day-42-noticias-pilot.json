@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué ocurrió ayer en el municipio?",
-        null
+        "¿Has leído la noticia sobre la nueva biblioteca municipal?",
+        ""
       ],
       [
-        "La nueva biblioteca fue inaugurada.",
-        null
+        "Sí, he visto el titular, pero todavía no he leído el reportaje completo.",
+        ""
       ],
       [
-        "¿Quién financió el proyecto?",
-        null
+        "Dice que la alcaldesa la inauguró ayer y que habrá talleres para niños.",
+        ""
       ],
       [
-        "Según el comunicado, fue financiado con fondos públicos.",
-        null
+        "¿Menciona cuánto costaron las obras?",
+        ""
+      ],
+      [
+        "El comunicado oficial habla de fondos públicos, pero el periódico ofrece más detalles.",
+        ""
+      ],
+      [
+        "¿Han entrevistado a los vecinos?",
+        ""
+      ],
+      [
+        "A algunos sí, aunque una asociación considera que falta su perspectiva.",
+        ""
+      ],
+      [
+        "Entonces la cobertura no recoge todas las opiniones.",
+        ""
+      ],
+      [
+        "Eso parece. Por eso conviene comparar varias fuentes antes de formarse una opinión.",
+        ""
+      ],
+      [
+        "¿La información aparece también en otros medios?",
+        ""
+      ],
+      [
+        "Sí, pero algunos han resumido el comunicado sin añadir datos nuevos.",
+        ""
+      ],
+      [
+        "Leer el texto completo permite entender mejor el contexto.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Un medio afirma que la biblioteca abrirá hasta medianoche.",
+        ""
+      ],
+      [
+        "¿Dónde has visto esa información?",
+        ""
+      ],
+      [
+        "En una publicación que se ha difundido mucho en redes.",
+        ""
+      ],
+      [
+        "¿Incluye un enlace al comunicado del ayuntamiento?",
+        ""
+      ],
+      [
+        "No, solo una captura de pantalla sin fecha.",
+        ""
+      ],
+      [
+        "Entonces deberíamos contrastarla con una fuente oficial.",
+        ""
+      ],
+      [
+        "Acabo de encontrar un desmentido: el horario será más limitado.",
+        ""
+      ],
+      [
+        "¿Ves? El titular había exagerado una parte de la información.",
+        ""
+      ],
+      [
+        "¿Cómo podemos saber si un reportaje es fiable?",
+        ""
+      ],
+      [
+        "Hay que revisar la fuente, la fecha, los datos y si distingue hechos de opiniones.",
+        ""
+      ],
+      [
+        "Voy a compartir la corrección en el grupo.",
+        ""
+      ],
+      [
+        "Hazlo, así evitamos que siga circulando una información equivocada.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Tengo que preparar un resumen de una noticia para clase.",
+        ""
+      ],
+      [
+        "Empieza identificando el suceso y quiénes están implicados.",
+        ""
+      ],
+      [
+        "¿Incluyo todas las declaraciones de los testigos?",
+        ""
+      ],
+      [
+        "No. Selecciona las que ayuden a comprender lo ocurrido.",
+        ""
+      ],
+      [
+        "¿Y cómo menciono las opiniones de los expertos?",
+        ""
+      ],
+      [
+        "Indica quién las expresa y evita presentarlas como hechos confirmados.",
+        ""
+      ],
+      [
+        "¿Debería copiar el titular?",
+        ""
+      ],
+      [
+        "Puedes reformularlo para que el resumen tenga un estilo propio.",
+        ""
+      ],
+      [
+        "¿Qué hago si dos medios ofrecen cifras diferentes?",
+        ""
+      ],
+      [
+        "Señala la discrepancia y busca la fuente original de los datos.",
+        ""
+      ],
+      [
+        "Entonces es importante no simplificar demasiado la información.",
+        ""
+      ],
+      [
+        "Exacto. Un buen resumen es breve, fiel y mantiene el contexto esencial.",
+        ""
       ]
     ]
   ],
