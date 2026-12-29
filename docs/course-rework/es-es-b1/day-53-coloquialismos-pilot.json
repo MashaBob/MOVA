@@ -165,14 +165,91 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta informal.",
+      "words": [
+        "Estoy",
+        "hecho",
+        "polvo",
+        "hoy",
+        "no",
+        "he",
+        "parado",
+        "en",
+        "todo",
+        "el",
+        "día."
+      ],
+      "answer": "Estoy hecho polvo hoy no he parado en todo el día.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Estoy hecho polvo hoy, no he parado en todo el día."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Un amigo te dice «Me mola un montón esa serie». ¿Qué quiere decir?",
+      "options": [
+        "Le gusta muchísimo esa serie.",
+        "La serie le parece aburrida.",
+        "No ha visto la serie."
+      ],
+      "answer": "Le gusta muchísimo esa serie."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿En qué situación es más adecuado evitar expresiones como «currar» o «molar»?",
+      "options": [
+        "En una solicitud formal de empleo o un correo profesional.",
+        "En una conversación informal entre amigos.",
+        "En un chat con alguien de confianza."
+      ],
+      "answer": "En una solicitud formal de empleo o un correo profesional."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para proponer un plan informal.",
+      "words": [
+        "¿Te",
+        "apetece",
+        "tomar",
+        "algo",
+        "después",
+        "de",
+        "currar?",
+        "Podemos",
+        "quedar",
+        "cerca",
+        "del",
+        "metro."
+      ],
+      "answer": "¿Te apetece tomar algo después de currar? Podemos quedar cerca del metro.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Te apetece tomar algo después de currar? Podemos quedar cerca del metro."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Reescribe este mensaje informal para enviarlo en un correo profesional: «¡Buenas! Me mola la idea, pero hoy estoy hecho polvo. ¿Lo dejamos para otro día?». Mantén el significado y cambia el registro.",
+      "answer": "Respuesta libre: por ejemplo, «Hola: La propuesta me parece interesante, pero hoy estoy bastante cansado. ¿Podríamos posponerlo para otro día?». Valorar adecuación del registro y conservación del sentido."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresión informal se usa para animar a alguien o cerrar una propuesta, según el contexto?",
+      "options": [
+        "Venga",
+        "Sin embargo",
+        "Por consiguiente"
+      ],
+      "answer": "Venga"
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -180,6 +257,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
