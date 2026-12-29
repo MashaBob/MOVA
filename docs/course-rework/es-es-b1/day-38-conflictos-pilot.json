@@ -58,98 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué harías si surgiera un conflicto en el equipo?",
-        null
+        "¿Qué harías si surgiera un conflicto entre dos personas del equipo?",
+        ""
       ],
       [
-        "Intentaría escuchar a las dos partes, aunque no estuviera de acuerdo con ambas.",
-        null
+        "Intentaría escuchar a ambas partes por separado antes de sacar conclusiones.",
+        ""
       ],
       [
-        "¿Y si nadie quiere ceder?",
-        null
+        "¿Y si las dos creen tener razón?",
+        ""
       ],
       [
-        "Propondría una pausa y buscaría un mediador.",
-        null
+        "Les pediría que explicaran qué necesitan y qué hechos concretos han provocado el desacuerdo.",
+        ""
+      ],
+      [
+        "¿Propondrías una solución inmediatamente?",
+        ""
+      ],
+      [
+        "No necesariamente. A veces conviene hacer una pausa y retomar la conversación con más calma.",
+        ""
+      ],
+      [
+        "¿Cuándo buscarías a una persona mediadora?",
+        ""
+      ],
+      [
+        "Si no consiguen escucharse o el problema afecta al trabajo de todo el equipo.",
+        ""
+      ],
+      [
+        "¿Crees que pedir disculpas siempre resuelve el conflicto?",
+        ""
+      ],
+      [
+        "No, pero reconocer el daño puede ser un primer paso para recuperar la confianza.",
+        ""
+      ],
+      [
+        "Entonces también hay que acordar qué cambiará a partir de ahora.",
+        ""
+      ],
+      [
+        "Exacto. Si no se modifican las causas, el mismo problema puede repetirse.",
+        ""
       ]
     ],
     [
       [
-        "Me molestó que cambiaras el reparto sin avisar.",
-        "Меня задело, что ты изменил(а) распределение без предупреждения."
+        "Me molestó que cambiaras el reparto de tareas sin avisar.",
+        ""
       ],
       [
-        "Lo siento; pensé que así terminaríamos antes.",
-        "Извини; я думал(а), так мы закончим быстрее."
+        "Lo siento. Pensé que así terminaríamos antes, pero debería habértelo consultado.",
+        ""
       ],
       [
-        "Entiendo la intención, pero necesito que lo hablemos.",
-        "Понимаю намерение, но мне нужно, чтобы мы это обсуждали."
+        "Entiendo tu intención, aunque necesito que hablemos antes de modificar lo que hemos acordado.",
+        ""
       ],
       [
-        "Tienes razón. ¿Cómo podemos repartirlo ahora?",
-        "Ты прав(а). Как мы можем распределить работу сейчас?"
+        "Tienes razón. ¿Cómo podemos repartirlo ahora para que sea más justo?",
+        ""
       ],
       [
-        "Yo puedo encargarme de la parte más larga.",
-        "Я могу взять на себя самую объёмную часть."
+        "Yo puedo encargarme de la parte más larga si tú revisas los datos.",
+        ""
       ],
       [
-        "Y yo revisaré el resultado antes de entregarlo.",
-        "А я проверю результат перед сдачей."
+        "Me parece bien, pero prefiero que fijemos un plazo realista.",
+        ""
+      ],
+      [
+        "De acuerdo. Te enviaré mi parte mañana y revisaré la tuya el viernes.",
+        ""
+      ],
+      [
+        "¿Podemos comprobar juntos el resultado antes de entregarlo?",
+        ""
+      ],
+      [
+        "Sí, así evitamos que haya diferencias de criterio en la versión final.",
+        ""
+      ],
+      [
+        "Gracias por explicármelo sin convertirlo en una discusión personal.",
+        ""
+      ],
+      [
+        "A mí también me ayuda que reconozcas lo que ha pasado.",
+        ""
+      ],
+      [
+        "Entonces dejamos el nuevo reparto por escrito y seguimos adelante.",
+        ""
       ]
     ],
     [
       [
-        "No estoy de acuerdo con tu forma de responder.",
-        "Я не согласен(на) с тем, как ты ответил(а)."
+        "No estoy de acuerdo con tu forma de responder en la reunión.",
+        ""
       ],
       [
-        "Puede que tengas razón; estaba cansado y reaccioné mal.",
-        "Возможно, ты прав(а); я устал(а) и плохо отреагировал(а)."
+        "Puede que tengas razón. Estaba cansado y reaccioné de manera poco adecuada.",
+        ""
       ],
       [
-        "Agradezco que lo reconozcas.",
-        "Спасибо, что признаёшь это."
+        "Agradezco que lo reconozcas, pero me gustaría que no volviera a ocurrir.",
+        ""
       ],
       [
-        "Aunque seguimos teniendo opiniones distintas, podemos hablar con respeto.",
-        "Хотя наши мнения всё ещё различаются, мы можем говорить уважительно."
+        "Lo entiendo. La próxima vez pediré una pausa si noto que estoy perdiendo la paciencia.",
+        ""
       ],
       [
-        "Propongo que hagamos una pausa y retomemos el tema.",
-        "Предлагаю сделать паузу и вернуться к теме."
+        "Yo también intentaré explicar mis desacuerdos sin interrumpirte.",
+        ""
       ],
       [
-        "De acuerdo, así podremos pensar con más calma.",
-        "Хорошо, так мы сможем спокойно подумать."
-      ]
-    ],
-    [
-      [
-        "¿Cómo podemos evitar que vuelva a ocurrir?",
-        "Как нам избежать повторения ситуации?"
+        "Me parece un buen comienzo. Aunque pensemos distinto, podemos tratarnos con respeto.",
+        ""
       ],
       [
-        "Deberíamos aclarar las responsabilidades desde el principio.",
-        "Нам следует заранее прояснять обязанности."
+        "¿Te parece que retomemos el tema mañana?",
+        ""
       ],
       [
-        "Y avisar cuando no podamos cumplir una tarea.",
-        "И предупреждать, если не можем выполнить задачу."
+        "Sí, así tendremos tiempo para revisar los datos y preparar alternativas.",
+        ""
       ],
       [
-        "Podemos revisar el reparto cada semana.",
-        "Можем пересматривать распределение каждую неделю."
+        "¿Qué hacemos si seguimos sin llegar a un acuerdo?",
+        ""
       ],
       [
-        "Me parece una solución justa.",
-        "Мне кажется, это справедливое решение."
+        "Podemos pedir una opinión neutral y valorar sus propuestas.",
+        ""
       ],
       [
-        "Entonces probamos el sistema y vemos si funciona.",
-        "Тогда попробуем эту систему и посмотрим, работает ли она."
+        "Entonces no tenemos que resolverlo todo ahora mismo.",
+        ""
+      ],
+      [
+        "Exacto. Lo importante es avanzar sin empeorar la situación.",
+        ""
       ]
     ]
   ],
