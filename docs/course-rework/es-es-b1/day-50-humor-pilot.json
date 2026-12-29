@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Te gusta el humor irónico?",
-        null
+        "Ayer Pablo llegó tarde y dijo que el reloj iba demasiado rápido.",
+        ""
       ],
       [
-        "Sí, si hay confianza y nadie se siente ofendido.",
-        null
+        "¿Lo dijo en serio o estaba de broma?",
+        ""
       ],
       [
-        "¿Alguna vez no has entendido una broma?",
-        null
+        "Estaba bromeando. Todos se echaron a reír, menos un compañero que no captó la ironía.",
+        ""
       ],
       [
-        "Sí, sobre todo cuando hay un doble sentido o no conozco el contexto.",
-        null
+        "A veces el tono cambia por completo el significado de una frase.",
+        ""
+      ],
+      [
+        "Exacto. Si no conoces bien a la persona, puede ser difícil interpretar el sarcasmo.",
+        ""
+      ],
+      [
+        "¿Te gusta ese tipo de humor?",
+        ""
+      ],
+      [
+        "Sí, siempre que no se utilice para ridiculizar a alguien.",
+        ""
+      ],
+      [
+        "¿Crees que una broma puede malinterpretarse por mensaje?",
+        ""
+      ],
+      [
+        "Claro. Sin entonación ni gestos, el doble sentido puede pasar desapercibido.",
+        ""
+      ],
+      [
+        "Entonces conviene aclarar la intención si alguien se siente incómodo.",
+        ""
+      ],
+      [
+        "Sí. No todo el mundo comparte el mismo sentido del humor.",
+        ""
+      ],
+      [
+        "Y reírse juntos no debería significar reírse de una persona.",
+        ""
+      ]
+    ],
+    [
+      [
+        "No entendí el chiste que contaron durante la cena.",
+        ""
+      ],
+      [
+        "¿Era un juego de palabras o tenía doble sentido?",
+        ""
+      ],
+      [
+        "Creo que era un juego de palabras, pero no conocía una de las expresiones.",
+        ""
+      ],
+      [
+        "Eso pasa mucho con el humor basado en referencias culturales.",
+        ""
+      ],
+      [
+        "¿Cómo puedo aprender a reconocerlo?",
+        ""
+      ],
+      [
+        "Escucha el contexto y pregunta qué significa la expresión si no la entiendes.",
+        ""
+      ],
+      [
+        "¿No queda raro pedir que expliquen una broma?",
+        ""
+      ],
+      [
+        "No necesariamente. Puedes hacerlo con naturalidad y quizá así todos se rían de otra cosa.",
+        ""
+      ],
+      [
+        "También me cuesta distinguir la ironía del sarcasmo.",
+        ""
+      ],
+      [
+        "La ironía puede ser suave, mientras que el sarcasmo suele ser más mordaz, aunque depende del uso.",
+        ""
+      ],
+      [
+        "Entonces tengo que fijarme en la intención y en la relación entre las personas.",
+        ""
+      ],
+      [
+        "Exactamente. Las palabras por sí solas no siempre explican el sentido.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Un compañero suele hacer bromas sobre mis errores delante de todos.",
+        ""
+      ],
+      [
+        "¿Le has dicho que te incomoda?",
+        ""
+      ],
+      [
+        "No. Me río para no crear tensión, pero después me quedo molesta.",
+        ""
+      ],
+      [
+        "Quizá piensa que te hace gracia porque no le has explicado cómo te sientes.",
+        ""
+      ],
+      [
+        "¿Cómo podría decírselo sin parecer demasiado seria?",
+        ""
+      ],
+      [
+        "Puedes decirle que te gusta el humor, pero que prefieres que no convierta tus errores en el tema de las bromas.",
+        ""
+      ],
+      [
+        "¿Y si responde que no tengo sentido del humor?",
+        ""
+      ],
+      [
+        "Puedes explicarle que una cosa es reírse juntos y otra que alguien se sienta ridiculizado.",
+        ""
+      ],
+      [
+        "No quiero prohibir las bromas, solo poner un límite.",
+        ""
+      ],
+      [
+        "Es razonable. El humor funciona mejor cuando todos pueden participar sin sentirse atacados.",
+        ""
+      ],
+      [
+        "Voy a hablar con él en privado.",
+        ""
+      ],
+      [
+        "Me parece buena idea. Así podrás explicarte sin convertirlo en una discusión pública.",
+        ""
       ]
     ]
   ],
