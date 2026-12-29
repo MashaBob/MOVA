@@ -369,20 +369,22 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
    const type=key.split(':')[0];
    return type==='exercises'?lesson.exercises[Number(key.split(':')[1])]?.kind:type.replace('game-','')
   };
-  const gameTypes=new Map();
+  const gameTypes=new Map(),gameMenuButtons=new Map();
   for(const key of gameKeys){
    const kind=gameKind(key);
    if(!gameTypes.has(kind))gameTypes.set(kind,[]);
    gameTypes.get(kind).push(key);
   }
   for(const [kind,keys] of gameTypes){
-   const button=b(menu,names[kind]||kind,()=>{
+   const button=b(menu,(keys.every(k=>gameScores.has(day+':game:'+kind))?'✓ ':'○ ')+(names[kind]||kind),()=>{
     const key=keys.find(k=>k.startsWith('exercises:')&&!answers.get(universalTaskIdentity(day,Number(k.split(':')[1])))?.correct)||keys[0];
     activateGroup('games',key);
    });
    button.style.cssText='min-height:48px;white-space:normal';
+   gameMenuButtons.set(kind,button);
   }
   const refreshMenu=()=>{
+   for(const [kind,button] of gameMenuButtons){const done=gameTypes.get(kind).every(k=>gameScores.has(day+':game:'+kind));button.textContent=(done?'✓ ':'○ ')+(names[kind]||kind);button.style.background=done?'#d5f5df':'#eaf8fa';button.style.color=done?'#125c32':'#164c60';button.style.borderColor=done?'#239b70':'#78c9cf';}
    menu.style.display=currentGroup==='games'?'grid':'none';
    if(currentGroup==='games'&&currentKey)orderedNodes.get(currentKey).before(menu);
   };
