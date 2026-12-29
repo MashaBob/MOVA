@@ -178,6 +178,13 @@ document.querySelectorAll('.nav-link').forEach(b=>b.onclick=()=>show(b.dataset.v
   }
 
   function continueLearning() {
+    if (typeof window.movaContinueLearning === 'function') {
+      Promise.resolve(window.movaContinueLearning()).catch(error => {
+        console.warn('MOVA continue learning:', error?.message || error);
+        show('courses');
+      });
+      return;
+    }
     if(window.movaCourseLanguage!=='ru'){show('courses');return;}
     window.movaRememberCourse?.('f2ed520b-e3e5-4401-b695-0e5ac4495eb8');
     activeCourse = 0;
