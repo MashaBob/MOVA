@@ -43,9 +43,18 @@ const tab=label=>{
  check(btn,'No tab '+label);btn.click();
 };
 function click(label,root=current()){
- const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.closest('[hidden]'));
- check(btn&&!btn.disabled,'Blocked button '+label);
+ const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.disabled&&!n.closest('[hidden]'));
+ check(btn,'Blocked or missing button '+label);
  btn.click();
+}
+async function clickWhenReady(label,root=current(),attempts=100){
+ for(let i=0;i<attempts;i++){
+  const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.disabled&&!n.closest('[hidden]'));
+  if(btn){btn.click();return}
+  await nextTick();
+ }
+ const state=[...root.querySelectorAll('button')].map(n=>({text:n.textContent,disabled:n.disabled,hidden:!!n.closest('[hidden]')}));
+ check(false,'Timed out waiting for '+label+'; controls='+JSON.stringify(state));
 }
 const next=()=>click('Далее →',panel());
 async function enter(value){
@@ -83,7 +92,7 @@ async function run(){
  check(current().querySelector('h2').textContent==='ayer','Lost card position');
  rejectAnswer=true;next();await nextTick();
  click('Повторить сохранение');await nextTick();
- click('Повторить');
+ await clickWhenReady('Повторить');
  check(current().querySelector('h2').textContent==='hoy','Flashcard restart');
  next();next();await nextTick();
  check(count(0)===1,'Replay duplicated completion');
