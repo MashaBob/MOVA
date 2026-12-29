@@ -66,98 +66,152 @@
   "dialogues": [
     [
       [
-        "He leído que van a cortar el agua tres días.",
-        "Я прочитал, что отключат воду на три дня."
+        "He leído que van a cortar el agua durante tres días en todo el municipio.",
+        ""
       ],
       [
-        "No creo que sea correcto; el aviso no es oficial.",
-        "Не думаю, что это верно: сообщение неофициальное."
+        "¿Dónde has visto esa información? El aviso que he encontrado solo menciona una calle.",
+        ""
       ],
       [
-        "Según la web del ayuntamiento, solo afectará a una calle.",
-        "Согласно сайту мэрии, это затронет только одну улицу."
+        "Lo compartieron en un grupo, pero no aparece ninguna fecha.",
+        ""
       ],
       [
-        "Entonces conviene que compartamos el enlace oficial.",
-        "Тогда стоит поделиться официальной ссылкой."
+        "Entonces no conviene difundirlo como si fuera cierto.",
+        ""
+      ],
+      [
+        "Voy a buscar el comunicado original del ayuntamiento.",
+        ""
+      ],
+      [
+        "Comprueba también cuándo se publicó y si sigue vigente.",
+        ""
+      ],
+      [
+        "Ya lo he encontrado. La intervención será mañana y durará unas horas.",
+        ""
+      ],
+      [
+        "Así que el mensaje anterior exageraba tanto la zona como la duración.",
+        ""
+      ],
+      [
+        "¿Compartimos la corrección en el grupo?",
+        ""
+      ],
+      [
+        "Sí, e incluye el enlace oficial para que cualquiera pueda comprobarlo.",
+        ""
+      ],
+      [
+        "Me sorprende lo rápido que se difunden estas versiones.",
+        ""
+      ],
+      [
+        "Por eso es importante verificar antes de reenviar algo que puede preocupar a los demás.",
+        ""
       ]
     ],
     [
       [
-        "¿Has comprobado si la información es actual?",
-        "Ты проверил(а), актуальна ли информация?"
-      ],
-      [
-        "No todavía; la publicación no indica la fecha.",
-        "Пока нет; в публикации не указана дата."
-      ],
-      [
-        "Entonces no conviene compartirla como si fuera cierta.",
-        "Тогда не стоит распространять её как достоверную."
-      ],
-      [
-        "Voy a buscar el comunicado original.",
-        "Я поищу первоначальное сообщение."
-      ],
-      [
-        "Comprueba también quién lo ha publicado.",
-        "Проверь также, кто это опубликовал."
-      ],
-      [
-        "De acuerdo, te envío el enlace cuando lo encuentre.",
-        "Хорошо, пришлю ссылку, когда найду."
-      ]
-    ],
-    [
-      [
-        "Dicen que han cambiado las normas del trámite.",
-        "Говорят, что правила процедуры изменились."
+        "Dicen que han cambiado las normas para solicitar el certificado.",
+        ""
       ],
       [
         "¿Quién lo ha confirmado?",
-        "Кто это подтвердил?"
+        ""
       ],
       [
         "He visto varios comentarios, pero ninguna fuente oficial.",
-        "Я видел(а) несколько комментариев, но ни одного официального источника."
+        ""
       ],
       [
-        "Puede que sea un rumor.",
-        "Возможно, это слух."
+        "Puede que sea un rumor o que alguien haya interpretado mal una actualización.",
+        ""
       ],
       [
-        "Voy a llamar para asegurarme antes de preparar los documentos.",
-        "Я позвоню, чтобы убедиться, прежде чем готовить документы."
+        "Voy a llamar a la oficina antes de preparar los documentos.",
+        ""
       ],
       [
-        "Buena idea; así evitamos perder tiempo.",
-        "Хорошая идея; так мы не потеряем время."
+        "Buena idea. También puedes revisar la sección de novedades de la página oficial.",
+        ""
+      ],
+      [
+        "He encontrado una versión nueva del formulario, pero no explica todos los cambios.",
+        ""
+      ],
+      [
+        "Comprueba la fecha y compara las instrucciones con las del procedimiento anterior.",
+        ""
+      ],
+      [
+        "¿Y si sigo teniendo dudas?",
+        ""
+      ],
+      [
+        "Pregunta directamente y anota el nombre del departamento que te atienda.",
+        ""
+      ],
+      [
+        "Así evitaré presentar una solicitud incorrecta.",
+        ""
+      ],
+      [
+        "Exacto. Confirmar la información puede ahorrarte tiempo y desplazamientos.",
+        ""
       ]
     ],
     [
       [
-        "¿Te parece fiable esta oferta?",
-        "Тебе кажется надёжным это предложение?"
+        "¿Te parece fiable esta oferta que promete resultados inmediatos?",
+        ""
       ],
       [
-        "Tengo dudas porque promete resultados demasiado rápidos.",
-        "Я сомневаюсь, потому что обещает слишком быстрые результаты."
+        "Tengo dudas porque no explica cómo funciona y no muestra el precio final.",
+        ""
       ],
       [
-        "¿Aparecen las condiciones y el precio final?",
-        "Указаны ли условия и окончательная цена?"
+        "Solo pide que deje mi teléfono y mis datos personales.",
+        ""
       ],
       [
-        "No, solo piden que deje mis datos.",
-        "Нет, только просят оставить мои данные."
+        "Yo no los facilitaría sin comprobar quién está detrás de la oferta.",
+        ""
       ],
       [
-        "Mejor buscar opiniones independientes y leer la letra pequeña.",
-        "Лучше поискать независимые отзывы и прочитать мелкий шрифт."
+        "¿Cómo puedo verificarlo?",
+        ""
       ],
       [
-        "Sí, no voy a aceptar nada hasta comprobarlo.",
-        "Да, я ничего не приму, пока не проверю."
+        "Busca la empresa en fuentes independientes, revisa las condiciones y comprueba si hay datos de contacto reales.",
+        ""
+      ],
+      [
+        "He encontrado opiniones muy distintas.",
+        ""
+      ],
+      [
+        "Lee varias y fíjate en si describen experiencias concretas o repiten frases casi idénticas.",
+        ""
+      ],
+      [
+        "También hay una condición escrita en letra muy pequeña.",
+        ""
+      ],
+      [
+        "Conviene leerla antes de aceptar, porque puede incluir pagos o renovaciones automáticas.",
+        ""
+      ],
+      [
+        "Entonces no voy a decidirme solo por la publicidad.",
+        ""
+      ],
+      [
+        "Me parece prudente. Si la oferta no es transparente, es mejor buscar otra opción.",
+        ""
       ]
     ]
   ],
