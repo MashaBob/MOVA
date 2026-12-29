@@ -23,7 +23,7 @@ export function renderDialogueWorld(parent,{
     if(!active(heading)||restart.disabled)return;
     restart.disabled=true;
     try{
-     if(finishing)await finishing;
+     if(finishing&&await finishing===false)throw Error('Score not saved');
      const initial=createSceneState(dialogues);
      if(await save(initial.snapshot)===false)throw Error('Checkpoint not saved');
      if(active(heading))draw(initial);
@@ -39,11 +39,13 @@ export function renderDialogueWorld(parent,{
     finishing=(async()=>{
      try{
       if(await record(state.scenes.length)===false)throw Error('Score not saved');
+      restart.disabled=false;
       feedback.textContent='';
       retry.hidden=true;
       return true;
      }catch{
       feedback.textContent=error;
+      restart.disabled=true;
       retry.hidden=false;
       return false;
      }finally{
