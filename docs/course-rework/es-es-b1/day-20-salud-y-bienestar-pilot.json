@@ -67,151 +67,151 @@
     [
       [
         "¿Desde cuándo se encuentra así?",
-        ""
+        "Как давно вы так себя чувствуете?"
       ],
       [
         "Desde hace dos días. Ayer tuve fiebre y hoy sigo con tos.",
-        ""
+        "Уже два дня. Вчера у меня была температура, а сегодня всё ещё кашель."
       ],
       [
         "¿Ha notado algún cambio desde que empezaron los síntomas?",
-        ""
+        "Вы заметили какие-нибудь изменения с тех пор, как появились симптомы?"
       ],
       [
         "Estoy más cansada y me cuesta dormir, aunque la fiebre ha bajado.",
-        ""
+        "Я сильнее устаю, и мне трудно спать, хотя температура снизилась."
       ],
       [
         "¿Está tomando algún medicamento?",
-        ""
+        "Вы принимаете какие-нибудь лекарства?"
       ],
       [
         "Solo he tomado lo que me recomendaron y he seguido las indicaciones del envase.",
-        ""
+        "Я принимал(а) только то, что мне рекомендовали, и следовал(а) инструкции на упаковке."
       ],
       [
         "¿Tiene alguna alergia o toma otros tratamientos?",
-        ""
+        "У вас есть аллергия или вы принимаете другие препараты?"
       ],
       [
         "Sí, tengo una alergia y prefiero que la tengan en cuenta antes de recomendarme nada.",
-        ""
+        "Да, у меня есть аллергия, и я предпочитаю, чтобы это учитывали, прежде чем что-либо рекомендовать."
       ],
       [
         "De acuerdo. Es importante revisar esa información y valorar los síntomas en conjunto.",
-        ""
+        "Хорошо. Важно проверить эту информацию и оценить симптомы в совокупности."
       ],
       [
         "¿Podría explicarme cuándo debería volver a pedir cita?",
-        ""
+        "Не могли бы вы объяснить, когда мне следует снова записаться на приём?"
       ],
       [
         "Si empeora, aparecen síntomas preocupantes o no mejora como se espera, solicite una nueva valoración.",
-        ""
+        "Если состояние ухудшится, появятся тревожные симптомы или улучшения не будет, как ожидается, обратитесь за повторной оценкой."
       ],
       [
         "Gracias. Quería asegurarme de entender bien las indicaciones.",
-        ""
+        "Спасибо. Я хотел(а) убедиться, что правильно понял(а) рекомендации."
       ]
     ],
     [
       [
         "Últimamente me cuesta dormir y me levanto sin energía.",
-        ""
+        "В последнее время мне трудно спать, и я просыпаюсь без сил."
       ],
       [
         "¿Has cambiado tus horarios o estás pasando por una época de mucho estrés?",
-        ""
+        "Ты изменил расписание или переживаешь период сильного стресса?"
       ],
       [
         "Tengo más trabajo y suelo mirar el móvil hasta bastante tarde.",
-        ""
+        "У меня стало больше работы, и я обычно смотрю в телефон до поздней ночи."
       ],
       [
         "Quizá podrías establecer una rutina más tranquila antes de acostarte.",
-        ""
+        "Возможно, тебе стоит выработать более спокойный вечерний распорядок перед сном."
       ],
       [
         "¿Crees que debería dejar de hacer ejercicio por la tarde?",
-        ""
+        "Думаешь, мне следует перестать заниматься спортом по вечерам?"
       ],
       [
         "No necesariamente. Observa cómo te afecta y evita las actividades muy intensas justo antes de dormir.",
-        ""
+        "Не обязательно. Понаблюдай, как это на тебя влияет, и избегай очень интенсивных занятий прямо перед сном."
       ],
       [
         "También tomo café después de cenar.",
-        ""
+        "Я ещё пью кофе после ужина."
       ],
       [
         "Podrías probar a reducirlo y comprobar si notas alguna diferencia.",
-        ""
+        "Можешь попробовать сократить его количество и посмотреть, заметишь ли разницу."
       ],
       [
         "¿Cuánto tiempo debería esperar para valorar el cambio?",
-        ""
+        "Сколько времени нужно подождать, чтобы оценить изменения?"
       ],
       [
         "Unas semanas pueden ayudarte a observar el patrón, pero si el problema continúa, consulta con un profesional.",
-        ""
+        "Несколько недель помогут тебе увидеть закономерность, но если проблема сохранится, обратись к специалисту."
       ],
       [
         "Voy a anotar mis horarios y cómo descanso.",
-        ""
+        "Я буду записывать свой распорядок и то, как я отдыхаю."
       ],
       [
         "Buena idea. Así tendrás información concreta para valorar qué te ayuda.",
-        ""
+        "Хорошая идея. Так у тебя будут конкретные данные, чтобы оценить, что тебе помогает."
       ]
     ],
     [
       [
         "Me gustaría empezar a hacer ejercicio, pero llevo mucho tiempo sin practicar.",
-        ""
+        "Я хотел(а) бы начать заниматься спортом, но уже давно ничего не делал(а)."
       ],
       [
         "Quizá podrías comenzar con actividades suaves y aumentar la intensidad poco a poco.",
-        ""
+        "Возможно, стоит начать с лёгких занятий и постепенно увеличивать нагрузку."
       ],
       [
         "¿Sería mejor apuntarme directamente a un gimnasio?",
-        ""
+        "Может, лучше сразу записаться в спортзал?"
       ],
       [
         "Depende de lo que te motive. También puedes caminar, nadar o hacer una actividad guiada.",
-        ""
+        "Зависит от того, что тебя мотивирует. Можно также ходить пешком, плавать или заниматься по программе с инструктором."
       ],
       [
         "Me preocupa no ser constante.",
-        ""
+        "Я боюсь, что не смогу заниматься регулярно."
       ],
       [
         "Fíjate un objetivo realista y elige un horario que puedas mantener.",
-        ""
+        "Поставь перед собой реалистичную цель и выбери время, которого сможешь придерживаться."
       ],
       [
         "¿Y si un día no tengo tiempo?",
-        ""
+        "А если однажды у меня не будет времени?"
       ],
       [
         "No pasa nada. Retoma la rutina al día siguiente sin intentar compensarlo todo de golpe.",
-        ""
+        "Ничего страшного. Вернись к распорядку на следующий день, не пытаясь сразу наверстать всё пропущенное."
       ],
       [
         "También quiero mejorar mi alimentación.",
-        ""
+        "Я ещё хочу улучшить своё питание."
       ],
       [
         "Podrías empezar por organizar las comidas y consultar a un profesional si necesitas orientación específica.",
-        ""
+        "Можешь начать с планирования приёмов пищи, а если тебе нужны конкретные рекомендации, проконсультироваться со специалистом."
       ],
       [
         "Entonces voy a preparar un plan sencillo para las primeras semanas.",
-        ""
+        "Тогда я подготовлю простой план на первые несколько недель."
       ],
       [
         "Perfecto. Lo importante es que sea sostenible y se adapte a tus necesidades.",
-        ""
+        "Отлично. Главное, чтобы его можно было придерживаться и чтобы он соответствовал твоим потребностям."
       ]
     ]
   ],
