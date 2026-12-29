@@ -179,7 +179,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
   if(review){if(!previous)e('p','Sin completar',block);return}
   const stage=e('div','',block);
   let step=0,locked=false;
-  const norm=v=>String(v||'').toLocaleLowerCase().replace(/[ё]/g,'е').replace(/[.,!?;:«»"']/g,'').replace(/\\s+/g,' ').trim();
+  const norm=v=>String(v||'').toLocaleLowerCase().replace(/[ё]/g,'е').replace(/[.,!?;:«»"']/g,'').replace(/\s+/g,' ').trim();
   async function validate(value,source){
    if(locked||!valid()||!stage.isConnected)return;
    const s=x.steps[step],accepted=[s.answer,...(s.acceptedAnswers||[])];
