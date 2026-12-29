@@ -434,7 +434,13 @@ async function world(panel,course,writer){
   await tick();
   assert(choices(panel)===first&&!checkpoint().length,'Save failure skipped a scene');
   const correct=controls(first,'button').find(n=>n.textContent==='Adiós');
-  correct.click();correct.click();
+  assert(correct&&!correct.disabled,'Correct answer should be available after failed checkpoint');
+  correct.click();
+  await tick();
+  assert(!checkpoint().length,'A failed checkpoint must not advance the scene');
+  const retry=controls(first,'button').find(n=>n.textContent==='Adiós'&&!n.disabled);
+  assert(retry,'Correct answer should be retryable after a failed checkpoint');
+  retry.click();
   await tick();
   assert(checkpoint().length===1&&checkpoint()[0].payload.scene===1&&checkpoint()[0].payload.turn===0,'Checkpoint saved incorrectly');
   assert(checkpoint()[0].kind===(spanish?'game':'draft'),'Wrong storage contract');
