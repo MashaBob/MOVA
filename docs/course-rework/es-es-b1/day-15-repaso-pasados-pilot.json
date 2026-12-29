@@ -1,0 +1,212 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 15,
+  "title": "Repaso de los pasados",
+  "format": "mova-universal-v1",
+  "purpose": "Narrar una experiencia con precisión y explicar qué ocurrió antes, durante y después.",
+  "goals": [
+    "Distinguir experiencia conectada con el presente y periodo terminado.",
+    "Combinar imperfecto, indefinido y pluscuamperfecto en una narración.",
+    "Justificar por qué se elige cada tiempo verbal."
+  ],
+  "grammar": "En español peninsular, el pretérito perfecto compuesto conecta la experiencia con el presente o con un periodo no terminado: Esta semana he hablado con Ana. El indefinido presenta hechos terminados en un periodo cerrado: Ayer hablé con ella. El imperfecto describe el contexto, hábitos o acciones en desarrollo: Vivía en Bilbao cuando la conocí. El pluscuamperfecto expresa anterioridad respecto a otro momento pasado: Cuando llegué, Ana ya se había marchado. No se elige el tiempo por una palabra aislada, sino por la perspectiva del hablante.",
+  "vocabulary": [
+    [
+      "coincidir",
+      "совпадать"
+    ],
+    [
+      "por aquel entonces",
+      "в то время"
+    ],
+    [
+      "darse cuenta de",
+      "осознать"
+    ],
+    [
+      "de repente",
+      "вдруг"
+    ],
+    [
+      "llevarse una sorpresa",
+      "удивиться"
+    ],
+    [
+      "quedar en",
+      "договориться о"
+    ],
+    [
+      "resultar que",
+      "оказаться, что"
+    ],
+    [
+      "a raíz de",
+      "в результате"
+    ],
+    [
+      "hasta entonces",
+      "до тех пор"
+    ],
+    [
+      "echar de menos",
+      "скучать"
+    ],
+    [
+      "aclarar",
+      "прояснить"
+    ],
+    [
+      "reconstruir",
+      "восстановить события"
+    ]
+  ],
+  "reading": "Esta semana he vuelto a hablar con Lucía, una compañera del instituto a la que hacía años que no veía. Ayer quedamos para tomar algo y, mientras esperábamos, nos dimos cuenta de que habíamos trabajado en la misma empresa sin reconocernos. Por aquel entonces yo vivía en Zaragoza y ella acababa de mudarse desde León. Me contó que había cambiado de ciudad porque le ofrecieron un puesto que llevaba tiempo buscando. La conversación fue tan agradable que hemos decidido mantener el contacto.",
+  "dialogues": [
+    [
+      [
+        "¿Cuándo fue la última vez que viste a Lucía?",
+        "¿Cuándo fue la última vez que viste a Lucía?"
+      ],
+      [
+        "Ayer. Hacía años que no coincidíamos y me llevé una sorpresa.",
+        "Вчера. Мы много лет не встречались, и я очень удивился."
+      ],
+      [
+        "¿Os conocíais de antes?",
+        "Вы были знакомы раньше?"
+      ],
+      [
+        "Sí, estudiábamos juntos, pero después cada uno se había ido a una ciudad distinta.",
+        "Да, мы учились вместе, но потом каждый уехал в другой город."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Cuenta un reencuentro o una experiencia inesperada. NIKA debe preguntarte cuándo ocurrió, qué estaba pasando, qué había sucedido antes y cómo te sentiste. Pide que justifiques dos elecciones de tiempo verbal.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Hacía",
+        "años",
+        "que",
+        "no",
+        "nos",
+        "veíamos"
+      ],
+      "answer": "Hacía años que no nos veíamos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Hacía años que no nos veíamos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Cuando",
+        "llegué",
+        "Lucía",
+        "ya",
+        "se",
+        "había",
+        "marchado"
+      ],
+      "answer": "Cuando llegué Lucía ya se había marchado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando llegué, Lucía ya se había marchado."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Esta semana ___ con dos antiguos compañeros.",
+      "options": [
+        "he hablado",
+        "hablé",
+        "hablaba"
+      ],
+      "answer": "he hablado"
+    },
+    {
+      "kind": "choice",
+      "prompt": "De pequeño, mi abuelo siempre ___ historias antes de dormir.",
+      "options": [
+        "contó",
+        "contaba",
+        "ha contado"
+      ],
+      "answer": "contaba"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Cuando empezó la película, nosotros todavía no ___.",
+      "options": [
+        "habíamos llegado",
+        "llegábamos",
+        "hemos llegado"
+      ],
+      "answer": "habíamos llegado"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Por qué cambió Lucía de ciudad?",
+      "options": [
+        "Porque le ofrecieron un puesto que buscaba",
+        "Porque quería volver al instituto",
+        "Porque había perdido el tren"
+      ],
+      "answer": "Porque le ofrecieron un puesto que buscaba"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una anécdota de 100–130 palabras. Incluye el contexto, tres hechos en orden y algo que ya había ocurrido antes. Usa al menos cuatro conectores temporales.",
+      "answer": "Respuesta libre: valorar coherencia temporal, contraste de pasados y conectores."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuenta durante 1–2 minutos una experiencia que recuerdes bien. Puedes hablar o escribir. Después explica por qué has elegido perfecto, indefinido, imperfecto y pluscuamperfecto.",
+      "answer": "Respuesta personal. Valorar narración cohesionada y justificación de tiempos."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase presenta una acción anterior a otra acción pasada?",
+      "options": [
+        "Cuando llegué, ya habían cerrado.",
+        "Cuando llegué, cerraban cada día.",
+        "Cuando llegué, han cerrado."
+      ],
+      "answer": "Cuando llegué, ya habían cerrado."
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el diálogo en 3–4 frases sin copiarlo literalmente. Mantén correctamente la secuencia temporal.",
+      "answer": "Respuesta libre: valorar paráfrasis y secuencia temporal."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
+  ]
+}
