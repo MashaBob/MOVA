@@ -170,14 +170,86 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase para explicar una broma.",
+      "words": [
+        "No",
+        "te",
+        "lo",
+        "tomes",
+        "a",
+        "mal",
+        "solo",
+        "estaba",
+        "bromeando."
+      ],
+      "answer": "No te lo tomes a mal solo estaba bromeando.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No te lo tomes a mal, solo estaba bromeando."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Alguien hace un comentario irónico y otra persona no sabe si habla en serio. ¿Qué pregunta ayuda a aclararlo?",
+      "options": [
+        "¿Lo dices en serio o estás siendo irónico?",
+        "¿Por qué siempre hablas así?",
+        "No vuelvas a decir nada."
+      ],
+      "answer": "¿Lo dices en serio o estás siendo irónico?"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la diferencia entre «reírse con alguien» y «reírse de alguien»?",
+      "options": [
+        "«Reírse con alguien» comparte la risa; «reírse de alguien» puede significar burlarse de esa persona.",
+        "Las dos expresiones siempre significan exactamente lo mismo.",
+        "«Reírse con alguien» significa criticarlo."
+      ],
+      "answer": "«Reírse con alguien» comparte la risa; «reírse de alguien» puede significar burlarse de esa persona."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase que expresa una reacción ante un chiste.",
+      "words": [
+        "Aunque",
+        "el",
+        "chiste",
+        "era",
+        "bastante",
+        "malo",
+        "todos",
+        "acabamos",
+        "riendo."
+      ],
+      "answer": "Aunque el chiste era bastante malo todos acabamos riendo.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque el chiste era bastante malo, todos acabamos riendo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un diálogo de 8–10 intervenciones en el que una persona hace una broma, otra la interpreta literalmente y ambas aclaran el malentendido sin discutir. Incluye al menos dos expresiones coloquiales relacionadas con el humor.",
+      "answer": "Respuesta libre: valorar naturalidad, turnos de conversación, expresiones coloquiales y resolución del malentendido."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué elemento puede hacer que una frase aparentemente seria se entienda como una broma?",
+      "options": [
+        "La entonación, el contexto y la relación entre los interlocutores",
+        "Únicamente el número de palabras",
+        "La puntuación, independientemente de la situación"
+      ],
+      "answer": "La entonación, el contexto y la relación entre los interlocutores"
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -185,6 +257,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
