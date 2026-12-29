@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Prefieres viajar en tren o en coche?",
-        null
+        "En la prueba oral, ¿cómo empezarías a describir esta fotografía?",
+        ""
       ],
       [
-        "Prefiero viajar en tren porque puedo leer durante el trayecto y no tengo que conducir.",
-        null
+        "Presentaría la situación general y después describiría a las personas y sus actividades.",
+        ""
       ],
       [
-        "¿Qué inconveniente tiene?",
-        null
+        "¿Es necesario mencionar todos los objetos?",
+        ""
       ],
       [
-        "A veces hay retrasos; aun así, me parece una opción cómoda.",
-        null
+        "No. Es mejor seleccionar los detalles relevantes y organizar la descripción.",
+        ""
+      ],
+      [
+        "¿Y si no conozco el nombre de un objeto?",
+        ""
+      ],
+      [
+        "Puedes explicar para qué sirve o describir su forma y posición.",
+        ""
+      ],
+      [
+        "¿Cómo compararías esta imagen con la segunda?",
+        ""
+      ],
+      [
+        "Señalaría una semejanza y después explicaría las diferencias más importantes.",
+        ""
+      ],
+      [
+        "¿Debo dar mi opinión al final?",
+        ""
+      ],
+      [
+        "Si la tarea lo permite, sí, y justificaría mi elección.",
+        ""
+      ],
+      [
+        "Entonces no se trata de memorizar una descripción.",
+        ""
+      ],
+      [
+        "Exactamente. Se trata de adaptar tu respuesta a lo que te preguntan.",
+        ""
+      ]
+    ],
+    [
+      [
+        "¿Qué haces cuando el interlocutor no está de acuerdo contigo?",
+        ""
+      ],
+      [
+        "Escucho su argumento y explico mi opinión sin interrumpirle.",
+        ""
+      ],
+      [
+        "¿Utilizas expresiones para mostrar desacuerdo?",
+        ""
+      ],
+      [
+        "Sí: «Entiendo tu punto de vista, pero…» o «No estoy del todo de acuerdo porque…».",
+        ""
+      ],
+      [
+        "¿Y si necesitas tiempo para pensar?",
+        ""
+      ],
+      [
+        "Puedes hacer una pausa breve o utilizar una frase para organizar la respuesta.",
+        ""
+      ],
+      [
+        "A veces me quedo en blanco porque busco una palabra precisa.",
+        ""
+      ],
+      [
+        "Reformula la idea con palabras que ya conoces. No detengas la conversación.",
+        ""
+      ],
+      [
+        "¿Eso no reduce la calidad de la respuesta?",
+        ""
+      ],
+      [
+        "Al contrario, demuestra que sabes mantener la interacción y resolver dificultades.",
+        ""
+      ],
+      [
+        "Practicaré dando ejemplos para justificar mis opiniones.",
+        ""
+      ],
+      [
+        "Buena idea. Los ejemplos hacen que tus argumentos sean más claros.",
+        ""
+      ]
+    ],
+    [
+      [
+        "¿Cómo organizamos una respuesta de dos minutos sin repetir ideas?",
+        ""
+      ],
+      [
+        "Empieza con una introducción breve, desarrolla dos argumentos y termina con una conclusión.",
+        ""
+      ],
+      [
+        "¿Debería preparar conectores?",
+        ""
+      ],
+      [
+        "Puedes recordar «por un lado», «además», «sin embargo» y «en conclusión».",
+        ""
+      ],
+      [
+        "¿Y si el examinador hace una pregunta inesperada?",
+        ""
+      ],
+      [
+        "Escucha bien, responde directamente y añade una explicación o un ejemplo.",
+        ""
+      ],
+      [
+        "¿Tengo que hablar sin pausas?",
+        ""
+      ],
+      [
+        "No. Las pausas naturales ayudan a organizar el discurso.",
+        ""
+      ],
+      [
+        "¿Cómo muestro espontaneidad?",
+        ""
+      ],
+      [
+        "Reacciona a las preguntas, matiza tus ideas y evita recitar un texto memorizado.",
+        ""
+      ],
+      [
+        "Voy a grabarme para comprobar mi fluidez y pronunciación.",
+        ""
+      ],
+      [
+        "Después escucha la grabación y elige dos aspectos concretos para mejorar.",
+        ""
       ]
     ]
   ],
