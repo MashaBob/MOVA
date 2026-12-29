@@ -67,97 +67,151 @@
     [
       [
         "¿Cuándo fue la última vez que viste a Lucía?",
-        "¿Cuándo fue la última vez que viste a Lucía?"
+        ""
       ],
       [
         "Ayer. Hacía años que no coincidíamos y me llevé una sorpresa.",
-        "Вчера. Мы много лет не встречались, и я очень удивился."
+        ""
       ],
       [
         "¿Os conocíais de antes?",
-        "Вы были знакомы раньше?"
+        ""
       ],
       [
         "Sí, estudiábamos juntos, pero después cada uno se había ido a una ciudad distinta.",
-        "Да, мы учились вместе, но потом каждый уехал в другой город."
+        ""
+      ],
+      [
+        "¿Qué había sido de ella durante todo ese tiempo?",
+        ""
+      ],
+      [
+        "Me contó que había trabajado en varios países y que acababa de volver a España.",
+        ""
+      ],
+      [
+        "¿Os dio tiempo a hablar de todo?",
+        ""
+      ],
+      [
+        "No, porque tenía una reunión, pero quedamos en vernos con más calma.",
+        ""
+      ],
+      [
+        "¿Te acordaste de alguna anécdota de la universidad?",
+        ""
+      ],
+      [
+        "Sí, de un viaje en el que perdimos el tren por confundir la estación.",
+        ""
+      ],
+      [
+        "¡Qué casualidad que os hayáis reencontrado!",
+        ""
+      ],
+      [
+        "Sí, parece que han pasado muchos años, pero la conversación salió con naturalidad.",
+        ""
       ]
     ],
     [
       [
-        "¿Te acuerdas de aquel viaje en el que perdimos el tren?",
-        "Помнишь ту поездку, когда мы опоздали на поезд?"
+        "¿Qué ocurrió cuando llegasteis al alojamiento?",
+        ""
       ],
       [
-        "Claro. Habíamos salido con tiempo, pero la carretera estaba cortada por unas obras.",
-        "Конечно. Мы выехали заранее, но дорогу перекрыли из-за ремонта."
+        "La reserva no aparecía en el sistema, aunque la habíamos confirmado por correo.",
+        ""
       ],
       [
-        "Mientras buscábamos otra ruta, empezó a llover muchísimo.",
-        "Пока мы искали другой маршрут, начался сильный дождь."
+        "¿Qué hicisteis entonces?",
+        ""
       ],
       [
-        "Al final encontramos un autobús que nos llevó a la ciudad siguiente.",
-        "В итоге мы нашли автобус, который довёз нас до следующего города."
+        "Enseñamos el mensaje y pedimos que comprobaran los datos con la plataforma.",
+        ""
       ],
       [
-        "Y allí pudimos tomar el tren de la tarde.",
-        "И там смогли сесть на вечерний поезд."
+        "¿Os ofrecieron otra habitación?",
+        ""
       ],
       [
-        "Fue agotador, aunque ahora nos hace gracia recordarlo.",
-        "Это было утомительно, хотя сейчас забавно вспоминать."
+        "Sí, pero era más pequeña y no tenía las características que habíamos contratado.",
+        ""
+      ],
+      [
+        "¿Cómo lo resolvisteis?",
+        ""
+      ],
+      [
+        "Después de hablar con la responsable, nos buscaron otro alojamiento cercano.",
+        ""
+      ],
+      [
+        "¿Habíais guardado los justificantes?",
+        ""
+      ],
+      [
+        "Sí, por suerte. Sin ellos habría sido mucho más difícil explicar lo ocurrido.",
+        ""
+      ],
+      [
+        "¿Cambió vuestra opinión sobre el viaje?",
+        ""
+      ],
+      [
+        "No demasiado. Fue un contratiempo, pero al final pudimos disfrutar de la estancia.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué hiciste cuando viste el mensaje?",
-        "Что ты сделал(а), когда увидел(а) сообщение?"
+        "¿Qué hacías cuando vivías cerca de la universidad?",
+        ""
       ],
       [
-        "Primero pensé que era una broma porque no había hablado con ella en años.",
-        "Сначала подумал(а), что это шутка, потому что мы не общались много лет."
+        "Solía ir andando a clase y después estudiaba en la biblioteca con mis compañeros.",
+        ""
       ],
       [
-        "¿Y después?",
-        "А потом?"
+        "¿Seguías esa rutina todos los días?",
+        ""
       ],
       [
-        "Le contesté y quedamos para tomar un café. Me contó lo que había pasado desde entonces.",
-        "Я ответил(а), и мы договорились выпить кофе. Она рассказала, что произошло за это время."
+        "Casi siempre, aunque los viernes trabajaba por la tarde y tenía que organizarme de otra manera.",
+        ""
       ],
       [
-        "¿Seguís en contacto?",
-        "Вы продолжаете общаться?"
+        "¿Qué pasó cuando empezaste a trabajar?",
+        ""
       ],
       [
-        "Sí, desde aquel encuentro nos escribimos de vez en cuando.",
-        "Да, с той встречи мы время от времени переписываемся."
-      ]
-    ],
-    [
-      [
-        "Cuando llegué, la reunión ya había empezado.",
-        "Когда я пришёл(ла), собрание уже началось."
+        "Tuve que cambiar los horarios y dejé de ver a algunas personas con tanta frecuencia.",
+        ""
       ],
       [
-        "¿No habías mirado la hora?",
-        "Ты не посмотрел(а) время?"
+        "¿Echas de menos aquella época?",
+        ""
       ],
       [
-        "Sí, pero el correo indicaba otra sala y tuve que buscar el aula correcta.",
-        "Посмотрел(а), но в письме была указана другая аудитория, и пришлось искать нужную."
+        "A veces sí, pero también me gusta tener más independencia y conocer gente nueva.",
+        ""
       ],
       [
-        "¿Pudiste explicar tu propuesta?",
-        "Ты смог(ла) представить своё предложение?"
+        "¿Qué harías de otra manera si pudieras volver atrás?",
+        ""
       ],
       [
-        "Sí. Aunque llegué tarde, me dieron unos minutos al final.",
-        "Да. Хотя я опоздал(а), мне дали несколько минут в конце."
+        "Intentaría descansar más y no dejar todos los trabajos para la última semana.",
+        ""
       ],
       [
-        "Menos mal que llevabas las notas preparadas.",
-        "Хорошо, что у тебя были подготовлены заметки."
+        "Parece que has aprendido bastante de aquella experiencia.",
+        ""
+      ],
+      [
+        "Sí. Ahora organizo mejor el tiempo y sé cuándo necesito pedir ayuda.",
+        ""
       ]
     ]
   ],
