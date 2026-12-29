@@ -1,0 +1,206 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 16,
+  "title": "Planes y proyectos",
+  "format": "mova-universal-v1",
+  "purpose": "Negociar planes futuros, prever dificultades y acordar un plan realista.",
+  "goals": [
+    "Hablar de planes con futuro simple e ir a + infinitivo.",
+    "Expresar condiciones temporales con cuando, en cuanto y hasta que.",
+    "Negociar cambios y compromisos usando vosotros."
+  ],
+  "grammar": "El futuro simple presenta previsiones, promesas o decisiones: El año que viene viajaremos. Ir a + infinitivo suele expresar intención o plan cercano: Vamos a reservar esta tarde. Para acciones futuras después de cuando, en cuanto, hasta que o en cuanto, se usa normalmente presente de subjuntivo: Cuando tengamos los billetes, os avisaremos; no *cuando tendremos*. En una propuesta, podéis combinar futuro y condiciones: Organizaremos la ruta cuando sepamos cuántos vendréis.",
+  "vocabulary": [
+    [
+      "presupuesto",
+      "бюджет"
+    ],
+    [
+      "plazo",
+      "срок"
+    ],
+    [
+      "reservar con antelación",
+      "бронировать заранее"
+    ],
+    [
+      "disponibilidad",
+      "наличие, доступность"
+    ],
+    [
+      "imprevisto",
+      "непредвиденное обстоятельство"
+    ],
+    [
+      "repartirse las tareas",
+      "распределить обязанности"
+    ],
+    [
+      "confirmar asistencia",
+      "подтвердить участие"
+    ],
+    [
+      "hacer una estimación",
+      "сделать оценку"
+    ],
+    [
+      "posponer",
+      "перенести"
+    ],
+    [
+      "tener en cuenta",
+      "учитывать"
+    ],
+    [
+      "quedar pendiente",
+      "оставаться нерешённым"
+    ],
+    [
+      "llegar a un acuerdo",
+      "достичь соглашения"
+    ]
+  ],
+  "reading": "Un grupo de amigos está organizando una escapada a Asturias para septiembre. De momento no reservarán el alojamiento porque todavía no saben cuántos irán. En cuanto todos confirmen su asistencia, compararán precios y elegirán una casa rural. Marta preparará una ruta, mientras que Sergio calculará el presupuesto. Si el tiempo empeora, cambiarán la excursión por una visita a un museo. Han acordado que nadie pagará nada hasta que todos revisen las condiciones.",
+  "dialogues": [
+    [
+      [
+        "¿Cuándo vais a reservar la casa?",
+        "Когда вы собираетесь бронировать дом?"
+      ],
+      [
+        "En cuanto sepamos cuántos somos, compararemos las opciones.",
+        "Как только узнаем, сколько нас будет, сравним варианты."
+      ],
+      [
+        "Yo puedo preparar la ruta, pero necesitaré ayuda con el presupuesto.",
+        "Я могу подготовить маршрут, но мне понадобится помощь с бюджетом."
+      ],
+      [
+        "Perfecto. Os enviaremos el plan cuando esté todo confirmado.",
+        "Отлично. Мы пришлём вам план, когда всё будет подтверждено."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Organiza con NIKA un viaje de fin de semana. Negocia fechas, presupuesto, transporte y reparto de tareas. Introduce un imprevisto y acuerda una alternativa. Usa futuro y subordinadas temporales.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "En",
+        "cuanto",
+        "confirméis",
+        "la",
+        "fecha",
+        "reservaremos"
+      ],
+      "answer": "En cuanto confirméis la fecha reservaremos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En cuanto confirméis la fecha, reservaremos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Os",
+        "avisaremos",
+        "cuando",
+        "tengamos",
+        "los",
+        "detalles"
+      ],
+      "answer": "Os avisaremos cuando tengamos los detalles",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Os avisaremos cuando tengamos los detalles."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Cuando todos ___, compraremos los billetes.",
+      "options": [
+        "confirmen",
+        "confirmarán",
+        "confirmaban"
+      ],
+      "answer": "confirmen"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Mañana ___ el presupuesto con el resto del grupo.",
+      "options": [
+        "revisaremos",
+        "revisamos ayer",
+        "revisábamos"
+      ],
+      "answer": "revisaremos"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresa mejor un plan ya decidido para esta tarde?",
+      "options": [
+        "Vamos a llamar al alojamiento.",
+        "Llamaríamos al alojamiento ayer.",
+        "Habremos llamado cada día."
+      ],
+      "answer": "Vamos a llamar al alojamiento."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué harán si llueve durante la excursión?",
+      "options": [
+        "Cambiarán la ruta por una visita al museo.",
+        "Cancelaron el viaje la semana pasada.",
+        "No saben todavía dónde viven."
+      ],
+      "answer": "Cambiarán la ruta por una visita al museo."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe en el chat del grupo un plan de 90–110 palabras. Incluye fechas, presupuesto, reparto de tareas y dos condiciones con cuando/en cuanto/hasta que.",
+      "answer": "Respuesta libre: valorar claridad, futuro y subjuntivo temporal."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Negocia con NIKA un plan para un evento de grupo. Defiende una propuesta, responde a una objeción y cierra un acuerdo. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar negociación, cortesía y precisión."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: No compraremos nada hasta que todos ___ las condiciones.",
+      "options": [
+        "revisen",
+        "revisarán",
+        "revisaban"
+      ],
+      "answer": "revisen"
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
+  ]
+}
