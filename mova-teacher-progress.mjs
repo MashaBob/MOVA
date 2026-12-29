@@ -3,6 +3,29 @@ import { spanishProgress } from './mova-spanish-lesson-state.mjs?v=2';
 export const RUSSIAN_LEGACY_COURSE_ID = 'f2ed520b-e3e5-4401-b695-0e5ac4495eb8';
 export const SPANISH_LEGACY_COURSE_ID = 'cd50a2b0-6b97-48d3-acef-34d8a7c2b3bb';
 
+export function startTeacherProgressPolling({
+  refresh, isCurrent, isVisible = () => true, intervalMs = 5000,
+  setIntervalFn = setInterval, clearIntervalFn = clearInterval
+}) {
+  let stopped = false, busy = false, timer;
+  timer = setIntervalFn(async () => {
+    if (stopped) return;
+    if (!isCurrent()) {
+      stopped = true;
+      clearIntervalFn(timer);
+      return;
+    }
+    if (!isVisible() || busy) return;
+    busy = true;
+    try { await refresh(); } finally { busy = false; }
+  }, intervalMs);
+  return () => {
+    if (stopped) return;
+    stopped = true;
+    clearIntervalFn(timer);
+  };
+}
+
 const answerMapFor = rows => new Map(rows.map(row => [row.day + ':' + row.task, row]));
 const sum = values => values.reduce((total, value) => total + (Number(value) || 0), 0);
 
