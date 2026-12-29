@@ -268,23 +268,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el debate. ¿Qué decisión tomó el grupo?",
       "options": [
-        "En una prueba oral puedes comparar dos opciones, describir una imagen o expresar tu opinión sobre un tema cotidiano.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Presentar una propuesta piloto y evaluar la asistencia antes de decidir",
+        "Ampliar el horario sin calcular los recursos",
+        "Cancelar todas las actividades"
       ],
-      "answer": "En una prueba oral puedes comparar dos opciones, describir una imagen o expresar tu opinión sobre un tema cotidiano."
+      "answer": "Presentar una propuesta piloto y evaluar la asistencia antes de decidir",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una reunión de un centro juvenil, varias personas debaten si deberían ampliar las actividades culturales durante los fines de semana. La coordinadora presenta la propuesta y explica que muchos jóvenes han pedido talleres de música, fotografía y teatro fuera del horario escolar. Una participante está a favor porque considera que las actividades ofrecen oportunidades para conocer gente y desarrollar habilidades. Otro compañero señala que el centro ya tiene dificultades para cubrir los gastos y que ampliar el horario podría exigir contratar personal. Una tercera persona propone empezar con un programa piloto de dos meses y evaluar la asistencia antes de tomar una decisión definitiva. Durante el debate, la coordinadora pide que cada participante explique sus razones y responda a las objeciones de los demás. No se trata de repetir una opinión, sino de organizar una intervención con una idea principal, argumentos y un ejemplo. Una estudiante comenta que las actividades podrían realizarse en colaboración con asociaciones locales, siempre que se definieran las responsabilidades. Otro participante está de acuerdo en parte, aunque advierte que sería necesario garantizar la seguridad y el acceso al edificio. Al final, el grupo acuerda preparar una propuesta que incluya calendario, presupuesto aproximado y criterios para valorar los resultados. La situación permite observar cómo se construye una intervención oral clara: se presenta el tema, se expresa una postura, se justifican las razones y se responde a otras opiniones. También es importante utilizar conectores para ordenar las ideas y reformular cuando una explicación no queda clara. Una buena intervención no consiste en hablar sin pausas, sino en transmitir el mensaje con coherencia y mantener la interacción."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «fluidez»?",
+      "prompt": "Escucha el ejemplo de la prueba oral. ¿Cómo organizó el candidato su intervención?",
       "options": [
-        "беглость",
-        "взаимодействие",
-        "описывать"
+        "Organizar la respuesta con ventajas, inconvenientes y una conclusión",
+        "Memorizar una respuesta sin escuchar preguntas",
+        "Enumerar ideas sin explicar ninguna"
       ],
-      "answer": "беглость"
+      "answer": "Organizar la respuesta con ventajas, inconvenientes y una conclusión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una prueba oral de nivel B1, el candidato recibe una tarea en la que debe hablar sobre las ventajas y los inconvenientes de vivir en una ciudad grande. Antes de empezar, dispone de un breve tiempo para organizar sus ideas. Decide comparar las oportunidades de empleo y transporte con los problemas del ruido, el precio de la vivienda y la falta de espacios tranquilos. Para no convertir su respuesta en una lista, elige una estructura sencilla: presenta el tema, desarrolla dos ventajas, explica dos dificultades y termina con una conclusión personal. Durante la intervención utiliza ejemplos de su experiencia, pero evita afirmar que todas las ciudades funcionan de la misma manera. El examinador le pregunta si considera que los pueblos ofrecen una mejor calidad de vida. El candidato responde que depende de las necesidades de cada persona y explica que vivir en una localidad pequeña puede facilitar el contacto con la naturaleza, aunque a veces hay menos servicios. Después le piden que imagine qué cambiaría si pudiera mejorar su barrio. El candidato propone ampliar las zonas peatonales y mejorar la frecuencia del transporte público, siempre que se consulte a los residentes. En la conversación demuestra que puede mantener el tema, justificar sus opiniones y reaccionar a preguntas nuevas. Si no recuerda una palabra, utiliza una expresión equivalente y continúa. La evaluación no exige que la respuesta sea perfecta ni que el candidato tenga una opinión extraordinaria. Se valora que el discurso sea comprensible, esté organizado y permita interactuar. Por eso, practicar la reformulación, los conectores y los ejemplos concretos ayuda a ganar seguridad sin memorizar un texto entero."
+      }
     },
     {
       "kind": "write",
