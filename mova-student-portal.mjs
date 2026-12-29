@@ -165,7 +165,6 @@ for(const u of a.data.filter(x=>![uid,'ca96ec25-cec1-46a8-81c0-079b16bfe5a4','40
  };
 }
 const applyFilter=()=>{for(const c of list.children)c.hidden=!c.dataset.search.includes(search.value.toLowerCase())||!!filter.value&&c.dataset.language!==filter.value;};search.oninput=applyFilter;filter.onchange=applyFilter;
-}
 await Promise.all(refreshers.map(refresh=>refresh()));
 if(valid()&&root.isConnected&&refreshers.length){
  ownerProgressTimer=setInterval(()=>{
