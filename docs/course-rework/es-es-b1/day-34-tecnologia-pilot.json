@@ -58,98 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Crees que la IA cambiará tu profesión?",
-        null
+        "¿Crees que la inteligencia artificial cambiará tu profesión?",
+        ""
       ],
       [
-        "Es posible que automatice algunas tareas, pero también surgirán otras.",
-        null
+        "Es posible que automatice algunas tareas, pero también surgirán otras que exigirán nuevas habilidades.",
+        ""
       ],
       [
-        "¿Qué habría que hacer?",
-        null
+        "¿Qué habría que hacer para adaptarse?",
+        ""
       ],
       [
-        "Conviene que los trabajadores aprendan a utilizar las nuevas herramientas.",
-        null
-      ]
-    ],
-    [
-      [
-        "¿Crees que la IA cambiará tu profesión?",
-        "Думаешь, ИИ изменит твою профессию?"
-      ],
-      [
-        "Es posible que automatice algunas tareas, pero también surgirán otras.",
-        "Возможно, он автоматизирует некоторые задачи, но появятся и другие."
-      ],
-      [
-        "¿Qué habría que hacer?",
-        "Что нужно было бы сделать?"
-      ],
-      [
-        "Conviene que los trabajadores aprendan a utilizar las nuevas herramientas.",
-        "Стоит работникам научиться пользоваться новыми инструментами."
+        "Conviene que los trabajadores aprendan a utilizar las herramientas y a comprobar sus resultados.",
+        ""
       ],
       [
         "¿Te preocupa que sustituya a las personas?",
-        "Ты переживаешь, что он заменит людей?"
+        ""
       ],
       [
-        "Me preocupa más que se utilice sin supervisión ni formación.",
-        "Меня больше беспокоит его использование без контроля и обучения."
+        "Me preocupa más que se utilice sin supervisión o que se tomen decisiones importantes sin explicar cómo se han obtenido.",
+        ""
+      ],
+      [
+        "¿Crees que debería regularse?",
+        ""
+      ],
+      [
+        "Sí, aunque las normas tendrían que actualizarse a medida que cambie la tecnología.",
+        ""
+      ],
+      [
+        "¿Qué tareas dejarías en manos de una persona?",
+        ""
+      ],
+      [
+        "Las que requieren responsabilidad, empatía o valorar situaciones que no se pueden reducir a datos.",
+        ""
+      ],
+      [
+        "Entonces no se trata de rechazar la innovación.",
+        ""
+      ],
+      [
+        "No. Se trata de aprovecharla sin dejar de evaluar sus riesgos y consecuencias.",
+        ""
       ]
     ],
     [
       [
         "La aplicación ha dejado de funcionar después de la actualización.",
-        "Приложение перестало работать после обновления."
+        ""
       ],
       [
-        "¿Has comprobado si hay una versión nueva?",
-        "Ты проверил(а), есть ли новая версия?"
+        "¿Has comprobado si hay una versión nueva o algún aviso de mantenimiento?",
+        ""
       ],
       [
-        "Sí, pero el problema continúa.",
-        "Да, но проблема сохраняется."
+        "Sí, pero el problema continúa y no puedo acceder a mis documentos.",
+        ""
       ],
       [
-        "Quizá sea necesario reiniciar el dispositivo o contactar con soporte.",
-        "Возможно, нужно перезапустить устройство или обратиться в поддержку."
+        "Antes de reinstalarla, comprueba que exista una copia de seguridad.",
+        ""
       ],
       [
-        "¿Perderé mis archivos?",
-        "Я потеряю свои файлы?"
+        "¿Cómo puedo saber si los archivos están sincronizados?",
+        ""
       ],
       [
-        "Antes de hacer cambios, comprueba que exista una copia de seguridad.",
-        "Перед изменениями проверь, что есть резервная копия."
+        "Entra desde otro dispositivo o revisa la fecha de la última copia guardada.",
+        ""
+      ],
+      [
+        "¿Y si tampoco aparecen allí?",
+        ""
+      ],
+      [
+        "Contacta con soporte y explica qué cambios hiciste justo antes del fallo.",
+        ""
+      ],
+      [
+        "¿Debería enviar una captura de pantalla?",
+        ""
+      ],
+      [
+        "Sí, siempre que no muestre datos personales ni información confidencial.",
+        ""
+      ],
+      [
+        "Voy a anotar los pasos para que puedan reproducir el error.",
+        ""
+      ],
+      [
+        "Perfecto. Una descripción precisa facilita encontrar la causa del problema.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué tecnología te gustaría aprender a utilizar?",
-        "Какую технологию ты хотел(а) бы освоить?"
+        "¿Qué tecnología te gustaría aprender a utilizar mejor?",
+        ""
       ],
       [
-        "Me interesa la edición de vídeo y la automatización.",
-        "Меня интересует видеомонтаж и автоматизация."
+        "Me interesa la edición de vídeo y la automatización de tareas repetitivas.",
+        ""
       ],
       [
-        "¿Para qué la utilizarías?",
-        "Для чего ты бы её использовал(а)?"
+        "¿Para qué las utilizarías?",
+        ""
       ],
       [
-        "Para ahorrar tiempo en tareas repetitivas y crear materiales.",
-        "Чтобы экономить время на повторяющихся задачах и создавать материалы."
+        "Para ahorrar tiempo al preparar materiales y dedicar más atención a la parte creativa.",
+        ""
       ],
       [
         "¿Cómo comprobarías la calidad del resultado?",
-        "Как бы ты проверил(а) качество результата?"
+        ""
       ],
       [
-        "Compararía varias versiones y revisaría los posibles errores.",
-        "Я бы сравнил(а) несколько версий и проверил(а) возможные ошибки."
+        "Compararía varias versiones, revisaría los posibles errores y pediría opinión a otras personas.",
+        ""
+      ],
+      [
+        "¿Te fiarías de una herramienta que promete hacerlo todo automáticamente?",
+        ""
+      ],
+      [
+        "No sin probarla. Las demostraciones pueden ocultar limitaciones importantes.",
+        ""
+      ],
+      [
+        "¿Qué harías si el resultado fuera incorrecto?",
+        ""
+      ],
+      [
+        "Revisaría los datos de entrada y comprobaría si la herramienta es adecuada para esa tarea.",
+        ""
+      ],
+      [
+        "Entonces aprender a utilizarla también implica conocer sus límites.",
+        ""
+      ],
+      [
+        "Exactamente. La competencia digital incluye criterio, no solo saber pulsar botones.",
+        ""
       ]
     ]
   ],
