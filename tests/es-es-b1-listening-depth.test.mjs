@@ -18,7 +18,7 @@ test('Spanish B1 pilot lessons 1–25 each include two long listening texts of a
     const texts = new Set((lesson.exercises || [])
       .filter(exercise => exercise.stimulus?.kind === 'tts')
       .map(exercise => String(exercise.stimulus.value || '').trim())
-      .filter(value => value.split(/\\s+/).length >= 250));
+      .filter(value => value.split(/\s+/).length >= 250));
     assert.ok(texts.size >= 2, `${file}: expected two distinct listening texts of at least 250 words`);
   }
 });
