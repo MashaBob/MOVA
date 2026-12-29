@@ -9,7 +9,7 @@ const controls=(parent,selector)=>[...parent.querySelectorAll(selector)];
 const tabs=parent=>controls(parent,'.mova-lesson-tabs > button');
 function click(parent,label){
  const button=controls(parent,'button').find(b=>b.textContent===label&&!b.closest('[hidden]'));
- assert(button&&!button.disabled,'Missing or disabled button '+label);
+ assert(button&&!button.disabled,'Missing or disabled button '+label+'; controls: '+controls(parent,'button').map(x=>x.textContent.trim()+':'+x.disabled).join(' | '));
  button.click();
 }
 function enter(input,value){
@@ -232,7 +232,7 @@ async function mexico(spanishCourseId){
  const current=()=>panel.querySelector('.mova-lesson-tabs [aria-current=step]')?.textContent;
  const task=n=>panel.querySelector('[data-mova-draft-task="'+n+'"]');
  assert(current()?.includes('Juegos'),'Mexican course failed '+panel.querySelector('p')?.textContent);
- assert(controls(panel,'button').filter(b=>b.textContent==='Parejas').length===1,'Duplicate game menu');
+ const pairButtons=controls(panel,'button').filter(b=>b.textContent==='Parejas');assert(pairButtons.length===1,'Duplicate game menu ('+pairButtons.length+'): '+controls(panel,'button').map(b=>JSON.stringify(b.textContent)).join(' | '));
  click(panel,'Parejas');
  assert(task(0).hidden&&!task(1).hidden,'First unfinished game');
  assert(context.progressService.read('qa','mx').block==='exercises:1','Game resume key');
