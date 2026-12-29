@@ -1,0 +1,279 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 2,
+  "title": "Personalidad",
+  "format": "mova-universal-v1",
+  "purpose": "Describir el carácter de una persona y distinguir entre rasgos habituales y estados momentáneos.",
+  "goals": [
+    "Describir la personalidad con matices.",
+    "Distinguir ser + adjetivo de estar + adjetivo.",
+    "Explicar una impresión con ejemplos concretos."
+  ],
+  "grammar": "Ser describe rasgos o características; estar expresa estados o situaciones. Algunos adjetivos cambian de significado: ser listo = inteligente; estar listo = preparado. También: ser aburrido / estar aburrido; ser atento / estar atento.",
+  "vocabulary": [
+    [
+      "reservado",
+      "сдержанный"
+    ],
+    [
+      "atrevido",
+      "смелый"
+    ],
+    [
+      "responsable",
+      "ответственный"
+    ],
+    [
+      "hablador",
+      "разговорчивый"
+    ],
+    [
+      "cumplir un compromiso",
+      "выполнять обязательство"
+    ],
+    [
+      "amable",
+      "любезный"
+    ],
+    [
+      "terco",
+      "упрямый"
+    ],
+    [
+      "generoso",
+      "щедрый"
+    ],
+    [
+      "estar de buen humor",
+      "быть в хорошем настроении"
+    ],
+    [
+      "sensato",
+      "рассудительный"
+    ],
+    [
+      "comprensivo",
+      "понимающий"
+    ],
+    [
+      "exigente",
+      "требовательный"
+    ],
+    [
+      "despistado",
+      "рассеянный"
+    ],
+    [
+      "fiarse de alguien",
+      "доверять кому-либо"
+    ]
+  ],
+  "dialogues": [
+    [
+      [
+        "¿Cómo describirías a Marta?",
+        "Как бы ты описал(а) Марту?"
+      ],
+      [
+        "Diría que es responsable y comprensiva, aunque un poco despistada.",
+        "Я бы сказал(а), что она ответственная и понимающая, хотя немного рассеянная."
+      ],
+      [
+        "¿Y por qué está tan habladora hoy?",
+        "А почему сегодня она такая разговорчивая?"
+      ],
+      [
+        "Porque ha venido una amiga suya y está de buen humor.",
+        "Потому что пришла её подруга, и она в хорошем настроении."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "¿Qué rasgos de personalidad valoras en un compañero de trabajo?",
+    "instructions": "Practica una conversación B1 sobre personalidad. Pide ejemplos que justifiquen cada adjetivo, contrasta ser y estar y corrige brevemente en ruso. Usa español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Marta",
+        "suele",
+        "ser",
+        "bastante",
+        "reservada"
+      ],
+      "answer": "Marta suele ser bastante reservada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Marta suele ser bastante reservada."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Hoy",
+        "está",
+        "muy",
+        "habladora",
+        "porque",
+        "ha",
+        "venido",
+        "una",
+        "amiga",
+        "suya"
+      ],
+      "answer": "Hoy está muy habladora porque ha venido una amiga suya",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Hoy está muy habladora porque ha venido una amiga suya."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Es",
+        "responsable",
+        "y",
+        "siempre",
+        "cumple",
+        "sus",
+        "compromisos"
+      ],
+      "answer": "Es responsable y siempre cumple sus compromisos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Es responsable y siempre cumple sus compromisos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Aunque",
+        "es",
+        "exigente",
+        "sabe",
+        "escuchar",
+        "a",
+        "los",
+        "demás"
+      ],
+      "answer": "Aunque es exigente sabe escuchar a los demás",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque es exigente, sabe escuchar a los demás."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "No",
+        "te",
+        "fíes",
+        "de",
+        "alguien",
+        "solo",
+        "por",
+        "su",
+        "primera",
+        "impresión"
+      ],
+      "answer": "No te fíes de alguien solo por su primera impresión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No te fíes de alguien solo por su primera impresión."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Mi compañero ___ muy atento: siempre escucha cuando alguien necesita ayuda.",
+      "options": [
+        "es",
+        "está"
+      ],
+      "answer": "es",
+      "explanation": "Ser atento describe un rasgo habitual de carácter."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Hoy no puedo hablar mucho; ___ bastante cansado.",
+      "options": [
+        "soy",
+        "estoy"
+      ],
+      "answer": "estoy",
+      "explanation": "Estar cansado expresa un estado temporal."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nMarta suele ser bastante reservada. Sin embargo, hoy está muy habladora porque ha venido una amiga suya. Es responsable y siempre cumple sus compromisos, aunque a veces es un poco despistada. Cuando alguien tiene un problema, suele mostrarse comprensiva y procura ayudar.\n¿Qué explica que hoy esté más habladora?",
+      "options": [
+        "Ha venido una amiga suya",
+        "Tiene mucho trabajo",
+        "Ha cambiado de personalidad",
+        "Está enfadada"
+      ],
+      "answer": "Ha venido una amiga suya"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Aunque",
+        "parece",
+        "seria",
+        "al",
+        "principio",
+        "es",
+        "muy",
+        "amable",
+        "cuando",
+        "la",
+        "conoces"
+      ],
+      "answer": "Aunque parece seria al principio es muy amable cuando la conoces",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque parece seria al principio, es muy amable cuando la conoces."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Describe a una persona que conoces usando tres adjetivos y un ejemplo que justifique uno de ellos.",
+      "answer": "Respuesta libre: tres adjetivos y un ejemplo coherente."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Describe a alguien con quien te llevas bien. ¿Qué carácter tiene? ¿En qué situaciones está de buen humor o se pone nervioso? Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar matices, ser/estar y ejemplos."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
