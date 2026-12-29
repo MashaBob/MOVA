@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué problema señaló la vecina?",
-        null
+        "¿Qué propuestas se presentaron para mejorar el transporte del barrio?",
+        ""
       ],
       [
-        "Explicó que los autobuses pasaban con poca frecuencia.",
-        null
+        "Una vecina pidió ampliar los horarios porque los autobuses pasan con poca frecuencia.",
+        ""
       ],
       [
-        "¿Qué decidió el comité?",
-        null
+        "¿Se aprobó la propuesta inmediatamente?",
+        ""
       ],
       [
-        "Acordó probar una ruta nueva y evaluarla antes de pedir más financiación.",
-        null
+        "No. El comité quería revisar los datos y comprobar si había presupuesto suficiente.",
+        ""
+      ],
+      [
+        "¿Qué información reunieron?",
+        ""
+      ],
+      [
+        "El número de pasajeros, los tiempos de espera y las conexiones con otros barrios.",
+        ""
+      ],
+      [
+        "¿Y qué decidieron finalmente?",
+        ""
+      ],
+      [
+        "Probar una nueva ruta durante tres meses y evaluar los resultados.",
+        ""
+      ],
+      [
+        "¿Qué ocurrirá si aumenta el número de usuarios?",
+        ""
+      ],
+      [
+        "Solicitarán financiación para mantener el servicio.",
+        ""
+      ],
+      [
+        "Entonces la decisión se basa en una prueba y no solo en opiniones.",
+        ""
+      ],
+      [
+        "Exacto. Así podrán justificar la medida con datos concretos.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Mi respuesta del ejercicio parece lógica, pero no sé si está justificada.",
+        ""
+      ],
+      [
+        "¿Qué información ofrece el texto?",
+        ""
+      ],
+      [
+        "Dice que el comité probará una ruta durante tres meses.",
+        ""
+      ],
+      [
+        "¿Menciona que la ruta será permanente?",
+        ""
+      ],
+      [
+        "No, solo dice que podrían solicitar financiación si los resultados son positivos.",
+        ""
+      ],
+      [
+        "Entonces no puedes deducir que ya se haya aprobado de forma definitiva.",
+        ""
+      ],
+      [
+        "Entiendo. Debo distinguir entre una decisión y una posibilidad futura.",
+        ""
+      ],
+      [
+        "Sí. Fíjate en los tiempos verbales y en expresiones como «si los resultados fueran positivos».",
+        ""
+      ],
+      [
+        "¿Cómo puedo mejorar la precisión?",
+        ""
+      ],
+      [
+        "Subraya los datos relevantes y contrasta cada opción con el texto.",
+        ""
+      ],
+      [
+        "Voy a revisar el enunciado antes de elegir.",
+        ""
+      ],
+      [
+        "Buena idea. La lectura atenta evita conclusiones precipitadas.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Tenemos que presentar una propuesta al comité. ¿Cómo la organizarías?",
+        ""
+      ],
+      [
+        "Primero describiría el problema, después presentaría dos alternativas y compararía sus ventajas.",
+        ""
+      ],
+      [
+        "¿Deberíamos incluir una estimación económica?",
+        ""
+      ],
+      [
+        "Sí, porque el presupuesto es uno de los criterios que tendrán en cuenta.",
+        ""
+      ],
+      [
+        "¿Y si no disponemos de todos los datos?",
+        ""
+      ],
+      [
+        "Podemos indicarlo y explicar qué información falta para completar la evaluación.",
+        ""
+      ],
+      [
+        "¿Cómo defendemos la opción que preferimos?",
+        ""
+      ],
+      [
+        "Con argumentos claros y ejemplos, sin ocultar sus posibles inconvenientes.",
+        ""
+      ],
+      [
+        "Entonces no se trata de convencer a cualquier precio.",
+        ""
+      ],
+      [
+        "No. Se trata de justificar una propuesta razonable y reconocer sus límites.",
+        ""
+      ],
+      [
+        "Prepararé una síntesis para que todos puedan revisarla.",
+        ""
+      ],
+      [
+        "Perfecto. Después podremos ajustar los puntos que no estén suficientemente claros.",
+        ""
       ]
     ]
   ],
