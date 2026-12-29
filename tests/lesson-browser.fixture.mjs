@@ -453,8 +453,11 @@ async function world(panel,course,writer){
   assert(choices(panel).parentElement.textContent.includes('¿Qué tomas?'),'World did not resume at the second scene');
   click(choices(panel),'Agua');
   await tick();
+  if(controls(panel,'button').some(n=>n.textContent===(spanish?'Reintentar guardar':'Повторить сохранение')&&!n.disabled&&!n.closest('[hidden]'))){
+   await clickWhenReady(panel,spanish?'Reintentar guardar':'Повторить сохранение');
+  }
+  await clickWhenReady(panel,'Volver a empezar');
   assert(writes.some(r=>r.course_id===course&&r.kind==='game'&&r.item==='world'&&r.payload.score===2),'World result missing');
-  await clickWhenReady(panel,spanish?'Начать заново':'Volver a empezar');
   await tick();
   assert(checkpoint().at(-1)?.payload.scene===0&&choices(panel).parentElement.textContent.includes('Hola'),'World replay did not reset the stored position');
  }
