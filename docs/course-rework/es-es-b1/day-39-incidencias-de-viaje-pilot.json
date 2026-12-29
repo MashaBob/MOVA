@@ -73,6 +73,84 @@
         "Solicitaría una reubicación y guardaría los justificantes.",
         null
       ]
+    ],
+    [
+      [
+        "Mi vuelo aparece como retrasado.",
+        "Мой рейс отображается как задержанный."
+      ],
+      [
+        "¿Han indicado cuánto tiempo durará la espera?",
+        "Указали, сколько продлится ожидание?"
+      ],
+      [
+        "Todavía no. Tengo una conexión esta tarde.",
+        "Пока нет. У меня пересадка сегодня вечером."
+      ],
+      [
+        "Pregunta en el mostrador si pueden cambiar la reserva.",
+        "Спроси на стойке, могут ли изменить бронирование."
+      ],
+      [
+        "¿Y el equipaje?",
+        "А багаж?"
+      ],
+      [
+        "Confirma dónde tendrás que recogerlo al llegar.",
+        "Уточни, где его нужно будет получить по прибытии."
+      ]
+    ],
+    [
+      [
+        "La compañía dice que mi maleta no ha llegado.",
+        "Компания говорит, что мой чемодан не прибыл."
+      ],
+      [
+        "¿Has presentado el parte de equipaje?",
+        "Ты оформил(а) заявление о багаже?"
+      ],
+      [
+        "Sí, pero necesito saber cuándo lo entregarán.",
+        "Да, но мне нужно узнать, когда его доставят."
+      ],
+      [
+        "Guarda el número de referencia y los recibos.",
+        "Сохрани номер обращения и чеки."
+      ],
+      [
+        "¿Puedo comprar artículos básicos?",
+        "Могу ли я купить необходимые вещи?"
+      ],
+      [
+        "Pregunta qué gastos pueden reembolsarse y conserva las facturas.",
+        "Уточни, какие расходы могут возместить, и сохрани счета."
+      ]
+    ],
+    [
+      [
+        "Hemos perdido el autobús por el retraso del tren.",
+        "Мы опоздали на автобус из-за задержки поезда."
+      ],
+      [
+        "Vamos a preguntar si podemos utilizar el siguiente servicio.",
+        "Давай спросим, можем ли мы воспользоваться следующим рейсом."
+      ],
+      [
+        "El billete tiene condiciones especiales.",
+        "У билета особые условия."
+      ],
+      [
+        "Entonces revisemos las opciones antes de comprar otro.",
+        "Тогда проверим варианты, прежде чем покупать новый."
+      ],
+      [
+        "¿Avisamos al hotel?",
+        "Предупредим отель?"
+      ],
+      [
+        "Sí, para que sepan que llegaremos más tarde.",
+        "Да, чтобы они знали, что мы приедем позже."
+      ]
     ]
   ],
   "nika": {
@@ -172,6 +250,70 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer audio. ¿Qué conviene hacer ante una incidencia de transporte?",
+      "options": [
+        "Consultar información oficial y confirmar las condiciones",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Consultar información oficial y confirmar las condiciones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante un viaje pueden surgir problemas que alteran el horario y generan gastos inesperados. Un vuelo puede retrasarse, una conexión puede perderse o una maleta puede llegar a otro destino. En estas situaciones, lo primero es buscar información fiable y conservar la calma. Conviene consultar los avisos oficiales de la compañía y preguntar al personal qué alternativas existen. Si se ofrece un cambio de reserva, hay que confirmar la nueva hora, el lugar de salida y las condiciones del billete. Cuando el problema afecta al equipaje, es importante presentar un parte antes de abandonar el aeropuerto y guardar el número de referencia. También conviene conservar los recibos de los gastos relacionados con la incidencia, porque pueden ser necesarios para solicitar un reembolso. No todas las situaciones tienen la misma solución: las condiciones dependen del tipo de transporte, del trayecto y de las normas aplicables. Por eso es mejor no dar por hecho que la compañía pagará cualquier gasto. Si se pierde una conexión, hay que comprobar si el billete permite utilizar otro servicio o si será necesario comprar uno nuevo. En caso de que el retraso afecte a una reserva de hotel, avisar con tiempo puede evitar complicaciones. La comunicación clara facilita que el personal entienda el problema. Es útil explicar qué ha ocurrido, indicar el número de reserva y preguntar cuáles son los siguientes pasos. Después del viaje, si consideramos que no se ha ofrecido una solución adecuada, podemos presentar una reclamación con los documentos disponibles. Prepararse para una incidencia no significa esperar que todo salga mal. Significa saber dónde buscar ayuda y cómo proteger la información y los gastos importantes."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué documentos hay que conservar si hay un problema con el equipaje?",
+      "options": [
+        "Guardar el número de referencia y los recibos",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Guardar el número de referencia y los recibos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante un viaje pueden surgir problemas que alteran el horario y generan gastos inesperados. Un vuelo puede retrasarse, una conexión puede perderse o una maleta puede llegar a otro destino. En estas situaciones, lo primero es buscar información fiable y conservar la calma. Conviene consultar los avisos oficiales de la compañía y preguntar al personal qué alternativas existen. Si se ofrece un cambio de reserva, hay que confirmar la nueva hora, el lugar de salida y las condiciones del billete. Cuando el problema afecta al equipaje, es importante presentar un parte antes de abandonar el aeropuerto y guardar el número de referencia. También conviene conservar los recibos de los gastos relacionados con la incidencia, porque pueden ser necesarios para solicitar un reembolso. No todas las situaciones tienen la misma solución: las condiciones dependen del tipo de transporte, del trayecto y de las normas aplicables. Por eso es mejor no dar por hecho que la compañía pagará cualquier gasto. Si se pierde una conexión, hay que comprobar si el billete permite utilizar otro servicio o si será necesario comprar uno nuevo. En caso de que el retraso afecte a una reserva de hotel, avisar con tiempo puede evitar complicaciones. La comunicación clara facilita que el personal entienda el problema. Es útil explicar qué ha ocurrido, indicar el número de reserva y preguntar cuáles son los siguientes pasos. Después del viaje, si consideramos que no se ha ofrecido una solución adecuada, podemos presentar una reclamación con los documentos disponibles. Prepararse para una incidencia no significa esperar que todo salga mal. Significa saber dónde buscar ayuda y cómo proteger la información y los gastos importantes."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo audio. ¿Qué hicieron antes de comprar nuevos billetes?",
+      "options": [
+        "Comprobar rutas y condiciones antes de comprar otro billete",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Comprobar rutas y condiciones antes de comprar otro billete",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un grupo de amigos viajaba en tren hacia una ciudad donde había reservado alojamiento para el fin de semana. A causa de una avería, el tren llegó con más de una hora de retraso y los viajeros perdieron el autobús que habían pensado utilizar para llegar al hotel. Al principio se preocuparon porque el siguiente servicio salía bastante más tarde. Uno de ellos consultó la aplicación oficial y descubrió que había otra ruta con un transbordo. Antes de comprar nuevos billetes, preguntaron al personal si podían utilizar el mismo título de transporte. Les explicaron que dependía de las condiciones de la tarifa y les indicaron dónde confirmarlo. Mientras tanto, enviaron un mensaje al alojamiento para informar de la llegada tardía. El hotel respondió que mantendría la reserva y les explicó cómo acceder si llegaban después de la recepción. Durante el trayecto, una de las maletas no apareció al bajar del tren. El grupo acudió al punto de atención y presentó un informe con la descripción del equipaje. Guardaron el número de referencia y anotaron los datos de contacto. Al día siguiente recibieron una notificación de que la maleta había sido localizada y sería entregada en el alojamiento. Aunque el viaje no salió como estaba previsto, pudieron resolver los problemas porque comprobaron la información y no tomaron decisiones precipitadas. También aprendieron que conviene guardar los documentos de viaje y los contactos importantes en un lugar accesible. Al regresar, revisaron los gastos adicionales y enviaron una consulta sobre el procedimiento de reclamación. La experiencia les recordó que la flexibilidad y la comunicación son fundamentales cuando se viaja."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Por qué pudieron resolver los problemas del viaje?",
+      "options": [
+        "Conservar documentos y preguntar por los siguientes pasos",
+        "Actuar sin consultar las condiciones",
+        "Ignorar las necesidades de las personas afectadas"
+      ],
+      "answer": "Conservar documentos y preguntar por los siguientes pasos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un grupo de amigos viajaba en tren hacia una ciudad donde había reservado alojamiento para el fin de semana. A causa de una avería, el tren llegó con más de una hora de retraso y los viajeros perdieron el autobús que habían pensado utilizar para llegar al hotel. Al principio se preocuparon porque el siguiente servicio salía bastante más tarde. Uno de ellos consultó la aplicación oficial y descubrió que había otra ruta con un transbordo. Antes de comprar nuevos billetes, preguntaron al personal si podían utilizar el mismo título de transporte. Les explicaron que dependía de las condiciones de la tarifa y les indicaron dónde confirmarlo. Mientras tanto, enviaron un mensaje al alojamiento para informar de la llegada tardía. El hotel respondió que mantendría la reserva y les explicó cómo acceder si llegaban después de la recepción. Durante el trayecto, una de las maletas no apareció al bajar del tren. El grupo acudió al punto de atención y presentó un informe con la descripción del equipaje. Guardaron el número de referencia y anotaron los datos de contacto. Al día siguiente recibieron una notificación de que la maleta había sido localizada y sería entregada en el alojamiento. Aunque el viaje no salió como estaba previsto, pudieron resolver los problemas porque comprobaron la información y no tomaron decisiones precipitadas. También aprendieron que conviene guardar los documentos de viaje y los contactos importantes en un lugar accesible. Al regresar, revisaron los gastos adicionales y enviaron una consulta sobre el procedimiento de reclamación. La experiencia les recordó que la flexibilidad y la comunicación son fundamentales cuando se viaja."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe 100–130 palabras sobre incidencias de viaje. Describe una situación, explica qué información necesitas y propone pasos concretos."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre incidencias de viaje. Explica cómo actuarías, justifica tus decisiones y considera una posible dificultad."
     }
   ],
   "layout": [
@@ -187,11 +329,20 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "dialogues:1",
+    "dialogues:2",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
     "Preserve production lesson data and student progress.",
-    "Validate in isolated preview; browser QA required before release."
+    "Validate in isolated preview; browser QA required before release.",
+    "Expanded B1 preview: 3 additional bilingual dialogues, 2 extended TTS listening texts with comprehension tasks, one writing task and one speaking task. Validate rendering and audio in browser before production."
   ]
 }
