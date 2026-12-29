@@ -180,6 +180,17 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
   const stage=e('div','',block);
   let step=0,locked=false;
   const norm=v=>String(v||'').toLocaleLowerCase().replace(/[ё]/g,'е').replace(/[.,!?;:«»"']/g,'').replace(/\\s+/g,' ').trim();
+  async function validate(value,source){
+   if(locked||!valid()||!stage.isConnected)return;
+   const s=x.steps[step],accepted=[s.answer,...(s.acceptedAnswers||[])];
+   const result=await submit(String(value||'').trim(),accepted);
+   if(!valid()||!stage.isConnected)return;
+   if(result.status!=='saved'){feedback.textContent=ru?'Не удалось проверить ответ. Попробуй ещё раз.':'No se pudo comprobar la respuesta.';return}
+   if(result.correct||accepted.some(a=>norm(a)===norm(value))){
+    feedback.textContent=ru?'✓ Ответ принят!':'✓ ¡Respuesta aceptada!';
+    await advance();
+   }else feedback.textContent=ru?'Пока не совсем. Попробуй переформулировать или воспользуйся подсказкой.':'Todavía no. Prueba otra formulación o usa una pista.';
+  }
   async function advance(){
    if(locked||!valid()||!stage.isConnected)return;
    locked=true;
@@ -187,41 +198,44 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
    if(last){
     const saved=await submit('completed',x.answer);
     if(!valid()||!stage.isConnected)return;
-    if(saved.status!=='saved'){locked=false;feedback.textContent=ru?'Не удалось сохранить прохождение.':'No se pudo guardar.';return}
-   }
-   if(last){
+    if(saved.status!=='saved'){locked=false;feedback.textContent=ru?'Не удалось сохранить миссию.':'No se pudo guardar.';return}
     feedback.textContent=ru?'✓ Миссия пройдена':'✓ Misión completada';
     stage.replaceChildren();
     b(stage,ru?'Повторить миссию':'Repetir misión',()=>{step=0;locked=false;feedback.textContent='';drawStep()});
    }else{step++;locked=false;drawStep()}
   }
-  function checkSpoken(value){
-   if(!valid()||!stage.isConnected)return;
-   if(norm(value)===norm(x.steps[step].answer)){
-    feedback.textContent=ru?'✓ Отлично! Ответ принят.':'✓ ¡Muy bien!';
-    advance();
-   }else feedback.textContent=ru?'Попробуй ещё раз или выбери готовый ответ ниже.':'Inténtalo de nuevo o elige una respuesta.';
-  }
   function drawStep(){
    if(!valid()||!stage.isConnected)return;
    stage.replaceChildren();
-   const s=x.steps[step],choices=[...new Set(s.options)];
+   const s=x.steps[step],choices=[...new Set(s.options||[])];
    e('p',(step+1)+' / '+x.steps.length,stage);
    e('p',s.prompt,stage);
    b(stage,'🔊',()=>speak(s.prompt));
+   e('p',ru?'Выбери удобный способ ответа: скажи, напиши, собери фразу из слов или выбери готовую реплику.':'Elige cómo responder: habla, escribe, construye la frase o selecciona una respuesta.',stage);
    const voice=e('div','',stage);
-   e('p',ru?'Скажи ответ вслух — или напиши его ниже.':'Responde en voz alta o escribe tu respuesta.',voice);
-   renderSpeech(voice,{isCurrent:valid,locale:engine.locale(course.language),readOnly:false,onAnswer:checkSpoken});
-   const field=e('textarea','',voice);
-   field.placeholder=ru?'Напиши свой ответ здесь':'Escribe tu respuesta aquí';
+   renderSpeech(voice,{isCurrent:valid,locale:engine.locale(course.language),readOnly:false,onAnswer:v=>validate(v,'voice')});
+   const field=e('textarea','',stage);
+   field.placeholder=ru?'Напиши собственный ответ здесь':'Escribe tu propia respuesta aquí';
    field.style.cssText='width:100%;box-sizing:border-box;min-height:64px';
-   b(voice,ru?'Проверить письменный ответ':'Comprobar respuesta escrita',()=>checkSpoken(field.value));
-   e('p',ru?'Или выбери готовую реплику:':'O elige una respuesta:',stage);
+   b(stage,ru?'Проверить написанный ответ':'Comprobar respuesta escrita',()=>validate(field.value,'text'));
+   const words=String(s.answer||'').split(/\\s+/).filter(Boolean);
+   const bank=e('div','',stage);e('p',ru?'Собери ответ из слов:':'Construye la respuesta con palabras:',bank);
+   const selected=[];
+   const built=e('p','',bank);
+   function redrawWords(){
+    built.textContent=selected.join(' ');
+    wordButtons.replaceChildren();
+    words.forEach((w,i)=>{if(selected.includes(i))return;const btn=document.createElement('button');btn.type='button';btn.textContent=w;btn.style.cssText='margin:3px;padding:8px 11px;border:1px solid var(--border-color,#aaa);border-radius:10px;background:transparent;color:inherit';btn.onclick=()=>{selected.push(i);redrawWords()};wordButtons.appendChild(btn)});
+   }
+   const wordButtons=e('div','',bank);
+   b(bank,ru?'Очистить сборку':'Borrar',()=>{selected.length=0;redrawWords()});
+   b(bank,ru?'Проверить собранную фразу':'Comprobar frase',()=>validate(selected.map(i=>words[i]).join(' '),'wordbank'));
+   redrawWords();
+   e('p',ru?'Или выбери готовый ответ:':'O selecciona una respuesta:',stage);
    window.MovaSpecialExercises.missionChoices(stage,{
     options:choices,correct:choices.indexOf(s.answer),shuffle:core.shuffleItems,feedback,
     language:ru?'ru':'es',isCurrent:valid,onAttempt:playback.stop,
-    onSave:async()=>true,
-    onAdvance:advance
+    onSave:async()=>true,onAdvance:advance
    });
   }
   drawStep();
