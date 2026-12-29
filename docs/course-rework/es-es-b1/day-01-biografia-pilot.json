@@ -168,7 +168,7 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según el texto, ¿por qué cambió Lucía de trabajo?",
+      "prompt": "Me llamo Lucía y soy de Zaragoza, aunque actualmente vivo en Valencia. Me dedico al diseño gráfico y, desde hace tres años, trabajo en una pequeña editorial. Al principio me costaba compaginar el trabajo con un máster, pero ahora organizo mejor mi jornada. En mi tiempo libre suelo quedar con mis amigos y salir a correr. Mi trayectoria no ha sido siempre fácil, pero estoy contenta con las decisiones que he tomado.\n¿Para qué cambió Lucía de trabajo?",
       "options": [
         "Para ganar un premio",
         "Para organizar mejor su jornada y estudiar",
@@ -240,10 +240,10 @@
     "vocabulary:0",
     "exercises:0",
     "exercises:1",
+    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
-    "reading:0",
     "exercises:5",
     "exercises:6",
     "exercises:7",
@@ -258,5 +258,25 @@
     "Do not overwrite production day 1: existing student progress is keyed by day and exercise index.",
     "Run only in an isolated test course/database after renderer and validator checks.",
     "Confirm order tasks render shuffled tappable word tiles and support replay, reset, and check."
+  ],
+  "dialogues": [
+    [
+      [
+        "¿A qué te dedicas ahora?",
+        "Чем ты сейчас занимаешься?"
+      ],
+      [
+        "Trabajo en una editorial. Me encargo de revisar textos.",
+        "Я работаю в издательстве. Я отвечаю за редактирование текстов."
+      ],
+      [
+        "¡Qué interesante! ¿Y cómo compaginas el trabajo con el máster?",
+        "Как интересно! А как ты совмещаешь работу с магистратурой?"
+      ],
+      [
+        "Intento organizarme bien y suelo estudiar un rato por las noches.",
+        "Стараюсь хорошо организовать время и обычно немного занимаюсь по вечерам."
+      ]
+    ]
   ]
 }
