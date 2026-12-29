@@ -454,7 +454,9 @@ async function world(panel,course,writer){
   click(choices(panel),'Agua');
   await tick();
   assert(writes.some(r=>r.course_id===course&&r.kind==='game'&&r.item==='world'&&r.payload.score===2),'World result missing');
-  await clickWhenReady(panel,'Reintentar guardar'); await clickWhenReady(panel,spanish?'Начать заново':'Volver a empezar');
+  const restart=controls(panel,'button').find(b=>['Начать заново','Volver a empezar'].includes(b.textContent)&&!b.disabled&&!b.closest('[hidden]'));
+  assert(restart,'World restart button missing');
+  await clickWhenReady(panel,restart.textContent);
   await tick();
   assert(checkpoint().at(-1)?.payload.scene===0&&choices(panel).parentElement.textContent.includes('Hola'),'World replay did not reset the stored position');
  }
