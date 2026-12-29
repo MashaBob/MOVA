@@ -12,6 +12,14 @@ function click(parent,label){
  assert(button&&!button.disabled,'Missing or disabled button '+label);
  button.click();
 }
+async function clickWhenReady(parent,label,attempts=100){
+ for(let i=0;i<attempts;i++){
+  const button=controls(parent,'button').find(b=>b.textContent===label&&!b.disabled&&!b.closest('[hidden]'));
+  if(button){button.click();return}
+  await tick();
+ }
+ assert(false,'Timed out waiting for enabled button '+label);
+}
 function enter(input,value){
  assert(input&&!input.readOnly,'Editable answer expected');
  input.value=value;
@@ -293,7 +301,7 @@ async function mexico(spanishCourseId){
  await openUniversalCourse({...course,id:'cards'});
  panel=document.querySelector('#mova-universal-panel');
  click(task(0),'Siguiente →');click(task(0),'Siguiente →');await tick();
- click(task(0),'Volver a jugar');
+ await clickWhenReady(task(0),'Volver a jugar');
  assert(task(0).querySelector('h2')?.textContent==='uno','Flashcard replay did not return to first card');
  await tick();
  window.movaSetUser('other');
