@@ -1,0 +1,201 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 29,
+  "title": "Madrid y la vida urbana",
+  "format": "mova-universal-v1",
+  "purpose": "Organizar una visita urbana, resolver desplazamientos y combinar tiempos, deseos y recomendaciones.",
+  "goals": [
+    "Organizar una visita urbana, resolver desplazamientos y combinar tiempos, deseos y recomendaciones.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Repasa tiempos y modos en un contexto integrado: Hoy hemos visitado el museo; mañana iremos al Retiro; espero que no llueva. Para pedir indicaciones: ¿Me podría decir cómo llegar? Para instrucciones: sigue recto, girad a la izquierda (vosotros). Usa estar + participio para estados y se impersonal/pasiva refleja en avisos: Se recomienda validar el abono.",
+  "vocabulary": [
+    [
+      "abono transporte",
+      "проездной"
+    ],
+    [
+      "transbordo",
+      "пересадка"
+    ],
+    [
+      "andén",
+      "платформа"
+    ],
+    [
+      "Cercanías",
+      "пригородные электрички"
+    ],
+    [
+      "acera",
+      "тротуар"
+    ],
+    [
+      "peatonal",
+      "пешеходный"
+    ],
+    [
+      "desplazarse",
+      "передвигаться"
+    ],
+    [
+      "hacer transbordo",
+      "пересаживаться"
+    ],
+    [
+      "aforo",
+      "вместимость"
+    ],
+    [
+      "taquilla",
+      "касса"
+    ],
+    [
+      "estar bien comunicado",
+      "иметь хорошее транспортное сообщение"
+    ],
+    [
+      "perderse",
+      "заблудиться"
+    ]
+  ],
+  "reading": "Unos amigos pasan un fin de semana en Madrid. El sábado han visitado el Museo del Prado y han paseado por el Barrio de las Letras. Para el domingo quieren ir al Retiro, pero anuncian lluvia a primera hora. Una amiga propone cambiar el orden y visitar primero un mercado cubierto. Antes de salir, comprueban qué abono les conviene y cuánto tardarán en hacer transbordo. También preguntan cómo llegar andando a la estación.",
+  "dialogues": [
+    [
+      [
+        "¿Sabéis qué línea tenemos que coger?",
+        "Вы знаете, на какую линию нам нужно сесть?"
+      ],
+      [
+        "Coged la línea 2 y bajad en Retiro.",
+        "Садитесь на линию 2 и выходите на Retiro."
+      ],
+      [
+        "¿Y si llueve por la mañana?",
+        "А если утром будет дождь?"
+      ],
+      [
+        "Podemos cambiar el orden, siempre que el mercado esté abierto.",
+        "Можем поменять порядок, если рынок будет открыт."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Planifica un día en Madrid con NIKA. Decide qué visitar, calcula trayectos, pide indicaciones y cambia el plan por un imprevisto. Usa vosotros para dar instrucciones a un grupo.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "¿Sabéis",
+        "qué",
+        "línea",
+        "tenemos",
+        "que",
+        "coger?"
+      ],
+      "answer": "Sabéis qué línea tenemos que coger",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Sabéis qué línea tenemos que coger?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "¿Y",
+        "si",
+        "llueve",
+        "por",
+        "la",
+        "mañana?"
+      ],
+      "answer": "Y si llueve por la mañana",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Y si llueve por la mañana?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Planifica un día en Madrid con NIKA. Decide qué visitar, calcula trayectos, pide indicaciones y cambia el plan por un imprevisto. Usa vosotros para dar instrucciones a un grupo. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
