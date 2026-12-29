@@ -79,97 +79,151 @@
     [
       [
         "Perdonad, ¿podríais bajar un poco la música por la noche?",
-        "Извините, не могли бы вы сделать музыку потише вечером?"
+        ""
       ],
       [
         "Vaya, no nos habíamos dado cuenta de que se oía tanto.",
-        "Ой, мы не замечали, что так громко слышно."
+        ""
       ],
       [
-        "Es que algunos tenemos que madrugar. ¿Podemos acordar una hora?",
-        "Просто некоторым рано вставать. Можем договориться о времени?"
+        "Es que algunos tenemos que madrugar y últimamente nos cuesta descansar.",
+        ""
       ],
       [
-        "Claro, a partir de las diez bajaremos el volumen.",
-        "Конечно, после десяти будем делать потише."
+        "Lo entendemos. ¿A partir de qué hora os resulta más molesto?",
+        ""
+      ],
+      [
+        "Sobre todo después de las diez, cuando el ruido se transmite por el patio.",
+        ""
+      ],
+      [
+        "De acuerdo. A partir de esa hora bajaremos el volumen y cerraremos las ventanas.",
+        ""
+      ],
+      [
+        "Gracias. No quería que esto se convirtiera en una discusión.",
+        ""
+      ],
+      [
+        "No te preocupes. Es mejor que nos lo digas directamente.",
+        ""
+      ],
+      [
+        "Si vuelve a ocurrir, ¿podría avisaros?",
+        ""
+      ],
+      [
+        "Claro. Preferimos hablarlo antes de que el problema vaya a más.",
+        ""
+      ],
+      [
+        "Me parece razonable. También procuraré avisar si alguna vez organizo una reunión.",
+        ""
+      ],
+      [
+        "Perfecto. Así podremos convivir sin molestarnos innecesariamente.",
+        ""
       ]
     ],
     [
       [
-        "¿Has hablado con los vecinos del tercero?",
-        "Ты поговорил(а) с соседями с третьего этажа?"
+        "Ha aparecido una humedad en el techo del baño y no sé de dónde viene.",
+        ""
       ],
       [
-        "Todavía no. La música se oye hasta tarde, pero no quiero empezar con una discusión.",
-        "Пока нет. Музыку слышно допоздна, но я не хочу начинать со ссоры."
+        "¿Has hablado con el vecino de arriba?",
+        ""
       ],
       [
-        "Quizá no saben que el sonido llega a tu dormitorio.",
-        "Возможно, они не знают, что звук доходит до твоей спальни."
+        "Todavía no. Quería comprobar primero si la fuga está dentro de mi vivienda.",
+        ""
       ],
       [
-        "Voy a llamar a la puerta mañana y explicarlo con tranquilidad.",
-        "Завтра постучу и спокойно всё объясню."
+        "Podrías avisar al administrador para que coordine una revisión.",
+        ""
       ],
       [
-        "Si no funciona, podéis hablar con la administración.",
-        "Если не поможет, можно поговорить с управляющей компанией."
+        "¿Crees que debería hacer fotografías?",
+        ""
       ],
       [
-        "Sí, prefiero intentar primero una solución directa.",
-        "Да, сначала предпочитаю попробовать решить вопрос напрямую."
+        "Sí, y anota cuándo apareció la mancha y si ha aumentado.",
+        ""
+      ],
+      [
+        "El propietario dice que es responsabilidad de la comunidad.",
+        ""
+      ],
+      [
+        "Habría que averiguar de dónde procede la filtración antes de decidir quién debe repararla.",
+        ""
+      ],
+      [
+        "¿Y si el problema empeora durante el fin de semana?",
+        ""
+      ],
+      [
+        "Contacta con el servicio de urgencias del edificio si existe y comunica la incidencia por escrito.",
+        ""
+      ],
+      [
+        "Voy a reunir toda la información y avisar hoy mismo.",
+        ""
+      ],
+      [
+        "Buena idea. Cuanto antes se localice la causa, menos daños puede haber.",
+        ""
       ]
     ],
     [
       [
-        "La comunidad ha convocado una reunión.",
-        "Управляющая компания созвала собрание жильцов."
+        "Estamos pensando en organizar una reunión de vecinos para hablar del patio.",
+        ""
       ],
       [
-        "¿Qué temas van a tratar?",
-        "Какие вопросы будут обсуждать?"
+        "¿Qué problema queréis resolver exactamente?",
+        ""
       ],
       [
-        "El ascensor, la limpieza y el uso del patio común.",
-        "Лифт, уборку и использование общего двора."
+        "Algunos dejan bicicletas en la entrada y dificultan el paso.",
+        ""
       ],
       [
-        "¿Vas a proponer algo?",
-        "Ты собираешься что-нибудь предложить?"
+        "Entonces convendría explicar cómo afecta a la accesibilidad y proponer un lugar alternativo.",
+        ""
       ],
       [
-        "Sí, un calendario para usar el patio y un canal para avisar de averías.",
-        "Да, расписание использования двора и канал для сообщений о поломках."
+        "¿Crees que deberíamos enviar una convocatoria formal?",
+        ""
       ],
       [
-        "Buena idea; así todos pueden participar.",
-        "Хорошая идея: так все смогут участвовать."
-      ]
-    ],
-    [
-      [
-        "He recibido una nota por dejar la bicicleta en la entrada.",
-        "Я получил(а) записку из-за велосипеда у входа."
+        "Sí, indicando el tema, la fecha y cómo pueden participar quienes no estén presentes.",
+        ""
       ],
       [
-        "¿Está prohibido dejarla allí?",
-        "Его запрещено там оставлять?"
+        "También queremos hablar del uso de las zonas comunes.",
+        ""
       ],
       [
-        "Sí, bloquea parcialmente el paso y puede ser peligroso.",
-        "Да, он частично перекрывает проход и может быть опасен."
+        "Podríais acordar horarios y responsabilidades para mantenerlas en buen estado.",
+        ""
       ],
       [
-        "¿Hay un lugar para guardarla?",
-        "Есть место, где его хранить?"
+        "¿Y si alguien no está de acuerdo con las propuestas?",
+        ""
       ],
       [
-        "La comunidad va a estudiar instalar un soporte en el patio.",
-        "Жильцы собираются обсудить установку крепления во дворе."
+        "Escuchad sus razones y buscad una solución que respete las necesidades de todos.",
+        ""
       ],
       [
-        "Mientras tanto, busca otra solución para no molestar.",
-        "А пока найди другое решение, чтобы никому не мешать."
+        "Voy a preparar un resumen para compartirlo antes de la reunión.",
+        ""
+      ],
+      [
+        "Perfecto. Así los vecinos podrán llegar con ideas y preguntas concretas.",
+        ""
       ]
     ]
   ],
