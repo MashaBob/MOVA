@@ -59,7 +59,7 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
  const readLocal=k=>{try{return JSON.parse(localStorage.getItem(k)||'null')}catch{return null}};
  const writeLocal=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
  const personal=!owner&&!review;
- const remoteDrafts=new Map(),gameScores=new Map();
+ const remoteDrafts=new Map(),gameScores=new Map(),gameMenuButtons=new Map();
  let latestRemote=null,updateResults=()=>{};
  const canResume=p=>engine.canOpen(p.day,l.data,answers,owner)&&(p.block===null||typeof p.block==='string');
  if(personal||review){
@@ -357,7 +357,6 @@ const key='game-'+id+':0',block=core.section(body,course.language==='es'?label:(
  };
 
  const gameKeys=visibleKeys.filter(k=>groupFor(k)==='games');
- const gameMenuButtons=new Map();
  if(gameKeys.length){
   const menu=e('div','',body);
   menu.style.cssText='display:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0';
