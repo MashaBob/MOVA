@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué dijo Marta?",
-        null
+        "¿Has oído que la oficina va a cambiar de dirección?",
+        ""
       ],
       [
-        "Dijo que había oído que la oficina cambiaría de dirección.",
-        null
+        "Sí, pero no sé si la información está confirmada.",
+        ""
       ],
       [
-        "¿La empresa lo confirmó?",
-        null
+        "Marta dice que lo ha escuchado de alguien de administración.",
+        ""
       ],
       [
-        "No exactamente; aseguró que estaba estudiando varias opciones.",
-        null
+        "Eso no significa que exista una decisión definitiva.",
+        ""
+      ],
+      [
+        "¿Crees que deberíamos preguntárselo al responsable?",
+        ""
+      ],
+      [
+        "Sí. Es mejor consultar una fuente directa que repetir el rumor.",
+        ""
+      ],
+      [
+        "Acabo de hablar con él y ha negado que haya una fecha acordada.",
+        ""
+      ],
+      [
+        "¿Ha dicho que no habrá traslado?",
+        ""
+      ],
+      [
+        "No exactamente. Ha admitido que están estudiando varias opciones.",
+        ""
+      ],
+      [
+        "Entonces todavía no podemos asegurar nada.",
+        ""
+      ],
+      [
+        "Eso es. Cuando haya una decisión, informarán a toda la plantilla.",
+        ""
+      ],
+      [
+        "Mientras tanto, conviene no difundir versiones sin confirmar.",
+        ""
+      ]
+    ],
+    [
+      [
+        "En el grupo alguien ha afirmado que van a reducir la plantilla.",
+        ""
+      ],
+      [
+        "¿Ha aportado alguna prueba o una declaración oficial?",
+        ""
+      ],
+      [
+        "No. Dice que se lo contó un compañero de otro departamento.",
+        ""
+      ],
+      [
+        "Podría tratarse de una interpretación equivocada de una reunión.",
+        ""
+      ],
+      [
+        "¿Cómo podemos aclararlo sin generar más preocupación?",
+        ""
+      ],
+      [
+        "Preguntando a recursos humanos si existe alguna comunicación oficial.",
+        ""
+      ],
+      [
+        "La empresa acaba de enviar un mensaje a todos.",
+        ""
+      ],
+      [
+        "¿Qué explica?",
+        ""
+      ],
+      [
+        "Que está revisando la organización, pero no ha tomado decisiones sobre los puestos.",
+        ""
+      ],
+      [
+        "Entonces el rumor exageraba la situación.",
+        ""
+      ],
+      [
+        "Sí, y ha provocado inquietud innecesaria.",
+        ""
+      ],
+      [
+        "Voy a compartir el comunicado para que todos tengan la misma información.",
+        ""
+      ]
+    ],
+    [
+      [
+        "¿Por qué crees que los rumores se difunden tan rápido?",
+        ""
+      ],
+      [
+        "Porque a veces la gente comparte algo antes de comprobarlo, sobre todo si le preocupa.",
+        ""
+      ],
+      [
+        "¿También influye la forma de contar la noticia?",
+        ""
+      ],
+      [
+        "Claro. Una frase alarmante puede llamar más la atención que una explicación prudente.",
+        ""
+      ],
+      [
+        "¿Qué podemos hacer cuando recibimos una información dudosa?",
+        ""
+      ],
+      [
+        "Preguntar quién la ha confirmado, buscar la fuente original y comprobar la fecha.",
+        ""
+      ],
+      [
+        "¿Y si ya hemos compartido algo falso?",
+        ""
+      ],
+      [
+        "Lo responsable es corregirlo y explicar que la información no estaba confirmada.",
+        ""
+      ],
+      [
+        "A veces cuesta admitir que nos hemos equivocado.",
+        ""
+      ],
+      [
+        "Sí, pero reconocerlo evita que otras personas sigan creyendo algo incorrecto.",
+        ""
+      ],
+      [
+        "Entonces, no basta con no inventar: también hay que verificar.",
+        ""
+      ],
+      [
+        "Exactamente. La confianza se construye compartiendo información con cuidado.",
+        ""
       ]
     ]
   ],
