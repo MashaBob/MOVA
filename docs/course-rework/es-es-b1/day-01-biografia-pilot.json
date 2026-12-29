@@ -1,0 +1,262 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 1,
+  "title": "Biografía",
+  "format": "mova-universal-v1",
+  "purpose": "Hablar de tu trayectoria, tu trabajo y tu vida actual con naturalidad.",
+  "goals": [
+    "Contar a qué te dedicas y cómo has llegado a tu situación actual.",
+    "Explicar cómo compaginas trabajo, estudios y vida personal.",
+    "Conectar ideas usando porque, aunque, desde hace y actualmente."
+  ],
+  "grammar": "Presente de indicativo y expresiones de duración: desde hace + periodo. Verbos y estructuras: dedicarse a, compaginar, soler + infinitivo. Ejemplo: Actualmente me dedico a la enseñanza y desde hace dos años compagino el trabajo con mis estudios.",
+  "vocabulary": [
+    [
+      "trayectoria",
+      "жизненный путь"
+    ],
+    [
+      "dedicarse a",
+      "заниматься"
+    ],
+    [
+      "compaginar",
+      "совмещать"
+    ],
+    [
+      "actualmente",
+      "в настоящее время"
+    ],
+    [
+      "desde hace",
+      "уже / на протяжении"
+    ],
+    [
+      "afición",
+      "увлечение"
+    ],
+    [
+      "entorno",
+      "окружение"
+    ],
+    [
+      "quedar",
+      "встречаться"
+    ],
+    [
+      "ganarse la vida",
+      "зарабатывать на жизнь"
+    ]
+  ],
+  "reading": "Me llamo Lucía y soy de Zaragoza, aunque actualmente vivo en Valencia. Me dedico al diseño gráfico y, desde hace tres años, trabajo en una pequeña editorial. Al principio me costaba compaginar el trabajo con un máster, pero ahora organizo mejor mi jornada. En mi tiempo libre suelo quedar con mis amigos y salir a correr. Mi trayectoria no ha sido siempre fácil, pero estoy contenta con las decisiones que he tomado.",
+  "nika": {
+    "firstPrompt": "¿A qué te dedicas actualmente y cómo has llegado hasta tu trabajo?",
+    "instructions": "Practica una conversación B1 sobre biografía y trayectoria con un estudiante rusohablante. Haz preguntas abiertas de seguimiento, invita a usar conectores y expresiones del tema, corrige con explicaciones breves en ruso y utiliza español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Actualmente",
+        "me",
+        "dedico",
+        "a",
+        "la",
+        "enseñanza"
+      ],
+      "answer": "Actualmente me dedico a la enseñanza",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Actualmente me dedico a la enseñanza."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Desde",
+        "hace",
+        "tres",
+        "años",
+        "vivo",
+        "en",
+        "Valencia"
+      ],
+      "answer": "Desde hace tres años vivo en Valencia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Desde hace tres años vivo en Valencia."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Me",
+        "cuesta",
+        "compaginar",
+        "el",
+        "trabajo",
+        "con",
+        "los",
+        "estudios"
+      ],
+      "answer": "Me cuesta compaginar el trabajo con los estudios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me cuesta compaginar el trabajo con los estudios."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Los",
+        "fines",
+        "de",
+        "semana",
+        "suelo",
+        "quedar",
+        "con",
+        "mis",
+        "amigos"
+      ],
+      "answer": "Los fines de semana suelo quedar con mis amigos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Los fines de semana suelo quedar con mis amigos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y construye la frase.",
+      "words": [
+        "Aunque",
+        "tengo",
+        "poco",
+        "tiempo",
+        "intento",
+        "seguir",
+        "formándome"
+      ],
+      "answer": "Aunque tengo poco tiempo intento seguir formándome",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque tengo poco tiempo, intento seguir formándome."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha el texto y reconstruye la idea principal.",
+      "words": [
+        "Lucía",
+        "cambió",
+        "de",
+        "trabajo",
+        "para",
+        "poder",
+        "estudiar"
+      ],
+      "answer": "Lucía cambió de trabajo para poder estudiar",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Lucía trabajaba en una tienda, pero tenía un horario complicado. Cambió de trabajo para poder estudiar un máster y organizar mejor su jornada."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Según el texto, ¿por qué cambió Lucía de trabajo?",
+      "options": [
+        "Para ganar un premio",
+        "Para organizar mejor su jornada y estudiar",
+        "Porque se mudó al extranjero",
+        "Para dejar de trabajar"
+      ],
+      "answer": "Para organizar mejor su jornada y estudiar",
+      "acceptedAnswers": [
+        "Para organizar mejor su jornada y estudiar"
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la opción que expresa una duración que continúa en el presente.",
+      "options": [
+        "Hace tres años viví en Valencia",
+        "Desde hace tres años vivo en Valencia",
+        "Dentro de tres años viviré en Valencia",
+        "Ayer vivía en Valencia"
+      ],
+      "answer": "Desde hace tres años vivo en Valencia"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase con el conector correcto.",
+      "words": [
+        "No",
+        "tengo",
+        "mucho",
+        "tiempo",
+        "pero",
+        "intento",
+        "quedar",
+        "con",
+        "mis",
+        "amigos"
+      ],
+      "answer": "No tengo mucho tiempo pero intento quedar con mis amigos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No tengo mucho tiempo, pero intento quedar con mis amigos."
+      }
+    },
+    {
+      "kind": "dictation",
+      "prompt": "Escucha la expresión y escríbela.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "ganarse la vida"
+      },
+      "answer": "ganarse la vida",
+      "acceptedAnswers": [
+        "ganarse la vida"
+      ]
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe dos frases sobre tu trayectoria. Incluye «actualmente» y «desde hace».",
+      "answer": "Respuesta libre: comprobar que se usan correctamente «actualmente» y «desde hace»."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuéntale a NIKA a qué te dedicas, qué haces en tu tiempo libre y qué te gustaría cambiar de tu rutina. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar claridad, conectores y uso del vocabulario del tema."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "reading:0",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "exercises:9",
+    "nika:0",
+    "exercises:10",
+    "exercises:11"
+  ],
+  "implementationNotes": [
+    "This is a content pilot, not a complete 60-lesson import package.",
+    "Do not overwrite production day 1: existing student progress is keyed by day and exercise index.",
+    "Run only in an isolated test course/database after renderer and validator checks.",
+    "Confirm order tasks render shuffled tappable word tiles and support replay, reset, and check."
+  ]
+}
