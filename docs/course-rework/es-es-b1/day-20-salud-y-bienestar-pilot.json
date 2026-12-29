@@ -1,0 +1,205 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 20,
+  "title": "Salud y bienestar",
+  "format": "mova-universal-v1",
+  "purpose": "Describir síntomas, pedir ayuda y comprender recomendaciones en una consulta.",
+  "goals": [
+    "Describir síntomas y su evolución con precisión.",
+    "Dar instrucciones y recomendaciones usando imperativo y subjuntivo.",
+    "Usar formas de cortesía para pedir aclaraciones."
+  ],
+  "grammar": "El imperativo afirmativo: habla, come, vive; vosotros: hablad, comed, vivid. Algunos irregulares: di, haz, ve, pon, sal, sé, ten, ven. Para recomendaciones impersonales: es importante que descanses (subjuntivo). Para pedir algo con cortesía: ¿Podría explicármelo? Los pronombres se colocan detrás del imperativo afirmativo: tómatelo, pedidla; delante del imperativo negativo: no te lo tomes, no la pidáis. En situaciones de salud, evita dar diagnósticos: describe síntomas y consulta a profesionales.",
+  "vocabulary": [
+    [
+      "mareo",
+      "головокружение"
+    ],
+    [
+      "molestia",
+      "неприятное ощущение"
+    ],
+    [
+      "empeorar",
+      "ухудшаться"
+    ],
+    [
+      "aliviar",
+      "облегчать"
+    ],
+    [
+      "estar de baja",
+      "быть на больничном"
+    ],
+    [
+      "pedir cita",
+      "записаться на приём"
+    ],
+    [
+      "centro de salud",
+      "поликлиника"
+    ],
+    [
+      "dolor agudo",
+      "острая боль"
+    ],
+    [
+      "tener escalofríos",
+      "испытывать озноб"
+    ],
+    [
+      "recuperarse",
+      "выздоравливать"
+    ],
+    [
+      "recomendar reposo",
+      "рекомендовать покой"
+    ],
+    [
+      "desde hace dos días",
+      "уже два дня"
+    ]
+  ],
+  "reading": "Desde hace dos días, Jaime tiene tos y dolor de garganta. Ayer tuvo fiebre, pero hoy se encuentra algo mejor. Ha pedido cita en el centro de salud porque el dolor no termina de desaparecer. En la consulta explica cuándo empezaron los síntomas y pregunta si puede volver al trabajo. La médica le recomienda que descanse, beba agua y vuelva a llamar si empeora. También le pide que no haga ejercicio intenso hasta encontrarse bien.",
+  "dialogues": [
+    [
+      [
+        "¿Desde cuándo se encuentra así?",
+        "Как давно вы так себя чувствуете?"
+      ],
+      [
+        "Desde hace dos días. Ayer tuve fiebre y hoy sigo con tos.",
+        "Уже два дня. Вчера была температура, а сегодня всё ещё кашель."
+      ],
+      [
+        "Descanse y beba suficiente agua. Si empeora, vuelva a pedir cita.",
+        "Отдыхайте и пейте достаточно воды. Если станет хуже, снова запишитесь."
+      ],
+      [
+        "¿Podría explicarme cuándo debo volver?",
+        "Не могли бы вы объяснить, когда мне нужно прийти снова?"
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Roleplay de una consulta. NIKA pregunta por síntomas, duración y evolución. El alumno describe lo que nota, pide aclaraciones y resume las recomendaciones. No diagnostiques; céntrate en comunicarte.",
+    "instructions": "Conversa en español de España. Haz preguntas de seguimiento, pide ejemplos y anima al alumno a justificar sus elecciones. Usa vosotros cuando corresponda. Corrige de forma breve y natural, con apoyo en ruso si hace falta."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la recomendación.",
+      "words": [
+        "Descanse",
+        "y",
+        "beba",
+        "suficiente",
+        "agua"
+      ],
+      "answer": "Descanse y beba suficiente agua",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Descanse y beba suficiente agua."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "No",
+        "hagáis",
+        "ejercicio",
+        "intenso",
+        "hasta",
+        "mañana"
+      ],
+      "answer": "No hagáis ejercicio intenso hasta mañana",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No hagáis ejercicio intenso hasta mañana."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "En una consulta formal: ___ la boca, por favor.",
+      "options": [
+        "Abra",
+        "Abres",
+        "Abrir"
+      ],
+      "answer": "Abra"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Es importante que ___ si los síntomas empeoran.",
+      "options": [
+        "vuelvas",
+        "vuelves",
+        "volverás"
+      ],
+      "answer": "vuelvas"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué forma corresponde a vosotros?",
+      "options": [
+        "Bebed agua.",
+        "Beban agua.",
+        "Bebe agua."
+      ],
+      "answer": "Bebed agua."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es una petición cortés?",
+      "options": [
+        "¿Podría explicármelo otra vez?",
+        "Explícamelo ya.",
+        "Me lo explicas."
+      ],
+      "answer": "¿Podría explicármelo otra vez?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta un mensaje para pedir cita en un centro de salud. Explica los síntomas, desde cuándo los tienes y qué horario te viene bien.",
+      "answer": "Respuesta libre: valorar claridad y descripción temporal."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Simula una consulta breve con NIKA. Describe cómo te encuentras, responde a preguntas y repite con tus palabras las recomendaciones para comprobar que las has entendido.",
+      "answer": "Respuesta personal. Valorar interacción, cortesía y comprensión."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Coloca correctamente el pronombre: No ___ tomes sin consultar el prospecto.",
+      "options": [
+        "lo",
+        "tómalo",
+        "te lo"
+      ],
+      "answer": "lo"
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Validate in an isolated test course and test browser rendering, audio, scoring and persistence."
+  ]
+}
