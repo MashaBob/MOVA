@@ -1,4 +1,4 @@
-import { teacherCourseProgressForStudent, startTeacherProgressPolling, RUSSIAN_LEGACY_COURSE_ID, SPANISH_LEGACY_COURSE_ID } from './mova-teacher-progress.mjs?v=1';
+import { teacherCourseProgressForStudent, startTeacherProgressPolling, loadTeacherProgressRows, RUSSIAN_LEGACY_COURSE_ID, SPANISH_LEGACY_COURSE_ID } from './mova-teacher-progress.mjs?v=1';
 /** Роли, просмотр ученического кабинета и проверка прогресса. */
 export function installStudentPortal(context){
 let staffRun=0;async function refreshStaffRole(){const run=++staffRun,uid=context.currentUser;window.movaStaffRole=null;document.body.classList.remove('mova-owner','mova-teacher');document.getElementById('mova-profile-role').textContent='Estudiante';if(!uid)return;const {data}=await context.client.from('mova_staff').select('role').eq('user_id',uid).maybeSingle();if(run!==staffRun||uid!==context.currentUser)return;if(['owner','teacher'].includes(data?.role)){window.movaStaffRole=data.role;document.body.classList.add('mova-'+data.role);if(data.role==='owner'){document.getElementById('mova-profile-role').textContent='Fundadora de MOVA';document.getElementById('mova-profile-plan').textContent='Owner · Acceso completo';const eyebrow=document.querySelector('#home-view>.section-head .eyebrow');if(eyebrow)eyebrow.textContent='CONTINUAR PRUEBA';context.refreshAdmin()}}}window.addEventListener('mova-nika-account-change',refreshStaffRole);/* Teacher Hub: refresh on entry, account change or explicit Actualizar only. Avoid destroying the active CRM DOM and scroll position every 15 seconds. */
@@ -101,14 +101,7 @@ const el=(tag,t,p)=>{const x=document.createElement(tag);x.textContent=t||'';p.a
 const search=el('input','',root);search.hidden=!!student;search.placeholder='Buscar alumno';search.style.cssText='width:100%;padding:12px;margin:12px 0;border-radius:12px';
 const filter=el('select','',root);filter.hidden=!!student;for(const [v,t] of [['','Todos los alumnos'],['ru','Aprenden ruso'],['es','Aprenden español']]){const o=el('option',t,filter);o.value=v;}const list=el('div','',root);
 const refreshers=[];
-const readAllAnswers=async userId=>{
- const rows=[];
- for(let offset=0;;offset+=500){
-  const q=await context.client.from('mova_language_answers').select('user_id,course_id,day,task,correct').eq('user_id',userId).order('course_id').order('day').order('task').range(offset,offset+499);
-  if(q.error)return {data:null,error:q.error};
-  rows.push(...q.data);if(q.data.length<500)return {data:rows,error:null};
- }
-};
+
 for(const u of a.data.filter(x=>![uid,'ca96ec25-cec1-46a8-81c0-079b16bfe5a4','4005b095-3761-4ad4-bbea-257d69dd23d1'].includes(x.user_id)&&(!student||x.user_id===student))){
  const name=profiles.data?.find(p=>p.id===u.user_id)?.full_name||u.email;
  const language=languages.data?.find(p=>p.user_id===u.user_id)?.language||'';
@@ -124,17 +117,12 @@ for(const u of a.data.filter(x=>![uid,'ca96ec25-cec1-46a8-81c0-079b16bfe5a4','40
  const refreshProgress=async()=>{
   if(busy||!valid()||!card.isConnected)return progress;busy=true;
   try{
-   const [blocksQuery,sectionsQuery,answersQuery]=await Promise.all([
-    context.client.from('mova_completed_blocks').select('user_id,day_number,block_number').eq('user_id',u.user_id).range(0,999),
-    context.client.from('mova_section_progress').select('user_id,course_id,day,section_key').eq('user_id',u.user_id).range(0,999),
-    readAllAnswers(u.user_id)
-   ]);
+   const rows=await loadTeacherProgressRows(context.client,u.user_id);
    if(!valid()||!card.isConnected)return progress;
-   if(blocksQuery.error||sectionsQuery.error||answersQuery.error){status.textContent='Progreso no disponible';return progress;}
    const results=teacherCourseProgressForStudent({
     student:{user_id:u.user_id,language},
-    courses:courseCatalog,enrollments:enrollmentRows,answers:answersQuery.data||[],
-    blocks:blocksQuery.data||[],sections:sectionsQuery.data||[],lessons:lessonCatalog,
+    courses:courseCatalog,enrollments:enrollmentRows,answers:rows.answers,
+    blocks:rows.blocks,sections:rows.sections,lessons:lessonCatalog,
     russianProgress:rows=>typeof movaCourseProgress==='function'?movaCourseProgress(k=>{const d=k.includes('nominative')?5:Number(k.match(/day(\d+)/)?.[1]);return JSON.stringify(rows.filter(x=>x.day_number===d).map(x=>x.block_number))}):null,
     universalProgress:(rows,answers)=>window.MovaUniversalEngine?.progress(rows,answers)||null
    });
