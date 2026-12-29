@@ -264,23 +264,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la primera historia. ¿Cómo resolvieron Clara y Nuria el desacuerdo?",
       "options": [
-        "Al conocer a alguien, no siempre buscamos las mismas cualidades.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Hablar de las diferencias y buscar una alternativa respetuosa",
+        "Dejar de organizar actividades juntas",
+        "Exigir que ambas tengan las mismas preferencias"
       ],
-      "answer": "Al conocer a alguien, no siempre buscamos las mismas cualidades."
+      "answer": "Hablar de las diferencias y buscar una alternativa respetuosa",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Clara y Nuria se conocieron en un curso de fotografía y, al principio, solo hablaban durante los descansos. Con el tiempo descubrieron que compartían el interés por viajar, aunque tenían maneras distintas de organizarse. Clara prefería preparar los detalles con antelación, mientras que Nuria disfrutaba improvisando cuando surgía una oportunidad. Esa diferencia provocó un desacuerdo al planear una excursión. Clara había reservado una visita guiada y Nuria propuso cambiar el recorrido para pasar más tiempo en un pueblo cercano. En lugar de interpretar la propuesta como una falta de consideración, Clara explicó por qué le importaba mantener la reserva. Nuria reconoció que no había pensado en las condiciones de cancelación y sugirió buscar una alternativa para otra fecha. Las dos comprendieron que una relación no exige compartir todas las preferencias, sino poder hablar de ellas sin convertir cada diferencia en un conflicto. Más adelante, cuando Clara atravesó una etapa complicada en el trabajo, Nuria le ofreció escucharla sin darle consejos inmediatamente. Clara agradeció ese gesto y dijo que necesitaba ordenar sus ideas antes de tomar una decisión. La amistad se hizo más sólida porque ambas aprendieron a expresar sus límites y a preguntar qué tipo de apoyo necesitaba la otra. También descubrieron que podían reformular una frase cuando sonaba demasiado brusca o se entendía de otra manera. Para ellas, la confianza no consistía en estar siempre de acuerdo, sino en actuar con sinceridad y respetar la independencia de cada una. Con el tiempo, empezaron a valorar precisamente aquello que al principio les parecía diferente: una aportaba planificación y la otra flexibilidad. Esa combinación les permitía encontrar soluciones que ninguna habría considerado por separado."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «pareja»?",
+      "prompt": "Escucha la segunda conversación. ¿Qué idea resume la conclusión del grupo?",
       "options": [
-        "партнёр",
-        "взаимопонимание",
-        "влюбляться"
+        "Combinar valores compartidos con respeto por las diferencias",
+        "Pensar siempre de la misma manera",
+        "Evitar cualquier desacuerdo"
       ],
-      "answer": "партнёр"
+      "answer": "Combinar valores compartidos con respeto por las diferencias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una conversación sobre relaciones, varias personas debatieron qué cualidades buscaban en una amistad o en una pareja. Algunas mencionaron la sinceridad y la capacidad de escuchar; otras dieron importancia al sentido del humor, la autonomía o los intereses compartidos. Una participante explicó que antes esperaba encontrar a alguien que pensara de la misma manera que ella, pero había cambiado de opinión después de una experiencia difícil. Ahora prefería conocer a una persona que pudiera expresar sus desacuerdos con respeto y reconocer sus errores. Otro participante comentó que valoraba mucho la independencia, porque consideraba importante que cada uno mantuviera sus amistades y actividades. La conversación también abordó los malentendidos. Una mujer contó que, en una ocasión, había interpretado el silencio de su pareja como falta de interés, cuando en realidad la otra persona necesitaba tiempo para pensar. A partir de aquella experiencia, habían acordado preguntar antes de sacar conclusiones. El grupo coincidió en que no existe una fórmula única para construir una relación satisfactoria. Sin embargo, sí hay comportamientos que facilitan la convivencia: hablar con claridad, escuchar sin interrumpir, respetar los límites y negociar los desacuerdos. También señalaron que es útil explicar lo que uno necesita sin presentar sus preferencias como obligaciones para los demás. Al final, la moderadora resumió una idea: buscar a alguien que comparta algunos valores puede ser importante, pero una relación también necesita espacio para las diferencias. La compatibilidad no significa que dos personas sean idénticas, sino que puedan construir acuerdos sin renunciar a su propia identidad."
+      }
     },
     {
       "kind": "write",
