@@ -4,8 +4,11 @@ This work is isolated on the `mobile-app-foundation` branch. It does not change 
 
 ## Foundation added
 
-- Capacitor 8.7.2 is pinned across the core runtime and CLI to preserve compatibility with the repository's Node 22 runbook.
+- Capacitor 8.7.2 is pinned across core, Android, iOS, and CLI packages to preserve compatibility with the repository's Node 22 runbook.
 - `capacitor.config.json` defines the MOVA app identity and local bundled web directory.
+- The app entry has native viewport metadata and safe-area / mobile keyboard layout styles in `styles/native-app.css`.
+- `tests/mobile-foundation.test.mjs` checks the app identity, pinned platform versions, staging exclusions, and entry-point metadata.
+- `.gitignore` excludes generated web bundles and local native build artifacts while keeping native project source files eligible for version control.
 - `npm run mobile:prepare` stages the existing browser app into `www/`, excluding repository metadata, development tools, tests, Supabase project configuration, and native platform folders.
 - `npm run mobile:sync` stages the web app and synchronizes already-created native projects.
 - Native projects are intentionally not generated or committed yet; they require platform build tooling and device validation.
