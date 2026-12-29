@@ -1,0 +1,198 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 31,
+  "title": "Opiniones",
+  "format": "mova-universal-v1",
+  "purpose": "Expresar opinión y desacuerdo.",
+  "goals": [
+    "Expresar opinión y desacuerdo.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Creo que + indicativo presenta una opinión; no creo que + subjuntivo expresa duda o rechazo. Para matizar: desde mi punto de vista, hasta cierto punto, me da la impresión de que.",
+  "vocabulary": [
+    [
+      "ventaja",
+      "преимущество"
+    ],
+    [
+      "inconveniente",
+      "недостаток"
+    ],
+    [
+      "opinar",
+      "высказывать мнение"
+    ],
+    [
+      "postura",
+      "позиция"
+    ],
+    [
+      "criterio",
+      "критерий"
+    ],
+    [
+      "perspectiva",
+      "точка зрения"
+    ],
+    [
+      "considerar",
+      "считать"
+    ],
+    [
+      "juicio",
+      "суждение"
+    ],
+    [
+      "razonable",
+      "разумный"
+    ],
+    [
+      "matizar",
+      "уточнять оттенки"
+    ]
+  ],
+  "reading": "En el barrio se debate si debería limitarse el tráfico del centro. Algunos vecinos creen que la medida mejoraría la calidad del aire. Otros consideran que perjudicaría a los comercios. Una postura intermedia propone restringir los coches durante el fin de semana y reforzar el transporte público. La decisión dependerá de los datos sobre contaminación, movilidad y actividad económica.",
+  "dialogues": [
+    [
+      [
+        "¿Qué opinas de la propuesta?",
+        null
+      ],
+      [
+        "Creo que tiene ventajas, aunque no creo que resuelva todos los problemas.",
+        null
+      ],
+      [
+        "¿Qué alternativa considerarías?",
+        null
+      ],
+      [
+        "Me parecería razonable mejorar primero el transporte público.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Opiniones». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "opinas",
+        "de",
+        "la",
+        "propuesta"
+      ],
+      "answer": "Qué opinas de la propuesta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué opinas de la propuesta?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Creo",
+        "que",
+        "tiene",
+        "ventajas",
+        "aunque",
+        "no",
+        "creo",
+        "que",
+        "resuelva",
+        "todos",
+        "los",
+        "problemas"
+      ],
+      "answer": "Creo que tiene ventajas aunque no creo que resuelva todos los problemas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Creo que tiene ventajas, aunque no creo que resuelva todos los problemas."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Expresar opinión y desacuerdo»?",
+      "options": [
+        "Creo que + indicativo presenta una opinión; no creo que + subjuntivo expresa duda o rechazo",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Creo que + indicativo presenta una opinión; no creo que + subjuntivo expresa duda o rechazo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con opiniones",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con opiniones"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Me parecería razonable mejorar primero el transporte público.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Me parecería razonable mejorar primero el transporte público."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Opiniones». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Opiniones». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «преимущество»?",
+      "options": [
+        "ventaja",
+        "inconveniente",
+        "opinar"
+      ],
+      "answer": "ventaja"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
