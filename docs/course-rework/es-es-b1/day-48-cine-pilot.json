@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué película has visto últimamente?",
-        null
+        "¿Has visto la película de la que todo el mundo habla?",
+        ""
       ],
       [
-        "Vi un largometraje cuyo guion me sorprendió. La protagonista descubre un secreto familiar.",
-        null
+        "Sí, fui el viernes. La trama me pareció interesante, aunque el desenlace me dejó algunas dudas.",
+        ""
       ],
       [
-        "¿Te gustó el desenlace?",
-        null
+        "¿Te gustó el reparto?",
+        ""
       ],
       [
-        "Sí, aunque fue inesperado. El reparto también estuvo muy bien.",
-        null
+        "Mucho. La protagonista interpreta el papel con bastante naturalidad.",
+        ""
+      ],
+      [
+        "He leído una crítica que dice que el guion es demasiado lento.",
+        ""
+      ],
+      [
+        "Entiendo esa opinión, pero creo que el ritmo permite conocer mejor a los personajes.",
+        ""
+      ],
+      [
+        "¿Dónde se hizo el rodaje?",
+        ""
+      ],
+      [
+        "En varias localidades del norte. Los paisajes forman parte de la historia.",
+        ""
+      ],
+      [
+        "¿La recomendarías?",
+        ""
+      ],
+      [
+        "Sí, si te gustan las películas que dejan preguntas abiertas.",
+        ""
+      ],
+      [
+        "Entonces iré a verla este fin de semana.",
+        ""
+      ],
+      [
+        "Después podemos comparar nuestras interpretaciones.",
+        ""
+      ]
+    ],
+    [
+      [
+        "¿Qué te pareció el estreno de la película española?",
+        ""
+      ],
+      [
+        "Me gustó la fotografía, pero algunos diálogos me parecieron poco naturales.",
+        ""
+      ],
+      [
+        "¿Crees que el problema estaba en el guion o en la interpretación?",
+        ""
+      ],
+      [
+        "Quizá en ambos. Los actores tenían buenas escenas, pero algunas frases sonaban demasiado preparadas.",
+        ""
+      ],
+      [
+        "¿Y el reparto secundario?",
+        ""
+      ],
+      [
+        "Me sorprendió. Una actriz que no conocía hizo un papel bastante convincente.",
+        ""
+      ],
+      [
+        "He visto que recibió una crítica muy positiva.",
+        ""
+      ],
+      [
+        "Sí, aunque otras reseñas señalaron que la historia era previsible.",
+        ""
+      ],
+      [
+        "¿Sueles fiarte de las críticas?",
+        ""
+      ],
+      [
+        "Las leo para conocer otros puntos de vista, pero no dejo que decidan por mí.",
+        ""
+      ],
+      [
+        "Entonces prefieres formar tu propio criterio.",
+        ""
+      ],
+      [
+        "Exacto. Una película puede gustarme aunque no sea perfecta técnicamente.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Tenemos que preparar una presentación sobre cine para clase.",
+        ""
+      ],
+      [
+        "Podríamos comparar un largometraje comercial con una película independiente.",
+        ""
+      ],
+      [
+        "¿Qué aspectos deberíamos analizar?",
+        ""
+      ],
+      [
+        "La trama, el guion, el reparto, la fotografía y la reacción del público.",
+        ""
+      ],
+      [
+        "¿Incluimos un fragmento de una crítica?",
+        ""
+      ],
+      [
+        "Sí, pero debemos explicar quién la escribió y qué argumentos utiliza.",
+        ""
+      ],
+      [
+        "¿Y si nuestras opiniones son diferentes?",
+        ""
+      ],
+      [
+        "Mejor. Podemos presentar dos interpretaciones y justificar cada una.",
+        ""
+      ],
+      [
+        "¿Quién se encarga de hablar del rodaje?",
+        ""
+      ],
+      [
+        "Yo. Tú puedes explicar el desenlace y la recepción de la película.",
+        ""
+      ],
+      [
+        "De acuerdo. Así la presentación tendrá una estructura clara.",
+        ""
+      ],
+      [
+        "Y terminaremos con una valoración conjunta, sin fingir que pensamos igual.",
+        ""
       ]
     ]
   ],
