@@ -59,151 +59,151 @@
     [
       [
         "¿Has entendido el aviso de la estación?",
-        ""
+        "Ты понял объявление на вокзале?"
       ],
       [
         "Sí. El tren va a Zaragoza y saldrá del andén cuatro.",
-        ""
+        "Да. Поезд идёт в Сарагосу и отправится с четвёртой платформы."
       ],
       [
         "¿A qué hora estaba previsto?",
-        ""
+        "На какое время он был запланирован?"
       ],
       [
         "A las diez y veinte, aunque anuncian veinte minutos de retraso.",
-        ""
+        "На 10:20, хотя объявили задержку на двадцать минут."
       ],
       [
         "¿Tenemos que buscar otro andén?",
-        ""
+        "Нам нужно искать другую платформу?"
       ],
       [
         "No, el locutor confirma que será el cuatro, pero recomienda comprobar los paneles.",
-        ""
+        "Нет, диктор подтверждает, что это будет четвёртая, но рекомендует проверить табло."
       ],
       [
         "¿Por qué repite esa indicación?",
-        ""
+        "Почему он повторяет это указание?"
       ],
       [
         "Porque la información puede cambiar y hay que confirmar los datos actualizados.",
-        ""
+        "Потому что информация может измениться, и нужно проверять актуальные данные."
       ],
       [
         "¿Qué harías si no entendieras el destino?",
-        ""
+        "Что бы ты сделал, если бы не понял пункт назначения?"
       ],
       [
         "Miraría el panel y prestaría atención a la palabra «destino».",
-        ""
+        "Посмотрел бы на табло и обратил внимание на слово «пункт назначения»."
       ],
       [
         "Lo importante es captar los datos concretos.",
-        ""
+        "Главное — уловить конкретные данные."
       ],
       [
         "Exactamente. Si pierdes una frase, puedes recuperar el sentido con la siguiente.",
-        ""
+        "Именно. Если пропустишь одну фразу, смысл можно восстановить по следующей."
       ]
     ],
     [
       [
         "En los audios me cuesta entender las horas cuando hablan deprisa.",
-        ""
+        "Мне трудно понимать время в аудиозаписях, когда говорят быстро."
       ],
       [
         "¿Confundes la hora prevista con el tiempo de retraso?",
-        ""
+        "Ты путаешь запланированное время с продолжительностью задержки?"
       ],
       [
         "Sí. A veces escucho «diez y veinte» y pienso que son veinte minutos de demora.",
-        ""
+        "Да. Иногда я слышу «десять двадцать» и думаю, что задержка составляет двадцать минут."
       ],
       [
         "Identifica primero qué dato anuncia el locutor: hora, andén o duración.",
-        ""
+        "Сначала определи, какую именно информацию объявляет диктор: время, платформу или продолжительность."
       ],
       [
         "¿Y si hay ruido de fondo?",
-        ""
+        "А если на фоне шум?"
       ],
       [
         "Concéntrate en palabras clave y expresiones como «finalmente» o «por motivos técnicos».",
-        ""
+        "Сосредоточься на ключевых словах и выражениях вроде «в итоге» или «по техническим причинам»."
       ],
       [
         "¿Tengo que entender todas las palabras?",
-        ""
+        "Мне нужно понимать каждое слово?"
       ],
       [
         "No. Lo esencial es captar el mensaje y localizar la información que pide la tarea.",
-        ""
+        "Нет. Главное — уловить сообщение и найти информацию, которую требует задание."
       ],
       [
         "¿Me recomiendas escuchar dos veces?",
-        ""
+        "Советуешь прослушивать запись дважды?"
       ],
       [
         "Sí. En la primera identifica la situación; en la segunda confirma los detalles.",
-        ""
+        "Да. При первом прослушивании определи ситуацию, при втором проверь детали."
       ],
       [
         "Voy a anotar los datos sin traducir cada frase.",
-        ""
+        "Я буду записывать данные, не переводя каждую фразу."
       ],
       [
         "Buena estrategia: así no pierdes el hilo del mensaje.",
-        ""
+        "Хорошая стратегия: так ты не потеряешь нить сообщения."
       ]
     ],
     [
       [
         "La grabación tenía un acento diferente al de los audios anteriores.",
-        ""
+        "В записи был акцент, отличный от того, что звучал в предыдущих аудио."
       ],
       [
         "¿Te costó reconocer algunas palabras?",
-        ""
+        "Тебе было трудно распознать некоторые слова?"
       ],
       [
         "Sí, porque la entonación era distinta y el hablante unía varias palabras.",
-        ""
+        "Да, потому что интонация была другой, а говорящий соединял несколько слов."
       ],
       [
         "Eso es habitual. En situaciones reales no siempre escucharás una pronunciación lenta.",
-        ""
+        "Это нормально. В реальных ситуациях ты не всегда будешь слышать медленное произношение."
       ],
       [
         "¿Cómo me acostumbro a distintos ritmos?",
-        ""
+        "Как привыкнуть к разному темпу речи?"
       ],
       [
         "Escucha conversaciones, avisos y entrevistas breves; después resume la idea principal.",
-        ""
+        "Слушай разговоры, объявления и короткие интервью, а потом пересказывай основную мысль."
       ],
       [
         "¿Y si desconozco una palabra?",
-        ""
+        "А если я не знаю какого-то слова?"
       ],
       [
         "Utiliza el contexto para deducir su significado y sigue escuchando.",
-        ""
+        "Используй контекст, чтобы догадаться о его значении, и продолжай слушать."
       ],
       [
         "¿Es útil fijarse en las pausas?",
-        ""
+        "Полезно обращать внимание на паузы?"
       ],
       [
         "Sí. Pueden indicar que el hablante añade información, contrasta una idea o termina un aviso.",
-        ""
+        "Да. Они могут показывать, что говорящий добавляет информацию, противопоставляет идеи или заканчивает объявление."
       ],
       [
         "Practicaré primero con mensajes cortos y luego con conversaciones largas.",
-        ""
+        "Сначала я буду практиковаться на коротких сообщениях, а потом перейду к длинным разговорам."
       ],
       [
         "Perfecto. Aumenta la dificultad poco a poco y comprueba qué detalles captas.",
-        ""
+        "Отлично. Постепенно повышай сложность и проверяй, какие детали ты улавливаешь."
       ]
     ]
   ],
