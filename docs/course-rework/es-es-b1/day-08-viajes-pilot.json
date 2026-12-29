@@ -1,0 +1,243 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 8,
+  "title": "Viajes",
+  "format": "mova-universal-v1",
+  "purpose": "Planificar viajes y comparar experiencias, duración, itinerarios y formas de desplazarse.",
+  "goals": [
+    "Explicar cuándo empezó una experiencia y cuánto dura.",
+    "Distinguir hace, desde hace, desde y llevar + periodo.",
+    "Negociar un itinerario y justificar decisiones."
+  ],
+  "grammar": "Hace + periodo sitúa un hecho en el pasado: Llegué hace dos días. Desde hace + periodo expresa duración hasta ahora: Vivo aquí desde hace dos años. Desde + fecha/punto inicial: Trabajo aquí desde 2022. Llevar + periodo + gerundio: Llevo dos años estudiando español. No confundas: Hace dos años visité Sevilla (acción terminada) / Hace dos años que vivo aquí (duración actual).",
+  "vocabulary": [
+    [
+      "billete de ida y vuelta",
+      "билет туда и обратно"
+    ],
+    [
+      "andén",
+      "платформа"
+    ],
+    [
+      "alojarse",
+      "останавливаться"
+    ],
+    [
+      "destino",
+      "место назначения"
+    ],
+    [
+      "equipaje de mano",
+      "ручная кладь"
+    ],
+    [
+      "hacer escala",
+      "делать пересадку"
+    ],
+    [
+      "escapada",
+      "короткая поездка"
+    ],
+    [
+      "abono transporte",
+      "проездной"
+    ],
+    [
+      "itinerario",
+      "маршрут"
+    ],
+    [
+      "ventanilla",
+      "окно, место у окна"
+    ],
+    [
+      "pernoctar",
+      "ночевать"
+    ],
+    [
+      "con antelación",
+      "заранее"
+    ],
+    [
+      "desplazarse",
+      "передвигаться"
+    ],
+    [
+      "temporada alta",
+      "высокий сезон"
+    ],
+    [
+      "cancelación",
+      "отмена"
+    ]
+  ],
+  "reading": "Hace tres años visité Sevilla por primera vez. Desde entonces vuelvo cada primavera para disfrutar de sus patios. Este año llevo dos meses organizando una escapada con unos amigos. Queremos recorrer varios pueblos, pero todavía no hemos decidido si alquilar un coche o desplazarnos en tren. Como viajamos en temporada alta, tendremos que reservar el alojamiento con antelación.",
+  "dialogues": [
+    [
+      [
+        "¿Cuánto tiempo llevas organizando el viaje?",
+        "Как давно ты организуешь поездку?"
+      ],
+      [
+        "Llevo dos meses mirando rutas y alojamientos.",
+        "Уже два месяца смотрю маршруты и жильё."
+      ],
+      [
+        "¿Habéis decidido cómo vais a desplazaros?",
+        "Вы решили, как будете передвигаться?"
+      ],
+      [
+        "Todavía no. Si encontramos buenos horarios, iremos en tren.",
+        "Пока нет. Если найдём удобное расписание, поедем на поезде."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Organiza una escapada de tres días. ¿Adónde irías, cómo viajarías y qué reservarías?",
+    "instructions": "Simula planificación de viaje con negociación. Pide comparar tren y coche, justificar presupuesto y horarios. Practica hace, desde hace y llevar + gerundio. Español peninsular; correcciones breves en ruso."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Hace",
+        "tres",
+        "años",
+        "visité",
+        "Sevilla",
+        "por",
+        "primera",
+        "vez"
+      ],
+      "answer": "Hace tres años visité Sevilla por primera vez",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Hace tres años visité Sevilla por primera vez."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Desde",
+        "entonces",
+        "vuelvo",
+        "cada",
+        "primavera",
+        "para",
+        "disfrutar",
+        "de",
+        "sus",
+        "patios"
+      ],
+      "answer": "Desde entonces vuelvo cada primavera para disfrutar de sus patios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Desde entonces vuelvo cada primavera para disfrutar de sus patios."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Llevo",
+        "dos",
+        "meses",
+        "organizando",
+        "una",
+        "escapada",
+        "con",
+        "unos",
+        "amigos"
+      ],
+      "answer": "Llevo dos meses organizando una escapada con unos amigos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Llevo dos meses organizando una escapada con unos amigos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Vivo en esta ciudad ___ 2021.",
+      "options": [
+        "desde",
+        "hace",
+        "desde hace"
+      ],
+      "answer": "desde"
+    },
+    {
+      "kind": "choice",
+      "prompt": "___ tres años que estudio español.",
+      "options": [
+        "Hace",
+        "Desde",
+        "Llevo"
+      ],
+      "answer": "Hace"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEste año llevo dos meses organizando una escapada con unos amigos. Queremos recorrer varios pueblos, pero todavía no hemos decidido si alquilar un coche o desplazarnos en tren. Como viajamos en temporada alta, tendremos que reservar el alojamiento con antelación.\n¿Por qué quieren reservar con antelación?",
+      "options": [
+        "Porque viajan en temporada alta",
+        "Porque no tienen documentación",
+        "Porque van a viajar en invierno",
+        "Porque no hay trenes"
+      ],
+      "answer": "Porque viajan en temporada alta"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Si",
+        "encontramos",
+        "buenos",
+        "horarios",
+        "iremos",
+        "en",
+        "tren"
+      ],
+      "answer": "Si encontramos buenos horarios iremos en tren",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Si encontramos buenos horarios iremos en tren."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un itinerario de tres días. Explica cómo te desplazarás, dónde te alojarás y cuánto tiempo llevas preparando el viaje.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Negocia con NIKA un viaje de fin de semana. Tendrás que comparar opciones, defender tu presupuesto y llegar a un acuerdo. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
