@@ -58,31 +58,31 @@
   "dialogues": [
     [
       [
-        "Buenos días. Llamo porque mi pedido llegó con varios días de retraso y uno de los artículos está defectuoso.",
+        "Buenos días. Mi pedido llegó tarde y uno de los artículos está defectuoso.",
         ""
       ],
       [
-        "Lo sentimos. ¿Podría indicarme el número de pedido para localizar la incidencia?",
+        "Lo sentimos. ¿Podría indicarme el número de pedido?",
         ""
       ],
       [
-        "Sí, es el 45821. Además, he enviado fotografías y el justificante de compra por correo.",
+        "Es el 45821. He enviado fotografías y el justificante por correo.",
         ""
       ],
       [
-        "Ya veo el expediente. ¿El producto presenta algún daño visible o simplemente no funciona?",
+        "¿El producto presenta algún daño visible o simplemente no funciona?",
         ""
       ],
       [
-        "Tiene una grieta en un lateral y no se enciende, aunque lo he cargado siguiendo las instrucciones.",
+        "Tiene una grieta y no se enciende, aunque lo he cargado correctamente.",
         ""
       ],
       [
-        "Entiendo. ¿Qué solución preferiría: un reemplazo o la devolución del importe?",
+        "¿Qué solución preferiría: un reemplazo o la devolución del importe?",
         ""
       ],
       [
-        "Preferiría que me devolvieran el importe, porque ya he comprado otro producto.",
+        "Preferiría que me devolvieran el importe, porque ya compré otro.",
         ""
       ],
       [
@@ -90,49 +90,49 @@
         ""
       ],
       [
-        "¿Podrían indicarme cuánto tardará el procedimiento y confirmarlo por escrito?",
+        "¿Cuánto tardará el procedimiento?",
         ""
       ],
       [
-        "Normalmente le enviaremos una actualización en un plazo de cinco días laborables.",
+        "Le enviaremos una actualización en cinco días laborables.",
         ""
       ],
       [
-        "¿Me facilita un número de referencia para consultar el estado de la reclamación?",
+        "¿Me facilita una referencia para consultar la reclamación?",
         ""
       ],
       [
-        "Por supuesto. Anote este número y consérvelo junto con el justificante de compra.",
+        "Por supuesto. Consérvela junto con el justificante de compra.",
         ""
       ]
     ],
     [
       [
-        "He recibido una respuesta a mi reclamación, pero no estoy de acuerdo con la solución propuesta.",
+        "He recibido una respuesta, pero no estoy de acuerdo con la solución propuesta.",
         ""
       ],
       [
-        "¿Podría explicarme qué parte considera que no se ha resuelto correctamente?",
+        "¿Qué parte considera que no se ha resuelto correctamente?",
         ""
       ],
       [
-        "Me ofrecen reparar el artículo, pero desde el principio solicité la devolución del importe.",
+        "Me ofrecen reparar el artículo, pero solicité la devolución del importe.",
         ""
       ],
       [
-        "Comprendo. Voy a revisar las condiciones de compra y la documentación que adjuntó.",
+        "Voy a revisar las condiciones y la documentación que adjuntó.",
         ""
       ],
       [
-        "También me gustaría saber si puedo aportar más fotografías.",
+        "¿Puedo aportar más fotografías?",
         ""
       ],
       [
-        "Sí, puede enviarlas respondiendo al correo de confirmación del expediente.",
+        "Sí, responda al correo de confirmación y añádalas.",
         ""
       ],
       [
-        "¿La reclamación quedará paralizada mientras revisan esos documentos?",
+        "¿La reclamación quedará paralizada?",
         ""
       ],
       [
@@ -140,61 +140,61 @@
         ""
       ],
       [
-        "Gracias. Quiero asegurarme de que conste mi disconformidad con la propuesta.",
+        "Quiero que conste mi disconformidad.",
         ""
       ],
       [
-        "Lo dejaré anotado y le enviaré una copia de la actualización.",
+        "Lo dejaré anotado y le enviaré una copia actualizada.",
         ""
       ],
       [
-        "¿Y si finalmente no llegamos a una solución?",
+        "¿Y si no llegamos a una solución?",
         ""
       ],
       [
-        "Le informaremos de los canales formales disponibles para continuar el procedimiento.",
+        "Le informaremos de los canales formales disponibles.",
         ""
       ]
     ],
     [
       [
-        "La empresa me ha pedido que subsane la solicitud porque falta un justificante.",
+        "Me han pedido que subsane la solicitud porque falta un justificante.",
         ""
       ],
       [
-        "¿Te han explicado qué documento necesitas presentar?",
+        "¿Te han explicado qué documento necesitas?",
         ""
       ],
       [
-        "Sí, pero no entiendo si quieren el recibo original o una copia digital.",
+        "No sé si quieren el recibo original o una copia digital.",
         ""
       ],
       [
-        "Lo mejor es responder y pedir que te lo aclaren antes de enviar nada.",
+        "Pide que te lo aclaren antes de enviar nada.",
         ""
       ],
       [
-        "¿Crees que debería resumir otra vez toda la incidencia?",
+        "¿Debería resumir otra vez toda la incidencia?",
         ""
       ],
       [
-        "No hace falta repetirlo todo. Indica el número de referencia y pregunta exactamente qué formato aceptan.",
+        "No hace falta. Indica la referencia y pregunta qué formato aceptan.",
         ""
       ],
       [
-        "También quiero dejar constancia de que el retraso me causó un perjuicio.",
+        "Quiero dejar constancia del perjuicio que me causó el retraso.",
         ""
       ],
       [
-        "Puedes mencionarlo de forma objetiva y adjuntar los documentos que lo demuestren.",
+        "Menciónalo objetivamente y adjunta pruebas.",
         ""
       ],
       [
-        "De acuerdo. Así la reclamación estará más completa.",
+        "Así la reclamación estará más completa.",
         ""
       ],
       [
-        "Sí, y guarda una copia de cada mensaje que envíes.",
+        "Y guarda una copia de cada mensaje.",
         ""
       ],
       [
@@ -202,7 +202,7 @@
         ""
       ],
       [
-        "Eso es importante: ser firme y preciso suele ayudar más que escribir con enfado.",
+        "Ser firme y preciso suele ayudar más que escribir con enfado.",
         ""
       ]
     ]
