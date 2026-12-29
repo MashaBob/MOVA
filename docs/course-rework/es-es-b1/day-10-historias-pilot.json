@@ -1,0 +1,254 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 10,
+  "title": "Historias",
+  "format": "mova-universal-v1",
+  "purpose": "Construir una narración coherente con tensión, contraste, causas y consecuencias.",
+  "goals": [
+    "Organizar una historia con inicio, desarrollo y desenlace.",
+    "Usar conectores de secuencia, contraste y consecuencia.",
+    "Evitar frases aisladas y desarrollar una narración cohesionada."
+  ],
+  "grammar": "Conectores narrativos: al principio, mientras tanto, poco después, de repente, finalmente. Contraste: sin embargo, aun así, a pesar de ello. Causa y consecuencia: como, ya que, por eso, por lo tanto, de modo que. En una narración, combina tiempos pasados y evita repetir siempre entonces/después.",
+  "vocabulary": [
+    [
+      "convencer",
+      "убеждать"
+    ],
+    [
+      "vivienda",
+      "жильё"
+    ],
+    [
+      "desenlace",
+      "развязка"
+    ],
+    [
+      "relatar",
+      "рассказывать"
+    ],
+    [
+      "acontecimiento",
+      "событие"
+    ],
+    [
+      "desencadenar",
+      "вызывать"
+    ],
+    [
+      "transcurrir",
+      "проходить"
+    ],
+    [
+      "de pronto",
+      "вдруг"
+    ],
+    [
+      "a pesar de",
+      "несмотря на"
+    ],
+    [
+      "por lo tanto",
+      "следовательно"
+    ],
+    [
+      "en cambio",
+      "напротив, зато"
+    ],
+    [
+      "resultar",
+      "оказываться"
+    ],
+    [
+      "plantearse",
+      "задуматься"
+    ],
+    [
+      "tomar una decisión",
+      "принять решение"
+    ],
+    [
+      "dar un giro",
+      "резко изменить ход событий"
+    ]
+  ],
+  "reading": "Al principio buscamos un piso por internet y seleccionamos cinco anuncios. Después visitamos tres viviendas, pero ninguna nos convenció: una era demasiado cara y otra estaba lejos del trabajo. Mientras tanto, el propietario del primer piso nos escribió para decir que había bajado el precio. A pesar de nuestras dudas, volvimos a verlo y finalmente firmamos el contrato. La decisión resultó mejor de lo que esperábamos.",
+  "dialogues": [
+    [
+      [
+        "¿Qué problema teníais con los primeros pisos?",
+        "Какая проблема была с первыми квартирами?"
+      ],
+      [
+        "Una era demasiado cara y otra estaba lejos del trabajo.",
+        "Одна была слишком дорогой, а другая далеко от работы."
+      ],
+      [
+        "¿Qué os hizo cambiar de opinión?",
+        "Что заставило вас передумать?"
+      ],
+      [
+        "El propietario bajó el precio y volvimos a visitar el piso.",
+        "Хозяин снизил цену, и мы снова посмотрели квартиру."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Cuenta una historia real o inventada que termine de una forma inesperada.",
+    "instructions": "Ayuda al estudiante a estructurar una narración B1 con inicio, conflicto, giro y desenlace. Pide conectores variados, causas y consecuencias. Señala repeticiones y corrige en ruso cuando convenga."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Al",
+        "principio",
+        "buscamos",
+        "un",
+        "piso",
+        "por",
+        "internet",
+        "y",
+        "seleccionamos",
+        "cinco",
+        "anuncios"
+      ],
+      "answer": "Al principio buscamos un piso por internet y seleccionamos cinco anuncios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Al principio buscamos un piso por internet y seleccionamos cinco anuncios."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Después",
+        "visitamos",
+        "tres",
+        "viviendas",
+        "pero",
+        "ninguna",
+        "nos",
+        "convenció"
+      ],
+      "answer": "Después visitamos tres viviendas pero ninguna nos convenció",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Después visitamos tres viviendas, pero ninguna nos convenció."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Mientras",
+        "tanto",
+        "el",
+        "propietario",
+        "nos",
+        "escribió",
+        "para",
+        "decir",
+        "que",
+        "había",
+        "bajado",
+        "el",
+        "precio"
+      ],
+      "answer": "Mientras tanto el propietario nos escribió para decir que había bajado el precio",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mientras tanto el propietario nos escribió para decir que había bajado el precio."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "No nos gustaba la zona; ___, decidimos visitar el piso.",
+      "options": [
+        "sin embargo",
+        "por lo tanto",
+        "porque"
+      ],
+      "answer": "sin embargo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "El piso estaba cerca del trabajo; ___, nos pareció una buena opción.",
+      "options": [
+        "por eso",
+        "aunque",
+        "sin embargo"
+      ],
+      "answer": "por eso"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nAl principio buscamos un piso por internet y seleccionamos cinco anuncios. Después visitamos tres viviendas, pero ninguna nos convenció: una era demasiado cara y otra estaba lejos del trabajo. Mientras tanto, el propietario del primer piso nos escribió para decir que había bajado el precio. A pesar de nuestras dudas, volvimos a verlo y finalmente firmamos el contrato.\n¿Qué provocó que volvieran a visitar el primer piso?",
+      "options": [
+        "El propietario bajó el precio",
+        "La zona había cambiado",
+        "El trabajo estaba más cerca",
+        "No encontraron anuncios"
+      ],
+      "answer": "El propietario bajó el precio"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "A",
+        "pesar",
+        "de",
+        "nuestras",
+        "dudas",
+        "volvimos",
+        "a",
+        "verlo",
+        "y",
+        "finalmente",
+        "firmamos",
+        "el",
+        "contrato"
+      ],
+      "answer": "A pesar de nuestras dudas volvimos a verlo y finalmente firmamos el contrato",
+      "stimulus": {
+        "kind": "tts",
+        "value": "A pesar de nuestras dudas volvimos a verlo y finalmente firmamos el contrato."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una historia de 120–150 palabras con un giro inesperado. Incluye conectores de secuencia, contraste y consecuencia.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuenta una historia con un problema y un desenlace inesperado. NIKA te interrumpirá con preguntas para que amplíes detalles y justifiques decisiones. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
