@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   teacherCourseProgressForStudent,
+  startTeacherProgressPolling,
   RUSSIAN_LEGACY_COURSE_ID,
   SPANISH_LEGACY_COURSE_ID
 } from '../mova-teacher-progress.mjs';
@@ -109,4 +110,59 @@ test('universal progress ignores another learner and counts each published lesso
   assert.equal(extra.total,3);
   assert.equal(extra.percent,33);
   assert.equal(extra.completedLessons,0);
+});
+
+test('teacher progress polls every five seconds without overlapping requests',async()=>{
+  let callback,interval,cleared=false,calls=0,release;
+  const stop=startTeacherProgressPolling({
+    refresh:()=>{calls++;return new Promise(resolve=>{release=resolve})},
+    isCurrent:()=>true,isVisible:()=>true,
+    setIntervalFn:(fn,ms)=>{callback=fn;interval=ms;return 'timer'},
+    clearIntervalFn:id=>{assert.equal(id,'timer');cleared=true}
+  });
+  assert.equal(interval,5000);
+  const first=callback();
+  await Promise.resolve();
+  const overlapping=callback();
+  await Promise.resolve();
+  assert.equal(calls,1);
+  release();
+  await first;
+  await overlapping;
+  const next=callback();
+  await Promise.resolve();
+  assert.equal(calls,2);
+  release();
+  await next;
+  stop();
+  assert.equal(cleared,true);
+});
+
+test('teacher progress polling stops after the owner or account scope changes',async()=>{
+  let callback,cleared=false,current=true,calls=0;
+  startTeacherProgressPolling({
+    refresh:async()=>{calls++},isCurrent:()=>current,isVisible:()=>true,
+    setIntervalFn:fn=>{callback=fn;return 7},
+    clearIntervalFn:id=>{assert.equal(id,7);cleared=true}
+  });
+  current=false;
+  await callback();
+  assert.equal(calls,0);
+  assert.equal(cleared,true);
+});
+
+test('hidden teacher progress view skips a poll without dropping the timer',async()=>{
+  let callback,cleared=false,calls=0,visible=false;
+  const stop=startTeacherProgressPolling({
+    refresh:async()=>{calls++},isCurrent:()=>true,isVisible:()=>visible,
+    setIntervalFn:fn=>{callback=fn;return 9},
+    clearIntervalFn:()=>{cleared=true}
+  });
+  await callback();
+  assert.equal(calls,0);
+  assert.equal(cleared,false);
+  visible=true;
+  await callback();
+  assert.equal(calls,1);
+  stop();
 });
