@@ -1,0 +1,195 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 41,
+  "title": "Banco",
+  "format": "mova-universal-v1",
+  "purpose": "Pedir información bancaria con cortesía.",
+  "goals": [
+    "Pedir información bancaria con cortesía.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Condicional de cortesía: ¿podría indicarme...? Querría... Para confirmar: ¿he entendido bien que...?",
+  "vocabulary": [
+    [
+      "comisión",
+      "комиссия"
+    ],
+    [
+      "transferencia",
+      "перевод"
+    ],
+    [
+      "saldo",
+      "остаток"
+    ],
+    [
+      "ingreso",
+      "поступление"
+    ],
+    [
+      "domiciliar",
+      "настроить автосписание"
+    ],
+    [
+      "extracto",
+      "выписка"
+    ],
+    [
+      "interés",
+      "процент"
+    ],
+    [
+      "cuota",
+      "взнос"
+    ],
+    [
+      "préstamo",
+      "кредит"
+    ],
+    [
+      "beneficiario",
+      "получатель"
+    ]
+  ],
+  "reading": "Una clienta quiere abrir una cuenta sin comisiones. Antes de firmar, pregunta si las transferencias tienen algún coste y si es obligatorio domiciliar la nómina. El empleado le explica las condiciones y le recomienda revisar el contrato, especialmente las cuotas por mantenimiento y retirada de efectivo.",
+  "dialogues": [
+    [
+      [
+        "¿Podría explicarme las comisiones?",
+        null
+      ],
+      [
+        "Por supuesto. ¿Se refiere a las transferencias o al mantenimiento?",
+        null
+      ],
+      [
+        "A ambas cosas, por favor.",
+        null
+      ],
+      [
+        "Querría saber también si es obligatorio domiciliar la nómina.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Banco». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Podría",
+        "explicarme",
+        "las",
+        "comisiones"
+      ],
+      "answer": "Podría explicarme las comisiones",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Podría explicarme las comisiones?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Por",
+        "supuesto",
+        "Se",
+        "refiere",
+        "a",
+        "las",
+        "transferencias",
+        "o",
+        "al",
+        "mantenimiento"
+      ],
+      "answer": "Por supuesto Se refiere a las transferencias o al mantenimiento",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Por supuesto. ¿Se refiere a las transferencias o al mantenimiento?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Pedir información bancaria con cortesía»?",
+      "options": [
+        "Condicional de cortesía: ¿podría indicarme",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Condicional de cortesía: ¿podría indicarme"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con banco",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con banco"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "Querría saber también si es obligatorio domiciliar la nómina.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "Querría saber también si es obligatorio domiciliar la nómina."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Banco». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Banco». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «комиссия»?",
+      "options": [
+        "comisión",
+        "transferencia",
+        "saldo"
+      ],
+      "answer": "comisión"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
