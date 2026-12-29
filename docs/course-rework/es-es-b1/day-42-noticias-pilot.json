@@ -257,23 +257,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "¿Cuál es la idea principal del texto?",
+      "prompt": "Escucha la noticia sobre la biblioteca. ¿Qué aspecto todavía no estaba cerrado cuando se publicó el anuncio?",
       "options": [
-        "Se presenta una situación relacionada con noticias",
-        "Se describe una receta tradicional",
-        "Se narra una competición deportiva"
+        "El calendario definitivo de las obras y su adjudicación",
+        "La decisión de ampliar el espacio de lectura",
+        "La petición de los estudiantes y las asociaciones"
       ],
-      "answer": "Se presenta una situación relacionada con noticias"
+      "answer": "El calendario definitivo de las obras y su adjudicación",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El ayuntamiento de una localidad anunció que ampliaría la biblioteca municipal y que abriría una sala de estudio durante los fines de semana. La noticia apareció primero en la página oficial y después fue recogida por varios medios de la zona. La medida respondía a una petición de estudiantes y asociaciones vecinales, que llevaban meses solicitando un horario más amplio. Según la información publicada, las obras permitirían reorganizar el espacio, instalar más puestos de lectura y crear una zona para actividades infantiles. Sin embargo, el anuncio no significaba que todo fuera a estar disponible de inmediato. El consistorio explicó que el proyecto se desarrollaría en varias fases y que todavía era necesario completar algunos trámites. Una periodista local habló con usuarios habituales de la biblioteca. Algunos celebraron la iniciativa porque hasta ahora tenían dificultades para encontrar un lugar tranquilo donde preparar exámenes. Otros preguntaron cuánto tiempo durarían las obras y si habría un espacio provisional mientras se realizaban los trabajos. La concejala responsable señaló que el calendario definitivo se publicaría cuando estuvieran adjudicados los contratos. También aclaró que el presupuesto incluía mobiliario y mejoras de accesibilidad, pero no contemplaba ampliar la plantilla en esta primera fase. La noticia muestra por qué es importante distinguir entre un anuncio, una decisión aprobada y una actuación ya terminada. En redes sociales, algunos comentarios afirmaban que la biblioteca cerraría durante todo el año, aunque esa información no aparecía en el comunicado. Para evitar confusiones, el medio consultó directamente al ayuntamiento y corrigió el titular inicial. La versión actualizada explica que se mantendrá el servicio con posibles cambios temporales de acceso. Los vecinos podrán consultar las fechas y las alternativas en los canales oficiales."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "prompt": "Escucha cómo se verificó el mensaje sobre los autobuses. ¿Qué hizo la periodista antes de publicar la aclaración?",
       "options": [
-        "Según el comunicado, fue financiado con fondos públicos.",
-        "No me interesa. Adiós.",
-        "Eso no tiene sentido."
+        "Consultó fuentes oficiales y contactó con el servicio de atención",
+        "Reenvió el mensaje para comprobar si otras personas lo conocían",
+        "Publicó la información sin esperar confirmación"
       ],
-      "answer": "Según el comunicado, fue financiado con fondos públicos."
+      "answer": "Consultó fuentes oficiales y contactó con el servicio de atención",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una periodista recibió varios mensajes sobre un supuesto cambio en las normas de transporte de la ciudad. Según los textos que circulaban por un grupo vecinal, a partir del lunes se necesitaría una autorización especial para utilizar determinadas líneas de autobús. El mensaje incluía un logotipo y una frase atribuida a la empresa municipal, por lo que algunas personas lo compartieron sin comprobarlo. Antes de publicar nada, la periodista buscó el aviso en la web oficial, revisó las últimas notas de prensa y llamó al servicio de atención al usuario. No encontró ninguna referencia a la nueva autorización. Un portavoz le confirmó que no se había aprobado ningún cambio y que el documento difundido no era auténtico. La periodista decidió explicar cómo había verificado la información, en lugar de limitarse a decir que el mensaje era falso. Comparó el diseño con los comunicados anteriores, comprobó que el enlace llevaba a una página ajena a la empresa y observó que el texto no incluía fecha ni datos de contacto verificables. Después publicó una aclaración con enlaces a las fuentes oficiales y pidió a los lectores que no reenviaran el mensaje. Algunos usuarios reconocieron que lo habían compartido por miedo a quedarse sin transporte. Otros señalaron que la información parecía creíble porque utilizaba palabras formales. La periodista recordó que el tono serio y la presencia de un logotipo no garantizan que un documento sea verdadero. También recomendó comprobar la fecha, buscar la misma noticia en más de una fuente fiable y desconfiar de los mensajes que exigen actuar de inmediato. La rapidez puede ser útil para informar, pero no debe sustituir la comprobación."
+      }
     },
     {
       "kind": "write",
