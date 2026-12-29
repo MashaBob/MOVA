@@ -169,14 +169,96 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye una propuesta que combine finalidad y condición.",
+      "words": [
+        "Para",
+        "que",
+        "el",
+        "servicio",
+        "mejore,",
+        "habría",
+        "que",
+        "ampliar",
+        "los",
+        "horarios",
+        "si",
+        "el",
+        "presupuesto",
+        "lo",
+        "permite."
+      ],
+      "answer": "Para que el servicio mejore, habría que ampliar los horarios si el presupuesto lo permite.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Para que el servicio mejore, habría que ampliar los horarios si el presupuesto lo permite."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "La propuesta es útil, aunque requiere más recursos. ¿Qué respuesta expresa una concesión equilibrada?",
+      "options": [
+        "Aunque supondría un gasto inicial, podría mejorar el servicio a largo plazo.",
+        "Es perfecta y no tiene ningún inconveniente.",
+        "No sirve porque cuesta dinero."
+      ],
+      "answer": "Aunque supondría un gasto inicial, podría mejorar el servicio a largo plazo."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase transmite correctamente la opinión de otra persona en estilo indirecto?",
+      "options": [
+        "La coordinadora explicó que necesitaban evaluar los resultados antes de decidir.",
+        "La coordinadora explicó que necesitan evaluaron antes decidir.",
+        "La coordinadora explicar que los resultados."
+      ],
+      "answer": "La coordinadora explicó que necesitaban evaluar los resultados antes de decidir."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena los argumentos para formar una conclusión coherente.",
+      "words": [
+        "En",
+        "resumen,",
+        "la",
+        "medida",
+        "parece",
+        "viable,",
+        "siempre",
+        "que",
+        "se",
+        "revise",
+        "su",
+        "eficacia",
+        "periódicamente."
+      ],
+      "answer": "En resumen, la medida parece viable, siempre que se revise su eficacia periódicamente.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En resumen, la medida parece viable, siempre que se revise su eficacia periódicamente."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta una propuesta de 100–120 palabras para mejorar un servicio de tu ciudad. Incluye una finalidad, una condición, una concesión y una conclusión.",
+      "answer": "Respuesta libre: valorar organización argumentativa, variedad de conectores, precisión gramatical y claridad."
+    },
+    {
+      "kind": "choice",
+      "prompt": "En una evaluación B1, ¿qué respuesta demuestra mejor que sabes matizar una opinión?",
+      "options": [
+        "Estoy de acuerdo en parte; sin embargo, habría que considerar también el coste y el impacto a largo plazo.",
+        "Sí, porque sí.",
+        "No estoy de acuerdo con nada y no necesito explicarlo."
+      ],
+      "answer": "Estoy de acuerdo en parte; sin embargo, habría que considerar también el coste y el impacto a largo plazo."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -184,6 +266,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [
