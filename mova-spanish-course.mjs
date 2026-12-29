@@ -614,7 +614,11 @@ export function installSpanishCourse(context) {
             "Не считай знание отдельных слов заменой умению строить фразы.",
           ],
         ];
-        const rules = lesson.grammar_details || detailedGrammar[d - 1];
+        const suppliedRules = lesson.grammar_details;
+        const fallbackRules = detailedGrammar[d - 1] || detailedGrammar[0];
+        const rules = Array.isArray(suppliedRules) && suppliedRules.length >= 5
+          ? fallbackRules.map((value, index) => typeof suppliedRules[index] === "string" && suppliedRules[index].trim() ? suppliedRules[index] : value)
+          : fallbackRules;
         e("h4", "NIKA · Введение в урок", gram);
         e(
           "p",
@@ -628,7 +632,7 @@ export function installSpanishCourse(context) {
         examples.style.cssText =
           "padding:14px;border:1px solid #9acbd1;border-radius:14px;margin:12px 0";
         e("h4", "Примеры", examples);
-        for (const example of rules[3].split("|")) {
+        for (const example of String(rules[3] || "").split("|").map(value => value.trim()).filter(Boolean)) {
           const row = e("p", example, examples);
           button(row, "🔊", () => audio(example.split(" — ")[0]));
         }
