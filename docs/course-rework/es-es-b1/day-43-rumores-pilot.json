@@ -1,0 +1,194 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 43,
+  "title": "Rumores",
+  "format": "mova-universal-v1",
+  "purpose": "Transmitir información en estilo indirecto.",
+  "goals": [
+    "Transmitir información en estilo indirecto.",
+    "Comprender situaciones reales y reaccionar de forma adecuada.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Estilo indirecto: dijo que estaba / que vendría / que había recibido. Ajusta tiempos, pronombres y referencias temporales según el contexto.",
+  "vocabulary": [
+    [
+      "rumor",
+      "слух"
+    ],
+    [
+      "afirmar",
+      "утверждать"
+    ],
+    [
+      "negar",
+      "отрицать"
+    ],
+    [
+      "contar",
+      "рассказывать"
+    ],
+    [
+      "confirmar",
+      "подтверждать"
+    ],
+    [
+      "declaración",
+      "заявление"
+    ],
+    [
+      "asegurar",
+      "заверять"
+    ],
+    [
+      "advertir",
+      "предупреждать"
+    ],
+    [
+      "desmentir",
+      "опровергать"
+    ],
+    [
+      "admitir",
+      "признавать"
+    ]
+  ],
+  "reading": "En el trabajo circuló el rumor de que la oficina iba a cambiar de dirección. Marta dijo que había oído esa información, pero el responsable negó que existiera una decisión. Más tarde, la empresa confirmó que estudiaba varias opciones y aseguró que informaría a la plantilla cuando hubiera novedades.",
+  "dialogues": [
+    [
+      [
+        "¿Qué dijo Marta?",
+        null
+      ],
+      [
+        "Dijo que había oído que la oficina cambiaría de dirección.",
+        null
+      ],
+      [
+        "¿La empresa lo confirmó?",
+        null
+      ],
+      [
+        "No exactamente; aseguró que estaba estudiando varias opciones.",
+        null
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Practica una conversación sobre «Rumores». Presenta tu postura, explica tus razones y desarrolla ejemplos. NIKA debe hacer preguntas de seguimiento y ofrecer feedback por coherencia, precisión, vocabulario e interacción.",
+    "instructions": "Conversa en español peninsular y usa vosotros cuando corresponda. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la pregunta.",
+      "words": [
+        "Qué",
+        "dijo",
+        "Marta"
+      ],
+      "answer": "Qué dijo Marta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Qué dijo Marta?"
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta.",
+      "words": [
+        "Dijo",
+        "que",
+        "había",
+        "oído",
+        "que",
+        "la",
+        "oficina",
+        "cambiaría",
+        "de",
+        "dirección"
+      ],
+      "answer": "Dijo que había oído que la oficina cambiaría de dirección",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Dijo que había oído que la oficina cambiaría de dirección."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estructura corresponde al objetivo «Transmitir información en estilo indirecto»?",
+      "options": [
+        "Estilo indirecto: dijo que estaba / que vendría / que había recibido",
+        "Una estructura sin relación con el contexto",
+        "El infinitivo en todas las frases"
+      ],
+      "answer": "Estilo indirecto: dijo que estaba / que vendría / que había recibido"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la idea principal del texto?",
+      "options": [
+        "Se presenta una situación relacionada con rumores",
+        "Se describe una receta tradicional",
+        "Se narra una competición deportiva"
+      ],
+      "answer": "Se presenta una situación relacionada con rumores"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "options": [
+        "No exactamente; aseguró que estaba estudiando varias opciones.",
+        "No me interesa. Adiós.",
+        "Eso no tiene sentido."
+      ],
+      "answer": "No exactamente; aseguró que estaba estudiando varias opciones."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras sobre «Rumores». Expón tu postura, incluye dos razones y una conclusión.",
+      "answer": "Respuesta libre: valorar adecuación, coherencia, conectores y uso de la estructura objetivo."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Habla durante 1–2 minutos sobre «Rumores». Explica una situación, justifica tu opinión y responde a las preguntas de seguimiento de NIKA. También puedes escribir si no quieres hablar.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y vocabulario."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué palabra del vocabulario significa «слух»?",
+      "options": [
+        "rumor",
+        "afirmar",
+        "negar"
+      ],
+      "answer": "rumor"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
