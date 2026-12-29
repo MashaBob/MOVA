@@ -58,20 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Podría decirme si la doctora está disponible?",
-        null
+        "Buenos días, ¿podría ponerme en contacto con la doctora Ruiz?",
+        ""
       ],
       [
-        "Ahora mismo está en consulta. ¿Quiere dejarle un recado?",
-        null
+        "Ahora mismo está pasando consulta. ¿Desea dejarle un recado?",
+        ""
       ],
       [
-        "Sí, por favor. ¿Sabe a qué hora podría devolverme la llamada?",
-        null
+        "Sí, quería cambiar la cita que tengo mañana por la tarde.",
+        ""
       ],
       [
-        "Le avisaré en cuanto quede libre.",
-        null
+        "De acuerdo. ¿Me indica su nombre y un número de teléfono?",
+        ""
+      ],
+      [
+        "Soy Daniel Martín y mi número termina en 482.",
+        ""
+      ],
+      [
+        "Gracias. ¿En qué horario estaría disponible para devolverle la llamada?",
+        ""
+      ],
+      [
+        "A partir de las cuatro, por favor.",
+        ""
+      ],
+      [
+        "Se lo comunicaré y le llamaremos cuando la doctora termine.",
+        ""
+      ],
+      [
+        "¿Podría confirmar si la cita sigue reservada mientras tanto?",
+        ""
+      ],
+      [
+        "Sí, de momento no la hemos modificado.",
+        ""
+      ],
+      [
+        "Perfecto. Quedo pendiente de su llamada.",
+        ""
+      ],
+      [
+        "Gracias por avisar. Que tenga buen día.",
+        ""
+      ]
+    ],
+    [
+      [
+        "He llamado dos veces, pero siempre comunica.",
+        ""
+      ],
+      [
+        "Puede que la línea esté ocupada. ¿Ha probado con la extensión de administración?",
+        ""
+      ],
+      [
+        "No, solo tengo el número general de la centralita.",
+        ""
+      ],
+      [
+        "Le facilito la extensión. Marque el número y después el 204.",
+        ""
+      ],
+      [
+        "¿Me atenderá una persona directamente?",
+        ""
+      ],
+      [
+        "Sí, aunque si no hay nadie disponible podrá dejar un recado.",
+        ""
+      ],
+      [
+        "¿Puedo pedir que me devuelvan la llamada?",
+        ""
+      ],
+      [
+        "Por supuesto. Indique su nombre, el motivo y cuándo le viene bien.",
+        ""
+      ],
+      [
+        "¿Y si se corta la comunicación?",
+        ""
+      ],
+      [
+        "Vuelva a llamar o espere a que podamos devolverle la llamada si tenemos sus datos.",
+        ""
+      ],
+      [
+        "De acuerdo, lo intentaré de nuevo dentro de unos minutos.",
+        ""
+      ],
+      [
+        "Muy bien. Gracias por su paciencia.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Perdona, ayer me llamaste, pero no pude contestar.",
+        ""
+      ],
+      [
+        "Sí, quería confirmar si puedes venir a la reunión del viernes.",
+        ""
+      ],
+      [
+        "Claro. ¿A qué hora habéis quedado?",
+        ""
+      ],
+      [
+        "A las diez, aunque todavía tenemos que confirmar la sala.",
+        ""
+      ],
+      [
+        "¿Me puedes devolver la llamada cuando tengas la dirección?",
+        ""
+      ],
+      [
+        "Por supuesto. Te la enviaré también por mensaje.",
+        ""
+      ],
+      [
+        "Si no te localizo, ¿puedo dejarte un recado?",
+        ""
+      ],
+      [
+        "Sí, estaré pendiente del móvil después de comer.",
+        ""
+      ],
+      [
+        "Perfecto. No quiero que se nos pase ningún detalle.",
+        ""
+      ],
+      [
+        "No te preocupes. Te aviso en cuanto tenga la confirmación.",
+        ""
+      ],
+      [
+        "Gracias. Entonces hablamos más tarde.",
+        ""
+      ],
+      [
+        "Hasta luego. Que vaya bien la mañana.",
+        ""
       ]
     ]
   ],
