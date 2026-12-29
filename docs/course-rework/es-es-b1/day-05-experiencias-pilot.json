@@ -213,30 +213,6 @@
       "answer": "Se confundieron de andén"
     },
     {
-      "kind": "order",
-      "prompt": "Escucha y reconstruye la frase.",
-      "words": [
-        "El",
-        "imprevisto",
-        "nos",
-        "obligó",
-        "a",
-        "cambiar",
-        "los",
-        "planes",
-        "aunque",
-        "el",
-        "viaje",
-        "salió",
-        "bien"
-      ],
-      "answer": "El imprevisto nos obligó a cambiar los planes aunque el viaje salió bien",
-      "stimulus": {
-        "kind": "tts",
-        "value": "El imprevisto nos obligó a cambiar los planes, aunque el viaje salió bien."
-      }
-    },
-    {
       "kind": "write",
       "prompt": "Relata un viaje o una experiencia terminada. Incluye al menos tres verbos irregulares en indefinido y explica cómo resolviste un problema.",
       "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
@@ -260,7 +236,6 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "exercises:9",
     "nika:0"
   ],
   "implementationNotes": [
