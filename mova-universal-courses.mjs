@@ -1,3 +1,4 @@
+import {createContinueLearningHandler,selectLatestStartedCourse} from './mova-continue-learning.mjs?v=1';
 import {renderDialogueWorld} from './mova-dialogue-world.mjs?v=2';
 import { startSpanishTranslationGame } from './mova-spanish-translation-game.mjs?v=3';
 import { startSpanishMemoryGame } from './mova-spanish-memory-game.mjs';
@@ -491,7 +492,7 @@ installStudio();
 
 const home=document.getElementById('home-view'),legacyHead=home.querySelector(':scope > .section-head'),legacyCard=home.querySelector(':scope > .continue-card');
 const continuation=document.createElement('section');continuation.id='mova-started-courses';home.append(continuation);
-let homeRun=0;
+let homeRun=0,homeContinue=null;
 const ruId='f2ed520b-e3e5-4401-b695-0e5ac4495eb8',esId=context.spanishCourseId;
 function opened(){try{return JSON.parse(localStorage.getItem('mova-opened-courses:'+context.currentUser)||'{}')||{}}catch{return {}}}
 function remember(id){if(!context.currentUser||window.movaCourseOwner||!id)return;const map=opened();map[id]=Date.now();localStorage.setItem('mova-opened-courses:'+context.currentUser,JSON.stringify(map))}
@@ -520,7 +521,9 @@ if(started)items.push({course,percent,next,label,open,stamp:marks[course.id]||0}
 }catch(err){progressError=true;console.warn('MOVA continue',err.message)}}
 if(!current())return;if(!progressError){const total=items.reduce((n,x)=>n+Number(x.course.total_days||0),0);const percent=total?Math.round(items.reduce((n,x)=>n+x.percent*Number(x.course.total_days||0),0)/total):0;const date=new Date();const key=()=>date.getFullYear()+'-'+(date.getMonth()+1)+'-'+date.getDate();if(!activity.has(key()))date.setDate(date.getDate()-1);let streak=0;while(activity.has(key())){streak++;date.setDate(date.getDate()-1)}document.getElementById('stat-progress').textContent=percent+'%';document.getElementById('stat-streak').textContent=String(streak);const bar=document.getElementById('home-progress');if(bar)bar.style.width=percent+'%';}const fragment=document.createDocumentFragment();const head=e('div','',fragment);head.className='section-head';const title=e('div','',head);e('p','CONTINÚA APRENDIENDO',title).className='eyebrow';e('h2','Mis cursos iniciados',title);b(head,'Ver todos los cursos',()=>show('courses')).className='text-button';
 if(progressError){e('p','No se pudo consultar todo el progreso. Intenta actualizar.',fragment);b(fragment,'Actualizar',safeRefresh)}else if(!items.length)e('p','Abre un curso para comenzar a aprender.',fragment);
-for(const item of items.sort((a,b)=>b.stamp-a.stamp)){const card=e('article','',fragment);card.className='continue-card';card.style.marginBottom='12px';e('div',String(item.next).padStart(2,'0'),card).className='lesson-index';const body=e('div','',card);e('h3',item.course.title,body);e('p',(item.percent===100?'Curso completado':'Lección '+item.next+(item.label?' · '+item.label:''))+' · '+item.percent+'%',body);const track=e('div','',body);e('i','',track).style.width=item.percent+'%';const btn=b(card,'→',item.open);btn.className='round';btn.setAttribute('aria-label','Continuar '+item.course.title)}
+homeContinue=selectLatestStartedCourse(items)?.open||null;
+window.movaContinueLearning=createContinueLearningHandler({getLatest:()=>homeContinue,refresh:refreshHome,showCourses:()=>show('courses')});
+for(const item of items){const card=e('article','',fragment);card.className='continue-card';card.style.marginBottom='12px';e('div',String(item.next).padStart(2,'0'),card).className='lesson-index';const body=e('div','',card);e('h3',item.course.title,body);e('p',(item.percent===100?'Curso completado':'Lección '+item.next+(item.label?' · '+item.label:''))+' · '+item.percent+'%',body);const track=e('div','',body);e('i','',track).style.width=item.percent+'%';const btn=b(card,'→',item.open);btn.className='round';btn.setAttribute('aria-label','Continuar '+item.course.title)}
 continuation.replaceChildren(fragment);continuation.hidden=false;
 }
 const safeRefresh=()=>refreshHome().catch(err=>console.warn('MOVA home',err.message));
