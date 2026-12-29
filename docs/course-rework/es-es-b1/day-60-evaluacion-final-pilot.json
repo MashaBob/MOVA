@@ -177,6 +177,64 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué hace que una narración B1 sea coherente?",
+      "options": [
+        "Orden temporal claro y conectores adecuados",
+        "Una lista de frases sin relación",
+        "Repetir la misma idea"
+      ],
+      "answer": "Orden temporal claro y conectores adecuados"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye una hipótesis.",
+      "words": [
+        "Si",
+        "hubiera",
+        "tenido",
+        "más",
+        "tiempo",
+        "habría",
+        "participado"
+      ],
+      "answer": "Si hubiera tenido más tiempo habría participado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Si hubiera tenido más tiempo, habría participado."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta un texto de 120–150 palabras en el que compares dos opciones y justifiques cuál recomendarías.",
+      "answer": "Respuesta libre: valorar comparación, recomendación y cohesión."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué recurso ayuda a mantener un registro formal?",
+      "options": [
+        "Usar fórmulas de cortesía y evitar expresiones demasiado coloquiales",
+        "Usar abreviaturas de chat",
+        "Tratar al destinatario con apodos"
+      ],
+      "answer": "Usar fórmulas de cortesía y evitar expresiones demasiado coloquiales"
+    },
+    {
+      "kind": "speech",
+      "prompt": "Expón una opinión sobre el uso de la tecnología en la educación, presenta una objeción y responde a ella. Puedes hacerlo por escrito.",
+      "answer": "Respuesta personal: valorar tesis, razones e interacción."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué debes hacer cuando no recuerdas una palabra durante una conversación?",
+      "options": [
+        "Describirla o reformular la idea",
+        "Abandonar inmediatamente la conversación",
+        "Inventar una palabra y no aclararla"
+      ],
+      "answer": "Describirla o reformular la idea"
     }
   ],
   "layout": [
@@ -192,7 +250,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",
