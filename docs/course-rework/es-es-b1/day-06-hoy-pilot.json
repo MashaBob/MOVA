@@ -1,0 +1,268 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 6,
+  "title": "Hoy",
+  "format": "mova-universal-v1",
+  "purpose": "Informar de tareas recientes y pendientes, diferenciando experiencias conectadas con el presente.",
+  "goals": [
+    "Contar lo que has hecho hoy o esta semana.",
+    "Usar el pretérito perfecto con marcadores temporales habituales en España.",
+    "Explicar qué queda pendiente y qué ya se ha resuelto."
+  ],
+  "grammar": "Pretérito perfecto: haber en presente + participio. En el español peninsular suele aparecer con periodos no terminados: hoy, esta mañana, esta semana, este año. Marcadores: ya, todavía no, aún, últimamente. Irregulares: hecho, dicho, visto, escrito, puesto, vuelto, abierto, resuelto. Contraste: Ayer envié el informe / Hoy he enviado el informe.",
+  "vocabulary": [
+    [
+      "informe",
+      "отчёт"
+    ],
+    [
+      "enviar",
+      "отправлять"
+    ],
+    [
+      "correo",
+      "электронное письмо"
+    ],
+    [
+      "pendiente",
+      "незавершённый"
+    ],
+    [
+      "plazo",
+      "срок"
+    ],
+    [
+      "reunión",
+      "совещание"
+    ],
+    [
+      "entregar",
+      "сдавать"
+    ],
+    [
+      "revisar",
+      "проверять"
+    ],
+    [
+      "gestionar",
+      "управлять"
+    ],
+    [
+      "resolver",
+      "решать"
+    ],
+    [
+      "ponerse al día",
+      "наверстывать"
+    ],
+    [
+      "quedar pendiente",
+      "оставаться нерешённым"
+    ],
+    [
+      "llevar al día",
+      "держать в актуальном состоянии"
+    ],
+    [
+      "adjuntar",
+      "прикреплять"
+    ],
+    [
+      "aplazar",
+      "переносить"
+    ]
+  ],
+  "reading": "Esta mañana he enviado tres correos y he hablado con mi jefe. También he revisado el presupuesto, pero todavía no he terminado el informe. La reunión de esta tarde se ha aplazado y eso me ha permitido ponerme al día con varias tareas. Esta semana hemos tenido bastante trabajo, aunque ya hemos resuelto los asuntos más urgentes.",
+  "dialogues": [
+    [
+      [
+        "¿Has terminado el informe?",
+        "Ты закончил(а) отчёт?"
+      ],
+      [
+        "Todavía no, pero ya he revisado todos los datos.",
+        "Пока нет, но я уже проверил(а) все данные."
+      ],
+      [
+        "¿Y qué ha pasado con la reunión?",
+        "А что случилось с совещанием?"
+      ],
+      [
+        "Se ha aplazado hasta mañana, así que he podido adelantar otras tareas.",
+        "Его перенесли на завтра, поэтому я смог(ла) продвинуть другие задачи."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "¿Qué has hecho hoy y qué tienes todavía pendiente?",
+    "instructions": "Practica una actualización de tareas recientes. Pide detalles y prioridades; contrasta hoy/esta semana con ayer/la semana pasada. Usa español peninsular y corrige en ruso de forma concisa."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Esta",
+        "mañana",
+        "he",
+        "enviado",
+        "tres",
+        "correos",
+        "y",
+        "he",
+        "hablado",
+        "con",
+        "mi",
+        "jefe"
+      ],
+      "answer": "Esta mañana he enviado tres correos y he hablado con mi jefe",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Esta mañana he enviado tres correos y he hablado con mi jefe."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Todavía",
+        "no",
+        "he",
+        "terminado",
+        "el",
+        "informe",
+        "pero",
+        "ya",
+        "he",
+        "preparado",
+        "los",
+        "datos"
+      ],
+      "answer": "Todavía no he terminado el informe pero ya he preparado los datos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Todavía no he terminado el informe, pero ya he preparado los datos."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "La",
+        "reunión",
+        "de",
+        "esta",
+        "tarde",
+        "se",
+        "ha",
+        "aplazado",
+        "hasta",
+        "mañana"
+      ],
+      "answer": "La reunión de esta tarde se ha aplazado hasta mañana",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La reunión de esta tarde se ha aplazado hasta mañana."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Esta",
+        "semana",
+        "hemos",
+        "tenido",
+        "bastante",
+        "trabajo"
+      ],
+      "answer": "Esta semana hemos tenido bastante trabajo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Esta semana hemos tenido bastante trabajo."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Esta semana ___ tres reuniones con el equipo.",
+      "options": [
+        "hemos tenido",
+        "tuvimos",
+        "teníamos"
+      ],
+      "answer": "hemos tenido"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Ayer ___ el informe y lo envié al cliente.",
+      "options": [
+        "he terminado",
+        "terminé",
+        "terminaba"
+      ],
+      "answer": "terminé"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nEsta mañana he enviado tres correos y he hablado con mi jefe. También he revisado el presupuesto, pero todavía no he terminado el informe. La reunión de esta tarde se ha aplazado.\n¿Qué sigue pendiente?",
+      "options": [
+        "Terminar el informe",
+        "Enviar los correos",
+        "Hablar con el jefe",
+        "Revisar el presupuesto"
+      ],
+      "answer": "Terminar el informe"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Ya",
+        "hemos",
+        "resuelto",
+        "los",
+        "asuntos",
+        "más",
+        "urgentes"
+      ],
+      "answer": "Ya hemos resuelto los asuntos más urgentes",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Ya hemos resuelto los asuntos más urgentes."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una actualización breve de tu día: tres cosas que has hecho y dos que todavía no has hecho.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Imagina que informas a tu equipo al final de la mañana. Explica qué has hecho, qué queda pendiente y qué prioridades tienes. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "exercises:9",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
