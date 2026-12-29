@@ -1,0 +1,275 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 4,
+  "title": "Infancia",
+  "format": "mova-universal-v1",
+  "purpose": "Narrar recuerdos de infancia, describir costumbres pasadas y distinguir el contexto de los acontecimientos.",
+  "goals": [
+    "Describir cómo era la vida durante la infancia.",
+    "Usar el imperfecto para hábitos y descripciones pasadas.",
+    "Narrar una anécdota breve con detalles y reacciones."
+  ],
+  "grammar": "El imperfecto presenta el contexto, las descripciones y los hábitos: jugaba, tenía, iba, era. Contrasta con el indefinido para acciones puntuales que hacen avanzar la historia: Mientras jugaba en el huerto, encontré una caja. Conectores: de pequeño/a, cada verano, solía, un día, de repente.",
+  "vocabulary": [
+    [
+      "infancia",
+      "детство"
+    ],
+    [
+      "huerto",
+      "огород"
+    ],
+    [
+      "veranear",
+      "проводить лето"
+    ],
+    [
+      "recuerdo",
+      "воспоминание"
+    ],
+    [
+      "travesura",
+      "шалость"
+    ],
+    [
+      "criarse",
+      "расти, воспитываться"
+    ],
+    [
+      "vecindario",
+      "соседство, район"
+    ],
+    [
+      "añorar",
+      "скучать по"
+    ],
+    [
+      "escondite",
+      "прятки"
+    ],
+    [
+      "columpio",
+      "качели"
+    ],
+    [
+      "merendar",
+      "полдничать"
+    ],
+    [
+      "tener por costumbre",
+      "иметь привычку"
+    ],
+    [
+      "hacerse amigo de",
+      "подружиться с"
+    ],
+    [
+      "pasar las tardes",
+      "проводить вечера"
+    ],
+    [
+      "estar castigado",
+      "быть наказанным"
+    ]
+  ],
+  "reading": "Cuando era pequeña, pasaba los veranos en un pueblo de Asturias. Mis abuelos tenían un huerto y yo les ayudaba todas las mañanas. Por las tardes jugaba con los niños del vecindario y construíamos escondites detrás de la casa. Un día, mientras buscábamos una pelota, encontramos una caja antigua. No sabíamos qué contenía, así que llamamos a mi abuelo. Dentro había fotografías de cuando él era joven.",
+  "dialogues": [
+    [
+      [
+        "¿Cómo eran tus veranos de pequeña?",
+        "Каким было твоё лето в детстве?"
+      ],
+      [
+        "Solía pasar julio en casa de mis abuelos. Tenían un huerto enorme.",
+        "Я обычно проводила июль у бабушки с дедушкой. У них был огромный огород."
+      ],
+      [
+        "¿Y recuerdas alguna travesura?",
+        "А помнишь какую-нибудь шалость?"
+      ],
+      [
+        "Una vez nos escondimos tan bien que mi abuelo tardó una hora en encontrarnos.",
+        "Однажды мы так хорошо спрятались, что дедушка искал нас целый час."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "¿Qué recuerdo de tu infancia te hace sonreír y por qué?",
+    "instructions": "Conversa sobre recuerdos de infancia. Pide detalles sensoriales, contexto y un acontecimiento concreto. Contrasta imperfecto e indefinido; corrige brevemente en ruso y usa español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Cuando",
+        "era",
+        "pequeña",
+        "pasaba",
+        "los",
+        "veranos",
+        "en",
+        "un",
+        "pueblo",
+        "de",
+        "Asturias"
+      ],
+      "answer": "Cuando era pequeña pasaba los veranos en un pueblo de Asturias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando era pequeña pasaba los veranos en un pueblo de Asturias."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Mis",
+        "abuelos",
+        "tenían",
+        "un",
+        "huerto",
+        "y",
+        "yo",
+        "les",
+        "ayudaba",
+        "todas",
+        "las",
+        "mañanas"
+      ],
+      "answer": "Mis abuelos tenían un huerto y yo les ayudaba todas las mañanas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mis abuelos tenían un huerto y yo les ayudaba todas las mañanas."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Por",
+        "las",
+        "tardes",
+        "jugábamos",
+        "al",
+        "escondite",
+        "con",
+        "los",
+        "niños",
+        "del",
+        "vecindario"
+      ],
+      "answer": "Por las tardes jugábamos al escondite con los niños del vecindario",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Por las tardes jugábamos al escondite con los niños del vecindario."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Un",
+        "día",
+        "encontramos",
+        "una",
+        "caja",
+        "antigua",
+        "detrás",
+        "de",
+        "la",
+        "casa"
+      ],
+      "answer": "Un día encontramos una caja antigua detrás de la casa",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un día encontramos una caja antigua detrás de la casa."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Cuando era pequeño, siempre ___ con mis primos en el patio.",
+      "options": [
+        "jugaba",
+        "jugué",
+        "jugaré"
+      ],
+      "answer": "jugaba",
+      "explanation": "El imperfecto expresa una costumbre repetida en el pasado."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Mientras mi abuelo ___ el huerto, nosotros recogimos manzanas.",
+      "options": [
+        "cuidaba",
+        "cuidó",
+        "ha cuidado"
+      ],
+      "answer": "cuidaba",
+      "explanation": "La acción en imperfecto sirve de contexto para la acción puntual."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nCuando era pequeña, pasaba los veranos en un pueblo de Asturias. Mis abuelos tenían un huerto y yo les ayudaba todas las mañanas. Por las tardes jugaba con los niños del vecindario y construíamos escondites detrás de la casa. Un día, mientras buscábamos una pelota, encontramos una caja antigua.\n¿Qué hacían por las tardes?",
+      "options": [
+        "Construían escondites y jugaban",
+        "Trabajaban en una tienda",
+        "Visitaban un museo",
+        "Veían la televisión"
+      ],
+      "answer": "Construían escondites y jugaban"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Mientras",
+        "buscábamos",
+        "una",
+        "pelota",
+        "encontramos",
+        "una",
+        "caja",
+        "antigua"
+      ],
+      "answer": "Mientras buscábamos una pelota encontramos una caja antigua",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mientras buscábamos una pelota encontramos una caja antigua."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Cuenta un recuerdo de infancia en 6–8 frases. Incluye dos hábitos en imperfecto y un acontecimiento en indefinido.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Cuéntale a NIKA cómo era el lugar donde creciste. Después narra una anécdota que recuerdes con detalle. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "exercises:9",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
