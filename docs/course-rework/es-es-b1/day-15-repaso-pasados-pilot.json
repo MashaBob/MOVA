@@ -182,11 +182,6 @@
         "Cuando llegué, han cerrado."
       ],
       "answer": "Cuando llegué, ya habían cerrado."
-    },
-    {
-      "kind": "write",
-      "prompt": "Resume el diálogo en 3–4 frases sin copiarlo literalmente. Mantén correctamente la secuencia temporal.",
-      "answer": "Respuesta libre: valorar paráfrasis y secuencia temporal."
     }
   ],
   "layout": [
