@@ -58,98 +58,152 @@
   "dialogues": [
     [
       [
-        "¿Qué harías si cancelaran tu vuelo?",
-        null
+        "¿Qué harías si cancelaran tu vuelo cuando ya estás en el aeropuerto?",
+        ""
       ],
       [
-        "Preguntaría qué alternativas ofrecen antes de que cierre el mostrador.",
-        null
+        "Preguntaría qué alternativas ofrecen y solicitaría que me explicaran las condiciones por escrito.",
+        ""
       ],
       [
-        "¿Y si pierdes la conexión?",
-        null
+        "¿Y si tienes una conexión que ya no puedes coger?",
+        ""
       ],
       [
-        "Solicitaría una reubicación y guardaría los justificantes.",
-        null
+        "Intentaría conseguir una nueva ruta y guardaría los justificantes de todos los gastos.",
+        ""
+      ],
+      [
+        "¿Te irías directamente a comprar otro billete?",
+        ""
+      ],
+      [
+        "No antes de hablar con la compañía, porque quizá puedan reubicarme en otro vuelo.",
+        ""
+      ],
+      [
+        "¿Qué información necesitarías para decidir?",
+        ""
+      ],
+      [
+        "La hora de salida, la duración del trayecto y si tendría que pasar otra vez por el control.",
+        ""
+      ],
+      [
+        "¿Y si nadie atiende en el mostrador?",
+        ""
+      ],
+      [
+        "Buscaría el canal oficial de atención y conservaría el número de incidencia.",
+        ""
+      ],
+      [
+        "Entonces conviene mantener la calma y guardar toda la documentación.",
+        ""
+      ],
+      [
+        "Sí. En una situación así, los detalles pueden ser importantes después.",
+        ""
       ]
     ],
     [
       [
-        "Mi vuelo aparece como retrasado.",
-        "Мой рейс отображается как задержанный."
+        "Mi vuelo aparece como retrasado y tengo una conexión esta tarde.",
+        ""
       ],
       [
         "¿Han indicado cuánto tiempo durará la espera?",
-        "Указали, сколько продлится ожидание?"
+        ""
       ],
       [
-        "Todavía no. Tengo una conexión esta tarde.",
-        "Пока нет. У меня пересадка сегодня вечером."
+        "Todavía no. El panel solo dice que informarán más adelante.",
+        ""
       ],
       [
-        "Pregunta en el mostrador si pueden cambiar la reserva.",
-        "Спроси на стойке, могут ли изменить бронирование."
+        "Pregunta en el mostrador si pueden cambiar la reserva si pierdes la conexión.",
+        ""
       ],
       [
-        "¿Y el equipaje?",
-        "А багаж?"
+        "¿Y qué hago con el equipaje?",
+        ""
       ],
       [
-        "Confirma dónde tendrás que recogerlo al llegar.",
-        "Уточни, где его нужно будет получить по прибытии."
+        "Confirma dónde tendrás que recogerlo y si lo trasladarán al nuevo vuelo.",
+        ""
+      ],
+      [
+        "Me preocupa que no llegue a tiempo para el siguiente trayecto.",
+        ""
+      ],
+      [
+        "Guarda el resguardo de la maleta y pide que te expliquen cómo localizarla.",
+        ""
+      ],
+      [
+        "¿Debería avisar al hotel?",
+        ""
+      ],
+      [
+        "Sí, informa del retraso para que sepan que llegarás más tarde.",
+        ""
+      ],
+      [
+        "Voy a comprobar también si hay otra combinación de transporte.",
+        ""
+      ],
+      [
+        "Buena idea, pero confirma las condiciones antes de comprar otro billete.",
+        ""
       ]
     ],
     [
       [
         "La compañía dice que mi maleta no ha llegado.",
-        "Компания говорит, что мой чемодан не прибыл."
+        ""
       ],
       [
-        "¿Has presentado el parte de equipaje?",
-        "Ты оформил(а) заявление о багаже?"
+        "¿Has presentado el parte de equipaje antes de salir del aeropuerto?",
+        ""
       ],
       [
-        "Sí, pero necesito saber cuándo lo entregarán.",
-        "Да, но мне нужно узнать, когда его доставят."
+        "Sí, pero necesito saber cuándo la entregarán.",
+        ""
       ],
       [
-        "Guarda el número de referencia y los recibos.",
-        "Сохрани номер обращения и чеки."
+        "Guarda el número de referencia y comprueba que tengan tu dirección correcta.",
+        ""
       ],
       [
-        "¿Puedo comprar artículos básicos?",
-        "Могу ли я купить необходимые вещи?"
+        "¿Puedo comprar artículos básicos mientras tanto?",
+        ""
       ],
       [
-        "Pregunta qué gastos pueden reembolsarse y conserva las facturas.",
-        "Уточни, какие расходы могут возместить, и сохрани счета."
-      ]
-    ],
-    [
-      [
-        "Hemos perdido el autobús por el retraso del tren.",
-        "Мы опоздали на автобус из-за задержки поезда."
+        "Pregunta qué gastos pueden reembolsarse y conserva todos los recibos.",
+        ""
       ],
       [
-        "Vamos a preguntar si podemos utilizar el siguiente servicio.",
-        "Давай спросим, можем ли мы воспользоваться следующим рейсом."
+        "También he perdido una conexión por el retraso del tren.",
+        ""
       ],
       [
-        "El billete tiene condiciones especiales.",
-        "У билета особые условия."
+        "En ese caso, consulta si el billete permite utilizar el siguiente servicio.",
+        ""
       ],
       [
-        "Entonces revisemos las opciones antes de comprar otro.",
-        "Тогда проверим варианты, прежде чем покупать новый."
+        "¿Y si tengo que comprar otro?",
+        ""
       ],
       [
-        "¿Avisamos al hotel?",
-        "Предупредим отель?"
+        "Revisa primero las condiciones y pide confirmación al personal de la compañía.",
+        ""
       ],
       [
-        "Sí, para que sepan que llegaremos más tarde.",
-        "Да, чтобы они знали, что мы приедем позже."
+        "Voy a organizar los documentos por fecha para no perder nada.",
+        ""
+      ],
+      [
+        "Perfecto. Tener la información ordenada facilitará cualquier reclamación posterior.",
+        ""
       ]
     ]
   ],
