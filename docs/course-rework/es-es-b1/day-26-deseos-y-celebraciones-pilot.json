@@ -92,13 +92,13 @@
       "kind": "order",
       "prompt": "Escucha y reconstruye la frase.",
       "words": [
-        "¿Te",
+        "Te",
         "apetece",
         "venir",
         "a",
         "comer",
         "el",
-        "sábado?"
+        "sábado"
       ],
       "answer": "Te apetece venir a comer el sábado",
       "stimulus": {
@@ -116,11 +116,11 @@
         "trajeras",
         "algo",
         "para",
-        "compartir,",
+        "compartir",
         "si",
         "te",
         "viene",
-        "bien."
+        "bien"
       ],
       "answer": "Me gustaría que trajeras algo para compartir si te viene bien",
       "stimulus": {
