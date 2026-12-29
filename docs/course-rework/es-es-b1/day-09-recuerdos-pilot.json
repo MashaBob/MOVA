@@ -1,0 +1,252 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 9,
+  "title": "Recuerdos",
+  "format": "mova-universal-v1",
+  "purpose": "Reconstruir una secuencia pasada y explicar qué había ocurrido antes de un acontecimiento.",
+  "goals": [
+    "Usar el pluscuamperfecto para ordenar dos hechos pasados.",
+    "Explicar causas de una confusión o un retraso.",
+    "Narrar una experiencia desde distintos puntos de vista."
+  ],
+  "grammar": "Pluscuamperfecto: había/habías/había/habíamos/habíais/habían + participio. Expresa una acción anterior a otra acción pasada: Cuando llegamos, la función ya había empezado. Contraste: Cuando llegué (indefinido), mi amiga ya había guardado (pluscuamperfecto) la entrada. Participios irregulares: dicho, hecho, visto, escrito, puesto, vuelto, abierto, roto.",
+  "vocabulary": [
+    [
+      "función",
+      "спектакль"
+    ],
+    [
+      "entrada",
+      "билет"
+    ],
+    [
+      "guardar",
+      "сохранять"
+    ],
+    [
+      "darse cuenta de",
+      "осознавать"
+    ],
+    [
+      "asiento",
+      "место"
+    ],
+    [
+      "acudir",
+      "приходить"
+    ],
+    [
+      "retrasarse",
+      "опаздывать"
+    ],
+    [
+      "previamente",
+      "предварительно"
+    ],
+    [
+      "anticiparse",
+      "предусмотреть заранее"
+    ],
+    [
+      "comprobar",
+      "проверять"
+    ],
+    [
+      "extraviarse",
+      "теряться"
+    ],
+    [
+      "acordarse de",
+      "вспоминать"
+    ],
+    [
+      "taquilla",
+      "касса"
+    ],
+    [
+      "quedarse sin entrada",
+      "остаться без билета"
+    ],
+    [
+      "haber reservado",
+      "забронировать заранее"
+    ]
+  ],
+  "reading": "Cuando llegué al teatro, la función ya había empezado. Mi amiga había guardado mi entrada, pero yo no recordaba en qué fila estaba nuestro asiento. Mientras buscaba el mensaje de confirmación, me di cuenta de que había entrado por la puerta equivocada. Por suerte, un acomodador me indicó cómo llegar a la sala antes del descanso.",
+  "dialogues": [
+    [
+      [
+        "¿Había empezado la función cuando llegaste?",
+        "Спектакль уже начался, когда ты пришёл?"
+      ],
+      [
+        "Sí, había empezado hacía unos minutos.",
+        "Да, он начался несколькими минутами раньше."
+      ],
+      [
+        "¿Y dónde estaba tu entrada?",
+        "А где был твой билет?"
+      ],
+      [
+        "Mi amiga la había guardado, pero yo había olvidado la fila.",
+        "Подруга сохранила его, но я забыл(а) ряд."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "Cuéntame una ocasión en la que llegaste tarde y algo ya había ocurrido.",
+    "instructions": "Practica secuenciación en el pasado. Pregunta qué había pasado antes, qué ocurrió después y qué consecuencias tuvo. Contrasta pluscuamperfecto e indefinido; correcciones concisas en ruso y español peninsular."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Cuando",
+        "llegué",
+        "al",
+        "teatro",
+        "la",
+        "función",
+        "ya",
+        "había",
+        "empezado"
+      ],
+      "answer": "Cuando llegué al teatro la función ya había empezado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando llegué al teatro la función ya había empezado."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Mi",
+        "amiga",
+        "había",
+        "guardado",
+        "mi",
+        "entrada",
+        "pero",
+        "yo",
+        "no",
+        "recordaba",
+        "la",
+        "fila"
+      ],
+      "answer": "Mi amiga había guardado mi entrada pero yo no recordaba la fila",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mi amiga había guardado mi entrada, pero yo no recordaba la fila."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Me",
+        "di",
+        "cuenta",
+        "de",
+        "que",
+        "había",
+        "entrado",
+        "por",
+        "la",
+        "puerta",
+        "equivocada"
+      ],
+      "answer": "Me di cuenta de que había entrado por la puerta equivocada",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me di cuenta de que había entrado por la puerta equivocada."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Cuando llegamos a la estación, el tren ya ___.",
+      "options": [
+        "había salido",
+        "salió",
+        "ha salido"
+      ],
+      "answer": "había salido"
+    },
+    {
+      "kind": "choice",
+      "prompt": "No encontré las llaves porque las ___ en otra chaqueta.",
+      "options": [
+        "había dejado",
+        "dejé",
+        "he dejado"
+      ],
+      "answer": "había dejado"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde.\nCuando llegué al teatro, la función ya había empezado. Mi amiga había guardado mi entrada, pero yo no recordaba en qué fila estaba nuestro asiento. Mientras buscaba el mensaje de confirmación, me di cuenta de que había entrado por la puerta equivocada.\n¿Qué había hecho la amiga?",
+      "options": [
+        "Había guardado la entrada",
+        "Había comprado otra entrada",
+        "Había salido del teatro",
+        "Había cambiado de asiento"
+      ],
+      "answer": "Había guardado la entrada"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "Por",
+        "suerte",
+        "un",
+        "acomodador",
+        "me",
+        "indicó",
+        "cómo",
+        "llegar",
+        "a",
+        "la",
+        "sala"
+      ],
+      "answer": "Por suerte un acomodador me indicó cómo llegar a la sala",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Por suerte un acomodador me indicó cómo llegar a la sala."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Cuenta una situación en la que algo ya había pasado cuando llegaste. Usa al menos tres formas del pluscuamperfecto.",
+      "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Relata una confusión o un retraso. NIKA te preguntará qué había ocurrido antes y cómo lo descubriste. Puedes hablar o escribir.",
+      "answer": "Respuesta personal. Valorar fluidez, precisión, conectores y capacidad de ampliar ideas."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not a complete 60-lesson package.",
+    "Do not overwrite published lessons: student progress is keyed by day and exercise index.",
+    "Run in an isolated test course after renderer and validator checks."
+  ]
+}
