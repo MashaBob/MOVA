@@ -1,0 +1,208 @@
+{
+  "draftStatus": "PILOT_ONLY_NOT_FOR_PRODUCTION_IMPORT",
+  "course": "Español de España B1",
+  "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
+  "day": 28,
+  "title": "Dudas y fiabilidad",
+  "format": "mova-universal-v1",
+  "purpose": "Expresar certeza, duda y desacuerdo y evaluar la fiabilidad de una información.",
+  "goals": [
+    "Expresar certeza, duda y desacuerdo y evaluar la fiabilidad de una información.",
+    "Comprender y producir mensajes adecuados a situaciones reales.",
+    "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
+  ],
+  "grammar": "Creo que / estoy seguro de que + indicativo afirman una idea; no creo que / dudo que + subjuntivo expresan duda o rechazo. No es lo mismo no creo que venga (dudo de que venga) que creo que no viene (afirmo su ausencia). Quizá(s) y tal vez admiten indicativo o subjuntivo según el grado de certeza. Añade fórmulas para verificar: Según la fuente..., ¿Está confirmado?",
+  "vocabulary": [
+    [
+      "fiable",
+      "надёжный"
+    ],
+    [
+      "fuente",
+      "источник"
+    ],
+    [
+      "contrastar",
+      "сопоставлять"
+    ],
+    [
+      "desmentir",
+      "опровергать"
+    ],
+    [
+      "rumor",
+      "слух"
+    ],
+    [
+      "dato",
+      "данные"
+    ],
+    [
+      "prueba",
+      "доказательство"
+    ],
+    [
+      "estar convencido",
+      "быть убеждённым"
+    ],
+    [
+      "poner en duda",
+      "ставить под сомнение"
+    ],
+    [
+      "difundir",
+      "распространять"
+    ],
+    [
+      "verificar",
+      "проверять"
+    ],
+    [
+      "carecer de",
+      "не иметь"
+    ]
+  ],
+  "reading": "En un grupo de vecinos circula un mensaje que asegura que el agua del barrio dejará de llegar durante tres días. Algunas personas lo reenvían inmediatamente, pero otras dudan de que la información sea cierta. Una vecina consulta la web del ayuntamiento y comprueba que solo habrá un corte breve en una calle concreta. El mensaje original mezclaba un aviso antiguo con datos actuales. El grupo decide no difundir nada sin contrastar la fuente.",
+  "dialogues": [
+    [
+      [
+        "He leído que van a cortar el agua tres días.",
+        "Я прочитал, что отключат воду на три дня."
+      ],
+      [
+        "No creo que sea correcto"
+      ],
+      [
+        " el aviso no es oficial.",
+        "Не думаю, что это верно: сообщение неофициальное."
+      ],
+      [
+        "Según la web del ayuntamiento, solo afectará a una calle.",
+        "Согласно сайту мэрии, это затронет только одну улицу."
+      ],
+      [
+        "Entonces conviene que compartamos el enlace oficial.",
+        "Тогда стоит поделиться официальной ссылкой."
+      ]
+    ]
+  ],
+  "nika": {
+    "firstPrompt": "NIKA te muestra titulares y mensajes dudosos ficticios. Decide qué información falta, qué fuente consultarías y cómo expresarías dudas sin afirmar algo que no sabes.",
+    "instructions": "Conversa en español peninsular, usa vosotros cuando corresponda y formula preguntas de seguimiento. Pide ejemplos y reformulaciones. Corrige brevemente sin interrumpir la comunicación; ofrece apoyo en ruso cuando sea útil."
+  },
+  "exercises": [
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "He",
+        "leído",
+        "que",
+        "van",
+        "a",
+        "cortar",
+        "el",
+        "agua",
+        "tres",
+        "días."
+      ],
+      "answer": "He leído que van a cortar el agua tres días",
+      "stimulus": {
+        "kind": "tts",
+        "value": "He leído que van a cortar el agua tres días."
+      }
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase.",
+      "words": [
+        "",
+        "el",
+        "aviso",
+        "no",
+        "es",
+        "oficial."
+      ],
+      "answer": " el aviso no es oficial",
+      "stimulus": {
+        "kind": "tts",
+        "value": " el aviso no es oficial."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Selecciona la opción gramatical adecuada según el contexto.",
+      "options": [
+        "que + subjuntivo",
+        "que + indicativo",
+        "infinitivo siempre"
+      ],
+      "answer": "que + subjuntivo"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee el texto y responde: ¿Qué decisión o problema central aparece?",
+      "options": [
+        "El grupo busca una solución adecuada",
+        "Nadie quiere hablar del tema",
+        "La situación no tiene consecuencias"
+      ],
+      "answer": "El grupo busca una solución adecuada"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la reformulación más natural en una conversación de España.",
+      "options": [
+        "¿Podrías aclarármelo, por favor?",
+        "Acláramelo inmediatamente.",
+        "Tú aclaras eso."
+      ],
+      "answer": "¿Podrías aclarármelo, por favor?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 90–120 palabras relacionado con la situación. Incluye detalles, una explicación y una conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, precisión, conectores y estructuras del tema."
+    },
+    {
+      "kind": "speech",
+      "prompt": "NIKA te muestra titulares y mensajes dudosos ficticios. Decide qué información falta, qué fuente consultarías y cómo expresarías dudas sin afirmar algo que no sabes. Puedes responder hablando o por escrito.",
+      "answer": "Respuesta personal. Valorar interacción, fluidez, precisión y capacidad de ampliar ideas."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué estrategia mejora la comunicación cuando no estás seguro de haber entendido?",
+      "options": [
+        "Pedir una aclaración y reformular",
+        "Cambiar de tema sin avisar",
+        "Fingir que lo has entendido"
+      ],
+      "answer": "Pedir una aclaración y reformular"
+    },
+    {
+      "kind": "write",
+      "prompt": "Resume el texto de lectura en 3–4 frases y añade una opinión personal justificada.",
+      "answer": "Respuesta libre: valorar paráfrasis y justificación."
+    }
+  ],
+  "layout": [
+    "grammar:0",
+    "vocabulary:0",
+    "exercises:0",
+    "exercises:1",
+    "dialogues:0",
+    "exercises:2",
+    "exercises:3",
+    "exercises:4",
+    "exercises:5",
+    "exercises:6",
+    "exercises:7",
+    "exercises:8",
+    "nika:0"
+  ],
+  "implementationNotes": [
+    "Pilot content only; not approved for production import.",
+    "Preserve production lesson data and student progress.",
+    "Validate in isolated preview; browser QA required before release."
+  ]
+}
