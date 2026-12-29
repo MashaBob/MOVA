@@ -216,24 +216,6 @@
       "answer": "Terminar el informe"
     },
     {
-      "kind": "order",
-      "prompt": "Escucha y reconstruye la frase.",
-      "words": [
-        "Ya",
-        "hemos",
-        "resuelto",
-        "los",
-        "asuntos",
-        "más",
-        "urgentes"
-      ],
-      "answer": "Ya hemos resuelto los asuntos más urgentes",
-      "stimulus": {
-        "kind": "tts",
-        "value": "Ya hemos resuelto los asuntos más urgentes."
-      }
-    },
-    {
       "kind": "write",
       "prompt": "Escribe una actualización breve de tu día: tres cosas que has hecho y dos que todavía no has hecho.",
       "answer": "Respuesta libre: valorar precisión, coherencia y uso de las estructuras del tema."
@@ -257,7 +239,6 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "exercises:9",
     "nika:0"
   ],
   "implementationNotes": [
