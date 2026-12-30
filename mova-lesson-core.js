@@ -167,8 +167,6 @@ function renderListeningQuestion({
   configureInput(input){
    input.type='text';
    // Keep the native tablet keyboard available when the learner taps the answer field.
-   // Keep physical keyboard input inside the answer field; global lesson shortcuts must not intercept letters.
-   for(const type of ['keydown','keypress','keyup'])input.addEventListener(type,event=>event.stopPropagation());
    if(!readOnly)input.addEventListener('input',()=>{
     feedback.textContent='';
     onDraft?.({answer:input.value,correct:false});
@@ -186,9 +184,6 @@ function renderListeningQuestion({
    onResult?.({answer,correct});
   }
  });
- // Do not summon the mobile software keyboard just because a dictation block was opened.
- // The learner can still tap the field to focus it and type normally.
- if(!choice&&controls?.blur)controls.blur();
  parent.append(feedback);
  return feedback;
 }
