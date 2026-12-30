@@ -166,9 +166,7 @@ function renderListeningQuestion({
   parent,kind:choice?'choice':'write',options,sortChoices:false,labels,previous,readOnly,advanceOnEnter:false,
   configureInput(input){
    input.type='text';
-   // Tablets (including iPad) should accept the attached keyboard without opening a second software keyboard.
-   const isTablet=/iPad/.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1)||(/Android/.test(navigator.userAgent)&&! /Mobile/.test(navigator.userAgent));
-   if(isTablet)input.setAttribute('inputmode','none');
+   // Keep the native tablet keyboard available when the learner taps the answer field.
    // Keep physical keyboard input inside the answer field; global lesson shortcuts must not intercept letters.
    for(const type of ['keydown','keypress','keyup'])input.addEventListener(type,event=>event.stopPropagation());
    if(!readOnly)input.addEventListener('input',()=>{
