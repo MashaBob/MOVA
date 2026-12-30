@@ -166,6 +166,8 @@ function renderListeningQuestion({
   parent,kind:choice?'choice':'write',options,sortChoices:false,labels,previous,readOnly,advanceOnEnter:false,
   configureInput(input){
    input.type='text';
+   // Keep physical keyboard input inside the answer field; global lesson shortcuts must not intercept letters.
+   for(const type of ['keydown','keypress','keyup'])input.addEventListener(type,event=>event.stopPropagation());
    if(!readOnly)input.addEventListener('input',()=>{
     feedback.textContent='';
     onDraft?.({answer:input.value,correct:false});
