@@ -16,8 +16,8 @@ function setup(){
 test('course keyboard is hidden initially, types Russian and Spanish, deletes and closes',()=>{
  const {events,toggle,panel,field,key}=setup();
  assert.equal(panel.hidden,true);assert.equal(toggle.hidden,true);
- events.focusin({target:field});assert.equal(toggle.hidden,false);assert.equal(panel.hidden,false);
- toggle.onclick();assert.equal(panel.hidden,true);toggle.onclick();assert.equal(panel.hidden,false);
+ events.focusin({target:field});assert.equal(toggle.hidden,false);assert.equal(panel.hidden,true);
+ toggle.onclick();assert.equal(panel.hidden,false);
  key('ё');key('⇧');key('Я');key('␣');key('ES');key('Ñ');key('Á');key('⌫');
  assert.equal(field.value,'ёЯ Ñ');assert.equal(field.lastEvent,'input');
  key('×');assert.equal(panel.hidden,true);
@@ -25,6 +25,6 @@ test('course keyboard is hidden initially, types Russian and Spanish, deletes an
 test('universal Spanish course selects Spanish layout and readonly fields are excluded',()=>{
  const {events,toggle,panel,field,root,key}=setup();
  root.id='mova-universal-panel';root.dataset.keyboardLanguage='es';
- events.focusin({target:field});key('ñ');assert.equal(field.value,'ñ');
+ events.focusin({target:field});assert.equal(panel.hidden,true);toggle.onclick();assert.equal(panel.hidden,false);key('ñ');assert.equal(field.value,'ñ');
  field.readOnly=true;events.focusin({target:field});assert.equal(toggle.hidden,true);assert.equal(panel.hidden,true);
 });
