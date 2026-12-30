@@ -9,7 +9,7 @@ function setup(){
  const document={body,head:node(),createElement:node,addEventListener(k,f){events[k]=f}};
  vm.runInNewContext(source,{document,window:{addEventListener(){}},requestAnimationFrame(){},Event:class{constructor(type){this.type=type}},MutationObserver:class{observe(){}}});
  const [toggle,panel]=body.children;
- const field={value:'',selectionStart:0,selectionEnd:0,isConnected:true,matches:()=>true,closest:s=>s.startsWith('#')?root:null,setRangeText(v,a,b){this.value=this.value.slice(0,a)+v+this.value.slice(b);this.selectionStart=this.selectionEnd=a+v.length},dispatchEvent(e){this.lastEvent=e.type}};
+ const field={value:'',selectionStart:0,selectionEnd:0,isConnected:true,attrs:{},setAttribute(k,v){this.attrs[k]=v},matches:()=>true,closest:s=>s.startsWith('#')?root:null,setRangeText(v,a,b){this.value=this.value.slice(0,a)+v+this.value.slice(b);this.selectionStart=this.selectionEnd=a+v.length},dispatchEvent(e){this.lastEvent=e.type}};
  const key=k=>panel.children.flatMap(r=>r.children).find(b=>b.textContent===k).onclick();
  return {events,toggle,panel,field,root,key};
 }
