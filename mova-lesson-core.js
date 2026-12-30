@@ -136,6 +136,11 @@ function renderPracticeInput({
  input.setAttribute('autocorrect','off');
  input.setAttribute('autocapitalize','off');
  input.setAttribute('spellcheck','false');
+ input.setAttribute('inputmode','text');
+ input.setAttribute('enterkeyhint','done');
+ input.style.webkitUserSelect='text';
+ input.style.userSelect='text';
+ input.style.touchAction='manipulation';
  input.value=previous?.answer||'';
  input.readOnly=readOnly;
  input.style.cssText='width:100%;min-height:44px;padding:10px;box-sizing:border-box;font:inherit';
