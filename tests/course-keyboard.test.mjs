@@ -18,7 +18,7 @@ test('course keyboard opens on focus, types Russian and Spanish, deletes and clo
  assert.equal(panel.hidden,true);assert.equal(toggle.hidden,true);
  events.focusin({target:field});assert.equal(toggle.hidden,false);assert.equal(panel.hidden,false);
  toggle.onclick();assert.equal(panel.hidden,true);toggle.onclick();assert.equal(panel.hidden,false);
- key('ё');key('⇧');key('Я');key('␣');key('ES');key('Ñ');key('Á');key('⌫');
+ key('ё');key('⇧');key('Я');key('Пробел');key('ES');key('Ñ');key('Á');key('⌫');
  assert.equal(field.value,'ёЯ Ñ');assert.equal(field.lastEvent,'input');
  key('×');assert.equal(panel.hidden,true);
 });
