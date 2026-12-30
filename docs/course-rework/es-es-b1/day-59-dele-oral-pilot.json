@@ -54,24 +54,156 @@
       "вступать в разговор"
     ]
   ],
-  "reading": "En una prueba oral puedes comparar dos opciones, describir una imagen o expresar tu opinión sobre un tema cotidiano. No es necesario hablar deprisa: organiza las ideas, justifica cada elección y responde a las preguntas del interlocutor. Si no encuentras una palabra, reformula la frase con expresiones que ya conoces.",
+  "reading": "En una prueba oral puedes comparar dos opciones, describir una imagen o expresar tu opinión sobre un tema cotidiano. No es necesario hablar deprisa: organiza las ideas, justifica cada elección y responde a las preguntas del interlocutor. Si no encuentras una palabra, reformula la frase con expresiones que ya conoces.\n\nEn una tarea de descripción, empieza por presentar la situación general y después comenta los detalles más relevantes. Puedes indicar dónde están las personas, qué hacen y qué elementos aparecen en primer plano o al fondo. Si tienes que comparar dos imágenes, explica tanto las semejanzas como las diferencias y evita limitarte a enumerar objetos. En una conversación sobre un tema cotidiano, expresa tu opinión y justifícala con un ejemplo. También es importante reaccionar a lo que dice el interlocutor: puedes mostrar acuerdo, discrepar con educación o pedir que aclare una idea. La interacción no consiste en pronunciar un discurso memorizado, sino en construir una conversación. Si necesitas unos segundos para pensar, una pausa breve es mejor que hablar sin organizar las ideas. Cuando no recuerdes una palabra, utiliza una expresión más sencilla o describe el concepto de otra manera. Esa capacidad de reformular demuestra que puedes mantener la comunicación aunque te falte vocabulario específico. Para mejorar la fluidez, practica intervenciones de una duración razonable y conecta las ideas con expresiones como «por un lado», «además», «sin embargo» y «en mi opinión». No intentes utilizar estructuras complejas en cada frase si no estás seguro de cómo funcionan. La precisión, la espontaneidad y la capacidad de responder al otro son tan importantes como la variedad gramatical. El objetivo es comunicar un mensaje claro y desenvolverse con naturalidad.",
   "dialogues": [
     [
       [
-        "¿Prefieres viajar en tren o en coche?",
-        null
+        "En la prueba oral, ¿cómo empezarías a describir esta fotografía?",
+        "Как бы ты начал описывать эту фотографию на устном экзамене?"
       ],
       [
-        "Prefiero viajar en tren porque puedo leer durante el trayecto y no tengo que conducir.",
-        null
+        "Presentaría la situación general y después describiría a las personas y sus actividades.",
+        "Я бы представил общую ситуацию, а затем описал людей и то, чем они занимаются."
       ],
       [
-        "¿Qué inconveniente tiene?",
-        null
+        "¿Es necesario mencionar todos los objetos?",
+        "Нужно упоминать все предметы?"
       ],
       [
-        "A veces hay retrasos; aun así, me parece una opción cómoda.",
-        null
+        "No. Es mejor seleccionar los detalles relevantes y organizar la descripción.",
+        "Нет. Лучше выбрать важные детали и организовать описание."
+      ],
+      [
+        "¿Y si no conozco el nombre de un objeto?",
+        "А если я не знаю, как называется какой-то предмет?"
+      ],
+      [
+        "Puedes explicar para qué sirve o describir su forma y posición.",
+        "Можешь объяснить, для чего он нужен, или описать его форму и расположение."
+      ],
+      [
+        "¿Cómo compararías esta imagen con la segunda?",
+        "Как бы ты сравнил это изображение со вторым?"
+      ],
+      [
+        "Señalaría una semejanza y después explicaría las diferencias más importantes.",
+        "Я бы указал одно сходство, а затем объяснил наиболее важные различия."
+      ],
+      [
+        "¿Debo dar mi opinión al final?",
+        "В конце нужно высказать своё мнение?"
+      ],
+      [
+        "Si la tarea lo permite, sí, y justificaría mi elección.",
+        "Если этого требует задание — да, и я бы обосновал свой выбор."
+      ],
+      [
+        "Entonces no se trata de memorizar una descripción.",
+        "Значит, дело не в том, чтобы выучить описание наизусть."
+      ],
+      [
+        "Exactamente. Se trata de adaptar tu respuesta a lo que te preguntan.",
+        "Именно. Нужно адаптировать ответ к тому, о чём тебя спрашивают."
+      ]
+    ],
+    [
+      [
+        "¿Qué haces cuando el interlocutor no está de acuerdo contigo?",
+        "Что ты делаешь, когда собеседник с тобой не согласен?"
+      ],
+      [
+        "Escucho su argumento y explico mi opinión sin interrumpirle.",
+        "Я выслушиваю его аргументы и объясняю своё мнение, не перебивая."
+      ],
+      [
+        "¿Utilizas expresiones para mostrar desacuerdo?",
+        "Ты используешь выражения, чтобы показать несогласие?"
+      ],
+      [
+        "Sí: «Entiendo tu punto de vista, pero…» o «No estoy del todo de acuerdo porque…».",
+        "Да: «Я понимаю твою точку зрения, но…» или «Я не совсем согласен, потому что…»."
+      ],
+      [
+        "¿Y si necesitas tiempo para pensar?",
+        "А если тебе нужно время подумать?"
+      ],
+      [
+        "Puedes hacer una pausa breve o utilizar una frase para organizar la respuesta.",
+        "Можно ненадолго сделать паузу или использовать фразу, которая поможет организовать ответ."
+      ],
+      [
+        "A veces me quedo en blanco porque busco una palabra precisa.",
+        "Иногда я теряюсь, потому что пытаюсь найти точное слово."
+      ],
+      [
+        "Reformula la idea con palabras que ya conoces. No detengas la conversación.",
+        "Переформулируй мысль словами, которые уже знаешь. Не останавливай разговор."
+      ],
+      [
+        "¿Eso no reduce la calidad de la respuesta?",
+        "Разве это не снижает качество ответа?"
+      ],
+      [
+        "Al contrario, demuestra que sabes mantener la interacción y resolver dificultades.",
+        "Наоборот, это показывает, что ты умеешь поддерживать общение и справляться с трудностями."
+      ],
+      [
+        "Practicaré dando ejemplos para justificar mis opiniones.",
+        "Я буду практиковаться, приводя примеры в обоснование своего мнения."
+      ],
+      [
+        "Buena idea. Los ejemplos hacen que tus argumentos sean más claros.",
+        "Хорошая идея. Примеры делают аргументы более понятными."
+      ]
+    ],
+    [
+      [
+        "¿Cómo organizamos una respuesta de dos minutos sin repetir ideas?",
+        "Как организовать двухминутный ответ, чтобы не повторять одни и те же мысли?"
+      ],
+      [
+        "Empieza con una introducción breve, desarrolla dos argumentos y termina con una conclusión.",
+        "Начни с краткого вступления, приведи два аргумента и закончи выводом."
+      ],
+      [
+        "¿Debería preparar conectores?",
+        "Стоит подготовить связующие выражения?"
+      ],
+      [
+        "Puedes recordar «por un lado», «además», «sin embargo» y «en conclusión».",
+        "Можно запомнить «с одной стороны», «кроме того», «однако» и «в заключение»."
+      ],
+      [
+        "¿Y si el examinador hace una pregunta inesperada?",
+        "А если экзаменатор задаст неожиданный вопрос?"
+      ],
+      [
+        "Escucha bien, responde directamente y añade una explicación o un ejemplo.",
+        "Внимательно выслушай, ответь прямо и добавь объяснение или пример."
+      ],
+      [
+        "¿Tengo que hablar sin pausas?",
+        "Нужно говорить без пауз?"
+      ],
+      [
+        "No. Las pausas naturales ayudan a organizar el discurso.",
+        "Нет. Естественные паузы помогают организовать речь."
+      ],
+      [
+        "¿Cómo muestro espontaneidad?",
+        "Как показать, что я говорю спонтанно?"
+      ],
+      [
+        "Reacciona a las preguntas, matiza tus ideas y evita recitar un texto memorizado.",
+        "Реагируй на вопросы, уточняй свои мысли и не зачитывай заученный текст."
+      ],
+      [
+        "Voy a grabarme para comprobar mi fluidez y pronunciación.",
+        "Я буду записывать себя, чтобы проверить беглость речи и произношение."
+      ],
+      [
+        "Después escucha la grabación y elige dos aspectos concretos para mejorar.",
+        "Потом прослушай запись и выбери два конкретных аспекта для улучшения."
       ]
     ]
   ],
@@ -136,23 +268,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el debate. ¿Qué decisión tomó el grupo?",
       "options": [
-        "En una prueba oral puedes comparar dos opciones, describir una imagen o expresar tu opinión sobre un tema cotidiano.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Presentar una propuesta piloto y evaluar la asistencia antes de decidir",
+        "Ampliar el horario sin calcular los recursos",
+        "Cancelar todas las actividades"
       ],
-      "answer": "En una prueba oral puedes comparar dos opciones, describir una imagen o expresar tu opinión sobre un tema cotidiano."
+      "answer": "Presentar una propuesta piloto y evaluar la asistencia antes de decidir",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una reunión de un centro juvenil, varias personas debaten si deberían ampliar las actividades culturales durante los fines de semana. La coordinadora presenta la propuesta y explica que muchos jóvenes han pedido talleres de música, fotografía y teatro fuera del horario escolar. Una participante está a favor porque considera que las actividades ofrecen oportunidades para conocer gente y desarrollar habilidades. Otro compañero señala que el centro ya tiene dificultades para cubrir los gastos y que ampliar el horario podría exigir contratar personal. Una tercera persona propone empezar con un programa piloto de dos meses y evaluar la asistencia antes de tomar una decisión definitiva. Durante el debate, la coordinadora pide que cada participante explique sus razones y responda a las objeciones de los demás. No se trata de repetir una opinión, sino de organizar una intervención con una idea principal, argumentos y un ejemplo. Una estudiante comenta que las actividades podrían realizarse en colaboración con asociaciones locales, siempre que se definieran las responsabilidades. Otro participante está de acuerdo en parte, aunque advierte que sería necesario garantizar la seguridad y el acceso al edificio. Al final, el grupo acuerda preparar una propuesta que incluya calendario, presupuesto aproximado y criterios para valorar los resultados. La situación permite observar cómo se construye una intervención oral clara: se presenta el tema, se expresa una postura, se justifican las razones y se responde a otras opiniones. También es importante utilizar conectores para ordenar las ideas y reformular cuando una explicación no queda clara. Una buena intervención no consiste en hablar sin pausas, sino en transmitir el mensaje con coherencia y mantener la interacción."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «fluidez»?",
+      "prompt": "Escucha el ejemplo de la prueba oral. ¿Cómo organizó el candidato su intervención?",
       "options": [
-        "беглость",
-        "взаимодействие",
-        "описывать"
+        "Organizar la respuesta con ventajas, inconvenientes y una conclusión",
+        "Memorizar una respuesta sin escuchar preguntas",
+        "Enumerar ideas sin explicar ninguna"
       ],
-      "answer": "беглость"
+      "answer": "Organizar la respuesta con ventajas, inconvenientes y una conclusión",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una prueba oral de nivel B1, el candidato recibe una tarea en la que debe hablar sobre las ventajas y los inconvenientes de vivir en una ciudad grande. Antes de empezar, dispone de un breve tiempo para organizar sus ideas. Decide comparar las oportunidades de empleo y transporte con los problemas del ruido, el precio de la vivienda y la falta de espacios tranquilos. Para no convertir su respuesta en una lista, elige una estructura sencilla: presenta el tema, desarrolla dos ventajas, explica dos dificultades y termina con una conclusión personal. Durante la intervención utiliza ejemplos de su experiencia, pero evita afirmar que todas las ciudades funcionan de la misma manera. El examinador le pregunta si considera que los pueblos ofrecen una mejor calidad de vida. El candidato responde que depende de las necesidades de cada persona y explica que vivir en una localidad pequeña puede facilitar el contacto con la naturaleza, aunque a veces hay menos servicios. Después le piden que imagine qué cambiaría si pudiera mejorar su barrio. El candidato propone ampliar las zonas peatonales y mejorar la frecuencia del transporte público, siempre que se consulte a los residentes. En la conversación demuestra que puede mantener el tema, justificar sus opiniones y reaccionar a preguntas nuevas. Si no recuerda una palabra, utiliza una expresión equivalente y continúa. La evaluación no exige que la respuesta sea perfecta ni que el candidato tenga una opinión extraordinaria. Se valora que el discurso sea comprensible, esté organizado y permita interactuar. Por eso, practicar la reformulación, los conectores y los ejemplos concretos ayuda a ganar seguridad sin memorizar un texto entero."
+      }
     },
     {
       "kind": "write",
@@ -178,6 +318,61 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Describe una fotografía imaginaria de una plaza concurrida. Organiza la intervención, compara posibilidades y formula una hipótesis. También puedes escribirla.",
+      "answer": "Respuesta personal: valorar organización, descripción e hipótesis."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresión introduce una opinión matizada?",
+      "options": [
+        "Desde mi punto de vista, aunque hay excepciones...",
+        "Es así y no hay nada más que decir",
+        "No pienso explicar mis razones"
+      ],
+      "answer": "Desde mi punto de vista, aunque hay excepciones..."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye una frase para expresar acuerdo parcial.",
+      "words": [
+        "Estoy",
+        "de",
+        "acuerdo",
+        "en",
+        "parte",
+        "pero",
+        "añadiría",
+        "un",
+        "matiz"
+      ],
+      "answer": "Estoy de acuerdo en parte pero añadiría un matiz",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Estoy de acuerdo en parte, pero añadiría un matiz."
+      }
+    },
+    {
+      "kind": "speech",
+      "prompt": "Compara vivir en una ciudad grande y en una localidad pequeña. Justifica tu preferencia con ejemplos y una concesión.",
+      "answer": "Respuesta personal: valorar comparación y argumentación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Si no entiendes una pregunta del examinador, ¿qué estrategia es adecuada?",
+      "options": [
+        "Pedir que la reformule o aclare",
+        "Responder algo sin relación",
+        "Quedarte en silencio hasta terminar"
+      ],
+      "answer": "Pedir que la reformule o aclare"
+    },
+    {
+      "kind": "write",
+      "prompt": "Prepara una intervención de 150 palabras sobre una decisión importante. Incluye contexto, alternativas, razones y conclusión.",
+      "answer": "Respuesta libre: valorar coherencia, conectores y desarrollo."
     }
   ],
   "layout": [
@@ -193,7 +388,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",

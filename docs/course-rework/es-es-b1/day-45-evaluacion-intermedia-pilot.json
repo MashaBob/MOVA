@@ -54,24 +54,156 @@
       "проверка"
     ]
   ],
-  "reading": "El comité estudió varias propuestas para mejorar el transporte del barrio. Una vecina explicó que los autobuses pasaban con poca frecuencia y pidió que se ampliaran los horarios. Aunque el presupuesto era limitado, el comité acordó probar una nueva ruta durante tres meses. Si los resultados eran positivos, solicitarían financiación para mantenerla.",
+  "reading": "El comité estudió varias propuestas para mejorar el transporte del barrio. Una vecina explicó que los autobuses pasaban con poca frecuencia y pidió que se ampliaran los horarios. Aunque el presupuesto era limitado, el comité acordó probar una nueva ruta durante tres meses. Si los resultados eran positivos, solicitarían financiación para mantenerla.\n\nPara evaluar la propuesta, el comité reunió datos sobre el número de pasajeros, los tiempos de espera y las conexiones con otros barrios. Una persona argumentó que ampliar el horario nocturno beneficiaría a quienes trabajan por turnos. Otra señaló que, sin más vehículos, la nueva ruta podría provocar retrasos en las líneas existentes. El grupo tuvo que contrastar ambas ideas y justificar qué opción respondía mejor a las necesidades detectadas. Durante la reunión, algunos participantes dedujeron que la demanda sería mayor los fines de semana, aunque reconocieron que todavía faltaban datos para confirmarlo. La secretaria preparó una síntesis de los argumentos y anotó los puntos que necesitaban revisión. Antes de votar, comprobaron que todas las propuestas incluían una estimación de costes y un criterio para medir los resultados. Finalmente, acordaron realizar una prueba limitada y revisar la frecuencia de los autobuses al cabo de un mes. La evaluación intermedia no pretende dar una respuesta definitiva, sino comprobar si el plan avanza en la dirección adecuada. Para analizar una situación con precisión, es necesario separar los hechos de las opiniones, explicar las razones y reconocer qué información falta. Una conclusión sólida no es la que suena más convincente, sino la que se apoya en datos suficientes y puede revisarse cuando aparecen nuevas pruebas.",
   "dialogues": [
     [
       [
-        "¿Qué problema señaló la vecina?",
-        null
+        "¿Qué propuestas se presentaron para mejorar el transporte del barrio?",
+        "Какие предложения выдвинули для улучшения транспорта в районе?"
       ],
       [
-        "Explicó que los autobuses pasaban con poca frecuencia.",
-        null
+        "Una vecina pidió ampliar los horarios porque los autobuses pasan con poca frecuencia.",
+        "Одна из жительниц попросила продлить расписание, потому что автобусы ходят редко."
       ],
       [
-        "¿Qué decidió el comité?",
-        null
+        "¿Se aprobó la propuesta inmediatamente?",
+        "Предложение сразу одобрили?"
       ],
       [
-        "Acordó probar una ruta nueva y evaluarla antes de pedir más financiación.",
-        null
+        "No. El comité quería revisar los datos y comprobar si había presupuesto suficiente.",
+        "Нет. Комитет хотел изучить данные и проверить, достаточно ли средств."
+      ],
+      [
+        "¿Qué información reunieron?",
+        "Какую информацию они собрали?"
+      ],
+      [
+        "El número de pasajeros, los tiempos de espera y las conexiones con otros barrios.",
+        "Количество пассажиров, время ожидания и транспортные связи с другими районами."
+      ],
+      [
+        "¿Y qué decidieron finalmente?",
+        "И что в итоге решили?"
+      ],
+      [
+        "Probar una nueva ruta durante tres meses y evaluar los resultados.",
+        "Запустить новый маршрут на три месяца и оценить результаты."
+      ],
+      [
+        "¿Qué ocurrirá si aumenta el número de usuarios?",
+        "Что произойдёт, если число пассажиров увеличится?"
+      ],
+      [
+        "Solicitarán financiación para mantener el servicio.",
+        "Они запросят финансирование, чтобы сохранить маршрут."
+      ],
+      [
+        "Entonces la decisión se basa en una prueba y no solo en opiniones.",
+        "Значит, решение основано на пробном запуске, а не только на мнениях."
+      ],
+      [
+        "Exacto. Así podrán justificar la medida con datos concretos.",
+        "Именно. Так они смогут обосновать меру конкретными данными."
+      ]
+    ],
+    [
+      [
+        "Mi respuesta del ejercicio parece lógica, pero no sé si está justificada.",
+        "Мой ответ на упражнение кажется логичным, но я не знаю, достаточно ли он обоснован."
+      ],
+      [
+        "¿Qué información ofrece el texto?",
+        "Какая информация содержится в тексте?"
+      ],
+      [
+        "Dice que el comité probará una ruta durante tres meses.",
+        "Там сказано, что комитет запустит маршрут на три месяца."
+      ],
+      [
+        "¿Menciona que la ruta será permanente?",
+        "Упоминается, что маршрут станет постоянным?"
+      ],
+      [
+        "No, solo dice que podrían solicitar financiación si los resultados son positivos.",
+        "Нет, сказано только, что они могут запросить финансирование, если результаты будут положительными."
+      ],
+      [
+        "Entonces no puedes deducir que ya se haya aprobado de forma definitiva.",
+        "Значит, нельзя делать вывод, что решение уже окончательно принято."
+      ],
+      [
+        "Entiendo. Debo distinguir entre una decisión y una posibilidad futura.",
+        "Понимаю. Нужно различать принятое решение и будущую возможность."
+      ],
+      [
+        "Sí. Fíjate en los tiempos verbales y en expresiones como «si los resultados fueran positivos».",
+        "Да. Обращай внимание на глагольные времена и выражения вроде «если результаты окажутся положительными»."
+      ],
+      [
+        "¿Cómo puedo mejorar la precisión?",
+        "Как мне повысить точность ответа?"
+      ],
+      [
+        "Subraya los datos relevantes y contrasta cada opción con el texto.",
+        "Подчёркивай важные данные и сверяй с текстом каждый вариант ответа."
+      ],
+      [
+        "Voy a revisar el enunciado antes de elegir.",
+        "Я перечитаю формулировку, прежде чем выбирать."
+      ],
+      [
+        "Buena idea. La lectura atenta evita conclusiones precipitadas.",
+        "Хорошая идея. Внимательное чтение помогает избежать поспешных выводов."
+      ]
+    ],
+    [
+      [
+        "Tenemos que presentar una propuesta al comité. ¿Cómo la organizarías?",
+        "Нам нужно представить комитету предложение. Как бы ты его структурировал?"
+      ],
+      [
+        "Primero describiría el problema, después presentaría dos alternativas y compararía sus ventajas.",
+        "Сначала я описал бы проблему, затем предложил два варианта и сравнил их преимущества."
+      ],
+      [
+        "¿Deberíamos incluir una estimación económica?",
+        "Нужно ли включить примерную стоимость?"
+      ],
+      [
+        "Sí, porque el presupuesto es uno de los criterios que tendrán en cuenta.",
+        "Да, потому что бюджет — один из критериев, которые они будут учитывать."
+      ],
+      [
+        "¿Y si no disponemos de todos los datos?",
+        "А если у нас нет всех данных?"
+      ],
+      [
+        "Podemos indicarlo y explicar qué información falta para completar la evaluación.",
+        "Можно указать это и объяснить, какой информации не хватает для завершения оценки."
+      ],
+      [
+        "¿Cómo defendemos la opción que preferimos?",
+        "Как нам обосновать вариант, который мы предпочитаем?"
+      ],
+      [
+        "Con argumentos claros y ejemplos, sin ocultar sus posibles inconvenientes.",
+        "Привести ясные аргументы и примеры, не скрывая возможных недостатков."
+      ],
+      [
+        "Entonces no se trata de convencer a cualquier precio.",
+        "Значит, цель не в том, чтобы убедить любой ценой."
+      ],
+      [
+        "No. Se trata de justificar una propuesta razonable y reconocer sus límites.",
+        "Нет. Нужно обосновать разумное предложение и признать его ограничения."
+      ],
+      [
+        "Prepararé una síntesis para que todos puedan revisarla.",
+        "Я подготовлю краткое изложение, чтобы все могли его проверить."
+      ],
+      [
+        "Perfecto. Después podremos ajustar los puntos que no estén suficientemente claros.",
+        "Отлично. Потом мы сможем доработать недостаточно ясные моменты."
       ]
     ]
   ],
@@ -127,23 +259,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "¿Cuál es la idea principal del texto?",
+      "prompt": "Escucha la primera intervención. ¿Qué medida se decidió probar?",
       "options": [
-        "Se presenta una situación relacionada con evaluación intermedia",
-        "Se describe una receta tradicional",
-        "Se narra una competición deportiva"
+        "Probar una ruta nueva y evaluar sus resultados",
+        "Cambiar todas las líneas inmediatamente",
+        "Eliminar las paradas periféricas"
       ],
-      "answer": "Se presenta una situación relacionada con evaluación intermedia"
+      "answer": "Probar una ruta nueva y evaluar sus resultados",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El ayuntamiento de una ciudad mediana decidió revisar el servicio de autobuses después de recibir numerosas quejas de los vecinos. Algunas personas afirmaban que las líneas no conectaban bien los barrios periféricos con el hospital y el centro de estudios. Otras señalaban que los autobuses pasaban con poca frecuencia durante las primeras horas de la mañana. Antes de proponer cambios, el equipo municipal organizó una consulta para conocer las necesidades de quienes utilizaban el servicio a diario. Una vecina explicó que tenía que salir de casa casi una hora antes para llegar puntual al trabajo, aunque el trayecto en coche duraba apenas quince minutos. Un estudiante comentó que había perdido varias clases porque el último autobús de la tarde salía demasiado pronto. Los responsables analizaron los horarios, compararon los datos de uso y estudiaron distintas alternativas. Finalmente, propusieron probar una ruta nueva durante dos meses y ampliar la frecuencia en las horas de mayor demanda. La medida requería una inversión adicional, por lo que el ayuntamiento decidió evaluar primero los resultados del periodo de prueba. También acordó publicar los datos para que los ciudadanos pudieran comprobar si el cambio funcionaba. En la reunión, una representante vecinal pidió que se tuviera en cuenta a las personas mayores, que necesitaban paradas accesibles y conexiones sencillas. El equipo aceptó revisar esos aspectos antes de poner en marcha la propuesta. La discusión no terminó con un acuerdo sobre todos los detalles, pero sí permitió establecer prioridades y un calendario. Los participantes comprendieron que una solución razonable debía combinar objetivos concretos, recursos disponibles y seguimiento. Al final, se comprometieron a revisar la experiencia y modificar la ruta si los datos demostraban que no respondía a las necesidades reales."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "prompt": "Escucha la segunda intervención. ¿Qué cambio propuso el equipo docente?",
       "options": [
-        "Acordó probar una ruta nueva y evaluarla antes de pedir más financiación.",
-        "No me interesa. Adiós.",
-        "Eso no tiene sentido."
+        "Revisar el sistema y aclarar cómo solicitar ayuda",
+        "Cancelar todas las tutorías",
+        "Mantener el sistema sin evaluar"
       ],
-      "answer": "Acordó probar una ruta nueva y evaluarla antes de pedir más financiación."
+      "answer": "Revisar el sistema y aclarar cómo solicitar ayuda",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un centro de formación, el equipo docente se reunió para valorar un nuevo sistema de tutorías que llevaba funcionando un trimestre. La propuesta inicial consistía en ofrecer una sesión individual a cada estudiante, pero pronto se comprobó que los horarios eran difíciles de coordinar y que algunas personas necesitaban apoyo en cuestiones parecidas. Una profesora sugirió organizar pequeños grupos de seguimiento, siempre que se mantuviera la posibilidad de pedir una tutoría individual cuando fuera necesario. Otro docente consideró que esa fórmula podía ahorrar tiempo, aunque advirtió que no debía convertirse en una atención menos personalizada. Para tomar una decisión, revisaron las encuestas, la asistencia y los comentarios recibidos. Los resultados mostraban que la mayoría valoraba positivamente el acompañamiento, pero pedía instrucciones más claras sobre cómo solicitar ayuda. La coordinadora propuso crear un formulario sencillo y reservar dos franjas semanales para consultas urgentes. También planteó que cada grupo recibiera objetivos concretos al comienzo del mes, de modo que pudiera comprobar sus avances. Algunos profesores expresaron dudas sobre la carga de trabajo, así que acordaron probar el sistema durante seis semanas y revisar después el tiempo que exigía. La decisión se comunicó al alumnado mediante un mensaje que explicaba qué servicios se mantenían, cuáles cambiaban y dónde podían plantearse preguntas. La experiencia permitió distinguir entre una idea atractiva y una medida viable. El equipo concluyó que evaluar no significa buscar únicamente errores, sino comprobar si una propuesta cumple su finalidad, detectar dificultades y hacer ajustes razonables. También recordó que los resultados deben interpretarse teniendo en cuenta las circunstancias de cada grupo y no solo una cifra general."
+      }
     },
     {
       "kind": "write",
@@ -169,14 +309,96 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye una propuesta que combine finalidad y condición.",
+      "words": [
+        "Para",
+        "que",
+        "el",
+        "servicio",
+        "mejore,",
+        "habría",
+        "que",
+        "ampliar",
+        "los",
+        "horarios",
+        "si",
+        "el",
+        "presupuesto",
+        "lo",
+        "permite."
+      ],
+      "answer": "Para que el servicio mejore, habría que ampliar los horarios si el presupuesto lo permite.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Para que el servicio mejore, habría que ampliar los horarios si el presupuesto lo permite."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "La propuesta es útil, aunque requiere más recursos. ¿Qué respuesta expresa una concesión equilibrada?",
+      "options": [
+        "Aunque supondría un gasto inicial, podría mejorar el servicio a largo plazo.",
+        "Es perfecta y no tiene ningún inconveniente.",
+        "No sirve porque cuesta dinero."
+      ],
+      "answer": "Aunque supondría un gasto inicial, podría mejorar el servicio a largo plazo."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase transmite correctamente la opinión de otra persona en estilo indirecto?",
+      "options": [
+        "La coordinadora explicó que necesitaban evaluar los resultados antes de decidir.",
+        "La coordinadora explicó que necesitan evaluaron antes decidir.",
+        "La coordinadora explicar que los resultados."
+      ],
+      "answer": "La coordinadora explicó que necesitaban evaluar los resultados antes de decidir."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena los argumentos para formar una conclusión coherente.",
+      "words": [
+        "En",
+        "resumen,",
+        "la",
+        "medida",
+        "parece",
+        "viable,",
+        "siempre",
+        "que",
+        "se",
+        "revise",
+        "su",
+        "eficacia",
+        "periódicamente."
+      ],
+      "answer": "En resumen, la medida parece viable, siempre que se revise su eficacia periódicamente.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En resumen, la medida parece viable, siempre que se revise su eficacia periódicamente."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta una propuesta de 100–120 palabras para mejorar un servicio de tu ciudad. Incluye una finalidad, una condición, una concesión y una conclusión.",
+      "answer": "Respuesta libre: valorar organización argumentativa, variedad de conectores, precisión gramatical y claridad."
+    },
+    {
+      "kind": "choice",
+      "prompt": "En una evaluación B1, ¿qué respuesta demuestra mejor que sabes matizar una opinión?",
+      "options": [
+        "Estoy de acuerdo en parte; sin embargo, habría que considerar también el coste y el impacto a largo plazo.",
+        "Sí, porque sí.",
+        "No estoy de acuerdo con nada y no necesito explicarlo."
+      ],
+      "answer": "Estoy de acuerdo en parte; sin embargo, habría que considerar también el coste y el impacto a largo plazo."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -184,6 +406,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

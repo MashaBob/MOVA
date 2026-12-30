@@ -54,102 +54,156 @@
       "уточнять оттенки"
     ]
   ],
-  "reading": "En el barrio se debate si debería limitarse el tráfico del centro. Algunos vecinos creen que la medida mejoraría la calidad del aire. Otros consideran que perjudicaría a los comercios. Una postura intermedia propone restringir los coches durante el fin de semana y reforzar el transporte público. La decisión dependerá de los datos sobre contaminación, movilidad y actividad económica.",
+  "reading": "En el barrio se debate si debería limitarse el tráfico del centro. Algunos vecinos creen que la medida mejoraría la calidad del aire. Otros consideran que perjudicaría a los comercios. Una postura intermedia propone restringir los coches durante el fin de semana y reforzar el transporte público. La decisión dependerá de los datos sobre contaminación, movilidad y actividad económica.\n\nEn una reunión abierta, cada participante presenta su perspectiva. Una comerciante explica que muchos clientes llegan en coche y que, si se reduce el acceso, podrían comprar en otras zonas. Un padre de familia opina que las calles serían más seguras para los niños y que habría menos ruido. Una estudiante añade que el transporte público tendría que ser más frecuente para que la propuesta resultara razonable. No todos utilizan el mismo criterio para valorar la medida: para unos, lo principal es la actividad económica; para otros, la salud y la calidad del espacio público. El técnico municipal recuerda que todavía no se ha realizado un estudio completo y que sería precipitado sacar conclusiones definitivas. Propone comparar los datos de varios barrios donde ya se han aplicado restricciones. Al final, los asistentes acuerdan que no basta con estar a favor o en contra: hay que analizar las ventajas, los inconvenientes y las posibles consecuencias para distintos grupos. Una opinión puede ser firme sin ignorar los matices. Expresiones como «desde mi punto de vista», «entiendo ese argumento, aunque…» o «depende de cómo se aplique» permiten defender una postura y, al mismo tiempo, reconocer que existen otras perspectivas. La discusión continúa, pero los vecinos salen con una idea más clara de qué información necesitan antes de tomar una decisión.",
   "dialogues": [
     [
       [
-        "¿Qué opinas de la propuesta?",
-        null
+        "¿Qué opinas de la propuesta para limitar el tráfico en el centro?",
+        "Что ты думаешь о предложении ограничить движение транспорта в центре?"
       ],
       [
-        "Creo que tiene ventajas, aunque no creo que resuelva todos los problemas.",
-        null
+        "Creo que mejoraría la calidad del aire, aunque habría que ofrecer alternativas a quienes viven en las afueras.",
+        "Думаю, это улучшило бы качество воздуха, хотя нужно было бы предложить альтернативы тем, кто живёт на окраинах."
       ],
       [
-        "¿Qué alternativa considerarías?",
-        null
+        "¿Qué medida te parecería más equilibrada?",
+        "Какая мера показалась бы тебе наиболее сбалансированной?"
       ],
       [
-        "Me parecería razonable mejorar primero el transporte público.",
-        null
-      ]
-    ],
-    [
-      [
-        "¿Qué opinas de limitar el tráfico en el centro?",
-        "Что ты думаешь об ограничении движения в центре?"
+        "Restringir el acceso algunos días y reforzar las líneas de autobús y metro.",
+        "Ограничить въезд в некоторые дни и усилить работу автобусных и метро-линий."
       ],
       [
-        "Creo que mejoraría el aire, aunque habría que apoyar a los comercios.",
-        "Думаю, это улучшило бы воздух, хотя нужно поддержать магазины."
+        "¿No perjudicaría a los pequeños comercios?",
+        "Разве это не нанесло бы ущерб небольшим магазинам?"
       ],
       [
-        "¿Qué medida te parece más equilibrada?",
-        "Какая мера кажется тебе наиболее сбалансированной?"
+        "Podría afectarles al principio, por eso sería importante consultarles y estudiar ayudas.",
+        "Поначалу это могло бы на них повлиять, поэтому важно было бы посоветоваться с владельцами и изучить возможность помощи."
       ],
       [
-        "Restringir los coches algunos días y mejorar el transporte público.",
-        "Ограничивать автомобили в некоторые дни и улучшить общественный транспорт."
+        "¿Y qué harías con las personas que necesitan el coche por motivos de movilidad?",
+        "А что бы ты сделал(а) с людьми, которым машина необходима из-за ограниченной мобильности?"
       ],
       [
-        "¿No perjudicaría a quienes viven lejos?",
-        "Разве это не навредит тем, кто живёт далеко?"
+        "Habría que establecer excepciones y garantizar plazas accesibles.",
+        "Нужно было бы предусмотреть исключения и обеспечить доступные парковочные места."
       ],
       [
-        "Por eso habría que ofrecer alternativas accesibles.",
-        "Поэтому нужно предложить доступные альтернативы."
+        "Entonces no basta con prohibir la circulación.",
+        "Значит, недостаточно просто запретить движение."
+      ],
+      [
+        "Exacto. Una medida eficaz tiene que tener en cuenta distintas necesidades.",
+        "Именно. Эффективная мера должна учитывать разные потребности."
+      ],
+      [
+        "¿Apoyarías una prueba de tres meses?",
+        "Ты бы поддержал(а) трёхмесячный пробный период?"
+      ],
+      [
+        "Sí, siempre que se publiquen los resultados y se escuche a los vecinos.",
+        "Да, если результаты будут опубликованы и мнение жителей учтут."
       ]
     ],
     [
       [
         "¿Te parece buena idea estudiar en línea?",
-        "Тебе кажется хорошей идеей учиться онлайн?"
+        "Как ты считаешь, учиться онлайн — хорошая идея?"
       ],
       [
-        "Depende de la asignatura y de la autonomía del estudiante.",
-        "Зависит от предмета и самостоятельности ученика."
+        "Depende de la asignatura y de la autonomía del estudiante. Puede ser muy útil, pero no funciona igual para todo el mundo.",
+        "Зависит от предмета и самостоятельности ученика. Это может быть очень полезно, но подходит не всем одинаково."
       ],
       [
         "¿Qué ventaja destacarías?",
         "Какое преимущество ты бы выделил(а)?"
       ],
       [
-        "Permite organizar mejor el horario y acceder a materiales.",
-        "Позволяет лучше организовать расписание и получать доступ к материалам."
+        "Permite organizar el horario y acceder a materiales desde distintos lugares.",
+        "Можно самостоятельно планировать расписание и получать доступ к материалам из разных мест."
       ],
       [
-        "¿Y el principal inconveniente?",
-        "А главный недостаток?"
+        "¿Y qué inconveniente te preocupa más?",
+        "А какой недостаток тебя больше всего беспокоит?"
       ],
       [
-        "Puede reducir el contacto directo si no se organizan actividades.",
-        "Может сократить живое общение, если не организовывать совместные занятия."
+        "La falta de contacto directo, sobre todo cuando hay que trabajar en equipo o resolver dudas complejas.",
+        "Недостаток непосредственного общения, особенно когда нужно работать в команде или разбирать сложные вопросы."
+      ],
+      [
+        "¿Se podría compensar con tutorías?",
+        "Можно ли компенсировать это консультациями с преподавателем?"
+      ],
+      [
+        "Sí, aunque habría que organizarlas para que no se conviertan en otra obligación difícil de encajar.",
+        "Да, хотя их нужно организовать так, чтобы они не превратились в ещё одну обязанность, которую трудно вписать в расписание."
+      ],
+      [
+        "¿Tú elegirías una modalidad completamente virtual?",
+        "Ты бы выбрал(а) полностью дистанционный формат?"
+      ],
+      [
+        "Solo si tuviera suficiente apoyo y actividades para mantener el contacto con otros estudiantes.",
+        "Только если бы у меня была достаточная поддержка и занятия, помогающие поддерживать связь с другими учениками."
+      ],
+      [
+        "Entonces la tecnología no garantiza por sí sola un buen aprendizaje.",
+        "Значит, сама по себе технология не гарантирует хорошего обучения."
+      ],
+      [
+        "Eso es. Importan tanto los recursos como la forma de utilizarlos.",
+        "Именно. Важны и ресурсы, и то, как ими пользуются."
       ]
     ],
     [
       [
-        "No estoy de acuerdo con tu conclusión.",
-        "Я не согласен(на) с твоим выводом."
+        "No estoy del todo de acuerdo con tu conclusión.",
+        "Я не совсем согласен(на) с твоим выводом."
       ],
       [
         "¿Qué parte cuestionas exactamente?",
         "Какую именно часть ты ставишь под сомнение?"
       ],
       [
-        "Creo que los datos no representan a todos los vecinos.",
-        "Думаю, данные не представляют всех жителей."
+        "Creo que los datos no representan a todos los vecinos, porque la encuesta se hizo en una sola zona.",
+        "Я считаю, что данные не отражают мнение всех жителей, потому что опрос проводился только в одном районе."
       ],
       [
-        "Es una observación razonable; habría que ampliar la encuesta.",
-        "Это разумное замечание; нужно расширить опрос."
+        "Es una observación razonable. Habría que ampliar la muestra antes de generalizar.",
+        "Это разумное замечание. Прежде чем делать общие выводы, нужно было бы расширить выборку."
       ],
       [
-        "Entonces podemos matizar la propuesta.",
-        "Тогда можем уточнить предложение."
+        "¿Cambiarías entonces la propuesta?",
+        "Значит, ты бы изменил(а) предложение?"
       ],
       [
-        "Sí, así nuestra postura será más precisa.",
-        "Да, так наша позиция будет точнее."
+        "La matizaría. Podemos decir que los resultados apuntan a una tendencia, no que reflejan la opinión de todo el municipio.",
+        "Я бы уточнил(а) его формулировку. Можно сказать, что результаты указывают на определённую тенденцию, но не отражают мнение всего муниципалитета."
+      ],
+      [
+        "¿Y cómo presentarías la incertidumbre?",
+        "Как бы ты представил(а) степень неопределённости?"
+      ],
+      [
+        "Explicaría las limitaciones de la encuesta y propondría recoger más respuestas.",
+        "Я бы объяснил(а) ограничения опроса и предложил(а) собрать больше ответов."
+      ],
+      [
+        "Me parece más honesto que ocultar los puntos débiles.",
+        "Мне кажется, это честнее, чем скрывать слабые стороны."
+      ],
+      [
+        "Además, reconocerlos hace que el argumento sea más sólido.",
+        "Кроме того, признание этих ограничений делает аргумент убедительнее."
+      ],
+      [
+        "Entonces podemos revisar el texto entre los dos.",
+        "Тогда мы можем вместе пересмотреть текст."
+      ],
+      [
+        "De acuerdo. Así nuestra postura será más precisa y equilibrada.",
+        "Договорились. Так наша позиция будет точнее и взвешеннее."
       ]
     ]
   ],

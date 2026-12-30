@@ -54,24 +54,156 @@
       "признавать"
     ]
   ],
-  "reading": "En el trabajo circuló el rumor de que la oficina iba a cambiar de dirección. Marta dijo que había oído esa información, pero el responsable negó que existiera una decisión. Más tarde, la empresa confirmó que estudiaba varias opciones y aseguró que informaría a la plantilla cuando hubiera novedades.",
+  "reading": "En el trabajo circuló el rumor de que la oficina iba a cambiar de dirección. Marta dijo que había oído esa información, pero el responsable negó que existiera una decisión. Más tarde, la empresa confirmó que estudiaba varias opciones y aseguró que informaría a la plantilla cuando hubiera novedades.\n\nEl comentario había empezado durante una pausa, cuando alguien contó que había visto a dos directivos visitar otro edificio. En pocas horas, la historia se transformó: algunos afirmaban que el traslado sería inmediato y otros aseguraban que la oficina actual iba a cerrar. Marta decidió preguntar directamente a su responsable, que advirtió que todavía no había ningún acuerdo. Reconoció que la empresa estaba valorando alternativas, pero pidió que nadie presentara una posibilidad como una decisión tomada. Al día siguiente, se envió una declaración interna para aclarar la situación. El comunicado confirmaba que se estaba estudiando un cambio, aunque no existía una fecha ni una ubicación definitiva. También admitía que el proceso podía tardar varios meses. Algunos empleados se sintieron inquietos porque dependían del transporte público para llegar al trabajo; otros pensaron que una nueva sede podría mejorar sus desplazamientos. La dirección aseguró que consultaría a la plantilla antes de tomar una decisión. El episodio demuestra cómo un rumor puede crecer cuando se mezclan datos incompletos, interpretaciones y suposiciones. Contar algo que se ha oído no equivale a confirmarlo. Es útil preguntar quién lo ha dicho, qué pruebas existen y si la información sigue vigente. Cuando una empresa comunica una novedad, debe distinguir con claridad entre lo que ya se ha decidido, lo que se está estudiando y lo que todavía no puede asegurar.",
   "dialogues": [
     [
       [
-        "¿Qué dijo Marta?",
-        null
+        "¿Has oído que la oficina va a cambiar de dirección?",
+        "Ты слышал, что офис собираются перенести?"
       ],
       [
-        "Dijo que había oído que la oficina cambiaría de dirección.",
-        null
+        "Sí, pero no sé si la información está confirmada.",
+        "Да, но я не знаю, подтверждена ли эта информация."
       ],
       [
-        "¿La empresa lo confirmó?",
-        null
+        "Marta dice que lo ha escuchado de alguien de administración.",
+        "Марта говорит, что услышала это от кого-то из администрации."
       ],
       [
-        "No exactamente; aseguró que estaba estudiando varias opciones.",
-        null
+        "Eso no significa que exista una decisión definitiva.",
+        "Это ещё не означает, что окончательное решение принято."
+      ],
+      [
+        "¿Crees que deberíamos preguntárselo al responsable?",
+        "Как думаешь, нам стоит спросить об этом руководителя?"
+      ],
+      [
+        "Sí. Es mejor consultar una fuente directa que repetir el rumor.",
+        "Да. Лучше обратиться к первоисточнику, чем повторять слух."
+      ],
+      [
+        "Acabo de hablar con él y ha negado que haya una fecha acordada.",
+        "Я только что с ним поговорил, и он опроверг наличие согласованной даты."
+      ],
+      [
+        "¿Ha dicho que no habrá traslado?",
+        "Он сказал, что переезда не будет?"
+      ],
+      [
+        "No exactamente. Ha admitido que están estudiando varias opciones.",
+        "Не совсем. Он признал, что рассматривают несколько вариантов."
+      ],
+      [
+        "Entonces todavía no podemos asegurar nada.",
+        "Значит, пока мы ничего не можем утверждать."
+      ],
+      [
+        "Eso es. Cuando haya una decisión, informarán a toda la plantilla.",
+        "Именно. Когда решение будет принято, об этом сообщат всему коллективу."
+      ],
+      [
+        "Mientras tanto, conviene no difundir versiones sin confirmar.",
+        "А пока лучше не распространять неподтверждённые версии."
+      ]
+    ],
+    [
+      [
+        "En el grupo alguien ha afirmado que van a reducir la plantilla.",
+        "В чате кто-то написал, что собираются сократить штат."
+      ],
+      [
+        "¿Ha aportado alguna prueba o una declaración oficial?",
+        "Он привёл какие-нибудь доказательства или официальное заявление?"
+      ],
+      [
+        "No. Dice que se lo contó un compañero de otro departamento.",
+        "Нет. Говорит, что ему рассказал коллега из другого отдела."
+      ],
+      [
+        "Podría tratarse de una interpretación equivocada de una reunión.",
+        "Возможно, он неправильно понял, о чём говорили на совещании."
+      ],
+      [
+        "¿Cómo podemos aclararlo sin generar más preocupación?",
+        "Как нам это прояснить и не вызвать ещё больше беспокойства?"
+      ],
+      [
+        "Preguntando a recursos humanos si existe alguna comunicación oficial.",
+        "Спросить у отдела кадров, есть ли официальное сообщение."
+      ],
+      [
+        "La empresa acaba de enviar un mensaje a todos.",
+        "Компания только что разослала сообщение всем сотрудникам."
+      ],
+      [
+        "¿Qué explica?",
+        "Что в нём говорится?"
+      ],
+      [
+        "Que está revisando la organización, pero no ha tomado decisiones sobre los puestos.",
+        "Что компания пересматривает организацию работы, но решений о должностях пока не принимала."
+      ],
+      [
+        "Entonces el rumor exageraba la situación.",
+        "Значит, слух преувеличивал ситуацию."
+      ],
+      [
+        "Sí, y ha provocado inquietud innecesaria.",
+        "Да, и он вызвал ненужное беспокойство."
+      ],
+      [
+        "Voy a compartir el comunicado para que todos tengan la misma información.",
+        "Я поделюсь официальным сообщением, чтобы у всех была одинаковая информация."
+      ]
+    ],
+    [
+      [
+        "¿Por qué crees que los rumores se difunden tan rápido?",
+        "Как думаешь, почему слухи так быстро распространяются?"
+      ],
+      [
+        "Porque a veces la gente comparte algo antes de comprobarlo, sobre todo si le preocupa.",
+        "Потому что люди иногда делятся информацией, не проверив её, особенно если она их тревожит."
+      ],
+      [
+        "¿También influye la forma de contar la noticia?",
+        "А то, как рассказывают новость, тоже влияет?"
+      ],
+      [
+        "Claro. Una frase alarmante puede llamar más la atención que una explicación prudente.",
+        "Конечно. Тревожная фраза может привлечь больше внимания, чем осторожное объяснение."
+      ],
+      [
+        "¿Qué podemos hacer cuando recibimos una información dudosa?",
+        "Что делать, если мы получили сомнительную информацию?"
+      ],
+      [
+        "Preguntar quién la ha confirmado, buscar la fuente original y comprobar la fecha.",
+        "Узнать, кто её подтвердил, найти первоисточник и проверить дату."
+      ],
+      [
+        "¿Y si ya hemos compartido algo falso?",
+        "А если мы уже поделились ложной информацией?"
+      ],
+      [
+        "Lo responsable es corregirlo y explicar que la información no estaba confirmada.",
+        "Правильно будет исправить её и объяснить, что сведения не были подтверждены."
+      ],
+      [
+        "A veces cuesta admitir que nos hemos equivocado.",
+        "Иногда трудно признать, что мы ошиблись."
+      ],
+      [
+        "Sí, pero reconocerlo evita que otras personas sigan creyendo algo incorrecto.",
+        "Да, но признание ошибки не даст другим продолжать верить в неверную информацию."
+      ],
+      [
+        "Entonces, no basta con no inventar: también hay que verificar.",
+        "Значит, недостаточно просто ничего не выдумывать — нужно ещё и проверять."
+      ],
+      [
+        "Exactamente. La confianza se construye compartiendo información con cuidado.",
+        "Именно. Доверие строится на ответственном обмене информацией."
       ]
     ]
   ],
@@ -169,14 +301,97 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el primer testimonio. ¿Qué hizo la asociación para aclarar el rumor?",
+      "words": [
+        "Marta",
+        "comentó",
+        "que",
+        "no",
+        "había",
+        "confirmado",
+        "la",
+        "información."
+      ],
+      "answer": "Pidió información confirmada y organizó una reunión abierta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una asociación vecinal empezó a recibir preguntas sobre el supuesto cierre del centro cultural del barrio. El rumor había aparecido en un grupo de mensajería después de que alguien compartiera una fotografía de varias cajas en la entrada del edificio. En pocas horas, el mensaje se difundió con distintas versiones: unas personas afirmaban que el centro cerraría definitivamente y otras aseguraban que se convertiría en oficinas. La coordinadora de la asociación decidió no reenviar ninguna de esas afirmaciones. Primero llamó al centro y preguntó si había alguna decisión aprobada. Le explicaron que estaban reorganizando dos salas y trasladando material para realizar unas obras de mantenimiento, pero que el servicio seguiría funcionando. La coordinadora pidió que esa información se publicara por escrito, con fechas y detalles, para evitar interpretaciones. También habló con quienes habían compartido el mensaje original. Algunas personas reconocieron que no habían comprobado la fuente y que habían dado por cierta una explicación que les había llegado de un conocido. Otras se molestaron porque pensaban que se estaba ocultando algo. La asociación organizó entonces una reunión abierta en la que el responsable del centro explicó el calendario de las obras, las actividades que cambiarían temporalmente de sala y los canales para consultar cualquier novedad. La situación mostró que un rumor puede crecer cuando faltan datos claros, pero también que corregirlo exige paciencia. No basta con decir que algo es falso: conviene explicar qué se sabe, quién lo ha confirmado y qué aspectos siguen pendientes. Desde entonces, la asociación procura distinguir en sus mensajes entre información confirmada, previsiones y preguntas que todavía no tienen respuesta. Así evita presentar una posibilidad como si fuera una decisión definitiva."
+      },
+      "options": [
+        "Pidió información confirmada y organizó una reunión abierta",
+        "Reenvió todas las versiones del mensaje",
+        "Afirmó que el centro iba a cerrar"
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "Un compañero afirma que van a cerrar una oficina, pero no aporta pruebas. ¿Cómo transmitirías esa información con prudencia?",
+      "options": [
+        "Dijo que había oído que quizá cerrarían la oficina, aunque no estaba confirmado.",
+        "Confirmó que la oficina cerraría sin ninguna duda.",
+        "La oficina cerrará porque lo dice todo el mundo."
+      ],
+      "answer": "Dijo que había oído que quizá cerrarían la oficina, aunque no estaba confirmado."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha el segundo testimonio. ¿Qué medida ayudó a reducir las versiones contradictorias?",
+      "words": [
+        "Según",
+        "me",
+        "contaron,",
+        "el",
+        "cambio",
+        "podría",
+        "producirse",
+        "el",
+        "mes",
+        "que",
+        "viene."
+      ],
+      "answer": "Establecer un canal común de preguntas y respuestas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una empresa empezó a circular el comentario de que la dirección iba a reducir la plantilla antes de final de año. Nadie sabía quién había iniciado la conversación, pero varias personas repetían que un compañero había visto un documento con una lista de nombres. La preocupación aumentó y algunos empleados dejaron de compartir información por miedo a que sus palabras se interpretaran mal. Una trabajadora decidió hablar con su responsable, no para exigir una explicación inmediata, sino para saber si existía algún comunicado oficial. El responsable reconoció que la empresa estaba revisando sus gastos, aunque aclaró que todavía no se había tomado ninguna decisión sobre los puestos. También pidió que no se difundieran nombres ni detalles personales basados en comentarios sin verificar. Después, recursos humanos envió una nota explicando qué medidas se estaban estudiando y cuándo habría una actualización. La nota no resolvía todas las dudas, pero diferenciaba los hechos confirmados de las posibilidades. En una reunión, varias personas propusieron establecer un canal para enviar preguntas y recibir respuestas comunes. La iniciativa redujo las conversaciones contradictorias y permitió que quienes tenían información directa la compartieran de manera responsable. Una compañera señaló que el silencio inicial había dejado demasiado espacio a las interpretaciones. Otra recordó que no siempre es posible comunicar una decisión antes de que esté tomada, pero sí se puede explicar el proceso y los plazos. El equipo acordó no reenviar capturas ni atribuir declaraciones a personas sin confirmar su origen. También aprendió a utilizar expresiones prudentes: «se está estudiando», «todavía no se ha confirmado» o «la dirección ha explicado que». La experiencia demostró que transmitir información con precisión no elimina la incertidumbre, pero evita añadir confusión y protege la confianza entre compañeros."
+      },
+      "options": [
+        "Establecer un canal común de preguntas y respuestas",
+        "Compartir capturas sin comprobarlas",
+        "Evitar cualquier comunicación interna"
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué respuesta ayuda a comprobar un rumor sin difundirlo como un hecho?",
+      "options": [
+        "¿Sabes si hay alguna fuente fiable que lo confirme?",
+        "Todo el mundo lo comenta, así que será verdad.",
+        "Voy a reenviarlo para que se enteren."
+      ],
+      "answer": "¿Sabes si hay alguna fuente fiable que lo confirme?"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un mensaje de 80–100 palabras para responder a un rumor laboral. Explica qué has oído, deja claro qué parte no está confirmada y propone verificarlo con una fuente directa.",
+      "answer": "Respuesta libre: valorar estilo indirecto, cautela lingüística, coherencia y registro adecuado."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué verbo introduce correctamente una información que otra persona no ha confirmado?",
+      "options": [
+        "Afirmó que, según lo que había oído, quizá cambiarían el horario.",
+        "Demostró que, según un rumor, el horario ya había cambiado.",
+        "Garantizó que alguien decía que quizá."
+      ],
+      "answer": "Afirmó que, según lo que había oído, quizá cambiarían el horario."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -184,6 +399,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

@@ -3,15 +3,16 @@
   "course": "Español de España B1",
   "sourceCourseId": "5b2d5958-a256-4751-86e6-bcafabd65f21",
   "day": 54,
-  "title": "Vosotros",
+  "title": "Vosotros en situaciones reales",
   "format": "mova-universal-v1",
-  "purpose": "Usar vosotros, os y los posesivos en España.",
+  "purpose": "Comprender y utilizar vosotros, os, vuestro y el imperativo plural en conversaciones naturales de España, distinguiendo el registro peninsular de otros usos del español.",
   "goals": [
-    "Usar vosotros, os y los posesivos en España.",
-    "Comprender mensajes y reaccionar de forma adecuada en situaciones reales.",
-    "Expresar ideas con coherencia, justificar decisiones y reformular cuando sea necesario."
+    "Elegir y conjugar correctamente vosotros en presente y en construcciones reflexivas.",
+    "Distinguir os como pronombre de vuestro como posesivo y utilizar el imperativo plural.",
+    "Participar en conversaciones para organizar planes, negociar responsabilidades y resolver malentendidos.",
+    "Comprender mensajes orales y escritos con formas habituales del español peninsular."
   ],
-  "grammar": "Vosotros: habláis, coméis, vivís; reflexivo os levantáis; posesivo vuestro/a/os/as; imperativo venid, traed. Distingue os (objeto/reflexivo) de vuestro (posesivo).",
+  "grammar": "En España, vosotros se usa en contextos informales para dirigirse a varias personas: habláis, coméis, vivís. Con verbos reflexivos: os levantáis, os conocéis, os habéis apuntado. Os también puede funcionar como complemento: «Os llamaré esta tarde». Vuestro/a/os/as expresa posesión y concuerda con lo poseído: «vuestra propuesta», «vuestros horarios». El imperativo afirmativo suele terminar en -ad, -ed, -id: hablad, comed, vivid; en verbos reflexivos, el pronombre se une: sentaos, preparaos, daos prisa. En negativas se usa «no + presente de subjuntivo»: no habléis, no os preocupéis. En gran parte de América se utiliza ustedes con formas verbales de tercera persona plural.",
   "vocabulary": [
     [
       "apetecer",
@@ -23,11 +24,11 @@
     ],
     [
       "quedar",
-      "встречаться"
+      "договариваться о встрече"
     ],
     [
       "vosotros",
-      "вы"
+      "вы (неформально, мн. ч., Испания)"
     ],
     [
       "vuestro",
@@ -35,7 +36,7 @@
     ],
     [
       "enterarse de",
-      "узнавать"
+      "узнавать о"
     ],
     [
       "apuntarse",
@@ -47,31 +48,183 @@
     ],
     [
       "animarse",
-      "решаться"
+      "решиться, осмелиться"
     ],
     [
       "avisaros",
       "предупредить вас"
+    ],
+    [
+      "ponerse de acuerdo",
+      "договориться"
+    ],
+    [
+      "encargarse de",
+      "взять на себя ответственность за"
+    ],
+    [
+      "por si acaso",
+      "на всякий случай"
+    ],
+    [
+      "a última hora",
+      "в последний момент"
+    ],
+    [
+      "tenerlo en cuenta",
+      "принять это во внимание"
     ]
   ],
-  "reading": "El sábado hemos organizado una cena. ¿Os apetece venir? Traed algo de beber si podéis. Si no sabéis llegar, llamadnos y os explicaremos cómo llegar. También podéis apuntaros a la actividad del domingo. ¡Daos prisa, que quedan pocas plazas!",
+  "reading": "Este sábado queremos organizar una cena para celebrar que por fin hemos terminado el proyecto. Hemos reservado una mesa grande, pero necesitamos que confirméis quién viene antes del jueves, porque el restaurante nos pide el número definitivo de personas. Si os apetece participar, apuntad vuestros nombres en el grupo y decidnos si tenéis alguna alergia o preferencia alimentaria. Marta y Luis se encargarán de reservar; vosotros podéis poneros de acuerdo para traer algo de beber o preparar un postre entre todos. No os preocupéis si llegáis un poco tarde: avisadnos y os guardaremos sitio. Eso sí, no cambiéis los planes a última hora sin comentarlo, porque tenemos que organizarnos. Y, por favor, traed vuestra mejor disposición: hace meses que no coincidimos todos y nos gustaría aprovechar la ocasión para hablar tranquilamente.\n\nEl mensaje parece sencillo, pero contiene varias formas que conviene reconocer en el español de España. «Vosotros» se utiliza para dirigirse informalmente a varias personas; «os» aparece como pronombre, y «vuestro» indica posesión. En «confirméis» y «tengáis» se utiliza el presente de subjuntivo después de expresiones que solicitan o necesitan una respuesta. En cambio, «apuntad», «avisadnos» y «traed» son formas afirmativas del imperativo dirigidas a vosotros. Para dar una instrucción negativa se utiliza el subjuntivo: «no cambiéis los planes» o «no os olvidéis de confirmar». En una conversación entre amigos, estas formas aparecen de manera natural cuando se organizan actividades, se reparten tareas o se dan indicaciones. Es importante no confundir «os» con «les» ni «vuestro» con «su» cuando el contexto deja claro que se habla directamente a un grupo. En otras variedades del español se emplean otras formas, pero en España es habitual escuchar «¿os viene bien?», «¿habéis hablado?» y «¿podéis traer algo?». Practicar estas estructuras permite comprender mensajes colectivos y participar con naturalidad en conversaciones informales.",
   "dialogues": [
     [
       [
-        "¿Os apetece venir a cenar el sábado?",
-        null
+        "Oye, ¿os viene bien quedar el sábado para cenar?",
+        "Слушайте, вам удобно встретиться в субботу за ужином?"
       ],
       [
-        "¡Claro! ¿Qué podemos traer?",
-        null
+        "En principio sí, pero tenemos que confirmar a qué hora salimos del trabajo.",
+        "В принципе да, но нам нужно уточнить, во сколько мы закончим работу."
       ],
       [
-        "Traed algo de beber y avisadnos si llegáis tarde.",
-        null
+        "La reserva es a las nueve y media. ¿Podéis llegar a esa hora?",
+        "Столик забронирован на половину десятого. Вы сможете прийти к этому времени?"
       ],
       [
-        "Perfecto, nos apuntamos los dos.",
-        null
+        "Creo que sí. ¿Queréis que llevemos algo?",
+        "Думаю, да. Хотите, чтобы мы что-нибудь принесли?"
+      ],
+      [
+        "Traed algo de beber si os apetece. De la comida se encarga Marta.",
+        "Если хотите, принесите что-нибудь выпить. Едой займётся Марта."
+      ],
+      [
+        "Nosotros podemos llevar un postre. ¿Os parece bien?",
+        "Мы можем принести десерт. Как вам такая идея?"
+      ],
+      [
+        "¡Claro! Avisadnos si se apunta alguien más, para cambiar la reserva.",
+        "Конечно! Сообщите нам, если присоединится кто-нибудь ещё, чтобы мы изменили бронь."
+      ],
+      [
+        "Hecho. Nos ponemos de acuerdo y os confirmamos mañana.",
+        "Договорились. Мы всё согласуем и подтвердим вам завтра."
+      ],
+      [
+        "¿Habéis hablado con Ana y Jorge?",
+        "Вы говорили с Аной и Хорхе?"
+      ],
+      [
+        "Les hemos escrito, pero todavía no han contestado.",
+        "Мы им написали, но они пока не ответили."
+      ],
+      [
+        "Si vienen, decidles que hemos reservado la mesa del fondo.",
+        "Если они придут, скажите им, что мы забронировали столик в глубине зала."
+      ],
+      [
+        "Vale, nos encargamos de avisarles cuando respondan.",
+        "Хорошо, мы сообщим им, когда они ответят."
+      ]
+    ],
+    [
+      [
+        "Chicos, ¿os habéis acordado de traer los documentos para la excursión?",
+        "Ребята, вы не забыли взять документы для экскурсии?"
+      ],
+      [
+        "Sí, los tenemos en la mochila. ¿Vosotros habéis impreso las entradas?",
+        "Да, они у нас в рюкзаках. А вы распечатали билеты?"
+      ],
+      [
+        "Todavía no, pero podemos descargarlas en el móvil.",
+        "Ещё нет, но мы можем скачать их на телефон."
+      ],
+      [
+        "En el correo pone que basta con enseñar el código.",
+        "В письме написано, что достаточно показать код."
+      ],
+      [
+        "Entonces, esperadnos junto a la entrada principal y no os alejéis del grupo.",
+        "Тогда ждите нас у главного входа и не отходите от группы."
+      ],
+      [
+        "¿A qué hora queréis que estemos allí?",
+        "Во сколько вы хотите, чтобы мы были там?"
+      ],
+      [
+        "A las ocho y cuarto. Si llegáis antes, comprad agua para todos.",
+        "В четверть девятого. Если придёте раньше, купите всем воды."
+      ],
+      [
+        "¿Y qué hacemos si el autobús se retrasa?",
+        "А что делать, если автобус задержится?"
+      ],
+      [
+        "Mandadnos un mensaje y veremos si podemos esperaros.",
+        "Напишите нам, и мы посмотрим, сможем ли вас подождать."
+      ],
+      [
+        "Perfecto. Os llevaremos también los mapas.",
+        "Отлично. Мы ещё возьмём для вас карты."
+      ],
+      [
+        "Acordaos de revisar el tiempo antes de salir.",
+        "Не забудьте проверить погоду перед выходом."
+      ],
+      [
+        "Lo haremos. ¡Hasta mañana!",
+        "Обязательно. До завтра!"
+      ]
+    ],
+    [
+      [
+        "No os olvidéis de que mañana tenemos que entregar el trabajo.",
+        "Не забудьте, что завтра нам нужно сдать работу."
+      ],
+      [
+        "Ya hemos terminado la presentación. Solo nos falta revisar las conclusiones.",
+        "Мы уже закончили презентацию. Осталось только проверить выводы."
+      ],
+      [
+        "¿Habéis comprobado que vuestros nombres aparecen en la portada?",
+        "Вы проверили, что ваши имена есть на титульном листе?"
+      ],
+      [
+        "Sí, y también hemos incluido las fuentes.",
+        "Да, и источники мы тоже добавили."
+      ],
+      [
+        "Cuando lo enviéis, mandadme una copia para que pueda revisarla.",
+        "Когда отправите её, пришлите мне копию, чтобы я мог проверить."
+      ],
+      [
+        "¿Queréis que os la enviemos por correo o la subimos a la plataforma?",
+        "Вы хотите отправить её по почте или загрузить на платформу?"
+      ],
+      [
+        "Subidla y avisadme cuando esté lista.",
+        "Загрузите её и сообщите мне, когда всё будет готово."
+      ],
+      [
+        "¿Os parece bien que la revisemos una última vez esta tarde?",
+        "Вы не против, если мы ещё раз проверим её сегодня вечером?"
+      ],
+      [
+        "Sí, pero no cambiéis nada importante sin comentarlo con el resto.",
+        "Не против, но не меняйте ничего важного, не обсудив это с остальными."
+      ],
+      [
+        "Si encontramos un error, os consultamos antes de modificarlo.",
+        "Если найдём ошибку, сначала спросим вас, прежде чем что-либо менять."
+      ],
+      [
+        "Así todos estaréis de acuerdo con la versión final.",
+        "Так все будут согласны с окончательной версией."
+      ],
+      [
+        "De acuerdo, os confirmamos en cuanto terminemos.",
+        "Хорошо, мы подтвердим вам, как только закончим."
       ]
     ]
   ],
@@ -82,99 +235,169 @@
   "exercises": [
     {
       "kind": "order",
-      "prompt": "Escucha y reconstruye la frase.",
+      "prompt": "Escucha y reconstruye la pregunta usando el pronombre os.",
       "words": [
-        "Os",
-        "apetece",
-        "venir",
-        "a",
-        "cenar",
+        "¿Os",
+        "viene",
+        "bien",
+        "quedar",
         "el",
-        "sábado"
+        "sábado",
+        "para",
+        "cenar?"
       ],
-      "answer": "Os apetece venir a cenar el sábado",
+      "answer": "¿Os viene bien quedar el sábado para cenar?",
       "stimulus": {
         "kind": "tts",
-        "value": "¿Os apetece venir a cenar el sábado?"
+        "value": "¿Os viene bien quedar el sábado para cenar?"
       }
     },
     {
       "kind": "order",
-      "prompt": "Escucha y reconstruye la respuesta.",
+      "prompt": "Escucha y reconstruye la instrucción en imperativo plural.",
       "words": [
-        "Claro",
-        "Qué",
-        "podemos",
-        "traer"
+        "Traed",
+        "algo",
+        "de",
+        "beber",
+        "si",
+        "os",
+        "apetece"
       ],
-      "answer": "Claro Qué podemos traer",
+      "answer": "Traed algo de beber si os apetece",
       "stimulus": {
         "kind": "tts",
-        "value": "¡Claro! ¿Qué podemos traer?"
+        "value": "Traed algo de beber si os apetece."
       }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué opción refleja la estructura de «Usar vosotros, os y los posesivos en España»?",
+      "prompt": "Elegid la frase adecuada para hablar informalmente con varios amigos en España.",
       "options": [
-        "Vosotros: habláis, coméis, vivís; reflexivo os levantáis; posesivo vuestro/a/os/as; imperativo venid, traed. Distingue os (objeto/reflexivo) de vuestro (posesivo).",
-        "Usar siempre el infinitivo, sin tener en cuenta el contexto",
-        "Evitar conectores y marcadores discursivos"
+        "Vosotros podéis confirmar la reserva mañana.",
+        "Ustedes podéis confirmar la reserva mañana.",
+        "Vosotros puede confirmar la reserva mañana."
       ],
-      "answer": "Vosotros: habláis, coméis, vivís; reflexivo os levantáis; posesivo vuestro/a/os/as; imperativo venid, traed. Distingue os (objeto/reflexivo) de vuestro (posesivo)."
+      "answer": "Vosotros podéis confirmar la reserva mañana."
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la conversación del grupo. ¿Qué formas utilizan para dirigirse a varias personas?",
       "options": [
-        "El sábado hemos organizado una cena.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Utilizar vosotros, os y el imperativo plural para organizarse entre amigos",
+        "Utilizar siempre ustedes en cualquier situación",
+        "Evitar los pronombres al hablar con varias personas"
       ],
-      "answer": "El sábado hemos organizado una cena."
+      "answer": "Utilizar vosotros, os y el imperativo plural para organizarse entre amigos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un grupo de amigos está organizando una escapada de fin de semana y utiliza un chat para ponerse de acuerdo. Lucía escribe: «¿Os viene bien salir el sábado por la mañana?». Marcos responde que sí, pero pregunta si pueden recogerle cerca de la estación. Otra amiga propone que cada uno lleve algo para comer y añade: «Traed también una chaqueta, que por la tarde refresca». En pocos mensajes aparecen varias formas habituales del español peninsular: vosotros para dirigirse al grupo, os como pronombre y vuestro para hablar de algo que pertenece a los interlocutores. Una persona que acaba de llegar de otro país pregunta si puede decir «ustedes» en esa conversación. Le explican que se entendería perfectamente, pero que entre amigos en gran parte de España lo habitual es utilizar vosotros. También comentan que el uso cambia según la región y la situación, por lo que no conviene presentar una sola forma como universal. Antes de cerrar el plan, alguien pregunta: «¿Os acordáis de dónde dejamos las mochilas la última vez?». Otro responde: «Sí, las guardé en el maletero de vuestro coche». El grupo confirma la hora, reparte las tareas y acuerda avisar si surge algún cambio. La conversación demuestra que estas formas no son un tema aislado de gramática: aparecen constantemente al invitar, preguntar, dar instrucciones y organizar actividades. Para utilizarlas con naturalidad, es importante identificar a quién se habla y distinguir entre el pronombre sujeto, los pronombres de objeto y los posesivos. También conviene prestar atención al imperativo plural: «venid», «decid», «poned» o «traed». En un contexto informal, estas formas ayudan a que la interacción suene natural y cercana."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «apetecer»?",
+      "prompt": "Escucha las instrucciones del equipo. ¿Para qué se utiliza el imperativo plural?",
       "options": [
-        "хотеться",
-        "приносить",
-        "встречаться"
+        "El imperativo plural sirve para dar instrucciones y organizar tareas",
+        "Vosotros solo se utiliza en textos escritos",
+        "El pronombre os expresa posesión"
       ],
-      "answer": "хотеться"
+      "answer": "El imperativo plural sirve para dar instrucciones y organizar tareas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una asociación deportiva, la entrenadora explica al equipo cómo prepararse para un torneo fuera de la ciudad. Al comienzo del entrenamiento dice: «Chicos, escuchad un momento: mañana salimos temprano, así que no os olvidéis de traer la documentación». Después pregunta si todos tienen claro el punto de encuentro y añade: «Si tenéis alguna duda, preguntadme antes de iros». Dos jugadores comentan que sus familias llegarán más tarde y la entrenadora les responde que les guardarán sitio en el autobús. Durante la conversación aparecen diferentes formas de dirigirse a varias personas: «vosotros» como sujeto, «os» como pronombre y «vuestro» para expresar posesión. Una jugadora pregunta si debe llevar también la camiseta de repuesto. La entrenadora contesta: «Sí, metedla en la mochila y comprobad que lleváis las zapatillas». Más tarde, el equipo revisa el horario y uno de los jugadores resume las instrucciones para asegurarse de que nadie ha entendido algo mal. La entrenadora aprovecha para explicar que el imperativo plural se forma de manera regular en muchos verbos, aunque algunos presentan formas que conviene aprender como unidades frecuentes. También señala que en el habla cotidiana se pueden escuchar formas unidas a pronombres, como «sentaos» o «preparaos», y que la pronunciación debe mantenerse clara. Al terminar, pide a los jugadores que se organicen entre ellos y que se comuniquen si alguien necesita ayuda. La situación muestra que vosotros no aparece únicamente en conversaciones entre amigos: también se utiliza en grupos deportivos, actividades educativas y otros contextos informales o de confianza. Lo importante es elegir el tratamiento adecuado según la relación y el grado de formalidad."
+      }
     },
     {
       "kind": "write",
-      "prompt": "Escribe un texto de 80–100 palabras sobre «Vosotros». Incluye una situación concreta, dos detalles y una conclusión.",
-      "answer": "Respuesta libre: valorar adecuación, coherencia, precisión y vocabulario del tema."
+      "prompt": "Escribe un mensaje de 100–120 palabras a un grupo de amigos para organizar una actividad. Incluye una invitación, dos instrucciones en imperativo plural, una pregunta con os y una referencia a vuestros planes.",
+      "answer": "Respuesta libre: valorar adecuación, corrección de vosotros/os/vuestro, cohesión y claridad."
     },
     {
       "kind": "speech",
-      "prompt": "Habla durante 1–2 minutos sobre «Vosotros». Da ejemplos y responde a dos preguntas de seguimiento de NIKA. También puedes responder por escrito.",
-      "answer": "Respuesta personal: valorar fluidez, interacción, claridad y capacidad de reformular."
+      "prompt": "Propón oralmente un plan de fin de semana para un grupo de amigos. Explica qué podéis hacer, pregunta por sus preferencias y responde a dos preguntas de seguimiento. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar interacción, fluidez, precisión gramatical y capacidad de reformular."
     },
     {
       "kind": "choice",
       "prompt": "¿Qué estrategia ayuda a comunicarte cuando no recuerdas una palabra?",
       "options": [
-        "Reformular la idea con otras palabras",
-        "Dejar de hablar sin explicar nada",
-        "Cambiar al tema sin relación"
+        "Reformular la idea con otras palabras y dar un ejemplo.",
+        "Dejar de hablar sin explicar nada.",
+        "Cambiar a un tema sin relación."
       ],
-      "answer": "Reformular la idea con otras palabras"
+      "answer": "Reformular la idea con otras palabras y dar un ejemplo."
     },
     {
       "kind": "write",
-      "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
-      "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+      "prompt": "Resume el texto en 4–5 frases. Después, explica qué información necesitarías confirmar antes de asistir a la cena.",
+      "answer": "Respuesta libre: valorar síntesis fiel, selección de información y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completad: «Chicos, _____ un momento, que tenemos que explicaros el cambio de horario».",
+      "options": [
+        "esperad",
+        "esperáis",
+        "esperen"
+      ],
+      "answer": "esperad"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elegid la forma correcta para una instrucción negativa dirigida a varios amigos.",
+      "options": [
+        "No os olvidéis de confirmar la reserva.",
+        "No olvidaros de confirmar la reserva.",
+        "No os olvidáis de confirmar la reserva."
+      ],
+      "answer": "No os olvidéis de confirmar la reserva."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y ordena la frase con el posesivo correcto.",
+      "words": [
+        "¿Habéis",
+        "visto",
+        "vuestros",
+        "mensajes",
+        "en",
+        "el",
+        "grupo?"
+      ],
+      "answer": "¿Habéis visto vuestros mensajes en el grupo?",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Habéis visto vuestros mensajes en el grupo?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "En «Daos prisa, que el restaurante cierra la cocina», ¿qué forma verbal aparece?",
+      "options": [
+        "Imperativo afirmativo de vosotros con pronombre reflexivo.",
+        "Presente de indicativo de vosotros.",
+        "Infinitivo con pronombre."
+      ],
+      "answer": "Imperativo afirmativo de vosotros con pronombre reflexivo."
+    },
+    {
+      "kind": "write",
+      "prompt": "Reformula este mensaje para enviarlo a un grupo de amigos en España: «Ustedes tienen que traer sus documentos y avisarme cuando lleguen». Mantén el sentido y usa vosotros, vuestro y las formas verbales adecuadas.",
+      "answer": "Respuesta libre: por ejemplo, «Tenéis que traer vuestros documentos y avisadme cuando lleguéis»; valorar concordancia y adecuación."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Imaginad que dos amigos han cambiado el plan a última hora y el resto del grupo está molesto. Explica cómo resolverías el malentendido. Utiliza al menos tres formas de vosotros, una forma con os y una expresión para negociar un acuerdo. También puedes responder por escrito.",
+      "answer": "Respuesta personal: valorar argumentación, interacción, uso de pronombres y recursos para resolver conflictos."
     }
   ],
   "layout": [
     "grammar:0",
     "vocabulary:0",
+    "dialogues:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -182,6 +405,12 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
     "nika:0"
   ],
   "implementationNotes": [

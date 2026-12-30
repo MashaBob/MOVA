@@ -54,24 +54,156 @@
       "уведомлять"
     ]
   ],
-  "reading": "Para solicitar información sobre un curso, conviene indicar el asunto con claridad, explicar brevemente el motivo del mensaje y formular una petición concreta. Si se adjunta documentación, hay que mencionarla en el texto. Un cierre como «Atentamente» mantiene un registro formal y adecuado.",
+  "reading": "Para solicitar información sobre un curso, conviene indicar el asunto con claridad, explicar brevemente el motivo del mensaje y formular una petición concreta. Si se adjunta documentación, hay que mencionarla en el texto. Un cierre como «Atentamente» mantiene un registro formal y adecuado.\n\nImaginemos que una persona quiere matricularse en un curso, pero necesita saber si quedan plazas y qué documentos debe presentar. En el correo debe incluir un asunto específico, por ejemplo, «Consulta sobre matrícula y horarios». Después, puede dirigirse al destinatario con una fórmula cortés, explicar qué programa le interesa y solicitar la información que necesita. No es necesario escribir un texto demasiado largo: lo importante es que el mensaje sea claro y que el remitente facilite los datos necesarios para recibir una respuesta. Si adjunta un certificado o una copia de su documento, debe indicar el nombre del archivo y comprobar que realmente se ha incluido. También puede pedir un acuse de recibo si necesita confirmar que la solicitud ha llegado. Para cerrar, expresiones como «Quedo a la espera de su respuesta» o «Muchas gracias por su atención» resultan apropiadas. «Cordialmente» y «Atentamente» son fórmulas habituales, aunque la elección depende del grado de formalidad y de la relación con la persona que recibe el mensaje. Antes de enviarlo, conviene revisar el nombre del destinatario, la ortografía, las fechas y los archivos adjuntos. Un correo formal eficaz no necesita palabras complicadas: debe explicar el propósito, organizar la información y facilitar una respuesta. Adaptar el tono al contexto demuestra respeto y evita que una petición importante parezca demasiado brusca o imprecisa.",
   "dialogues": [
     [
       [
-        "¿Qué incluirías en un correo para pedir información?",
-        null
+        "Buenos días. Quería solicitar información sobre el curso de preparación para el examen B1.",
+        "Добрый день. Я хотел бы запросить информацию о подготовительном курсе к экзамену B1."
       ],
       [
-        "Explicaría el motivo y preguntaría por los horarios y el precio.",
-        null
+        "Por supuesto. ¿Qué aspectos le interesa conocer?",
+        "Разумеется. Какие именно сведения вас интересуют?"
       ],
       [
-        "¿Cómo cerrarías el mensaje?",
-        null
+        "Me gustaría saber si quedan plazas y cuál es el horario.",
+        "Я хотел бы узнать, остались ли места и какое расписание."
       ],
       [
-        "Le agradecería que me enviara los detalles. Atentamente, [nombre].",
-        null
+        "Hay plazas en el grupo de tarde. Las sesiones son martes y jueves.",
+        "В вечерней группе есть свободные места. Занятия проходят по вторникам и четвергам."
+      ],
+      [
+        "¿Podría indicarme el precio y si el material está incluido?",
+        "Не могли бы вы сообщить стоимость и включены ли учебные материалы?"
+      ],
+      [
+        "El material digital está incluido; los libros impresos se pagan aparte.",
+        "Цифровые материалы включены; за печатные книги нужно платить отдельно."
+      ],
+      [
+        "¿Sería posible recibir esa información por correo?",
+        "Можно ли получить эту информацию по электронной почте?"
+      ],
+      [
+        "Naturalmente. Le enviaré también el formulario de matrícula.",
+        "Конечно. Я также отправлю вам форму записи."
+      ],
+      [
+        "¿Qué documentación debo adjuntar?",
+        "Какие документы мне нужно приложить?"
+      ],
+      [
+        "La lista aparece al final del formulario.",
+        "Список указан в конце формы."
+      ],
+      [
+        "Muchas gracias. Quedo a la espera de su mensaje.",
+        "Большое спасибо. Буду ждать вашего сообщения."
+      ],
+      [
+        "Ha sido un placer atenderle. Reciba un cordial saludo.",
+        "Было приятно вам помочь. Всего доброго."
+      ]
+    ],
+    [
+      [
+        "He recibido su correo, pero no encuentro el archivo adjunto que menciona.",
+        "Я получил ваше письмо, но не могу найти упомянутый вами прикреплённый файл."
+      ],
+      [
+        "Disculpe las molestias. Es posible que olvidara incluirlo.",
+        "Приносим извинения за неудобство. Возможно, я забыл его прикрепить."
+      ],
+      [
+        "¿Podría remitirlo de nuevo, por favor?",
+        "Не могли бы вы отправить его ещё раз, пожалуйста?"
+      ],
+      [
+        "Por supuesto. Se lo enviaré con el asunto «Documentación solicitada».",
+        "Конечно. Я отправлю его с темой «Запрошенные документы»."
+      ],
+      [
+        "¿Podría confirmar también si ha recibido mi solicitud?",
+        "Не могли бы вы также подтвердить, что получили мою заявку?"
+      ],
+      [
+        "Sí, consta en nuestro sistema desde ayer por la tarde.",
+        "Да, она зарегистрирована в нашей системе со вчерашнего вечера."
+      ],
+      [
+        "¿Me enviarán un acuse de recibo?",
+        "Мне пришлют подтверждение получения?"
+      ],
+      [
+        "Sí, recibirá una notificación cuando se registre la documentación.",
+        "Да, вы получите уведомление, когда документы будут зарегистрированы."
+      ],
+      [
+        "¿Debo hacer algo más por el momento?",
+        "Мне пока нужно что-нибудь ещё сделать?"
+      ],
+      [
+        "De momento no. Si falta algún dato, contactaremos con usted.",
+        "Пока нет. Если каких-либо данных будет не хватать, мы с вами свяжемся."
+      ],
+      [
+        "Le agradezco la aclaración.",
+        "Благодарю за разъяснение."
+      ],
+      [
+        "No hay de qué. Quedamos a su disposición.",
+        "Не за что. Мы всегда готовы вам помочь."
+      ]
+    ],
+    [
+      [
+        "Estoy preparando un correo para solicitar un cambio de fecha en una entrevista.",
+        "Я готовлю письмо с просьбой перенести дату собеседования."
+      ],
+      [
+        "Explique el motivo brevemente y proponga otra fecha.",
+        "Кратко объясните причину и предложите другую дату."
+      ],
+      [
+        "¿Debería ofrecer dos opciones?",
+        "Стоит предложить два варианта?"
+      ],
+      [
+        "Sí, así el destinatario puede elegir la que le resulte más conveniente.",
+        "Да, так адресат сможет выбрать наиболее удобный для него."
+      ],
+      [
+        "¿Puedo empezar con «Hola»?",
+        "Можно начать со слова «Привет»?"
+      ],
+      [
+        "Si no conoce al destinatario, es preferible «Estimado señor» o «Estimada señora».",
+        "Если вы не знаете адресата, лучше написать «Уважаемый господин» или «Уважаемая госпожа»."
+      ],
+      [
+        "¿Cómo cierro el mensaje?",
+        "Как закончить письмо?"
+      ],
+      [
+        "Puede agradecer la comprensión y terminar con «Atentamente».",
+        "Можно поблагодарить за понимание и завершить словами «С уважением»."
+      ],
+      [
+        "¿Tengo que adjuntar un justificante?",
+        "Нужно приложить подтверждающий документ?"
+      ],
+      [
+        "Solo si se lo han solicitado o resulta necesario.",
+        "Только если его у вас запросили или если он необходим."
+      ],
+      [
+        "Revisaré el asunto, las fechas y los archivos antes de enviarlo.",
+        "Перед отправкой я проверю тему, даты и вложения."
+      ],
+      [
+        "Buena idea. La claridad facilita una respuesta precisa.",
+        "Хорошая идея. Ясность помогает получить точный ответ."
       ]
     ]
   ],
@@ -133,23 +265,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la primera situación. ¿Qué elementos incluyó la estudiante en su correo?",
       "options": [
-        "Para solicitar información sobre un curso, conviene indicar el asunto con claridad, explicar brevemente el motivo del mensaje y formular una petición concreta.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Explicar el motivo, formular una petición concreta y facilitar los datos necesarios",
+        "Escribir un mensaje largo sin asunto",
+        "Incluir datos personales que no tienen relación con la solicitud"
       ],
-      "answer": "Para solicitar información sobre un curso, conviene indicar el asunto con claridad, explicar brevemente el motivo del mensaje y formular una petición concreta."
+      "answer": "Explicar el motivo, formular una petición concreta y facilitar los datos necesarios",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una estudiante necesita solicitar información a una escuela de idiomas porque quiere cambiar de grupo. Antes de escribir, revisa la página web para localizar la dirección correcta y comprobar qué datos debe incluir. Decide utilizar un asunto breve y claro: «Solicitud de cambio de grupo». En el saludo escribe «Estimado equipo de coordinación» porque no conoce el nombre de la persona que recibirá el mensaje. Después explica que está matriculada en el curso de tarde, pero que un cambio en su horario laboral le impide asistir con regularidad. No exige que la cambien inmediatamente; pregunta si existe alguna plaza en el grupo de mañana y qué procedimiento debe seguir. Incluye su nombre, el nivel y un teléfono de contacto, pero evita añadir información personal que no resulta necesaria. Antes de enviar el correo, revisa el tono y sustituye una frase demasiado directa por una petición más cortés: «Les agradecería que me indicaran si sería posible realizar el cambio». También comprueba que el mensaje tenga una estructura fácil de seguir: motivo, solicitud concreta y datos para responder. Dos días después recibe una contestación en la que le explican las plazas disponibles y le piden que confirme su preferencia. La estudiante responde agradeciendo la información y confirma el grupo que le interesa. La experiencia le sirve para comprender que un correo formal no tiene que ser complicado ni excesivamente largo. Debe permitir que el destinatario entienda rápidamente quién escribe, por qué se pone en contacto y qué respuesta necesita. También es importante utilizar un registro coherente, revisar los datos y cerrar el mensaje de manera adecuada."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «destinatario»?",
+      "prompt": "Escucha la segunda situación. ¿Qué hizo eficaz la solicitud de la asociación?",
       "options": [
-        "адресат",
-        "прикреплять",
-        "запрашивать"
+        "Ordenar la solicitud y explicar las condiciones y los pasos pendientes",
+        "Evitar indicar la fecha y los recursos necesarios",
+        "Confirmar compromisos sin leer la respuesta"
       ],
-      "answer": "адресат"
+      "answer": "Ordenar la solicitud y explicar las condiciones y los pasos pendientes",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una asociación cultural quiere pedir permiso al ayuntamiento para utilizar una sala pública durante una jornada de intercambio de libros. La persona responsable prepara un correo dirigido al departamento correspondiente. En el asunto indica el motivo de la solicitud y, en el primer párrafo, presenta brevemente a la asociación y explica la actividad. Después especifica la fecha prevista, el horario, el número aproximado de participantes y los recursos que necesitarían. Para evitar confusiones, aclara que no habrá venta de libros y que la entrada será gratuita. También pregunta si es necesario presentar algún formulario adicional o contratar un seguro específico. Antes de enviar el mensaje, una compañera revisa el texto y observa que la petición aparece demasiado tarde. Le recomienda formularla con claridad al principio y dejar los detalles para el párrafo siguiente. Además, sugiere utilizar expresiones corteses sin repetir fórmulas innecesarias. La responsable modifica el correo y añade una frase final en la que solicita confirmación de recepción. Una semana después, el ayuntamiento responde que la sala está disponible, pero que deben completar un trámite y respetar determinadas normas de uso. La asociación agradece la respuesta y confirma que enviará la documentación dentro del plazo indicado. El intercambio demuestra que la correspondencia formal sirve para dejar constancia de acuerdos y facilitar gestiones. Un mensaje eficaz no necesita un vocabulario complicado: necesita información ordenada, un tono adecuado y una petición concreta. También conviene leer la respuesta con atención para identificar condiciones, fechas y pasos pendientes antes de confirmar cualquier compromiso."
+      }
     },
     {
       "kind": "write",
@@ -175,6 +315,59 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué asunto es más claro para solicitar una modificación de matrícula?",
+      "options": [
+        "Solicitud de cambio de grupo — curso B1",
+        "Hola, una pregunta",
+        "Necesito algo"
+      ],
+      "answer": "Solicitud de cambio de grupo — curso B1"
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta el primer párrafo de un correo formal para pedir información sobre un programa de formación. Explica quién eres y por qué escribes.",
+      "answer": "Respuesta libre: valorar registro formal, propósito claro y cohesión."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: «Le agradecería que me ___ confirmación antes del viernes».",
+      "options": [
+        "enviara",
+        "envía",
+        "enviar"
+      ],
+      "answer": "enviara"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye una fórmula de cierre formal.",
+      "words": [
+        "Quedo",
+        "a",
+        "la",
+        "espera",
+        "de",
+        "su",
+        "respuesta"
+      ],
+      "answer": "Quedo a la espera de su respuesta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Quedo a la espera de su respuesta."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Has recibido un correo con información incompleta. Escribe una respuesta formal de 80–100 palabras solicitando dos aclaraciones y explicando por qué las necesitas.",
+      "answer": "Respuesta libre: valorar cortesía, precisión, estructura y conectores."
+    },
+    {
+      "kind": "speech",
+      "prompt": "Simula una llamada posterior a un correo formal: resume tu petición, aclara un malentendido y acuerda el siguiente paso. Puedes responder por escrito si lo prefieres.",
+      "answer": "Respuesta personal: valorar interacción, reformulación, registro y claridad."
     }
   ],
   "layout": [
@@ -190,7 +383,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",

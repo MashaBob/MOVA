@@ -54,24 +54,156 @@
       "опровержение"
     ]
   ],
-  "reading": "La nueva biblioteca municipal fue inaugurada ayer por la alcaldesa. El edificio ha sido reformado y sus salas serán utilizadas para talleres y actividades infantiles. Según el comunicado oficial, el proyecto fue financiado con fondos públicos. La noticia también fue difundida por varios medios locales.",
+  "reading": "La nueva biblioteca municipal fue inaugurada ayer por la alcaldesa. El edificio ha sido reformado y sus salas serán utilizadas para talleres y actividades infantiles. Según el comunicado oficial, el proyecto fue financiado con fondos públicos. La noticia también fue difundida por varios medios locales.\n\nUn periódico publicó un reportaje sobre el proceso de reforma y entrevistó a trabajadores, vecinos y responsables del proyecto. En el titular se destacaba el coste de las obras, mientras que el texto explicaba también las mejoras de accesibilidad y los nuevos horarios. Algunos lectores criticaron que la cobertura no incluyera la opinión de quienes viven en las calles cercanas. Una periodista respondió que estaban preparando una segunda pieza con testimonios del barrio. Para comprobar los datos, otro medio consultó los documentos públicos y contrastó las cifras con el comunicado municipal. También preguntó a varios testigos cómo había cambiado la zona durante las obras. La información se difundió rápidamente en redes sociales, donde aparecieron comentarios que mezclaban hechos y opiniones. Un mensaje aseguraba que la biblioteca abriría todos los días hasta medianoche, pero el ayuntamiento publicó un desmentido: el horario sería más limitado. La noticia muestra que una información puede ser correcta en lo esencial y, aun así, necesitar contexto. El titular resume un aspecto, pero no siempre recoge todos los detalles. Para entender un suceso, conviene leer el contenido completo, identificar la fuente y distinguir las declaraciones oficiales de los testimonios. Una cobertura rigurosa no consiste solo en publicar rápido, sino en verificar los datos y explicar qué se sabe y qué sigue sin confirmarse.",
   "dialogues": [
     [
       [
-        "¿Qué ocurrió ayer en el municipio?",
-        null
+        "¿Has leído la noticia sobre la nueva biblioteca municipal?",
+        ""
       ],
       [
-        "La nueva biblioteca fue inaugurada.",
-        null
+        "Sí, he visto el titular, pero todavía no he leído el reportaje completo.",
+        ""
       ],
       [
-        "¿Quién financió el proyecto?",
-        null
+        "Dice que la alcaldesa la inauguró ayer y que habrá talleres para niños.",
+        ""
       ],
       [
-        "Según el comunicado, fue financiado con fondos públicos.",
-        null
+        "¿Menciona cuánto costaron las obras?",
+        ""
+      ],
+      [
+        "El comunicado oficial habla de fondos públicos, pero el periódico ofrece más detalles.",
+        ""
+      ],
+      [
+        "¿Han entrevistado a los vecinos?",
+        ""
+      ],
+      [
+        "A algunos sí, aunque una asociación considera que falta su perspectiva.",
+        ""
+      ],
+      [
+        "Entonces la cobertura no recoge todas las opiniones.",
+        ""
+      ],
+      [
+        "Eso parece. Por eso conviene comparar varias fuentes antes de formarse una opinión.",
+        ""
+      ],
+      [
+        "¿La información aparece también en otros medios?",
+        ""
+      ],
+      [
+        "Sí, pero algunos han resumido el comunicado sin añadir datos nuevos.",
+        ""
+      ],
+      [
+        "Leer el texto completo permite entender mejor el contexto.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Un medio afirma que la biblioteca abrirá hasta medianoche.",
+        ""
+      ],
+      [
+        "¿Dónde has visto esa información?",
+        ""
+      ],
+      [
+        "En una publicación que se ha difundido mucho en redes.",
+        ""
+      ],
+      [
+        "¿Incluye un enlace al comunicado del ayuntamiento?",
+        ""
+      ],
+      [
+        "No, solo una captura de pantalla sin fecha.",
+        ""
+      ],
+      [
+        "Entonces deberíamos contrastarla con una fuente oficial.",
+        ""
+      ],
+      [
+        "Acabo de encontrar un desmentido: el horario será más limitado.",
+        ""
+      ],
+      [
+        "¿Ves? El titular había exagerado una parte de la información.",
+        ""
+      ],
+      [
+        "¿Cómo podemos saber si un reportaje es fiable?",
+        ""
+      ],
+      [
+        "Hay que revisar la fuente, la fecha, los datos y si distingue hechos de opiniones.",
+        ""
+      ],
+      [
+        "Voy a compartir la corrección en el grupo.",
+        ""
+      ],
+      [
+        "Hazlo, así evitamos que siga circulando una información equivocada.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Tengo que preparar un resumen de una noticia para clase.",
+        ""
+      ],
+      [
+        "Empieza identificando el suceso y quiénes están implicados.",
+        ""
+      ],
+      [
+        "¿Incluyo todas las declaraciones de los testigos?",
+        ""
+      ],
+      [
+        "No. Selecciona las que ayuden a comprender lo ocurrido.",
+        ""
+      ],
+      [
+        "¿Y cómo menciono las opiniones de los expertos?",
+        ""
+      ],
+      [
+        "Indica quién las expresa y evita presentarlas como hechos confirmados.",
+        ""
+      ],
+      [
+        "¿Debería copiar el titular?",
+        ""
+      ],
+      [
+        "Puedes reformularlo para que el resumen tenga un estilo propio.",
+        ""
+      ],
+      [
+        "¿Qué hago si dos medios ofrecen cifras diferentes?",
+        ""
+      ],
+      [
+        "Señala la discrepancia y busca la fuente original de los datos.",
+        ""
+      ],
+      [
+        "Entonces es importante no simplificar demasiado la información.",
+        ""
+      ],
+      [
+        "Exacto. Un buen resumen es breve, fiel y mantiene el contexto esencial.",
+        ""
       ]
     ]
   ],
@@ -125,23 +257,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "¿Cuál es la idea principal del texto?",
+      "prompt": "Escucha la noticia sobre la biblioteca. ¿Qué aspecto todavía no estaba cerrado cuando se publicó el anuncio?",
       "options": [
-        "Se presenta una situación relacionada con noticias",
-        "Se describe una receta tradicional",
-        "Se narra una competición deportiva"
+        "El calendario definitivo de las obras y su adjudicación",
+        "La decisión de ampliar el espacio de lectura",
+        "La petición de los estudiantes y las asociaciones"
       ],
-      "answer": "Se presenta una situación relacionada con noticias"
+      "answer": "El calendario definitivo de las obras y su adjudicación",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El ayuntamiento de una localidad anunció que ampliaría la biblioteca municipal y que abriría una sala de estudio durante los fines de semana. La noticia apareció primero en la página oficial y después fue recogida por varios medios de la zona. La medida respondía a una petición de estudiantes y asociaciones vecinales, que llevaban meses solicitando un horario más amplio. Según la información publicada, las obras permitirían reorganizar el espacio, instalar más puestos de lectura y crear una zona para actividades infantiles. Sin embargo, el anuncio no significaba que todo fuera a estar disponible de inmediato. El consistorio explicó que el proyecto se desarrollaría en varias fases y que todavía era necesario completar algunos trámites. Una periodista local habló con usuarios habituales de la biblioteca. Algunos celebraron la iniciativa porque hasta ahora tenían dificultades para encontrar un lugar tranquilo donde preparar exámenes. Otros preguntaron cuánto tiempo durarían las obras y si habría un espacio provisional mientras se realizaban los trabajos. La concejala responsable señaló que el calendario definitivo se publicaría cuando estuvieran adjudicados los contratos. También aclaró que el presupuesto incluía mobiliario y mejoras de accesibilidad, pero no contemplaba ampliar la plantilla en esta primera fase. La noticia muestra por qué es importante distinguir entre un anuncio, una decisión aprobada y una actuación ya terminada. En redes sociales, algunos comentarios afirmaban que la biblioteca cerraría durante todo el año, aunque esa información no aparecía en el comunicado. Para evitar confusiones, el medio consultó directamente al ayuntamiento y corrigió el titular inicial. La versión actualizada explica que se mantendrá el servicio con posibles cambios temporales de acceso. Los vecinos podrán consultar las fechas y las alternativas en los canales oficiales."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "prompt": "Escucha cómo se verificó el mensaje sobre los autobuses. ¿Qué hizo la periodista antes de publicar la aclaración?",
       "options": [
-        "Según el comunicado, fue financiado con fondos públicos.",
-        "No me interesa. Adiós.",
-        "Eso no tiene sentido."
+        "Consultó fuentes oficiales y contactó con el servicio de atención",
+        "Reenvió el mensaje para comprobar si otras personas lo conocían",
+        "Publicó la información sin esperar confirmación"
       ],
-      "answer": "Según el comunicado, fue financiado con fondos públicos."
+      "answer": "Consultó fuentes oficiales y contactó con el servicio de atención",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una periodista recibió varios mensajes sobre un supuesto cambio en las normas de transporte de la ciudad. Según los textos que circulaban por un grupo vecinal, a partir del lunes se necesitaría una autorización especial para utilizar determinadas líneas de autobús. El mensaje incluía un logotipo y una frase atribuida a la empresa municipal, por lo que algunas personas lo compartieron sin comprobarlo. Antes de publicar nada, la periodista buscó el aviso en la web oficial, revisó las últimas notas de prensa y llamó al servicio de atención al usuario. No encontró ninguna referencia a la nueva autorización. Un portavoz le confirmó que no se había aprobado ningún cambio y que el documento difundido no era auténtico. La periodista decidió explicar cómo había verificado la información, en lugar de limitarse a decir que el mensaje era falso. Comparó el diseño con los comunicados anteriores, comprobó que el enlace llevaba a una página ajena a la empresa y observó que el texto no incluía fecha ni datos de contacto verificables. Después publicó una aclaración con enlaces a las fuentes oficiales y pidió a los lectores que no reenviaran el mensaje. Algunos usuarios reconocieron que lo habían compartido por miedo a quedarse sin transporte. Otros señalaron que la información parecía creíble porque utilizaba palabras formales. La periodista recordó que el tono serio y la presencia de un logotipo no garantizan que un documento sea verdadero. También recomendó comprobar la fecha, buscar la misma noticia en más de una fuente fiable y desconfiar de los mensajes que exigen actuar de inmediato. La rapidez puede ser útil para informar, pero no debe sustituir la comprobación."
+      }
     },
     {
       "kind": "write",
@@ -167,14 +307,87 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase de una noticia.",
+      "words": [
+        "El",
+        "ayuntamiento",
+        "ha",
+        "anunciado",
+        "nuevas",
+        "medidas",
+        "para",
+        "reducir",
+        "el",
+        "tráfico."
+      ],
+      "answer": "El ayuntamiento ha anunciado nuevas medidas para reducir el tráfico.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "El ayuntamiento ha anunciado nuevas medidas para reducir el tráfico."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Una noticia cita datos sin indicar de dónde proceden. ¿Qué pregunta crítica conviene plantearse?",
+      "options": [
+        "¿Cuál es la fuente y cómo se han obtenido esos datos?",
+        "¿Por qué el titular es tan largo?",
+        "¿Puedo compartirla sin leerla?"
+      ],
+      "answer": "¿Cuál es la fuente y cómo se han obtenido esos datos?"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase utilizando la voz pasiva.",
+      "words": [
+        "La",
+        "propuesta",
+        "fue",
+        "aprobada",
+        "por",
+        "la",
+        "mayoría",
+        "del",
+        "pleno."
+      ],
+      "answer": "La propuesta fue aprobada por la mayoría del pleno.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La propuesta fue aprobada por la mayoría del pleno."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué diferencia hay entre un hecho y una opinión en una noticia?",
+      "options": [
+        "El hecho puede comprobarse; la opinión expresa una valoración",
+        "Los dos siempre son datos objetivos",
+        "La opinión debe aparecer únicamente en el titular"
+      ],
+      "answer": "El hecho puede comprobarse; la opinión expresa una valoración"
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta un breve resumen informativo (80–100 palabras) de un acontecimiento local. Separa los hechos confirmados de las posibles interpretaciones y menciona la fuente.",
+      "answer": "Respuesta libre: valorar objetividad, selección de información, coherencia y distinción entre hechos y opiniones."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué titular es más neutral?",
+      "options": [
+        "El ayuntamiento anuncia cambios en el transporte público",
+        "¡El ayuntamiento vuelve a perjudicar a todos!",
+        "Una decisión absurda que nadie entiende"
+      ],
+      "answer": "El ayuntamiento anuncia cambios en el transporte público"
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -182,6 +395,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

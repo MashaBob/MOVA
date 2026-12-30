@@ -74,102 +74,156 @@
       "подать жалобу"
     ]
   ],
-  "reading": "Desde hace varias semanas, los vecinos del piso de arriba ponen música a última hora. Al principio intenté no darle importancia, pero ayer tuve que levantarme temprano y apenas pude dormir. Creo que hay que hablar con ellos antes de presentar una queja formal. Lo ideal sería acordar un horario y buscar una solución que respete el descanso de todos.",
+  "reading": "La convivencia en un edificio depende tanto de las normas comunes como de la capacidad de hablar con los demás. En una comunidad pueden surgir problemas por el ruido, el uso del ascensor, las obras, la limpieza o los horarios de recogida de residuos. Antes de presentar una queja, es útil distinguir entre un hecho puntual y una situación repetida. Si la música se oye una noche, quizá baste con comentarlo amablemente; si ocurre cada semana, conviene explicar cuándo sucede y cómo afecta al descanso. Las notas anónimas y los mensajes agresivos suelen empeorar el ambiente porque no permiten aclarar lo ocurrido. Una conversación tranquila, en cambio, puede ayudar a encontrar un acuerdo concreto, como limitar ciertas actividades a determinadas horas.\n\nImaginemos que una familia empieza a hacer obras temprano y varios vecinos se quejan en el portal. En lugar de acusarles de no respetar las horas de descanso, sería más útil avisarles de las molestias y preguntar cuánto tiempo durarán los trabajos. Quizá no conozcan el horario establecido o puedan cambiar las tareas más ruidosas de momento. También es razonable acordar turnos para limpiar los espacios compartidos y avisar con antelación cuando el ascensor vaya a estar ocupado por una mudanza. Si el diálogo no funciona, se puede solicitar la mediación del administrador o consultar las normas de la comunidad antes de poner una reclamación formal. Escuchar la otra versión no significa aceptar cualquier comportamiento: significa buscar una solución proporcionada y comprobar los hechos. Vivir cerca no implica tener las mismas costumbres, pero sí compartir espacios y responsabilidades. La cortesía, la precisión y la disposición a acordar límites hacen que los conflictos sean más fáciles de resolver.",
   "dialogues": [
     [
       [
         "Perdonad, ¿podríais bajar un poco la música por la noche?",
-        "Извините, не могли бы вы сделать музыку потише вечером?"
+        "Извините, не могли бы вы немного убавить музыку по вечерам?"
       ],
       [
         "Vaya, no nos habíamos dado cuenta de que se oía tanto.",
-        "Ой, мы не замечали, что так громко слышно."
+        "Ой, мы не заметили, что её так хорошо слышно."
       ],
       [
-        "Es que algunos tenemos que madrugar. ¿Podemos acordar una hora?",
-        "Просто некоторым рано вставать. Можем договориться о времени?"
+        "Es que algunos tenemos que madrugar y últimamente nos cuesta descansar.",
+        "Некоторым из нас нужно рано вставать, и в последнее время нам трудно отдыхать."
       ],
       [
-        "Claro, a partir de las diez bajaremos el volumen.",
-        "Конечно, после десяти будем делать потише."
+        "Lo entendemos. ¿A partir de qué hora os resulta más molesto?",
+        "Понимаем. Начиная с какого времени шум вам особенно мешает?"
+      ],
+      [
+        "Sobre todo después de las diez, cuando el ruido se transmite por el patio.",
+        "Особенно после десяти, когда звук разносится по внутреннему двору."
+      ],
+      [
+        "De acuerdo. A partir de esa hora bajaremos el volumen y cerraremos las ventanas.",
+        "Хорошо. После этого времени мы будем убавлять громкость и закрывать окна."
+      ],
+      [
+        "Gracias. No quería que esto se convirtiera en una discusión.",
+        "Спасибо. Я не хотел(а), чтобы это превратилось в ссору."
+      ],
+      [
+        "No te preocupes. Es mejor que nos lo digas directamente.",
+        "Не переживайте. Лучше, что вы сказали нам об этом напрямую."
+      ],
+      [
+        "Si vuelve a ocurrir, ¿podría avisaros?",
+        "Если это повторится, я могу вам сообщить?"
+      ],
+      [
+        "Claro. Preferimos hablarlo antes de que el problema vaya a más.",
+        "Конечно. Мы предпочитаем обсудить это, прежде чем проблема станет серьёзнее."
+      ],
+      [
+        "Me parece razonable. También procuraré avisar si alguna vez organizo una reunión.",
+        "Согласен(на). Я тоже постараюсь предупреждать вас, если когда-нибудь буду устраивать встречу."
+      ],
+      [
+        "Perfecto. Así podremos convivir sin molestarnos innecesariamente.",
+        "Отлично. Так мы сможем жить рядом, не доставляя друг другу лишних неудобств."
       ]
     ],
     [
       [
-        "¿Has hablado con los vecinos del tercero?",
-        "Ты поговорил(а) с соседями с третьего этажа?"
+        "Ha aparecido una humedad en el techo del baño y no sé de dónde viene.",
+        "На потолке в ванной появилось влажное пятно, и я не знаю, откуда оно взялось."
       ],
       [
-        "Todavía no. La música se oye hasta tarde, pero no quiero empezar con una discusión.",
-        "Пока нет. Музыку слышно допоздна, но я не хочу начинать со ссоры."
+        "¿Has hablado con el vecino de arriba?",
+        "Ты разговаривал с соседом сверху?"
       ],
       [
-        "Quizá no saben que el sonido llega a tu dormitorio.",
-        "Возможно, они не знают, что звук доходит до твоей спальни."
+        "Todavía no. Quería comprobar primero si la fuga está dentro de mi vivienda.",
+        "Пока нет. Сначала я хотел проверить, не находится ли протечка внутри моей квартиры."
       ],
       [
-        "Voy a llamar a la puerta mañana y explicarlo con tranquilidad.",
-        "Завтра постучу и спокойно всё объясню."
+        "Podrías avisar al administrador para que coordine una revisión.",
+        "Можно сообщить управляющему, чтобы он организовал проверку."
       ],
       [
-        "Si no funciona, podéis hablar con la administración.",
-        "Если не поможет, можно поговорить с управляющей компанией."
+        "¿Crees que debería hacer fotografías?",
+        "Думаешь, мне стоит сделать фотографии?"
       ],
       [
-        "Sí, prefiero intentar primero una solución directa.",
-        "Да, сначала предпочитаю попробовать решить вопрос напрямую."
+        "Sí, y anota cuándo apareció la mancha y si ha aumentado.",
+        "Да, и запиши, когда появилось пятно и увеличилось ли оно."
+      ],
+      [
+        "El propietario dice que es responsabilidad de la comunidad.",
+        "Владелец говорит, что это ответственность всего дома."
+      ],
+      [
+        "Habría que averiguar de dónde procede la filtración antes de decidir quién debe repararla.",
+        "Сначала нужно выяснить, откуда поступает вода, и только потом решать, кто должен делать ремонт."
+      ],
+      [
+        "¿Y si el problema empeora durante el fin de semana?",
+        "А если проблема усугубится в выходные?"
+      ],
+      [
+        "Contacta con el servicio de urgencias del edificio si existe y comunica la incidencia por escrito.",
+        "Свяжись с аварийной службой дома, если она есть, и письменно сообщи о происшествии."
+      ],
+      [
+        "Voy a reunir toda la información y avisar hoy mismo.",
+        "Я соберу всю информацию и сообщу сегодня же."
+      ],
+      [
+        "Buena idea. Cuanto antes se localice la causa, menos daños puede haber.",
+        "Хорошая идея. Чем раньше найдут причину, тем меньше может быть ущерб."
       ]
     ],
     [
       [
-        "La comunidad ha convocado una reunión.",
-        "Управляющая компания созвала собрание жильцов."
+        "Estamos pensando en organizar una reunión de vecinos para hablar del patio.",
+        "Мы думаем организовать собрание жильцов, чтобы обсудить внутренний двор."
       ],
       [
-        "¿Qué temas van a tratar?",
-        "Какие вопросы будут обсуждать?"
+        "¿Qué problema queréis resolver exactamente?",
+        "Какую именно проблему вы хотите решить?"
       ],
       [
-        "El ascensor, la limpieza y el uso del patio común.",
-        "Лифт, уборку и использование общего двора."
+        "Algunos dejan bicicletas en la entrada y dificultan el paso.",
+        "Некоторые оставляют велосипеды у входа и мешают проходу."
       ],
       [
-        "¿Vas a proponer algo?",
-        "Ты собираешься что-нибудь предложить?"
+        "Entonces convendría explicar cómo afecta a la accesibilidad y proponer un lugar alternativo.",
+        "Тогда стоит объяснить, как это влияет на доступность прохода, и предложить другое место."
       ],
       [
-        "Sí, un calendario para usar el patio y un canal para avisar de averías.",
-        "Да, расписание использования двора и канал для сообщений о поломках."
+        "¿Crees que deberíamos enviar una convocatoria formal?",
+        "Думаешь, нужно отправить официальное приглашение?"
       ],
       [
-        "Buena idea; así todos pueden participar.",
-        "Хорошая идея: так все смогут участвовать."
-      ]
-    ],
-    [
-      [
-        "He recibido una nota por dejar la bicicleta en la entrada.",
-        "Я получил(а) записку из-за велосипеда у входа."
+        "Sí, indicando el tema, la fecha y cómo pueden participar quienes no estén presentes.",
+        "Да, указав тему, дату и способ участия для тех, кто не сможет присутствовать лично."
       ],
       [
-        "¿Está prohibido dejarla allí?",
-        "Его запрещено там оставлять?"
+        "También queremos hablar del uso de las zonas comunes.",
+        "Мы также хотим обсудить использование общих зон."
       ],
       [
-        "Sí, bloquea parcialmente el paso y puede ser peligroso.",
-        "Да, он частично перекрывает проход и может быть опасен."
+        "Podríais acordar horarios y responsabilidades para mantenerlas en buen estado.",
+        "Можно договориться о расписании и обязанностях по поддержанию их в хорошем состоянии."
       ],
       [
-        "¿Hay un lugar para guardarla?",
-        "Есть место, где его хранить?"
+        "¿Y si alguien no está de acuerdo con las propuestas?",
+        "А если кто-то не согласится с предложениями?"
       ],
       [
-        "La comunidad va a estudiar instalar un soporte en el patio.",
-        "Жильцы собираются обсудить установку крепления во дворе."
+        "Escuchad sus razones y buscad una solución que respete las necesidades de todos.",
+        "Выслушайте его доводы и найдите решение, которое учитывает потребности всех."
       ],
       [
-        "Mientras tanto, busca otra solución para no molestar.",
-        "А пока найди другое решение, чтобы никому не мешать."
+        "Voy a preparar un resumen para compartirlo antes de la reunión.",
+        "Я подготовлю краткое изложение, чтобы поделиться им до собрания."
+      ],
+      [
+        "Perfecto. Así los vecinos podrán llegar con ideas y preguntas concretas.",
+        "Отлично. Так соседи смогут прийти с конкретными идеями и вопросами."
       ]
     ]
   ],
@@ -347,7 +401,7 @@
       "answer": "Faltaba organización y comunicación sobre las responsabilidades",
       "stimulus": {
         "kind": "tts",
-        "value": "El patio interior del edificio de Pablo era un espacio compartido que casi nadie utilizaba. Había unas macetas secas, dos bancos antiguos y una zona donde se acumulaban objetos que los residentes ya no necesitaban. Un día, una familia nueva propuso organizar una jornada para limpiarlo y convertirlo en un lugar agradable. La idea recibió respuestas muy diferentes. Algunas personas estaban encantadas, mientras que otras temían que el patio se llenara de ruido o que alguien tuviera que encargarse siempre del mantenimiento. Pablo sugirió empezar con una prueba de un mes. Prepararon una lista de tareas voluntarias, acordaron horarios y decidieron conservar una zona libre para el paso y el acceso de los servicios de mantenimiento. También preguntaron a la administración qué cambios podían hacer sin autorización adicional. El primer sábado participaron ocho vecinos. Unos limpiaron, otros arreglaron los bancos y dos niños plantaron hierbas aromáticas con ayuda de sus padres. Al acabar, todos compartieron algo de comida y hablaron de cómo mantener el espacio. La experiencia no eliminó las diferencias: todavía había opiniones distintas sobre las plantas, los horarios y el uso del patio. Sin embargo, ahora podían discutirlas con ejemplos concretos. Pablo observó que las personas que apenas se saludaban empezaron a reconocerse y a ofrecer ayuda. Para él, el resultado más importante no fue el patio renovado, sino haber creado una forma sencilla de colaborar. La comunidad decidió repetir la actividad cada dos meses y revisar las normas si aparecía algún inconveniente."
+        "value": "El patio interior del edificio de Pablo era un espacio compartido que casi nadie utilizaba. Había unas macetas secas, dos bancos antiguos y una zona donde se acumulaban objetos que los residentes ya no necesitaban. Un día, una familia nueva propuso organizar una jornada para limpiarlo y convertirlo en un lugar agradable. La idea recibió respuestas muy diferentes. Algunas personas estaban encantadas, mientras que otras temían que el patio se llenara de ruido o que alguien tuviera que encargarse siempre del mantenimiento. Pablo sugirió empezar con una prueba de un mes. Prepararon una lista de tareas voluntarias, acordaron horarios y decidieron conservar una zona libre para el paso y el acceso de los servicios de mantenimiento. También preguntaron a la administración qué cambios podían hacer sin autorización adicional. El primer sábado participaron ocho vecinos. Unos limpiaron, otros arreglaron los bancos y dos niños plantaron hierbas aromáticas con ayuda de sus padres. Al acabar, todos compartieron algo de comida y hablaron de cómo mantener el espacio. La experiencia no eliminó las diferencias: todavía había opiniones distintas sobre las plantas, los horarios y el uso del patio. Sin embargo, ahora podían discutirlas con ejemplos concretos. Pablo observó que las personas que apenas se saludaban empezaron a reconocerse y a ofrecer ayuda. Para él, el resultado más importante no fue el patio renovado, sino haber creado una forma sencilla de colaborar. La comunidad decidió repetir la actividad cada dos meses y revisar las normas si aparecía algún inconveniente. La administración pidió que las propuestas se enviaran por escrito para poder estudiarlas antes de la próxima reunión. Algunos vecinos sugirieron colocar un aviso en el portal, mientras que otros prefirieron hablar primero con las personas afectadas. Al final acordaron probar una solución durante un mes y revisar si mejoraba la convivencia. La experiencia les recordó que escuchar distintas opiniones suele evitar decisiones precipitadas."
       }
     },
     {
@@ -361,7 +415,7 @@
       "answer": "Establecer un plan, repartir tareas y revisar los avances",
       "stimulus": {
         "kind": "tts",
-        "value": "El patio interior del edificio de Pablo era un espacio compartido que casi nadie utilizaba. Había unas macetas secas, dos bancos antiguos y una zona donde se acumulaban objetos que los residentes ya no necesitaban. Un día, una familia nueva propuso organizar una jornada para limpiarlo y convertirlo en un lugar agradable. La idea recibió respuestas muy diferentes. Algunas personas estaban encantadas, mientras que otras temían que el patio se llenara de ruido o que alguien tuviera que encargarse siempre del mantenimiento. Pablo sugirió empezar con una prueba de un mes. Prepararon una lista de tareas voluntarias, acordaron horarios y decidieron conservar una zona libre para el paso y el acceso de los servicios de mantenimiento. También preguntaron a la administración qué cambios podían hacer sin autorización adicional. El primer sábado participaron ocho vecinos. Unos limpiaron, otros arreglaron los bancos y dos niños plantaron hierbas aromáticas con ayuda de sus padres. Al acabar, todos compartieron algo de comida y hablaron de cómo mantener el espacio. La experiencia no eliminó las diferencias: todavía había opiniones distintas sobre las plantas, los horarios y el uso del patio. Sin embargo, ahora podían discutirlas con ejemplos concretos. Pablo observó que las personas que apenas se saludaban empezaron a reconocerse y a ofrecer ayuda. Para él, el resultado más importante no fue el patio renovado, sino haber creado una forma sencilla de colaborar. La comunidad decidió repetir la actividad cada dos meses y revisar las normas si aparecía algún inconveniente."
+        "value": "El patio interior del edificio de Pablo era un espacio compartido que casi nadie utilizaba. Había unas macetas secas, dos bancos antiguos y una zona donde se acumulaban objetos que los residentes ya no necesitaban. Un día, una familia nueva propuso organizar una jornada para limpiarlo y convertirlo en un lugar agradable. La idea recibió respuestas muy diferentes. Algunas personas estaban encantadas, mientras que otras temían que el patio se llenara de ruido o que alguien tuviera que encargarse siempre del mantenimiento. Pablo sugirió empezar con una prueba de un mes. Prepararon una lista de tareas voluntarias, acordaron horarios y decidieron conservar una zona libre para el paso y el acceso de los servicios de mantenimiento. También preguntaron a la administración qué cambios podían hacer sin autorización adicional. El primer sábado participaron ocho vecinos. Unos limpiaron, otros arreglaron los bancos y dos niños plantaron hierbas aromáticas con ayuda de sus padres. Al acabar, todos compartieron algo de comida y hablaron de cómo mantener el espacio. La experiencia no eliminó las diferencias: todavía había opiniones distintas sobre las plantas, los horarios y el uso del patio. Sin embargo, ahora podían discutirlas con ejemplos concretos. Pablo observó que las personas que apenas se saludaban empezaron a reconocerse y a ofrecer ayuda. Para él, el resultado más importante no fue el patio renovado, sino haber creado una forma sencilla de colaborar. La comunidad decidió repetir la actividad cada dos meses y revisar las normas si aparecía algún inconveniente. La administración pidió que las propuestas se enviaran por escrito para poder estudiarlas antes de la próxima reunión. Algunos vecinos sugirieron colocar un aviso en el portal, mientras que otros prefirieron hablar primero con las personas afectadas. Al final acordaron probar una solución durante un mes y revisar si mejoraba la convivencia. La experiencia les recordó que escuchar distintas opiniones suele evitar decisiones precipitadas."
       }
     },
     {

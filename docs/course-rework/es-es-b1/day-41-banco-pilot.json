@@ -54,24 +54,156 @@
       "получатель"
     ]
   ],
-  "reading": "Una clienta quiere abrir una cuenta sin comisiones. Antes de firmar, pregunta si las transferencias tienen algún coste y si es obligatorio domiciliar la nómina. El empleado le explica las condiciones y le recomienda revisar el contrato, especialmente las cuotas por mantenimiento y retirada de efectivo.",
+  "reading": "Una clienta quiere abrir una cuenta sin comisiones. Antes de firmar, pregunta si las transferencias tienen algún coste y si es obligatorio domiciliar la nómina. El empleado le explica las condiciones y le recomienda revisar el contrato, especialmente las cuotas por mantenimiento y retirada de efectivo.\n\nLa clienta compara dos ofertas que ha encontrado en internet. Una anuncia que no cobra comisión de apertura, pero incluye una cuota mensual si no mantiene un saldo mínimo. La otra permite realizar transferencias gratuitas, aunque exige domiciliar ciertos ingresos. Para decidir, pregunta cómo se calcula el interés de una cuenta de ahorro y si puede consultar el extracto desde el móvil. El empleado le explica que el saldo disponible no siempre coincide con el saldo contable cuando hay operaciones pendientes. También le indica cómo identificar al beneficiario antes de confirmar una transferencia y por qué debe comprobar los datos con cuidado. La clienta pregunta por un préstamo que quizá necesite el año siguiente. El empleado aclara que las condiciones dependerán de su situación y que conviene comparar el coste total, no solo la cuota mensual. Antes de marcharse, solicita una copia del contrato y se lleva un resumen de las comisiones. No quiere firmar sin entender qué servicios son gratuitos y cuáles tienen un coste. La conversación le ayuda a distinguir entre una oferta atractiva y una opción que realmente se adapta a sus hábitos. En cuestiones bancarias, preguntar por las condiciones, revisar los documentos y guardar los justificantes evita sorpresas. Si una cláusula no queda clara, es razonable pedir que la expliquen con un ejemplo antes de aceptar el producto.",
   "dialogues": [
     [
       [
-        "¿Podría explicarme las comisiones?",
-        null
+        "Quería abrir una cuenta sin comisiones. ¿Qué opciones tienen?",
+        ""
       ],
       [
-        "Por supuesto. ¿Se refiere a las transferencias o al mantenimiento?",
-        null
+        "Tenemos varias, pero algunas exigen domiciliar la nómina o mantener un saldo mínimo.",
+        ""
       ],
       [
-        "A ambas cosas, por favor.",
-        null
+        "¿Las transferencias nacionales tienen algún coste?",
+        ""
       ],
       [
-        "Querría saber también si es obligatorio domiciliar la nómina.",
-        null
+        "Depende del tipo de cuenta y de si las realiza por internet o en oficina.",
+        ""
+      ],
+      [
+        "¿Podría consultar el extracto desde el móvil?",
+        ""
+      ],
+      [
+        "Sí, la aplicación permite revisar los movimientos y descargar los justificantes.",
+        ""
+      ],
+      [
+        "¿Y qué ocurre si necesito retirar efectivo en otro banco?",
+        ""
+      ],
+      [
+        "En ese caso podría aplicarse una comisión, que aparece detallada en el contrato.",
+        ""
+      ],
+      [
+        "No quiero llevarme sorpresas al final del mes.",
+        ""
+      ],
+      [
+        "Entonces conviene comparar la cuota de mantenimiento y las condiciones para evitarla.",
+        ""
+      ],
+      [
+        "¿Puedo llevarme la documentación para leerla antes de firmar?",
+        ""
+      ],
+      [
+        "Por supuesto. Es importante que revise todas las condiciones con calma.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Estoy revisando el extracto y hay un cargo que no reconozco.",
+        ""
+      ],
+      [
+        "¿Puede indicarme la fecha y el importe de la operación?",
+        ""
+      ],
+      [
+        "Aparece ayer por la tarde y no recuerdo haber realizado esa compra.",
+        ""
+      ],
+      [
+        "Podría ser una operación pendiente o un pago con tarjeta. Vamos a comprobarlo.",
+        ""
+      ],
+      [
+        "¿Debería bloquear la tarjeta mientras tanto?",
+        ""
+      ],
+      [
+        "Si sospecha que alguien la ha utilizado sin permiso, podemos bloquearla preventivamente.",
+        ""
+      ],
+      [
+        "¿Y cómo se inicia una reclamación?",
+        ""
+      ],
+      [
+        "Registramos la incidencia y le facilitamos un número de referencia.",
+        ""
+      ],
+      [
+        "¿Me enviarán la confirmación por escrito?",
+        ""
+      ],
+      [
+        "Sí, recibirá una notificación con los pasos que debe seguir.",
+        ""
+      ],
+      [
+        "De acuerdo. Prefiero comprobarlo ahora antes de que aparezcan más cargos.",
+        ""
+      ],
+      [
+        "Es razonable. Revise también los movimientos recientes y conserve la documentación.",
+        ""
+      ]
+    ],
+    [
+      [
+        "Estoy pensando en solicitar un préstamo para cambiar de coche.",
+        ""
+      ],
+      [
+        "Antes de decidir, conviene comparar el coste total y no solo la cuota mensual.",
+        ""
+      ],
+      [
+        "¿Por qué? Si la cuota es baja, parece más fácil pagarlo.",
+        ""
+      ],
+      [
+        "Puede que el plazo sea más largo y que al final pague más intereses.",
+        ""
+      ],
+      [
+        "¿Qué datos debería revisar?",
+        ""
+      ],
+      [
+        "El tipo de interés, las comisiones, el plazo y las condiciones de amortización.",
+        ""
+      ],
+      [
+        "¿La entidad puede garantizarme que me lo concederá?",
+        ""
+      ],
+      [
+        "No antes de estudiar su situación y comprobar los requisitos.",
+        ""
+      ],
+      [
+        "Entonces pediré una simulación por escrito.",
+        ""
+      ],
+      [
+        "Buena idea. Así podrá comparar varias ofertas sin comprometerse todavía.",
+        ""
+      ],
+      [
+        "También quiero saber si puedo devolverlo antes de tiempo.",
+        ""
+      ],
+      [
+        "Pregunte por las posibles comisiones de amortización anticipada.",
+        ""
       ]
     ]
   ],
@@ -128,23 +260,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "¿Cuál es la idea principal del texto?",
+      "prompt": "Escucha el testimonio de Marta. ¿Qué criterio fue decisivo para elegir la cuenta?",
       "options": [
-        "Se presenta una situación relacionada con banco",
-        "Se describe una receta tradicional",
-        "Se narra una competición deportiva"
+        "Poder comparar por escrito las condiciones y los costes reales",
+        "Contratar la primera cuenta anunciada como gratuita",
+        "Elegir la aplicación con más funciones visuales"
       ],
-      "answer": "Se presenta una situación relacionada con banco"
+      "answer": "Poder comparar por escrito las condiciones y los costes reales",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Marta empezó a buscar una cuenta bancaria para recibir su sueldo, pensaba que lo único importante era que no tuviera una comisión mensual. Había visto varios anuncios que destacaban esa ventaja y estuvo a punto de contratar la primera opción que encontró. Sin embargo, antes de aceptar, decidió pedir una cita en una oficina para entender las condiciones. La empleada le explicó que una cuenta puede no tener cuota de mantenimiento y, aun así, aplicar tarifas a determinadas operaciones. Por ejemplo, algunas transferencias internacionales tienen un coste, y ciertas tarjetas solo son gratuitas si se cumplen unos requisitos. Marta preguntó también si era obligatorio domiciliar la nómina y si existía un saldo mínimo. La respuesta dependía del tipo de cuenta y de la oferta vigente. En lugar de quedarse con una explicación general, pidió que le entregaran la información por escrito para poder compararla con la de otras entidades. En casa preparó una tabla con varios criterios: mantenimiento, transferencias, retirada de efectivo, tarjeta, atención al cliente y condiciones para cancelar el contrato. Se dio cuenta de que una cuenta aparentemente gratuita podía resultar más cara si utilizaba con frecuencia servicios que no estaban incluidos. También valoró la facilidad para consultar los movimientos desde el móvil, aunque no quiso basar toda su decisión en una aplicación atractiva. Le interesaba saber qué ocurriría si perdía la tarjeta o detectaba un cargo que no reconocía. Finalmente, eligió una cuenta cuyas condiciones entendía y guardó el documento informativo. No tomó la decisión más rápida, sino la que podía justificar con datos. Su experiencia le confirmó que, cuando se trata de dinero, preguntar antes de firmar evita malentendidos y permite comparar ofertas con criterio."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "Elige la respuesta más adecuada para mantener una conversación educada.",
+      "prompt": "Escucha la llamada sobre un cargo no reconocido. ¿Qué recomendación recibió el cliente mientras se investigaba la operación?",
       "options": [
-        "Querría saber también si es obligatorio domiciliar la nómina.",
-        "No me interesa. Adiós.",
-        "Eso no tiene sentido."
+        "Bloquear temporalmente la tarjeta y conservar la referencia de la incidencia",
+        "Compartir sus códigos de seguridad con la persona que llamó",
+        "Cancelar inmediatamente la cuenta y abrir otra"
       ],
-      "answer": "Querría saber también si es obligatorio domiciliar la nómina."
+      "answer": "Bloquear temporalmente la tarjeta y conservar la referencia de la incidencia",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Un cliente llamó al banco después de descubrir un movimiento de treinta y ocho euros que no recordaba haber realizado. Al principio estaba convencido de que se trataba de un error, pero la persona que le atendió le pidió que comprobara la fecha, el concepto y si alguien autorizado había utilizado la tarjeta. El cliente explicó que había pagado varias compras por internet durante la semana, aunque ninguna coincidía con aquel importe. La empleada no le aseguró inmediatamente que el banco devolvería el dinero. Le indicó que primero debían revisar la operación y abrir una incidencia. También le recomendó bloquear temporalmente la tarjeta desde la aplicación mientras se investigaba el cargo. El cliente preguntó si eso impediría recibir una transferencia pendiente. Le aclararon que el bloqueo de la tarjeta no afectaba a los ingresos en la cuenta, pero sí podía impedir nuevos pagos con ese medio. Antes de terminar la llamada, la empleada resumió los pasos: confirmar los datos, presentar la reclamación, conservar el número de referencia y revisar los mensajes del banco. El cliente agradeció que le explicaran el procedimiento con calma, porque hasta entonces no sabía qué información debía aportar. Dos días después recibió una notificación en la que se confirmaba que la operación estaba siendo revisada. Aunque todavía no tenía una resolución, sabía cómo consultar el estado de la incidencia y qué plazo orientativo debía esperar. La experiencia le hizo comprender que una reclamación eficaz necesita datos concretos y una comunicación clara. También aprendió que conviene revisar los movimientos con regularidad, activar avisos y no compartir códigos de seguridad por teléfono o mensajería. Si alguien solicita esos datos de forma inesperada, lo prudente es interrumpir el contacto y llamar al número oficial de la entidad."
+      }
     },
     {
       "kind": "write",
@@ -170,14 +310,89 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase para solicitar una aclaración.",
+      "words": [
+        "¿Podría",
+        "confirmarme",
+        "si",
+        "la",
+        "cuenta",
+        "tiene",
+        "algún",
+        "coste",
+        "adicional?"
+      ],
+      "answer": "¿Podría confirmarme si la cuenta tiene algún coste adicional?",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Podría confirmarme si la cuenta tiene algún coste adicional?"
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "El banco ofrece una cuenta sin comisión de mantenimiento, pero cobra por algunas transferencias internacionales. ¿Qué conviene preguntar antes de contratarla?",
+      "options": [
+        "Si existen límites, condiciones y tarifas para cada operación",
+        "Si el banco puede eliminar todas las normas",
+        "Si la tarjeta funciona como documento de identidad"
+      ],
+      "answer": "Si existen límites, condiciones y tarifas para cada operación"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para explicar una condición.",
+      "words": [
+        "Aunque",
+        "la",
+        "cuenta",
+        "no",
+        "tiene",
+        "cuota",
+        "mensual,",
+        "algunas",
+        "operaciones",
+        "se",
+        "cobran",
+        "aparte."
+      ],
+      "answer": "Aunque la cuenta no tiene cuota mensual, algunas operaciones se cobran aparte.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque la cuenta no tiene cuota mensual, algunas operaciones se cobran aparte."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Lee la situación: una clienta descubre un cargo que no reconoce. ¿Cuál sería el primer paso más razonable?",
+      "options": [
+        "Solicitar que revisen el movimiento y pedir una explicación detallada",
+        "Cancelar todos sus documentos inmediatamente",
+        "Ignorar el cargo aunque vuelva a aparecer"
+      ],
+      "answer": "Solicitar que revisen el movimiento y pedir una explicación detallada"
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe una reclamación breve al banco (80–100 palabras). Explica qué cargo no reconoces, indica cuándo apareció y solicita que investiguen el movimiento.",
+      "answer": "Respuesta libre: valorar claridad, registro formal, datos relevantes y petición concreta."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresión mantiene un tono formal al pedir que revisen un movimiento?",
+      "options": [
+        "Les agradecería que comprobaran el origen del cargo.",
+        "Mirad esto ahora mismo.",
+        "No pienso explicar nada."
+      ],
+      "answer": "Les agradecería que comprobaran el origen del cargo."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -185,6 +400,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

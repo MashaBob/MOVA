@@ -1,0 +1,372 @@
+{
+  "schema": "mova-b1-thematic-course-map-v1",
+  "course": "Español de España B1",
+  "status": "PREVIEW_ONLY_NOT_CONNECTED_TO_PRODUCTION_NAVIGATION",
+  "studentFacingNavigation": "modules",
+  "internalIdentity": "Keep existing lesson numbers and keys unchanged for progress compatibility.",
+  "modules": [
+    {
+      "id": "identidad-experiencias",
+      "title": "Identidad y experiencias",
+      "description": "Biografía, personalidad, hábitos, infancia, experiencias, recuerdos y narración.",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "lessons": [
+        {
+          "internalDay": 1,
+          "internalId": "day-01"
+        },
+        {
+          "internalDay": 2,
+          "internalId": "day-02"
+        },
+        {
+          "internalDay": 3,
+          "internalId": "day-03"
+        },
+        {
+          "internalDay": 4,
+          "internalId": "day-04"
+        },
+        {
+          "internalDay": 5,
+          "internalId": "day-05"
+        },
+        {
+          "internalDay": 6,
+          "internalId": "day-06"
+        },
+        {
+          "internalDay": 7,
+          "internalId": "day-07"
+        },
+        {
+          "internalDay": 8,
+          "internalId": "day-08"
+        },
+        {
+          "internalDay": 9,
+          "internalId": "day-09"
+        },
+        {
+          "internalDay": 10,
+          "internalId": "day-10"
+        }
+      ]
+    },
+    {
+      "id": "vida-cotidiana",
+      "title": "Vida cotidiana y decisiones",
+      "description": "Vivienda, vecindario, empleo, estudios, salud, farmacia, cocina, restaurante y consumo.",
+      "days": [
+        11,
+        12,
+        13,
+        14,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "lessons": [
+        {
+          "internalDay": 11,
+          "internalId": "day-11"
+        },
+        {
+          "internalDay": 12,
+          "internalId": "day-12"
+        },
+        {
+          "internalDay": 13,
+          "internalId": "day-13"
+        },
+        {
+          "internalDay": 14,
+          "internalId": "day-14"
+        },
+        {
+          "internalDay": 20,
+          "internalId": "day-20"
+        },
+        {
+          "internalDay": 21,
+          "internalId": "day-21"
+        },
+        {
+          "internalDay": 22,
+          "internalId": "day-22"
+        },
+        {
+          "internalDay": 23,
+          "internalId": "day-23"
+        },
+        {
+          "internalDay": 24,
+          "internalId": "day-24"
+        }
+      ]
+    },
+    {
+      "id": "planes-deseos",
+      "title": "Planes, hipótesis y deseos",
+      "description": "Repaso de pasados, proyectos, probabilidad, hipótesis, consejos, relaciones, deseos y emociones.",
+      "days": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "lessons": [
+        {
+          "internalDay": 15,
+          "internalId": "day-15"
+        },
+        {
+          "internalDay": 16,
+          "internalId": "day-16"
+        },
+        {
+          "internalDay": 17,
+          "internalId": "day-17"
+        },
+        {
+          "internalDay": 18,
+          "internalId": "day-18"
+        },
+        {
+          "internalDay": 19,
+          "internalId": "day-19"
+        },
+        {
+          "internalDay": 25,
+          "internalId": "day-25"
+        },
+        {
+          "internalDay": 26,
+          "internalId": "day-26"
+        },
+        {
+          "internalDay": 27,
+          "internalId": "day-27"
+        },
+        {
+          "internalDay": 28,
+          "internalId": "day-28"
+        },
+        {
+          "internalDay": 29,
+          "internalId": "day-29"
+        },
+        {
+          "internalDay": 30,
+          "internalId": "day-30"
+        }
+      ]
+    },
+    {
+      "id": "comunicacion-pensamiento",
+      "title": "Comunicación y pensamiento crítico",
+      "description": "Opiniones, debate, redes, tecnología, ecología, noticias, rumores, teléfono y evaluación intermedia.",
+      "days": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "lessons": [
+        {
+          "internalDay": 31,
+          "internalId": "day-31"
+        },
+        {
+          "internalDay": 32,
+          "internalId": "day-32"
+        },
+        {
+          "internalDay": 33,
+          "internalId": "day-33"
+        },
+        {
+          "internalDay": 34,
+          "internalId": "day-34"
+        },
+        {
+          "internalDay": 35,
+          "internalId": "day-35"
+        },
+        {
+          "internalDay": 40,
+          "internalId": "day-40"
+        },
+        {
+          "internalDay": 41,
+          "internalId": "day-41"
+        },
+        {
+          "internalDay": 42,
+          "internalId": "day-42"
+        },
+        {
+          "internalDay": 43,
+          "internalId": "day-43"
+        },
+        {
+          "internalDay": 44,
+          "internalId": "day-44"
+        },
+        {
+          "internalDay": 45,
+          "internalId": "day-45"
+        }
+      ]
+    },
+    {
+      "id": "relaciones-cultura",
+      "title": "Relaciones y vida social",
+      "description": "Eventos, acuerdos, conflictos, relaciones, bienestar, cine, arte, humor y tradiciones.",
+      "days": [
+        36,
+        37,
+        38,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "lessons": [
+        {
+          "internalDay": 36,
+          "internalId": "day-36"
+        },
+        {
+          "internalDay": 37,
+          "internalId": "day-37"
+        },
+        {
+          "internalDay": 38,
+          "internalId": "day-38"
+        },
+        {
+          "internalDay": 46,
+          "internalId": "day-46"
+        },
+        {
+          "internalDay": 47,
+          "internalId": "day-47"
+        },
+        {
+          "internalDay": 48,
+          "internalId": "day-48"
+        },
+        {
+          "internalDay": 49,
+          "internalId": "day-49"
+        },
+        {
+          "internalDay": 50,
+          "internalId": "day-50"
+        },
+        {
+          "internalDay": 51,
+          "internalId": "day-51"
+        }
+      ]
+    },
+    {
+      "id": "espana-contexto",
+      "title": "España en contexto",
+      "description": "Incidencias de viaje, regiones, expresiones coloquiales y uso de vosotros en España.",
+      "days": [
+        39,
+        52,
+        53,
+        54
+      ],
+      "lessons": [
+        {
+          "internalDay": 39,
+          "internalId": "day-39"
+        },
+        {
+          "internalDay": 52,
+          "internalId": "day-52"
+        },
+        {
+          "internalDay": 53,
+          "internalId": "day-53"
+        },
+        {
+          "internalDay": 54,
+          "internalId": "day-54"
+        }
+      ]
+    },
+    {
+      "id": "comunicacion-formal-dele",
+      "title": "Comunicación formal y DELE B1",
+      "description": "Correspondencia, reclamaciones y preparación integrada de lectura, escritura, escucha y expresión oral.",
+      "days": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "lessons": [
+        {
+          "internalDay": 55,
+          "internalId": "day-55"
+        },
+        {
+          "internalDay": 56,
+          "internalId": "day-56"
+        },
+        {
+          "internalDay": 57,
+          "internalId": "day-57"
+        },
+        {
+          "internalDay": 58,
+          "internalId": "day-58"
+        },
+        {
+          "internalDay": 59,
+          "internalId": "day-59"
+        },
+        {
+          "internalDay": 60,
+          "internalId": "day-60"
+        }
+      ]
+    }
+  ]
+}

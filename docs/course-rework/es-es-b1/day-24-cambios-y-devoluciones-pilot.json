@@ -62,82 +62,136 @@
       "оформлять"
     ]
   ],
-  "reading": "En la tienda se admiten devoluciones durante treinta días, siempre que se presente el tique y el artículo conserve su embalaje. Sin embargo, una clienta ha recibido unos auriculares que no funcionan. En atención al cliente le explican que se revisará el producto y que, si se confirma el defecto, se ofrecerá un reemplazo o un reembolso. La clienta prefiere un reembolso porque ya ha comprado otro modelo. Solicita que le indiquen el plazo y que le entreguen un justificante.",
+  "reading": "En la tienda se admiten devoluciones durante treinta días, siempre que se presente el tique y el artículo conserve su embalaje. Sin embargo, una clienta ha recibido unos auriculares que no funcionan. En atención al cliente le explican que se revisará el producto y que, si se confirma el defecto, se ofrecerá un reemplazo o un reembolso. La clienta prefiere un reembolso porque ya ha comprado otro modelo. Solicita que le indiquen el plazo y que le entreguen un justificante.\n\nEl empleado comprueba la fecha de compra y pregunta si el paquete llegó dañado. La clienta le enseña fotografías del embalaje y describe el desperfecto: uno de los auriculares no se carga y el estuche presenta una pequeña grieta. El empleado aclara que la garantía cubre determinados fallos, pero que primero deben tramitar la incidencia y comprobar el estado del artículo. La clienta quiere saber si tendrá que pagar el envío de vuelta y cuánto tardará en recibir el dinero abonado. También pregunta qué ocurre si la tienda no responde dentro del plazo indicado. El empleado le entrega un comprobante con el número de reclamación y le explica cómo consultar el estado de la solicitud. Si no queda satisfecha con la solución, puede pedir la hoja de reclamaciones y conservar una copia de toda la documentación. Antes de marcharse, revisa que sus datos de contacto sean correctos y que conste claramente que solicita la devolución del importe, no un cambio por otro producto. La situación muestra por qué es importante guardar el tique, leer las condiciones de devolución y describir el problema con precisión. En una reclamación, conviene separar los hechos de las opiniones, indicar qué solución se solicita y pedir siempre un justificante de los pasos realizados.",
   "dialogues": [
     [
       [
-        "He comprado estos auriculares y no funcionan.",
-        "Я купила эти наушники, и они не работают."
+        "He comprado estos auriculares y no funcionan correctamente.",
+        "Я купил эти наушники, и они работают неправильно."
       ],
       [
         "¿Conserva el tique y el embalaje?",
         "У вас сохранились чек и упаковка?"
       ],
       [
-        "Sí. Preferiría que me devolvieran el importe, si es posible.",
-        "Да. Я бы предпочла возврат денег, если это возможно."
+        "Sí. Los probé en casa y uno de los lados no emite sonido.",
+        "Да. Я проверил их дома, и один наушник не воспроизводит звук."
       ],
       [
-        "De acuerdo. Se tramitará la devolución y se le enviará un comprobante.",
-        "Хорошо. Возврат оформят, и вам отправят подтверждение."
+        "Vamos a comprobar el producto y las condiciones de devolución.",
+        "Давайте проверим товар и условия возврата."
+      ],
+      [
+        "Preferiría que me devolvieran el importe, si es posible.",
+        "Я бы предпочёл вернуть деньги, если это возможно."
+      ],
+      [
+        "De acuerdo. Le explico el procedimiento y los plazos previstos.",
+        "Хорошо. Я объясню вам процедуру и предполагаемые сроки."
+      ],
+      [
+        "¿Tengo que rellenar algún formulario?",
+        "Мне нужно заполнить какую-нибудь форму?"
+      ],
+      [
+        "Sí, necesitamos registrar la incidencia y adjuntar el justificante de compra.",
+        "Да, нам нужно зарегистрировать обращение и приложить подтверждение покупки."
+      ],
+      [
+        "¿Recibiré una confirmación?",
+        "Я получу подтверждение?"
+      ],
+      [
+        "Por supuesto. Le enviaremos un comprobante con el número de referencia.",
+        "Разумеется. Мы отправим вам документ с регистрационным номером."
+      ],
+      [
+        "Perfecto. Quiero conservar toda la documentación.",
+        "Отлично. Я хочу сохранить все документы."
+      ],
+      [
+        "Es recomendable. Así podrá consultar el estado si surge alguna duda.",
+        "Это рекомендуется. Так вы сможете уточнить статус, если возникнут вопросы."
       ]
     ],
     [
       [
-        "Quisiera devolver estos zapatos.",
-        "Я хотел(а) бы вернуть эти туфли."
+        "Quisiera devolver estos zapatos porque la talla no me queda bien.",
+        "Я хотел(а) бы вернуть эти туфли, потому что размер мне не подходит."
       ],
       [
         "¿Podría mostrarme el recibo, por favor?",
-        "Не могли бы вы показать чек?"
+        "Не могли бы вы показать чек, пожалуйста?"
       ],
       [
-        "Sí, los compré hace cuatro días y no los he usado.",
+        "Sí, los compré hace cuatro días y no los he utilizado.",
         "Да, я купил(а) их четыре дня назад и не носил(а)."
       ],
       [
-        "¿El motivo es que la talla no le queda bien?",
-        "Причина в том, что размер не подошёл?"
+        "¿Preferiría cambiarlos por otro número o solicitar un reembolso?",
+        "Вы предпочитаете обменять их на другой размер или запросить возврат денег?"
       ],
       [
-        "Exactamente. Preferiría cambiarlos por otro número.",
-        "Именно. Я бы предпочёл(ла) обменять их на другой размер."
+        "Me gustaría probar una talla más antes de decidir.",
+        "Я хотел(а) бы сначала примерить размер побольше, а потом решить."
       ],
       [
-        "Vamos a comprobar si tenemos disponibilidad.",
-        "Давайте проверим наличие."
+        "Voy a comprobar si tenemos disponibilidad en el almacén.",
+        "Я проверю, есть ли он на складе."
+      ],
+      [
+        "¿Podrían reservarme el par hasta esta tarde?",
+        "Вы могли бы отложить мне пару до сегодняшнего вечера?"
+      ],
+      [
+        "Puedo consultar si es posible mantener la reserva durante unas horas.",
+        "Я могу уточнить, возможно ли сохранить бронь на несколько часов."
+      ],
+      [
+        "Si no hay mi talla, ¿puedo elegir otro modelo?",
+        "Если моего размера нет, могу ли я выбрать другую модель?"
+      ],
+      [
+        "Sí, le explicaré las opciones según las condiciones de compra.",
+        "Да, я объясню вам возможные варианты в соответствии с условиями покупки."
+      ],
+      [
+        "Gracias. Prefiero comprobarlo antes de hacer el cambio.",
+        "Спасибо. Я предпочитаю всё проверить до обмена."
+      ],
+      [
+        "Por supuesto. Así podrá decidir con toda la información.",
+        "Конечно. Так вы сможете принять решение, располагая всей информацией."
       ]
     ],
     [
       [
-        "El producto llegó con una pieza rota.",
-        "Товар пришёл со сломанной деталью."
+        "El producto llegó con una pieza rota y el embalaje estaba dañado.",
+        "Товар пришёл со сломанной деталью, а упаковка была повреждена."
       ],
       [
         "Lamentamos lo ocurrido. ¿Tiene fotografías del paquete?",
-        "Нам жаль. У вас есть фотографии упаковки?"
+        "Сожалеем о случившемся. У вас есть фотографии посылки?"
       ],
       [
-        "Sí, hice fotos al abrirlo.",
-        "Да, я сфотографировал(а), когда открывал(а) посылку."
+        "Sí, hice fotos al abrirlo y guardé la caja.",
+        "Да, я сфотографировал(а) её при распаковке и сохранил(а) коробку."
       ],
       [
         "¿Prefiere un reemplazo o un reembolso?",
-        "Вы предпочитаете замену или возврат денег?"
+        "Вы предпочитаете замену товара или возврат денег?"
       ],
       [
         "Primero quisiera saber cuánto tardaría el reemplazo.",
-        "Сначала хотел(а) бы узнать, сколько займёт замена."
+        "Сначала я хотел(а) бы узнать, сколько времени займёт замена."
       ],
       [
         "Puedo consultar el plazo y darle una respuesta por escrito.",
         "Я могу уточнить срок и дать вам письменный ответ."
-      ]
-    ],
-    [
+      ],
       [
-        "Me han cobrado dos veces el mismo pedido.",
-        "С меня дважды списали деньги за один заказ."
+        "También me han cobrado dos veces el mismo pedido.",
+        "Кроме того, с меня дважды списали деньги за один и тот же заказ."
       ],
       [
         "Vamos a revisar los movimientos y el número de pedido.",
@@ -145,19 +199,19 @@
       ],
       [
         "Aquí tiene el comprobante bancario.",
-        "Вот подтверждение из банка."
+        "Вот банковская квитанция."
       ],
       [
-        "Gracias. Abriremos una incidencia para comprobar el cargo.",
-        "Спасибо. Мы откроем обращение, чтобы проверить списание."
+        "Gracias. Abriremos una incidencia para comprobar el cargo duplicado.",
+        "Спасибо. Мы откроем обращение, чтобы проверить повторное списание."
       ],
       [
-        "¿Me darán un número de seguimiento?",
-        "Мне дадут номер обращения?"
+        "¿Me darán un número de seguimiento para cada problema?",
+        "Мне дадут отдельный номер отслеживания для каждой проблемы?"
       ],
       [
-        "Sí, podrá consultar el estado con ese número.",
-        "Да, по этому номеру вы сможете проверять статус."
+        "Sí, recibirá las referencias y podrá consultar el estado de ambas gestiones.",
+        "Да, вы получите номера обращений и сможете проверять статус обоих процессов."
       ]
     ]
   ],

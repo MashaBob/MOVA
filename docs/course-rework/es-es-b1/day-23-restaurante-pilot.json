@@ -62,102 +62,156 @@
       "быть включённым"
     ]
   ],
-  "reading": "En una terraza de Granada, un grupo pide varias raciones para compartir. Al llegar la comida, se dan cuenta de que falta una ensalada y de que uno de los platos contiene un ingrediente que habían pedido retirar. La camarera comprueba la comanda, se disculpa y ofrece cambiar el plato. Los clientes aceptan, pero preguntan si el suplemento está incluido en el precio. Antes de pagar, revisan la cuenta y piden que les aclaren un cargo.",
+  "reading": "En una terraza de Granada, un grupo pide varias raciones para compartir. Al llegar la comida, se dan cuenta de que falta una ensalada y de que uno de los platos contiene un ingrediente que habían pedido retirar. La camarera comprueba la comanda, se disculpa y ofrece cambiar el plato. Los clientes aceptan, pero preguntan si el suplemento está incluido en el precio. Antes de pagar, revisan la cuenta y piden que les aclaren un cargo.\n\nLa persona que ha pedido la carne explica que la quería al punto, pero ha llegado demasiado hecha. Otro comensal pregunta si la guarnición se puede sustituir por verduras. La camarera escucha las peticiones, consulta con cocina y vuelve para explicar qué cambios son posibles. Como el grupo ha pedido varias raciones para compartir, acuerdan dejar los platos en el centro de la mesa y servir primero a quienes tienen más prisa. Cuando llega la ensalada, comprueban que el ingrediente retirado ya no aparece. La camarera les informa de que el cambio no tiene coste adicional y les pregunta si necesitan algo más. Al terminar, uno de los clientes pide traer la cuenta y descubre que se ha incluido una bebida que nadie ha pedido. En lugar de discutir, señala el error con educación y solicita que revisen el importe. El personal comprueba el ticket y corrige el cargo. Si una persona tiene una alergia o necesita evitar un alérgeno, debe comunicarlo claramente antes de pedir y confirmar la información con el personal; no basta con suponer que un plato está libre de ese ingrediente. En un restaurante, expresiones como «para compartir», «¿está incluido?» o «¿nos puede traer la cuenta?» facilitan la comunicación. Una reclamación concreta y respetuosa suele resolver mejor una incidencia que una queja general.",
   "dialogues": [
     [
       [
-        "Perdone, nos falta una ensalada.",
-        "Извините, нам не принесли салат."
+        "Buenas tardes, tenemos una reserva para dos personas a nombre de Elena.",
+        "Добрый вечер, у нас забронирован столик на двоих на имя Елены."
       ],
       [
-        "Ahora mismo se la traigo. ¿Necesitan algo más?",
-        "Сейчас принесу. Вам ещё что-нибудь нужно?"
+        "Perfecto. ¿Prefieren la terraza o el salón?",
+        "Отлично. Вы предпочитаете террасу или зал?"
       ],
       [
-        "Además, habíamos pedido el plato sin frutos secos. ¿Podrían comprobarlo?",
-        "Кроме того, мы просили блюдо без орехов. Не могли бы вы проверить?"
+        "El salón, si es posible, porque hace fresco.",
+        "Зал, если возможно, потому что прохладно."
       ],
       [
-        "Por supuesto. Se lo cambio y le explico el suplemento.",
-        "Конечно. Я заменю его и объясню доплату."
+        "Por supuesto. Les acompaño a la mesa. ¿Tienen alguna preferencia especial?",
+        "Конечно. Я провожу вас к столику. Есть ли у вас особые пожелания?"
+      ],
+      [
+        "Quisiéramos una mesa tranquila, si queda alguna disponible.",
+        "Мы хотели бы сесть в тихом месте, если есть свободный столик."
+      ],
+      [
+        "Voy a comprobarlo. Esta mesa está un poco apartada de la entrada.",
+        "Сейчас проверю. Этот столик находится немного в стороне от входа."
+      ],
+      [
+        "Nos viene muy bien, gracias.",
+        "Нам отлично подходит, спасибо."
+      ],
+      [
+        "Aquí tienen la carta. Enseguida vuelvo para tomar nota.",
+        "Вот меню. Я скоро вернусь, чтобы принять заказ."
+      ],
+      [
+        "¿Podría explicarnos qué platos son de temporada?",
+        "Не могли бы вы объяснить, какие блюда сейчас сезонные?"
+      ],
+      [
+        "Claro. Se lo indico y también puedo consultar cualquier ingrediente que les preocupe.",
+        "Конечно. Я вам покажу, а также могу уточнить любые ингредиенты, которые вас беспокоят."
+      ],
+      [
+        "Perfecto, queremos elegir con calma.",
+        "Отлично, мы хотим спокойно выбрать."
+      ],
+      [
+        "Por supuesto. Tómense el tiempo que necesiten.",
+        "Разумеется. Не торопитесь."
       ]
     ],
     [
       [
-        "Buenas tardes, tenemos una reserva para dos personas.",
-        "Добрый вечер, у нас бронь на двоих."
+        "Perdone, nos falta una ensalada y el segundo plato ha llegado frío.",
+        "Извините, нам не принесли салат, а второе блюдо подали холодным."
       ],
       [
-        "¿A nombre de quién está?",
-        "На чьё имя?"
+        "Lo siento mucho. Voy a comprobar qué ha ocurrido en cocina.",
+        "Мне очень жаль. Я выясню на кухне, что произошло."
       ],
       [
-        "A nombre de Elena, para las ocho y media.",
-        "На имя Елены, на половину девятого."
+        "Además, habíamos pedido el plato sin frutos secos. ¿Podrían confirmarlo?",
+        "Кроме того, мы просили приготовить блюдо без орехов. Не могли бы вы это подтвердить?"
       ],
       [
-        "Perfecto. ¿Prefieren la terraza o el salón?",
-        "Отлично. Предпочитаете террасу или зал?"
+        "Por supuesto. No lo consuman todavía; voy a verificar los ingredientes con el equipo de cocina.",
+        "Конечно. Пока не ешьте его; я проверю ингредиенты вместе с кухонной командой."
       ],
       [
-        "El salón, si es posible, porque hace fresco.",
-        "Зал, если можно, потому что прохладно."
+        "Preferimos que preparen otro si existe alguna duda.",
+        "Мы предпочли бы, чтобы приготовили другое блюдо, если есть хоть какие-то сомнения."
       ],
       [
-        "Por supuesto, les acompaño a la mesa.",
-        "Конечно, провожу вас к столику."
+        "Lo entiendo. Consultaré la ficha del plato y les ofreceré una alternativa segura.",
+        "Понимаю. Я уточню состав блюда и предложу вам безопасную альтернативу."
+      ],
+      [
+        "¿Cuánto tardará?",
+        "Сколько это займёт времени?"
+      ],
+      [
+        "Le informaré en cuanto cocina confirme el tiempo de preparación.",
+        "Я сообщу вам, как только кухня подтвердит время приготовления."
+      ],
+      [
+        "Gracias por tomárselo en serio.",
+        "Спасибо, что отнеслись к этому серьёзно."
+      ],
+      [
+        "Por supuesto. Es importante comprobar cualquier posible alergia o intolerancia.",
+        "Разумеется. Важно проверять любые возможные аллергии и непереносимости."
+      ],
+      [
+        "¿Podría avisarnos cuando esté listo?",
+        "Не могли бы вы сообщить нам, когда блюдо будет готово?"
+      ],
+      [
+        "Claro. Mientras tanto, retiraré el plato y hablaré con el encargado.",
+        "Конечно. А пока я уберу тарелку и поговорю с администратором."
       ]
     ],
     [
       [
         "¿Podría explicarme qué lleva este plato?",
-        "Не могли бы вы объяснить, что входит в это блюдо?"
+        "Не могли бы вы объяснить, что входит в состав этого блюда?"
       ],
       [
         "Lleva verduras asadas, queso y una salsa de hierbas.",
-        "В нём запечённые овощи, сыр и соус с травами."
+        "Оно приготовлено из запечённых овощей, сыра и соуса с травами."
       ],
       [
         "¿Se puede servir sin queso?",
-        "Можно подать без сыра?"
+        "Можно подать его без сыра?"
       ],
       [
-        "Sí, podemos adaptarlo. ¿Tiene alguna alergia que debamos conocer?",
-        "Да, можем изменить состав. Есть ли аллергия, о которой нам нужно знать?"
+        "Sí, podemos adaptarlo. ¿Hay alguna alergia que debamos conocer?",
+        "Да, мы можем изменить состав. Есть ли у вас аллергия, о которой нам следует знать?"
       ],
       [
-        "Sí, prefiero que lo comprueben con cocina.",
-        "Да, я предпочитаю, чтобы вы уточнили это на кухне."
+        "Sí, prefiero que lo comprueben con cocina antes de confirmar el pedido.",
+        "Да, я предпочитаю, чтобы вы проверили это с кухней, прежде чем подтверждать заказ."
       ],
       [
-        "Claro, lo confirmaré antes de tomar nota.",
-        "Конечно, уточню перед тем, как принять заказ."
-      ]
-    ],
-    [
-      [
-        "La cuenta, por favor.",
-        "Счёт, пожалуйста."
+        "Claro. Consultaré los ingredientes y los posibles contactos entre alimentos.",
+        "Конечно. Я уточню ингредиенты и возможные контакты между продуктами."
       ],
       [
-        "Enseguida. ¿Todo ha estado bien?",
-        "Сейчас. Всё было хорошо?"
+        "¿La guarnición también se puede cambiar?",
+        "Гарнир тоже можно заменить?"
       ],
       [
-        "Sí, aunque el segundo plato llegó un poco frío.",
-        "Да, хотя второе блюдо принесли немного остывшим."
+        "Podemos ofrecerle otra opción, según lo que haya disponible hoy.",
+        "Мы можем предложить другой вариант в зависимости от того, что сегодня есть в наличии."
       ],
       [
-        "Lo siento. ¿Le gustaría que lo comentara con el encargado?",
-        "Извините. Хотите, я сообщу менеджеру?"
+        "Perfecto. ¿Podría recomendarme algo que no sea muy picante?",
+        "Отлично. Не могли бы вы порекомендовать что-нибудь не очень острое?"
       ],
       [
-        "No hace falta, solo quería mencionarlo.",
-        "Не нужно, я просто хотел(а) сказать."
+        "Le sugeriría el pescado al horno; la salsa se sirve aparte.",
+        "Я бы посоветовал запечённую рыбу; соус подаётся отдельно."
       ],
       [
-        "Gracias por avisarnos; tendremos en cuenta su comentario.",
-        "Спасибо, что сообщили; мы учтём ваше замечание."
+        "Entonces me quedo con ese plato.",
+        "Тогда я возьму это блюдо."
+      ],
+      [
+        "Muy bien. Confirmo la comanda con cocina y vuelvo enseguida.",
+        "Хорошо. Я подтвержу заказ с кухней и скоро вернусь."
       ]
     ]
   ],

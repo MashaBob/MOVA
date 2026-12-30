@@ -54,24 +54,156 @@
       "канун"
     ]
   ],
-  "reading": "En muchos pueblos, las fiestas patronales reúnen a vecinos y visitantes. Algunas celebraciones incluyen procesiones y otras organizan verbenas y desfiles. Aunque las costumbres cambian de una región a otra, suelen conservar elementos del folclore local y fortalecen el sentimiento de comunidad.",
+  "reading": "En muchos pueblos, las fiestas patronales reúnen a vecinos y visitantes. Algunas celebraciones incluyen procesiones y otras organizan verbenas y desfiles. Aunque las costumbres cambian de una región a otra, suelen conservar elementos del folclore local y fortalecen el sentimiento de comunidad.\n\nEn la víspera de las fiestas, las calles se llenan de puestos, música y personas que preparan los últimos detalles. En algunos lugares se celebra una romería hasta una ermita cercana; en otros, el programa incluye conciertos, actividades deportivas y encuentros gastronómicos. Una vecina explica que su familia participa todos los años en la procesión, mientras que sus hijos prefieren la feria y las atracciones. Para ella, ambas formas de festejar tienen valor porque permiten que distintas generaciones compartan tiempo y mantengan vivas ciertas tradiciones. Sin embargo, también reconoce que algunas costumbres han cambiado: ahora se organizan actividades más accesibles y se intenta reducir el ruido durante la noche. Un visitante pregunta si todos los actos son religiosos, y un vecino le aclara que el programa combina celebraciones culturales, musicales y populares. Las fiestas no son idénticas en todos los municipios, y ni siquiera dentro de una misma comarca se viven de la misma manera. Algunas prácticas están muy arraigadas, pero otras se han adaptado a los nuevos hábitos. Conocer una tradición no significa pensar que debe permanecer exactamente igual para siempre. También implica entender su origen, escuchar a quienes la mantienen y observar cómo evoluciona. Las celebraciones locales ofrecen una oportunidad para descubrir el folclore, la historia y la identidad de una comunidad sin reducirla a una sola imagen.",
   "dialogues": [
     [
       [
-        "¿Cómo son las fiestas de tu localidad?",
-        null
+        "¿Has estado alguna vez en las fiestas de San Fermín?",
+        "Ты когда-нибудь бывал на празднике Сан-Фермин?"
       ],
       [
-        "Son tan animadas como las de otros pueblos, pero tienen algunas costumbres propias.",
-        null
+        "Sí, fui hace dos años con unos amigos, aunque solo estuvimos un par de días.",
+        "Да, ездил два года назад с друзьями, хотя мы были там всего пару дней."
       ],
       [
-        "¿Hay tantos actos como en la capital?",
-        null
+        "¿Y qué fue lo que más te llamó la atención?",
+        "А что тебе больше всего запомнилось?"
       ],
       [
-        "No, hay menos actividades, aunque la verbena suele durar hasta tarde.",
-        null
+        "La mezcla de visitantes y vecinos. Por la mañana había actos tradicionales y por la noche, conciertos y verbenas.",
+        "Сочетание туристов и местных жителей. Утром проходили традиционные мероприятия, а вечером — концерты и народные гуляния."
+      ],
+      [
+        "¿Participasteis en alguna procesión o romería?",
+        "Вы участвовали в какой-нибудь процессии или паломничестве?"
+      ],
+      [
+        "Vimos una procesión, pero preferimos no participar porque no conocíamos bien la costumbre.",
+        "Мы посмотрели процессию, но решили не участвовать, потому что плохо знали эту традицию."
+      ],
+      [
+        "Me parece buena idea observar primero y preguntar antes de hacer algo que no conoces.",
+        "Думаю, правильно сначала понаблюдать и спросить, прежде чем делать то, чего не знаешь."
+      ],
+      [
+        "Exacto. Además, un vecino nos explicó el origen de la celebración y entendimos mejor su importancia para el pueblo.",
+        "Именно. Кроме того, один местный житель рассказал нам об истоках праздника, и мы лучше поняли его значение для города."
+      ],
+      [
+        "¿Dirías que las fiestas han cambiado con el tiempo?",
+        "Сказал бы ты, что праздники со временем изменились?"
+      ],
+      [
+        "Sí. Algunas tradiciones se mantienen, pero ahora hay más actividades para familias y se presta atención al ruido y a la seguridad.",
+        "Да. Некоторые традиции сохраняются, но теперь больше мероприятий для семей и больше внимания уделяется шуму и безопасности."
+      ],
+      [
+        "Entonces, ¿se puede conservar el folclore y adaptarlo a la vez?",
+        "Значит, можно одновременно сохранять фольклор и приспосабливать его к новым условиям?"
+      ],
+      [
+        "Claro. Una tradición sigue viva precisamente porque la comunidad la cuida y decide cómo transmitirla.",
+        "Конечно. Традиция остаётся живой именно потому, что сообщество заботится о ней и решает, как её передавать."
+      ]
+    ],
+    [
+      [
+        "Mi abuela siempre habla de la feria de su pueblo.",
+        "Моя бабушка всегда рассказывает о ярмарке в своём городке."
+      ],
+      [
+        "¿Era muy diferente de las celebraciones actuales?",
+        "Она сильно отличалась от нынешних праздников?"
+      ],
+      [
+        "Por lo que cuenta, antes duraba menos días y casi todo se organizaba entre vecinos.",
+        "Судя по её рассказам, раньше она длилась меньше дней, и почти всё организовывали сами жители."
+      ],
+      [
+        "¿Y ahora quién se encarga de preparar los actos?",
+        "А кто теперь занимается подготовкой мероприятий?"
+      ],
+      [
+        "El ayuntamiento coordina el programa, pero las asociaciones locales siguen colaborando muchísimo.",
+        "Муниципалитет координирует программу, но местные ассоциации по-прежнему очень активно помогают."
+      ],
+      [
+        "¿Hay alguna costumbre que te gustaría recuperar?",
+        "Есть ли какая-нибудь традиция, которую ты хотел бы возродить?"
+      ],
+      [
+        "Sí, una comida popular en la plaza. Mi abuela dice que era una ocasión para reunirse con gente a la que no veían durante el año.",
+        "Да, общую трапезу на площади. Бабушка говорит, что это была возможность встретиться с людьми, которых они не видели весь год."
+      ],
+      [
+        "Podríais proponerlo a la asociación cultural.",
+        "Вы могли бы предложить это культурной ассоциации."
+      ],
+      [
+        "Lo hemos pensado, aunque habría que organizarlo con tiempo y calcular los gastos.",
+        "Мы об этом думали, хотя нужно всё заранее организовать и рассчитать расходы."
+      ],
+      [
+        "Si se hace, avísame. Me gustaría conocer esa parte de la tradición.",
+        "Если это состоится, сообщи мне. Мне хотелось бы узнать эту сторону традиции."
+      ],
+      [
+        "Por supuesto. Y así podrás comparar cómo se festejaba antes y cómo se celebra ahora.",
+        "Конечно. И ты сможешь сравнить, как праздновали раньше и как отмечают сейчас."
+      ],
+      [
+        "Me parece una forma estupenda de conocer la historia del lugar.",
+        "Мне кажется, это прекрасный способ узнать историю этого места."
+      ]
+    ],
+    [
+      [
+        "¿Qué recomendarías a alguien que visita una fiesta patronal por primera vez?",
+        "Что бы ты посоветовал человеку, который впервые приезжает на местный праздник?"
+      ],
+      [
+        "Que consulte el programa, llegue con tiempo y pregunte si hay normas especiales para algunos actos.",
+        "Посмотреть программу, прийти заранее и узнать, есть ли особые правила для некоторых мероприятий."
+      ],
+      [
+        "¿Crees que es importante conocer el significado de las celebraciones?",
+        "Как думаешь, важно знать значение праздников?"
+      ],
+      [
+        "Sí, porque si solo vas a hacer fotografías puedes perderte lo que representan para la gente del pueblo.",
+        "Да, потому что, если приезжать только ради фотографий, можно не понять, что они значат для жителей."
+      ],
+      [
+        "¿Y qué pasa si una costumbre le resulta extraña?",
+        "А что, если какая-то традиция покажется ему странной?"
+      ],
+      [
+        "Lo mejor es observar con respeto y no juzgarla sin conocer su origen.",
+        "Лучше наблюдать с уважением и не судить, не узнав её истоков."
+      ],
+      [
+        "A veces las fiestas parecen iguales desde fuera, pero cada localidad tiene sus particularidades.",
+        "Иногда со стороны праздники кажутся одинаковыми, но в каждом населённом пункте есть свои особенности."
+      ],
+      [
+        "Exactamente. Incluso dentro de una misma comarca puede haber diferencias importantes.",
+        "Именно. Даже в пределах одного района могут быть существенные различия."
+      ],
+      [
+        "¿Participarías en una actividad tradicional aunque no la conocieras?",
+        "Ты бы принял участие в традиционном мероприятии, даже если не знаешь, что там делать?"
+      ],
+      [
+        "Sí, siempre que esté abierta a visitantes y alguien me explique qué tengo que hacer.",
+        "Да, если оно открыто для гостей и кто-нибудь объяснит мне, что нужно делать."
+      ],
+      [
+        "Entonces, la clave es mostrar interés sin imponer tus propias costumbres.",
+        "Значит, главное — проявлять интерес, не навязывая собственные обычаи."
+      ],
+      [
+        "Eso es. La curiosidad y el respeto permiten disfrutar de la fiesta y aprender de la comunidad.",
+        "Вот именно. Любознательность и уважение позволяют насладиться праздником и узнать больше о местном сообществе."
       ]
     ]
   ],
@@ -134,23 +266,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el primer testimonio. ¿Cómo entiende el pueblo la tradición?",
       "options": [
-        "En muchos pueblos, las fiestas patronales reúnen a vecinos y visitantes.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Adaptar la celebración sin perder su significado y facilitar la participación",
+        "Eliminar las costumbres antiguas",
+        "Mantener la fiesta cerrada a personas nuevas"
       ],
-      "answer": "En muchos pueblos, las fiestas patronales reúnen a vecinos y visitantes."
+      "answer": "Adaptar la celebración sin perder su significado y facilitar la participación",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un pueblo de Castilla, la celebración de la fiesta mayor combina actos religiosos, música, gastronomía y actividades organizadas por asociaciones locales. Aunque el programa mantiene algunas costumbres antiguas, cada generación ha incorporado cambios. Por ejemplo, la romería sigue reuniendo a familias que recorren juntas el camino hasta una ermita, pero ahora también participan personas que han llegado al pueblo hace pocos años. La comisión organizadora procura explicar el significado de los símbolos y las normas de la celebración para que nadie se sienta excluido. Una vecina mayor recuerda que antes casi todas las tareas se repartían entre familias que se conocían desde siempre. Hoy colaboran también grupos de jóvenes, comerciantes y voluntarios de otros municipios. Durante una reunión, surgió un debate sobre la música de la noche principal. Algunas personas querían mantener únicamente las canciones tradicionales, mientras que otras proponían incluir estilos actuales. Finalmente acordaron reservar un espacio para cada propuesta y explicar que la fiesta no tenía que elegir entre conservar su historia y adaptarse. También decidieron reducir los residuos, ofrecer agua en varios puntos y facilitar el acceso a quienes tenían movilidad limitada. La experiencia mostró que una tradición no permanece viva simplemente porque se repita cada año. Necesita personas que la conozcan, la transmitan y la revisen cuando las circunstancias cambian. Al comparar la celebración con las fiestas de localidades cercanas, los vecinos descubrieron elementos comunes, pero también diferencias relacionadas con la historia y el entorno. La comisión concluyó que respetar una costumbre no significa impedir cualquier cambio, sino comprender qué valor tiene y cómo puede compartirse con quienes llegan nuevos."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «romería»?",
+      "prompt": "Escucha el segundo testimonio. ¿Qué condición se considera importante al compartir costumbres?",
       "options": [
-        "паломнический праздник",
-        "обычай",
-        "парад"
+        "Compartir tradiciones respetando las diferencias y decisiones de cada grupo",
+        "Presentar una única versión de cada costumbre",
+        "Convertir todas las actividades en espectáculos turísticos"
       ],
-      "answer": "паломнический праздник"
+      "answer": "Compartir tradiciones respetando las diferencias y decisiones de cada grupo",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una ciudad costera, el ayuntamiento organizó una semana dedicada a las tradiciones de las distintas comunidades que vivían en el municipio. El programa incluía talleres de cocina, música en directo, relatos familiares y demostraciones de oficios. Al principio, algunas asociaciones temían que sus celebraciones se presentaran como simples espectáculos para turistas. Por eso, los organizadores pidieron a cada grupo que explicara qué aspectos quería compartir y cuáles prefería mantener en un ámbito privado. Una asociación propuso mostrar cómo se preparaba una receta que solía cocinarse durante una festividad familiar. Otra decidió organizar una conversación sobre los recuerdos de quienes habían emigrado y regresado años después. Los participantes coincidieron en que las tradiciones no son idénticas en todas las familias, incluso cuando comparten un origen. Una mujer contó que su manera de celebrar había cambiado al vivir en otra región, pero que seguía conservando algunos gestos que le recordaban a sus abuelos. Un joven añadió que había aprendido una canción tradicional gracias a un vecino, no a través de su propia familia. Durante la semana, el público pudo hacer preguntas y conocer las historias detrás de cada actividad. Los organizadores evitaron presentar una versión única de cada costumbre y animaron a los participantes a explicar sus diferencias. Al terminar, varias asociaciones propusieron mantener el contacto y organizar actividades conjuntas durante el año. La iniciativa demostró que compartir tradiciones puede favorecer el diálogo si se evita convertirlas en etiquetas rígidas. También recordó que una costumbre puede transformarse sin perder necesariamente su significado, siempre que las personas que la mantienen tengan voz en ese proceso."
+      }
     },
     {
       "kind": "write",
@@ -176,14 +316,93 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase sobre una tradición familiar.",
+      "words": [
+        "Cada",
+        "año",
+        "nos",
+        "reunimos",
+        "para",
+        "preparar",
+        "la",
+        "comida",
+        "típica",
+        "de",
+        "mi",
+        "abuela."
+      ],
+      "answer": "Cada año nos reunimos para preparar la comida típica de mi abuela.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cada año nos reunimos para preparar la comida típica de mi abuela."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresión sirve para comparar una tradición de antes con la de ahora?",
+      "options": [
+        "A diferencia de antes, ahora participan también los jóvenes.",
+        "En primer lugar, después y finalmente.",
+        "Por eso no tiene ninguna relación."
+      ],
+      "answer": "A diferencia de antes, ahora participan también los jóvenes."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: «En esta región se conserva una celebración ___ antigua como la propia ciudad».",
+      "options": [
+        "tan",
+        "tanto",
+        "tanta"
+      ],
+      "answer": "tan"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para explicar cómo cambia una costumbre.",
+      "words": [
+        "Aunque",
+        "la",
+        "celebración",
+        "ha",
+        "cambiado",
+        "con",
+        "los",
+        "años",
+        "sigue",
+        "reuniendo",
+        "a",
+        "las",
+        "familias."
+      ],
+      "answer": "Aunque la celebración ha cambiado con los años sigue reuniendo a las familias.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque la celebración ha cambiado con los años, sigue reuniendo a las familias."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–120 palabras sobre una tradición de tu familia o de tu comunidad. Explica cuándo se celebra, qué se hace, quién participa y cómo ha cambiado con el tiempo. Compárala con otra tradición que conozcas.",
+      "answer": "Respuesta libre: valorar descripción cultural, comparaciones correctas, conectores y organización."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué respuesta muestra respeto al hablar de una costumbre que te resulta extraña?",
+      "options": [
+        "No la conozco bien, pero me gustaría entender qué significado tiene para quienes la celebran.",
+        "Esa costumbre no tiene sentido y deberían abandonarla.",
+        "Todas las culturas deberían celebrar lo mismo."
+      ],
+      "answer": "No la conozco bien, pero me gustaría entender qué significado tiene para quienes la celebran."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -191,6 +410,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

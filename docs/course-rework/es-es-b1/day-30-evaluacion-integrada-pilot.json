@@ -62,24 +62,56 @@
       "исправлять себя"
     ]
   ],
-  "reading": "El viernes pasado, un grupo de compañeros organizó una jornada cultural. Al principio todo salió según lo previsto, pero a media mañana descubrieron que la sala reservada estaba ocupada. Como ya habían invitado a varias personas, tuvieron que buscar una alternativa. Una compañera propuso trasladar las actividades al patio, siempre que no lloviera. Finalmente reorganizaron el programa, avisaron a los asistentes y consiguieron celebrar el encuentro. Hoy han compartido una valoración y han decidido qué mejorarían la próxima vez.",
+  "reading": "El viernes pasado, un grupo de compañeros organizó una jornada cultural. Al principio todo salió según lo previsto, pero a media mañana descubrieron que la sala reservada estaba ocupada. Como ya habían invitado a varias personas, tuvieron que buscar una alternativa. Una compañera propuso trasladar las actividades al patio, siempre que no lloviera. Finalmente reorganizaron el programa, avisaron a los asistentes y consiguieron celebrar el encuentro. Hoy han compartido una valoración y han decidido qué mejorarían la próxima vez.\n\nEn la reunión de evaluación, cada persona resume lo ocurrido desde un punto de vista diferente. Una de las organizadoras argumenta que el problema principal fue no confirmar la reserva por escrito. Otro compañero matiza que el centro cultural había enviado un mensaje de confirmación, pero nadie comprobó si correspondía a la sala correcta. Para evitar que vuelva a suceder, proponen crear una lista de comprobación y asignar a una persona la responsabilidad de verificar el espacio el día anterior. También valoran positivamente que el equipo reaccionara con rapidez y que los asistentes recibieran información clara sobre el cambio. Una participante reformula la propuesta: en lugar de cancelar el encuentro si surge una incidencia, convendría preparar desde el principio un plan alternativo. El grupo negocia qué medidas son realistas y decide no añadir tareas innecesarias. Antes de cerrar la reunión, revisan los comentarios del público y distinguen las críticas concretas de las opiniones generales. Reconocen que hubo fallos, pero también identifican decisiones que funcionaron bien. La evaluación no busca encontrar culpables, sino comprender las causas, justificar las decisiones y mejorar la organización futura. Para comunicar una experiencia de forma eficaz, es necesario resumir los hechos, argumentar una opinión, matizar cuando la información no es completa y proponer soluciones coherentes. Así, el grupo transforma un contratiempo en una oportunidad para aprender y trabajar mejor la próxima vez.",
   "dialogues": [
     [
       [
-        "¿Qué salió mal al principio?",
-        "Что сначала пошло не так?"
+        "¿Qué salió mal al principio de la jornada?",
+        "Что пошло не так в начале мероприятия?"
       ],
       [
-        "La sala estaba ocupada, aunque la habíamos reservado.",
-        "Зал был занят, хотя мы его забронировали."
+        "La sala estaba ocupada, aunque la habíamos reservado con antelación.",
+        "Зал был занят, хотя мы забронировали его заранее."
+      ],
+      [
+        "¿Qué hicisteis cuando os disteis cuenta?",
+        "Что вы сделали, когда это обнаружили?"
+      ],
+      [
+        "Hablamos con la organización y buscamos un espacio alternativo mientras comprobaban la reserva.",
+        "Мы поговорили с организаторами и нашли другое помещение, пока они проверяли бронь."
       ],
       [
         "¿Qué habríais hecho si hubiera llovido?",
         "Что бы вы сделали, если бы пошёл дождь?"
       ],
       [
-        "Habríamos trasladado la jornada a otro espacio, siempre que estuviera disponible.",
-        "Мы бы перенесли мероприятие в другое место, если бы оно было свободно."
+        "Habríamos trasladado las actividades al interior, siempre que hubiera sitio disponible.",
+        "Мы перенесли бы мероприятия в помещение, если бы там было свободное место."
+      ],
+      [
+        "¿Teníais un plan alternativo preparado?",
+        "У вас был подготовлен запасной план?"
+      ],
+      [
+        "Sí, pero tuvimos que adaptarlo porque el equipo técnico no cabía en la otra sala.",
+        "Да, но нам пришлось его изменить, потому что техническое оборудование не помещалось в другом зале."
+      ],
+      [
+        "¿Cómo resolvisteis el problema?",
+        "Как вы решили проблему?"
+      ],
+      [
+        "Reorganizamos el programa y avisamos a los participantes por correo y mensaje.",
+        "Мы перестроили программу и предупредили участников по электронной почте и в сообщении."
+      ],
+      [
+        "¿Qué aprendisteis de la experiencia?",
+        "Чему вас научил этот опыт?"
+      ],
+      [
+        "Que conviene confirmar los detalles y preparar alternativas realistas.",
+        "Тому, что нужно подтверждать детали и готовить реалистичные альтернативы."
       ]
     ],
     [
@@ -88,24 +120,48 @@
         "Нам нужно организовать презентацию проекта."
       ],
       [
-        "Primero deberíamos confirmar el lugar y el horario.",
-        "Сначала нам следует подтвердить место и время."
+        "Primero deberíamos confirmar el lugar, el horario y el equipo que necesitamos.",
+        "Сначала следует подтвердить место, время и необходимое оборудование."
       ],
       [
-        "He recibido dos propuestas, pero una no incluye el equipo técnico.",
-        "Я получил(а) два предложения, но в одном нет технического оборудования."
+        "He recibido dos propuestas, pero una no incluye el material técnico.",
+        "Я получил(а) два предложения, но в одном не предусмотрено техническое оснащение."
       ],
       [
         "Entonces comparemos las condiciones antes de elegir.",
-        "Тогда сравним условия, прежде чем выбирать."
+        "Тогда давай сравним условия, прежде чем выбирать."
       ],
       [
-        "También conviene preparar una alternativa por si surge un problema.",
-        "Стоит также подготовить запасной вариант на случай проблемы."
+        "También conviene preparar una alternativa por si surge algún imprevisto.",
+        "Также стоит подготовить запасной вариант на случай непредвиденных обстоятельств."
       ],
       [
-        "De acuerdo, repartiré las tareas y enviaré un resumen.",
-        "Хорошо, распределю задачи и отправлю краткое резюме."
+        "De acuerdo. Repartiré las tareas y enviaré un resumen a todo el equipo.",
+        "Хорошо. Я распределю задачи и отправлю краткое описание всей команде."
+      ],
+      [
+        "¿Quién se encargará de contactar con los participantes?",
+        "Кто займётся связью с участниками?"
+      ],
+      [
+        "Puedo hacerlo yo, siempre que me facilitéis la lista actualizada.",
+        "Я могу это сделать, если вы предоставите мне обновлённый список."
+      ],
+      [
+        "Te la enviaré esta tarde. ¿Necesitas algún dato más?",
+        "Я отправлю его сегодня вечером. Тебе нужны ещё какие-нибудь данные?"
+      ],
+      [
+        "El correo de contacto y la confirmación de asistencia.",
+        "Адреса электронной почты для связи и подтверждения участия."
+      ],
+      [
+        "Perfecto. Revisaremos la lista antes de enviar los recordatorios.",
+        "Отлично. Проверим список, прежде чем отправлять напоминания."
+      ],
+      [
+        "Así evitaremos errores y podremos calcular mejor el espacio necesario.",
+        "Так мы избежим ошибок и сможем точнее рассчитать необходимое пространство."
       ]
     ],
     [
@@ -114,50 +170,48 @@
         "Я не уверен(а), что все поняли инструкции."
       ],
       [
-        "Podemos explicarlas de otra manera y poner un ejemplo.",
-        "Можем объяснить их по-другому и привести пример."
+        "Podemos explicarlas de otra manera y poner un ejemplo práctico.",
+        "Мы можем объяснить их по-другому и привести практический пример."
       ],
       [
-        "Me preocupa que no tengamos suficiente tiempo.",
-        "Я переживаю, что у нас недостаточно времени."
+        "Me preocupa que no tengamos suficiente tiempo para terminar.",
+        "Я переживаю, что нам не хватит времени закончить."
       ],
       [
-        "Si priorizamos lo esencial, llegaremos a terminar.",
-        "Если расставим приоритеты, успеем закончить."
+        "Si priorizamos lo esencial, llegaremos a completar la actividad.",
+        "Если расставим приоритеты и сосредоточимся на главном, успеем выполнить задание."
       ],
       [
         "¿Y si alguien necesita ayuda adicional?",
         "А если кому-то понадобится дополнительная помощь?"
       ],
       [
-        "Reservaremos unos minutos para resolver dudas.",
-        "Выделим несколько минут на вопросы."
-      ]
-    ],
-    [
-      [
-        "¿Cómo valorarías el resultado del trabajo?",
-        "Как бы ты оценил(а) результат работы?"
+        "Reservaremos unos minutos para resolver dudas y ofrecer apoyo individual.",
+        "Выделим несколько минут на вопросы и индивидуальную поддержку."
       ],
       [
-        "En general ha sido positivo, aunque hubo algunos errores.",
-        "В целом результат положительный, хотя были ошибки."
+        "¿Cómo valoraremos el resultado?",
+        "Как мы будем оценивать результат?"
       ],
       [
-        "¿Qué podríamos mejorar la próxima vez?",
-        "Что мы могли бы улучшить в следующий раз?"
+        "Compararemos los objetivos iniciales con lo que hayamos conseguido y recogeremos opiniones.",
+        "Сравним первоначальные цели с тем, чего удалось достичь, и соберём мнения участников."
       ],
       [
-        "La comunicación y la comprobación de los datos.",
-        "Коммуникацию и проверку данных."
+        "¿Qué haríamos si los participantes señalan problemas que no habíamos previsto?",
+        "Что бы мы сделали, если бы участники указали на проблемы, которые мы не предусмотрели?"
       ],
       [
-        "¿Y qué deberíamos mantener?",
-        "А что стоит сохранить?"
+        "Los anotaremos y veremos cuáles podemos corregir en la siguiente edición.",
+        "Запишем их и посмотрим, какие из них сможем исправить в следующем выпуске."
       ],
       [
-        "La colaboración y la flexibilidad ante los imprevistos.",
-        "Сотрудничество и гибкость в непредвиденных ситуациях."
+        "Entonces no basta con terminar la actividad; también hay que evaluar el proceso.",
+        "Значит, недостаточно просто завершить мероприятие — нужно ещё оценить весь процесс."
+      ],
+      [
+        "Exacto. Revisar los resultados nos permite mejorar y tomar decisiones con más criterio.",
+        "Именно. Анализ результатов позволяет нам совершенствоваться и принимать более обоснованные решения."
       ]
     ]
   ],

@@ -54,102 +54,156 @@
       "уступка"
     ]
   ],
-  "reading": "Una asociación quiere alquilar una sala para sus actividades. La administración ofrece un descuento si se reserva durante tres meses. La asociación acepta, siempre que pueda cancelar una fecha con antelación. Ambas partes acuerdan revisar las condiciones al finalizar el periodo inicial.",
+  "reading": "Una asociación quiere alquilar una sala para sus actividades. La administración ofrece un descuento si se reserva durante tres meses. La asociación acepta, siempre que pueda cancelar una fecha con antelación. Ambas partes acuerdan revisar las condiciones al finalizar el periodo inicial.\n\nEn la primera reunión, la asociación explica que necesita el espacio dos tardes por semana y que algunas actividades pueden atraer a más participantes de lo previsto. La administración propone una tarifa reducida a cambio de confirmar el calendario con suficiente antelación. Sin embargo, la asociación no quiere comprometerse a utilizar todas las fechas si surge algún imprevisto. Después de negociar, pactan una cláusula que permite cancelar una sesión avisando con siete días de margen. A cambio, la asociación se compromete a dejar la sala limpia, respetar el aforo y comunicar cualquier cambio de horario. La administración acepta revisar el acuerdo al cabo de tres meses y valorar si el descuento puede mantenerse. Antes de firmar, ambas partes leen el documento y comprueban que las condiciones coinciden con lo hablado. También aclaran quién se responsabiliza de abrir y cerrar el edificio y qué ocurre si se estropea algún equipo. El acuerdo no satisface por completo todas las preferencias: la asociación habría querido más flexibilidad y la administración prefería una reserva fija. Sin embargo, cada parte ha hecho una concesión para alcanzar una solución viable. Negociar no significa que una persona gane y la otra pierda. A menudo consiste en identificar qué necesita cada parte, distinguir lo imprescindible de lo negociable y formular compromisos concretos. Un pacto claro reduce los malentendidos porque establece responsabilidades, plazos y procedimientos para resolver cambios. Lo importante es que todas las personas comprendan las condiciones y puedan cumplirlas.",
   "dialogues": [
     [
       [
-        "¿Aceptarías reservar tres meses?",
-        null
+        "¿Aceptarías reservar el alojamiento durante tres meses?",
+        ""
       ],
       [
-        "Sí, si nos hacen un descuento y podemos cambiar una fecha.",
-        null
+        "Sí, si nos hacen un descuento y podemos cambiar alguna fecha con antelación.",
+        ""
       ],
       [
-        "¿Qué condición añadirías?",
-        null
+        "¿Qué condición añadirías al acuerdo?",
+        ""
       ],
       [
-        "Siempre que avisemos con una semana de antelación, podremos modificar la reserva.",
-        null
+        "Siempre que avisemos con una semana de antelación, podríamos modificar la reserva sin coste.",
+        ""
+      ],
+      [
+        "¿Y si la otra parte no acepta esa condición?",
+        ""
+      ],
+      [
+        "Podríamos negociar un plazo de aviso más largo o limitar el número de cambios.",
+        ""
+      ],
+      [
+        "¿Dejarías el acuerdo por escrito?",
+        ""
+      ],
+      [
+        "Por supuesto. Así evitamos malentendidos sobre el precio y las condiciones.",
+        ""
+      ],
+      [
+        "¿Quién preparará el documento?",
+        ""
+      ],
+      [
+        "Yo redactaré un borrador y os lo enviaré para que lo reviséis.",
+        ""
+      ],
+      [
+        "Entonces no firmamos hasta comprobar todos los puntos.",
+        ""
+      ],
+      [
+        "De acuerdo. Es mejor aclararlo ahora que discutirlo después.",
+        ""
       ]
     ],
     [
       [
-        "Necesitamos acordar el precio del alquiler.",
-        "Нам нужно согласовать стоимость аренды."
+        "Necesitamos acordar el precio del alquiler de la sala.",
+        ""
       ],
       [
-        "Podemos aceptar esa cantidad si incluye el mantenimiento.",
-        "Мы можем согласиться на эту сумму, если обслуживание включено."
+        "Podemos aceptar esa cantidad si incluye el mantenimiento y la limpieza.",
+        ""
       ],
       [
-        "El mantenimiento se factura aparte.",
-        "Обслуживание оплачивается отдельно."
+        "El mantenimiento se factura aparte, pero podríamos incluir la limpieza.",
+        ""
       ],
       [
-        "Entonces propondría reducir el precio mensual.",
-        "Тогда я бы предложил(а) снизить ежемесячную цену."
+        "En ese caso, propondría reducir un poco el precio mensual.",
+        ""
       ],
       [
-        "Podría consultarlo con la administración.",
-        "Я мог(ла) бы обсудить это с администрацией."
+        "Podría consultarlo con la administración, aunque no puedo garantizarlo.",
+        ""
       ],
       [
-        "De acuerdo, esperamos su respuesta antes de firmar.",
-        "Хорошо, дождёмся ответа, прежде чем подписывать."
+        "Entiendo. ¿Cuándo podríamos tener una respuesta?",
+        ""
+      ],
+      [
+        "A más tardar, el jueves por la mañana.",
+        ""
+      ],
+      [
+        "Perfecto. Esperaremos antes de confirmar la reserva.",
+        ""
+      ],
+      [
+        "¿Necesitáis que enviemos una propuesta formal?",
+        ""
+      ],
+      [
+        "Sí, sería útil recibirla por correo para presentarla en la reunión.",
+        ""
+      ],
+      [
+        "La prepararé con las condiciones que hemos comentado.",
+        ""
+      ],
+      [
+        "Gracias. Así podremos valorar una solución que beneficie a ambas partes.",
+        ""
       ]
     ],
     [
       [
         "¿Podrías entregar el informe el jueves?",
-        "Ты мог(ла) бы сдать отчёт в четверг?"
+        ""
       ],
       [
-        "Podría hacerlo si recibo los datos hoy.",
-        "Я мог(ла) бы сделать это, если получу данные сегодня."
+        "Podría hacerlo si recibo los datos hoy antes de las cinco.",
+        ""
       ],
       [
-        "Te los enviaré antes de las cinco.",
-        "Я отправлю их до пяти."
+        "Te los enviaré esta tarde. ¿Te comprometes a terminar el borrador mañana?",
+        ""
       ],
       [
-        "Entonces me comprometo a terminar el borrador mañana.",
-        "Тогда я обязуюсь закончить черновик завтра."
+        "Sí, y podemos revisar juntos la versión final el jueves por la mañana.",
+        ""
       ],
       [
-        "¿Revisamos juntos la versión final?",
-        "Проверим финальную версию вместе?"
+        "¿Qué hacemos si detectamos cambios importantes?",
+        ""
       ],
       [
-        "Sí, así evitamos malentendidos.",
-        "Да, так избежим недоразумений."
-      ]
-    ],
-    [
-      [
-        "¿Qué condiciones son imprescindibles para ti?",
-        "Какие условия для тебя обязательны?"
+        "Los comentamos antes de modificar el documento para que todos estemos de acuerdo.",
+        ""
       ],
       [
-        "Necesito flexibilidad de horario y una fecha de revisión.",
-        "Мне нужны гибкий график и дата пересмотра условий."
+        "Me parece bien. También convendría definir quién aprueba la versión definitiva.",
+        ""
       ],
       [
-        "Podemos ofrecer flexibilidad dos días por semana.",
-        "Можем предложить гибкость два дня в неделю."
+        "La responsable del proyecto dará la aprobación final.",
+        ""
       ],
       [
-        "Me parece razonable, siempre que lo dejemos por escrito.",
-        "Мне кажется разумным, если мы зафиксируем это письменно."
+        "Entonces dejaré constancia de los plazos y las responsabilidades.",
+        ""
       ],
       [
-        "Prepararé un documento con los puntos acordados.",
-        "Я подготовлю документ с согласованными пунктами."
+        "Perfecto. Así cada persona sabrá qué tiene que entregar.",
+        ""
       ],
       [
-        "Lo revisamos y después lo firmamos.",
-        "Проверим его, а потом подпишем."
+        "¿Te parece que hagamos una revisión breve el miércoles?",
+        ""
+      ],
+      [
+        "Sí, nos permitirá detectar cualquier retraso con tiempo.",
+        ""
       ]
     ]
   ],

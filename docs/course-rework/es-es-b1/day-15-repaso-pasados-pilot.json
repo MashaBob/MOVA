@@ -62,102 +62,156 @@
       "восстановить события"
     ]
   ],
-  "reading": "Esta semana he vuelto a hablar con Lucía, una compañera del instituto a la que hacía años que no veía. Ayer quedamos para tomar algo y, mientras esperábamos, nos dimos cuenta de que habíamos trabajado en la misma empresa sin reconocernos. Por aquel entonces yo vivía en Zaragoza y ella acababa de mudarse desde León. Me contó que había cambiado de ciudad porque le ofrecieron un puesto que llevaba tiempo buscando. La conversación fue tan agradable que hemos decidido mantener el contacto.",
+  "reading": "Al contar una experiencia, no basta con colocar los verbos en pasado: también hay que organizar la información para que quien escucha pueda seguir la historia. El pretérito indefinido suele presentar acciones terminadas que hacen avanzar el relato, mientras que el imperfecto describe situaciones, hábitos o circunstancias de fondo. El pretérito perfecto puede relacionar una experiencia pasada con el presente, especialmente cuando el periodo de tiempo sigue abierto o sus consecuencias continúan siendo relevantes. En una narración natural, estos tiempos se combinan. Por ejemplo, una persona puede explicar que trabajaba en otra ciudad cuando recibió una oferta inesperada y decidió mudarse.\n\nPara reconstruir lo ocurrido, resulta útil empezar por el contexto: dónde vivías por aquel entonces, con quién coincidías y qué solías hacer. Después puedes señalar el momento que cambió la situación. «De repente» introduce un acontecimiento inesperado; «a raíz de» permite explicar sus consecuencias. A veces, al recordar una historia, uno se lleva una sorpresa porque resulta que había entendido mal una conversación o había olvidado un detalle. En ese caso, conviene aclarar la secuencia sin inventar información. Expresiones como «hasta entonces», «al cabo de unos días» y «mientras tanto» ayudan a situar los hechos. También puedes explicar cómo te sentiste: si echaste de menos a alguien, si te costó adaptarte o si te diste cuenta de que necesitabas tomar otra decisión. No repitas constantemente «después» y «entonces»; utiliza conectores de contraste, causa y consecuencia. Una buena historia selecciona detalles relevantes, mantiene una perspectiva coherente y termina mostrando por qué aquella experiencia fue significativa. Al revisar tu relato, comprueba que se entiende qué estaba pasando, qué ocurrió y qué cambió a partir de ese momento.",
   "dialogues": [
     [
       [
         "¿Cuándo fue la última vez que viste a Lucía?",
-        "¿Cuándo fue la última vez que viste a Lucía?"
+        "Когда ты в последний раз видел Люсию?"
       ],
       [
         "Ayer. Hacía años que no coincidíamos y me llevé una sorpresa.",
-        "Вчера. Мы много лет не встречались, и я очень удивился."
+        "Вчера. Мы не встречались много лет, и я был приятно удивлён."
       ],
       [
         "¿Os conocíais de antes?",
-        "Вы были знакомы раньше?"
+        "Вы раньше были знакомы?"
       ],
       [
         "Sí, estudiábamos juntos, pero después cada uno se había ido a una ciudad distinta.",
-        "Да, мы учились вместе, но потом каждый уехал в другой город."
+        "Да, мы вместе учились, но потом каждый уехал в другой город."
+      ],
+      [
+        "¿Qué había sido de ella durante todo ese tiempo?",
+        "Что с ней происходило всё это время?"
+      ],
+      [
+        "Me contó que había trabajado en varios países y que acababa de volver a España.",
+        "Она рассказала, что работала в нескольких странах и только что вернулась в Испанию."
+      ],
+      [
+        "¿Os dio tiempo a hablar de todo?",
+        "Вы успели обо всём поговорить?"
+      ],
+      [
+        "No, porque tenía una reunión, pero quedamos en vernos con más calma.",
+        "Нет, потому что у неё была встреча, но мы договорились увидеться ещё раз и спокойно поговорить."
+      ],
+      [
+        "¿Te acordaste de alguna anécdota de la universidad?",
+        "Ты вспомнил какие-нибудь истории из университета?"
+      ],
+      [
+        "Sí, de un viaje en el que perdimos el tren por confundir la estación.",
+        "Да, одну поездку, во время которой мы опоздали на поезд, перепутав вокзалы."
+      ],
+      [
+        "¡Qué casualidad que os hayáis reencontrado!",
+        "Какая неожиданная встреча!"
+      ],
+      [
+        "Sí, parece que han pasado muchos años, pero la conversación salió con naturalidad.",
+        "Да, кажется, прошло много лет, но разговор пошёл совершенно естественно."
       ]
     ],
     [
       [
-        "¿Te acuerdas de aquel viaje en el que perdimos el tren?",
-        "Помнишь ту поездку, когда мы опоздали на поезд?"
+        "¿Qué ocurrió cuando llegasteis al alojamiento?",
+        "Что произошло, когда вы приехали в место проживания?"
       ],
       [
-        "Claro. Habíamos salido con tiempo, pero la carretera estaba cortada por unas obras.",
-        "Конечно. Мы выехали заранее, но дорогу перекрыли из-за ремонта."
+        "La reserva no aparecía en el sistema, aunque la habíamos confirmado por correo.",
+        "Бронирования не оказалось в системе, хотя мы подтвердили его по электронной почте."
       ],
       [
-        "Mientras buscábamos otra ruta, empezó a llover muchísimo.",
-        "Пока мы искали другой маршрут, начался сильный дождь."
+        "¿Qué hicisteis entonces?",
+        "Что вы тогда сделали?"
       ],
       [
-        "Al final encontramos un autobús que nos llevó a la ciudad siguiente.",
-        "В итоге мы нашли автобус, который довёз нас до следующего города."
+        "Enseñamos el mensaje y pedimos que comprobaran los datos con la plataforma.",
+        "Мы показали сообщение и попросили проверить данные через платформу."
       ],
       [
-        "Y allí pudimos tomar el tren de la tarde.",
-        "И там смогли сесть на вечерний поезд."
+        "¿Os ofrecieron otra habitación?",
+        "Вам предложили другой номер?"
       ],
       [
-        "Fue agotador, aunque ahora nos hace gracia recordarlo.",
-        "Это было утомительно, хотя сейчас забавно вспоминать."
+        "Sí, pero era más pequeña y no tenía las características que habíamos contratado.",
+        "Да, но он был меньше и не соответствовал условиям, которые мы бронировали."
+      ],
+      [
+        "¿Cómo lo resolvisteis?",
+        "Как вы решили проблему?"
+      ],
+      [
+        "Después de hablar con la responsable, nos buscaron otro alojamiento cercano.",
+        "После разговора с администратором нам нашли другое жильё неподалёку."
+      ],
+      [
+        "¿Habíais guardado los justificantes?",
+        "Вы сохранили подтверждающие документы?"
+      ],
+      [
+        "Sí, por suerte. Sin ellos habría sido mucho más difícil explicar lo ocurrido.",
+        "Да, к счастью. Без них было бы гораздо труднее объяснить, что произошло."
+      ],
+      [
+        "¿Cambió vuestra opinión sobre el viaje?",
+        "Это изменило ваше впечатление от поездки?"
+      ],
+      [
+        "No demasiado. Fue un contratiempo, pero al final pudimos disfrutar de la estancia.",
+        "Не особо. Это была неприятность, но в итоге мы смогли насладиться отдыхом."
       ]
     ],
     [
       [
-        "¿Qué hiciste cuando viste el mensaje?",
-        "Что ты сделал(а), когда увидел(а) сообщение?"
+        "¿Qué hacías cuando vivías cerca de la universidad?",
+        "Чем ты занимался, когда жил рядом с университетом?"
       ],
       [
-        "Primero pensé que era una broma porque no había hablado con ella en años.",
-        "Сначала подумал(а), что это шутка, потому что мы не общались много лет."
+        "Solía ir andando a clase y después estudiaba en la biblioteca con mis compañeros.",
+        "Обычно я ходил на занятия пешком, а потом занимался в библиотеке с одногруппниками."
       ],
       [
-        "¿Y después?",
-        "А потом?"
+        "¿Seguías esa rutina todos los días?",
+        "Ты придерживался такого распорядка каждый день?"
       ],
       [
-        "Le contesté y quedamos para tomar un café. Me contó lo que había pasado desde entonces.",
-        "Я ответил(а), и мы договорились выпить кофе. Она рассказала, что произошло за это время."
+        "Casi siempre, aunque los viernes trabajaba por la tarde y tenía que organizarme de otra manera.",
+        "Почти всегда, хотя по пятницам я работал во второй половине дня и должен был по-другому организовывать своё время."
       ],
       [
-        "¿Seguís en contacto?",
-        "Вы продолжаете общаться?"
+        "¿Qué pasó cuando empezaste a trabajar?",
+        "Что изменилось, когда ты начал работать?"
       ],
       [
-        "Sí, desde aquel encuentro nos escribimos de vez en cuando.",
-        "Да, с той встречи мы время от времени переписываемся."
-      ]
-    ],
-    [
-      [
-        "Cuando llegué, la reunión ya había empezado.",
-        "Когда я пришёл(ла), собрание уже началось."
+        "Tuve que cambiar los horarios y dejé de ver a algunas personas con tanta frecuencia.",
+        "Мне пришлось изменить расписание, и я стал реже видеться с некоторыми людьми."
       ],
       [
-        "¿No habías mirado la hora?",
-        "Ты не посмотрел(а) время?"
+        "¿Echas de menos aquella época?",
+        "Ты скучаешь по тому времени?"
       ],
       [
-        "Sí, pero el correo indicaba otra sala y tuve que buscar el aula correcta.",
-        "Посмотрел(а), но в письме была указана другая аудитория, и пришлось искать нужную."
+        "A veces sí, pero también me gusta tener más independencia y conocer gente nueva.",
+        "Иногда да, но мне также нравится быть более самостоятельным и знакомиться с новыми людьми."
       ],
       [
-        "¿Pudiste explicar tu propuesta?",
-        "Ты смог(ла) представить своё предложение?"
+        "¿Qué harías de otra manera si pudieras volver atrás?",
+        "Что бы ты сделал иначе, если бы мог вернуться назад?"
       ],
       [
-        "Sí. Aunque llegué tarde, me dieron unos minutos al final.",
-        "Да. Хотя я опоздал(а), мне дали несколько минут в конце."
+        "Intentaría descansar más y no dejar todos los trabajos para la última semana.",
+        "Я бы старался больше отдыхать и не оставлять все задания на последнюю неделю."
       ],
       [
-        "Menos mal que llevabas las notas preparadas.",
-        "Хорошо, что у тебя были подготовлены заметки."
+        "Parece que has aprendido bastante de aquella experiencia.",
+        "Похоже, ты многому научился благодаря тому опыту."
+      ],
+      [
+        "Sí. Ahora organizo mejor el tiempo y sé cuándo necesito pedir ayuda.",
+        "Да. Теперь я лучше планирую время и знаю, когда нужно попросить о помощи."
       ]
     ]
   ],

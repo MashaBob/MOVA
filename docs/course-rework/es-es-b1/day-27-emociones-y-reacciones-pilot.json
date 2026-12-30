@@ -11,7 +11,7 @@
     "Comprender y producir mensajes adecuados a situaciones reales.",
     "Ampliar respuestas, justificar decisiones y reformular cuando sea necesario."
   ],
-  "grammar": "Con verbos y expresiones de emoción usamos que + subjuntivo cuando el sujeto cambia: Me alegra que estés aquí; Me preocupa que no hayan llamado. Si el sujeto coincide, usamos infinitivo: Me alegra verte. El perfecto de subjuntivo expresa anterioridad: Me alegra que hayas venido. Matiza la intensidad con me sorprende, me da rabia, me tranquiliza, me hace ilusión.",
+  "grammar": "SUBJUNTIVO: TRES USOS EN SITUACIONES REALES. 1) Expresar sentimientos y emociones: usamos que + subjuntivo cuando cambia el sujeto. Me alegra que estés aquí (Я рада, что ты здесь); Me molesta que no me escuches (Меня раздражает, что ты меня не слушаешь); Me preocupa que trabajes demasiado (Я переживаю, что ты слишком много работаешь). Si el sujeto es el mismo, usamos infinitivo: Me alegra verte. 2) Imaginar situaciones hipotéticas: si + imperfecto de subjuntivo + condicional. Si yo fuera un gusano, ¿me amarías? (Если бы я была червяком, ты бы меня любил); Si tuviera más tiempo, viajaría. 3) Lamentar algo del pasado: ojalá + pluscuamperfecto de subjuntivo. Ojalá hubiera aprovechado aquella oportunidad (Вот бы я тогда воспользовалась той возможностью); Ojalá no te hubiera dicho eso (Лучше бы я тебе этого не говорила); Me habría gustado que hubieras estado conmigo. El arrepentimiento se refiere a algo que ya no podemos cambiar.",
   "vocabulary": [
     [
       "alivio",
@@ -62,50 +62,106 @@
       "реакция"
     ]
   ],
-  "reading": "A Marcos le hace ilusión que su hermana haya conseguido una beca, aunque le da pena que se vaya a estudiar fuera. Sus padres están orgullosos de que haya trabajado tanto para conseguirlo. A ella le preocupa que la familia se quede sola, pero también le entusiasma empezar una etapa nueva. Durante la cena hablan de sus emociones sin intentar ocultarlas y acuerdan mantenerse en contacto con videollamadas.",
+  "reading": "A Marcos le hace ilusión que su hermana haya conseguido una beca, aunque le da pena que se vaya a estudiar fuera. Sus padres están orgullosos de que haya trabajado tanto para conseguirlo. A ella le preocupa que la familia se quede sola, pero también le entusiasma empezar una etapa nueva. Durante la cena hablan de sus emociones sin intentar ocultarlas y acuerdan mantenerse en contacto con videollamadas.\n\nAl principio, Marcos se queda de piedra cuando su hermana anuncia que se marchará a otra ciudad en septiembre. Se alegra por ella, pero siente cierta inquietud porque hasta ahora se veían casi todos los días. Su madre intenta tranquilizarlo y le recuerda que la distancia no tiene por qué debilitar el vínculo. El padre, por su parte, reconoce que le da rabia no haber podido ayudarla más con los gastos, aunque también siente orgullo por su esfuerzo. La hermana explica que está ilusionada, pero que le da vergüenza admitir que tiene miedo de no adaptarse. La conversación les permite desahogarse y comprender que una misma noticia puede provocar reacciones diferentes. Nadie les pide que estén contentos todo el tiempo ni que oculten la tristeza para no preocupar a los demás. En lugar de dar consejos inmediatamente, se escuchan y preguntan qué necesita cada uno. Al final, acuerdan organizar una visita durante el primer trimestre y hablar por videollamada los domingos. Marcos siente alivio al saber que seguirán compartiendo momentos, aunque reconoce que echará de menos las rutinas familiares. Las emociones no siempre son sencillas ni aparecen por separado: el orgullo puede convivir con la preocupación y la alegría con la nostalgia. Ponerles nombre ayuda a expresar lo que ocurre sin convertir cada reacción en un conflicto.",
   "dialogues": [
     [
       [
         "Me alegra que hayas conseguido la beca.",
-        "Я рад, что ты получила стипендию."
+        "Я рад(а), что ты получил(а) стипендию."
       ],
       [
-        "A mí me da pena que te vayas tan lejos.",
-        "Мне грустно, что ты уезжаешь так далеко."
+        "A mí me da pena que te vayas tan lejos, aunque sé que es una gran oportunidad.",
+        "Мне грустно, что ты уезжаешь так далеко, хотя я понимаю, что это отличная возможность."
       ],
       [
         "Es normal que tengas sentimientos contradictorios.",
-        "Нормально, что у тебя противоречивые чувства."
+        "Вполне естественно испытывать противоречивые чувства."
       ],
       [
-        "Me tranquiliza que lo entendáis.",
-        "Меня успокаивает, что вы это понимаете."
+        "Me tranquiliza que lo entendáis. No quería que pensarais que me olvido de vosotros.",
+        "Мне спокойнее оттого, что вы меня понимаете. Я не хотел(а), чтобы вы думали, будто я о вас забываю."
+      ],
+      [
+        "¿Has decidido cuándo te marchas?",
+        "Ты уже решил(а), когда уезжаешь?"
+      ],
+      [
+        "Todavía no. Estoy esperando la confirmación de la universidad.",
+        "Пока нет. Я жду подтверждения от университета."
+      ],
+      [
+        "¿Te preocupa empezar en una ciudad nueva?",
+        "Ты переживаешь из-за того, что придётся начинать всё в новом городе?"
+      ],
+      [
+        "Un poco, sobre todo porque no conozco a nadie allí.",
+        "Немного, особенно потому, что я там никого не знаю."
+      ],
+      [
+        "Seguro que poco a poco encontrarás tu sitio.",
+        "Уверен(а), постепенно ты найдёшь своё место."
+      ],
+      [
+        "Eso espero. Me anima saber que puedo contar con vosotros.",
+        "Надеюсь. Меня поддерживает мысль, что я могу на вас рассчитывать."
+      ],
+      [
+        "Y nosotros estaremos pendientes de cómo te va.",
+        "А мы будем следить за тем, как у тебя идут дела."
+      ],
+      [
+        "Gracias. Me ayuda mucho poder hablar de todo esto sin tener que fingir que estoy tranquila.",
+        "Спасибо. Мне очень помогает возможность обо всём этом поговорить и не притворяться, что я спокоен(на)."
       ]
     ],
     [
       [
         "Te noto preocupado. ¿Ha pasado algo?",
-        "Ты выглядишь обеспокоенным. Что-то случилось?"
+        "Ты выглядишь обеспокоенным(ой). Что-то случилось?"
       ],
       [
         "Me ha sorprendido la noticia y necesito tiempo para asimilarla.",
-        "Новость меня удивила, и мне нужно время, чтобы её осмыслить."
+        "Эта новость меня удивила, и мне нужно время, чтобы её осмыслить."
       ],
       [
-        "Es comprensible que te sientas así.",
-        "Понятно, что ты так себя чувствуешь."
+        "Es comprensible que te sientas así. ¿Quieres contarme qué es lo que más te inquieta?",
+        "Понятно, что ты так себя чувствуешь. Хочешь рассказать, что тревожит тебя больше всего?"
       ],
       [
-        "Me tranquiliza poder hablarlo contigo.",
-        "Меня успокаивает, что я могу поговорить об этом с тобой."
+        "Me preocupa no saber cómo afectará a los planes que ya habíamos organizado.",
+        "Я переживаю, потому что не знаю, как это повлияет на планы, которые мы уже составили."
+      ],
+      [
+        "Podemos revisar las opciones cuando tengas más información.",
+        "Когда у тебя будет больше информации, мы сможем рассмотреть возможные варианты."
+      ],
+      [
+        "Me tranquiliza poder hablarlo contigo sin tener que decidirlo todo ahora.",
+        "Мне спокойнее оттого, что я могу обсудить это с тобой и мне не нужно решать всё прямо сейчас."
       ],
       [
         "No tienes que resolverlo todo hoy.",
-        "Тебе не нужно решать всё сегодня."
+        "Тебе не обязательно со всем разобраться сегодня."
       ],
       [
-        "Gracias, intentaré ordenar mis ideas primero.",
-        "Спасибо, сначала постараюсь привести мысли в порядок."
+        "Gracias. Intentaré ordenar mis ideas y después veremos qué pasos podemos dar.",
+        "Спасибо. Я постараюсь упорядочить свои мысли, а потом посмотрим, какие шаги можно предпринять."
+      ],
+      [
+        "¿Te ayudaría que te acompañara a la reunión?",
+        "Тебе было бы легче, если бы я пошёл(ла) с тобой на встречу?"
+      ],
+      [
+        "Sí, si no te importa. Me vendría bien tener a alguien que me ayude a recordar los detalles.",
+        "Да, если тебе не трудно. Мне было бы полезно, чтобы рядом был кто-то, кто поможет запомнить детали."
+      ],
+      [
+        "Por supuesto. Me dices cuándo y organizamos el día.",
+        "Конечно. Скажи, когда, и мы всё организуем."
+      ],
+      [
+        "Te lo agradezco. Ahora me siento un poco menos desbordado.",
+        "Спасибо тебе. Теперь я чувствую себя немного менее подавленным(ой)."
       ]
     ],
     [
@@ -118,46 +174,44 @@
         "Немного, потому что мне показалось, что ты не учёл(ла) моё мнение."
       ],
       [
-        "No era mi intención hacerte sentir así.",
-        "Я не хотел(а), чтобы ты так себя почувствовал(а)."
+        "No era mi intención hacerte sentir así. ¿Puedes explicarme qué parte te molestó?",
+        "Я не хотел(а), чтобы ты так себя чувствовал(а). Можешь объяснить, что именно тебя задело?"
       ],
       [
-        "Lo sé, pero prefiero que me preguntes antes de decidir.",
-        "Знаю, но предпочитаю, чтобы ты спрашивал(а) меня до принятия решения."
+        "Cuando decidiste sin preguntarme, tuve la sensación de que mi punto de vista no importaba.",
+        "Когда ты принял(а) решение, не спросив меня, у меня возникло ощущение, что моё мнение ничего не значит."
       ],
       [
-        "Tienes razón; procuraré hacerlo la próxima vez.",
-        "Ты прав(а); в следующий раз постараюсь так и сделать."
+        "Tienes razón; debería habértelo consultado antes.",
+        "Ты прав(а); мне следовало сначала посоветоваться с тобой."
       ],
       [
-        "Me alegra que podamos hablarlo sin discutir.",
-        "Я рада, что мы можем обсудить это без ссоры."
-      ]
-    ],
-    [
-      [
-        "¿Cómo reaccionaste cuando te dieron la noticia?",
-        "Как ты отреагировал(а), когда тебе сообщили новость?"
+        "Me alegra que lo reconozcas. No necesito que siempre estés de acuerdo conmigo.",
+        "Я рад(а), что ты это признаёшь. Мне не нужно, чтобы ты всегда со мной соглашался(лась)."
       ],
       [
-        "Al principio me quedé en blanco, luego sentí mucha alegría.",
-        "Сначала я растерялся(лась), потом почувствовал(а) большую радость."
+        "¿Qué puedo hacer la próxima vez?",
+        "Что мне делать в следующий раз?"
       ],
       [
-        "Es normal que hayas tenido emociones distintas.",
-        "Нормально, что у тебя были разные эмоции."
+        "Preguntarme y escuchar mi respuesta antes de tomar una decisión que nos afecta a los dos.",
+        "Спросить меня и выслушать мой ответ, прежде чем принимать решение, которое касается нас обоих."
       ],
       [
-        "Me daba miedo contárselo a mi familia.",
-        "Я боялся(лась) рассказать об этом семье."
+        "Lo tendré en cuenta. Prefiero que podamos hablarlo con tranquilidad.",
+        "Я постараюсь это учитывать. Мне бы хотелось, чтобы мы могли спокойно всё обсуждать."
       ],
       [
-        "¿Y qué ocurrió cuando se lo dijiste?",
-        "И что произошло, когда ты им рассказал(а)?"
+        "Yo también. Me alegra que podamos resolverlo sin discutir.",
+        "Мне тоже. Я рад(а), что мы можем решить вопрос без ссоры."
       ],
       [
-        "Me escucharon y eso me hizo sentir mucho más tranquilo.",
-        "Они меня выслушали, и мне стало гораздо спокойнее."
+        "Gracias por explicarme cómo te sentías.",
+        "Спасибо, что объяснил(а), что ты чувствовал(а)."
+      ],
+      [
+        "Y gracias por escucharme sin ponerte a la defensiva.",
+        "И спасибо, что выслушал(а) меня, не занимая оборонительную позицию."
       ]
     ]
   ],

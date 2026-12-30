@@ -62,56 +62,62 @@
       "не иметь"
     ]
   ],
-  "reading": "En un grupo de vecinos circula un mensaje que asegura que el agua del barrio dejará de llegar durante tres días. Algunas personas lo reenvían inmediatamente, pero otras dudan de que la información sea cierta. Una vecina consulta la web del ayuntamiento y comprueba que solo habrá un corte breve en una calle concreta. El mensaje original mezclaba un aviso antiguo con datos actuales. El grupo decide no difundir nada sin contrastar la fuente.",
+  "reading": "En un grupo de vecinos circula un mensaje que asegura que el agua del barrio dejará de llegar durante tres días. Algunas personas lo reenvían inmediatamente, pero otras dudan de que la información sea cierta. Una vecina consulta la web del ayuntamiento y comprueba que solo habrá un corte breve en una calle concreta. El mensaje original mezclaba un aviso antiguo con datos actuales. El grupo decide no difundir nada sin contrastar la fuente.\n\nAun así, varias personas están convencidas de que el aviso debe de ser verdadero porque lo han recibido de conocidos. Una de ellas afirma que «se lo ha dicho alguien que trabaja allí», pero no puede aportar ninguna prueba ni indicar cuándo se publicó la información. Otra vecina pone en duda el mensaje porque no aparece en los canales oficiales. Para verificarlo, buscan la fecha del comunicado, comparan la dirección afectada y leen el texto completo, en lugar de quedarse con una captura recortada. Descubren que el rumor se ha difundido a partir de una noticia de hace dos años. Además, el mensaje actual carece de enlace y utiliza una fotografía que no corresponde al barrio. El administrador comparte el aviso correcto y explica que, si se produce algún cambio, el ayuntamiento lo comunicará por sus canales habituales. El grupo acuerda no reenviar mensajes alarmantes sin comprobarlos y corregir la información cuando se descubre un error. Esto no significa desconfiar de todo, sino distinguir entre una fuente fiable, una opinión y un dato que todavía no se ha verificado. En internet, un mensaje puede parecer convincente por su tono o por el número de veces que se comparte. Sin embargo, la repetición no demuestra que sea cierto. Contrastar fechas, autores, enlaces y pruebas permite formarse una opinión más razonable y evitar que un rumor se convierta en un problema para otras personas.",
   "dialogues": [
     [
       [
-        "He leído que van a cortar el agua tres días.",
-        "Я прочитал, что отключат воду на три дня."
+        "He leído que van a cortar el agua durante tres días en todo el municipio.",
+        "Я прочитал(а), что во всём муниципалитете отключат воду на три дня."
       ],
       [
-        "No creo que sea correcto; el aviso no es oficial.",
-        "Не думаю, что это верно: сообщение неофициальное."
+        "¿Dónde has visto esa información? El aviso que he encontrado solo menciona una calle.",
+        "Где ты увидел(а) эту информацию? В объявлении, которое я нашёл(ла), говорится только об одной улице."
       ],
       [
-        "Según la web del ayuntamiento, solo afectará a una calle.",
-        "Согласно сайту мэрии, это затронет только одну улицу."
+        "Lo compartieron en un grupo, pero no aparece ninguna fecha.",
+        "Ею поделились в группе, но там не указана ни одна дата."
       ],
       [
-        "Entonces conviene que compartamos el enlace oficial.",
-        "Тогда стоит поделиться официальной ссылкой."
+        "Entonces no conviene difundirlo como si fuera cierto.",
+        "Тогда не стоит распространять это сообщение как достоверную информацию."
+      ],
+      [
+        "Voy a buscar el comunicado original del ayuntamiento.",
+        "Я поищу первоначальное объявление на сайте мэрии."
+      ],
+      [
+        "Comprueba también cuándo se publicó y si sigue vigente.",
+        "Проверь также, когда оно было опубликовано и остаётся ли актуальным."
+      ],
+      [
+        "Ya lo he encontrado. La intervención será mañana y durará unas horas.",
+        "Я уже нашёл(ла). Работы будут завтра и продлятся несколько часов."
+      ],
+      [
+        "Así que el mensaje anterior exageraba tanto la zona como la duración.",
+        "Получается, в предыдущем сообщении преувеличили и территорию, и продолжительность отключения."
+      ],
+      [
+        "¿Compartimos la corrección en el grupo?",
+        "Опубликуем исправление в группе?"
+      ],
+      [
+        "Sí, e incluye el enlace oficial para que cualquiera pueda comprobarlo.",
+        "Да, и добавь официальную ссылку, чтобы каждый мог проверить информацию."
+      ],
+      [
+        "Me sorprende lo rápido que se difunden estas versiones.",
+        "Меня удивляет, как быстро распространяются подобные версии."
+      ],
+      [
+        "Por eso es importante verificar antes de reenviar algo que puede preocupar a los demás.",
+        "Поэтому так важно всё проверять, прежде чем пересылать сведения, которые могут обеспокоить других."
       ]
     ],
     [
       [
-        "¿Has comprobado si la información es actual?",
-        "Ты проверил(а), актуальна ли информация?"
-      ],
-      [
-        "No todavía; la publicación no indica la fecha.",
-        "Пока нет; в публикации не указана дата."
-      ],
-      [
-        "Entonces no conviene compartirla como si fuera cierta.",
-        "Тогда не стоит распространять её как достоверную."
-      ],
-      [
-        "Voy a buscar el comunicado original.",
-        "Я поищу первоначальное сообщение."
-      ],
-      [
-        "Comprueba también quién lo ha publicado.",
-        "Проверь также, кто это опубликовал."
-      ],
-      [
-        "De acuerdo, te envío el enlace cuando lo encuentre.",
-        "Хорошо, пришлю ссылку, когда найду."
-      ]
-    ],
-    [
-      [
-        "Dicen que han cambiado las normas del trámite.",
-        "Говорят, что правила процедуры изменились."
+        "Dicen que han cambiado las normas para solicitar el certificado.",
+        "Говорят, изменились правила подачи заявления на получение сертификата."
       ],
       [
         "¿Quién lo ha confirmado?",
@@ -122,42 +128,90 @@
         "Я видел(а) несколько комментариев, но ни одного официального источника."
       ],
       [
-        "Puede que sea un rumor.",
-        "Возможно, это слух."
+        "Puede que sea un rumor o que alguien haya interpretado mal una actualización.",
+        "Возможно, это слух или кто-то неправильно истолковал обновление."
       ],
       [
-        "Voy a llamar para asegurarme antes de preparar los documentos.",
-        "Я позвоню, чтобы убедиться, прежде чем готовить документы."
+        "Voy a llamar a la oficina antes de preparar los documentos.",
+        "Я позвоню в учреждение, прежде чем готовить документы."
       ],
       [
-        "Buena idea; así evitamos perder tiempo.",
-        "Хорошая идея; так мы не потеряем время."
+        "Buena idea. También puedes revisar la sección de novedades de la página oficial.",
+        "Хорошая идея. Ещё можно посмотреть раздел новостей на официальном сайте."
+      ],
+      [
+        "He encontrado una versión nueva del formulario, pero no explica todos los cambios.",
+        "Я нашёл(ла) новую версию формы, но в ней не объясняются все изменения."
+      ],
+      [
+        "Comprueba la fecha y compara las instrucciones con las del procedimiento anterior.",
+        "Проверь дату и сравни инструкции с теми, что действовали в предыдущей процедуре."
+      ],
+      [
+        "¿Y si sigo teniendo dudas?",
+        "А если у меня всё равно останутся вопросы?"
+      ],
+      [
+        "Pregunta directamente y anota el nombre del departamento que te atienda.",
+        "Обратись напрямую и запиши название отдела, сотрудник которого тебе ответит."
+      ],
+      [
+        "Así evitaré presentar una solicitud incorrecta.",
+        "Так я не подам заявление с ошибками."
+      ],
+      [
+        "Exacto. Confirmar la información puede ahorrarte tiempo y desplazamientos.",
+        "Именно. Проверка информации поможет сэкономить время и избежать лишних поездок."
       ]
     ],
     [
       [
-        "¿Te parece fiable esta oferta?",
-        "Тебе кажется надёжным это предложение?"
+        "¿Te parece fiable esta oferta que promete resultados inmediatos?",
+        "Как думаешь, можно ли доверять этому предложению, которое обещает мгновенный результат?"
       ],
       [
-        "Tengo dudas porque promete resultados demasiado rápidos.",
-        "Я сомневаюсь, потому что обещает слишком быстрые результаты."
+        "Tengo dudas porque no explica cómo funciona y no muestra el precio final.",
+        "У меня есть сомнения, потому что не объясняется, как всё работает, и не указана окончательная цена."
       ],
       [
-        "¿Aparecen las condiciones y el precio final?",
-        "Указаны ли условия и окончательная цена?"
+        "Solo pide que deje mi teléfono y mis datos personales.",
+        "Они просят только оставить номер телефона и личные данные."
       ],
       [
-        "No, solo piden que deje mis datos.",
-        "Нет, только просят оставить мои данные."
+        "Yo no los facilitaría sin comprobar quién está detrás de la oferta.",
+        "Я бы не стал(а) их предоставлять, не проверив, кто стоит за этим предложением."
       ],
       [
-        "Mejor buscar opiniones independientes y leer la letra pequeña.",
-        "Лучше поискать независимые отзывы и прочитать мелкий шрифт."
+        "¿Cómo puedo verificarlo?",
+        "Как я могу это проверить?"
       ],
       [
-        "Sí, no voy a aceptar nada hasta comprobarlo.",
-        "Да, я ничего не приму, пока не проверю."
+        "Busca la empresa en fuentes independientes, revisa las condiciones y comprueba si hay datos de contacto reales.",
+        "Поищи компанию в независимых источниках, прочитай условия и проверь, есть ли реальные контактные данные."
+      ],
+      [
+        "He encontrado opiniones muy distintas.",
+        "Я нашёл(ла) очень разные отзывы."
+      ],
+      [
+        "Lee varias y fíjate en si describen experiencias concretas o repiten frases casi idénticas.",
+        "Прочитай несколько и обрати внимание, описывают ли они конкретный опыт или повторяют почти одинаковые фразы."
+      ],
+      [
+        "También hay una condición escrita en letra muy pequeña.",
+        "Там ещё есть одно условие, написанное очень мелким шрифтом."
+      ],
+      [
+        "Conviene leerla antes de aceptar, porque puede incluir pagos o renovaciones automáticas.",
+        "Его стоит прочитать до согласия, потому что там могут быть указаны платежи или автоматическое продление."
+      ],
+      [
+        "Entonces no voy a decidirme solo por la publicidad.",
+        "Тогда я не буду принимать решение, основываясь только на рекламе."
+      ],
+      [
+        "Me parece prudente. Si la oferta no es transparente, es mejor buscar otra opción.",
+        "Считаю это разумным. Если предложение непрозрачно, лучше поискать другой вариант."
       ]
     ]
   ],

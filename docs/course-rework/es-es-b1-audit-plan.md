@@ -239,3 +239,80 @@ Se actualizaron los días 06–10 con tres diálogos bilingües de mayor desarro
 Los textos de escucha de esta tanda están aproximadamente entre 189 y 226 palabras. Son materiales ampliados, pero todavía inferiores al objetivo de 250–400 palabras; quedan pendientes de ampliación y revisión. No se considera completado el estándar de audio por longitud.
 
 Estado acumulado de esta fase: días 01–10 ampliados; días 11–60 pendientes. Todo permanece en preview; producción y progreso de estudiantes no se han modificado.
+
+## Corrección de presentación y organización del curso (29 de diciembre de 2026)
+
+**El curso B1 no debe presentarse al alumno como un calendario de 60 días ni dividirse en «Día 1», «Día 2» y así sucesivamente.** La numeración day-01…day-60 se conserva únicamente como identificador técnico interno de los registros existentes, porque el motor y la persistencia actuales se apoyan en esos identificadores. No debe convertirse en la navegación ni en la experiencia pedagógica visible.
+
+La experiencia del alumno debe ser un curso continuo organizado por **módulos temáticos y objetivos comunicativos**, con una secuencia progresiva. Cada módulo puede contener varias sesiones o bloques de práctica, pero sin imponer un ritmo diario ni presentar el contenido como 60 días consecutivos. El alumno debe poder continuar desde su progreso guardado y elegir cuándo estudiar.
+
+Criterios obligatorios para la reorganización:
+- La navegación visible utiliza nombres de módulos y temas, no etiquetas «Día N».
+- Los temas se agrupan en unidades coherentes y progresivas; se evitan saltos artificiales entre temas.
+- Los bloques de aprendizaje mantienen un formato uniforme, pero el número de actividades no se confunde con la división temporal.
+- Los 15 ejercicios constituyen el estándar actual de profundidad para el bloque piloto, no una indicación de que cada bloque sea un día.
+- Los tres diálogos extensos y los dos textos de comprensión auditiva se integran en el flujo del módulo; no se presentan como tareas diarias aisladas.
+- Se mantienen los identificadores internos y se protege el progreso del alumno; no renumerar registros ni cambiar claves de persistencia sin migración probada.
+- Antes de modificar la navegación real, localizar el componente que muestra las etiquetas de día y probar el agrupamiento en preview. No escribir en producción ni desplegar sin aprobación explícita.
+
+Propuesta inicial de agrupación temática:
+1. Identidad, personalidad y experiencias: biografía, hábitos, infancia, recuerdos y narración.
+2. Vida cotidiana y decisiones: vivienda, vecindario, trabajo, estudios, salud, servicios y consumo.
+3. Planes, hipótesis y deseos: futuro, probabilidad, condicional, subjuntivo y recomendaciones.
+4. Comunicación y pensamiento crítico: opiniones, debates, redes, tecnología, ecología, noticias y rumores.
+5. Relaciones y vida social: acuerdos, conflictos, amistad, bienestar, cultura, humor y tradiciones.
+6. España en contexto: regiones, coloquialismos, vosotros y situaciones cotidianas peninsulares.
+7. Comunicación formal y certificación: correspondencia, reclamaciones y preparación integrada para DELE B1.
+
+Esta agrupación es la estructura visible propuesta; los registros internos existentes se mantienen intactos hasta validar la correspondencia módulo–contenido y la navegación en preview.
+
+## Mapa temático de navegación B1 (29 de diciembre de 2026)
+
+Se creó `docs/course-rework/es-es-b1-course-map.json` con siete módulos visibles y una correspondencia uno a uno con los 60 identificadores internos:
+- Identidad y experiencias.
+- Vida cotidiana y decisiones.
+- Planes, hipótesis y deseos.
+- Comunicación y pensamiento crítico.
+- Relaciones y vida social.
+- España en contexto.
+- Comunicación formal y DELE B1.
+
+Se añadió `tests/es-es-b1-course-map.test.mjs` para comprobar que la navegación declarada es por módulos, que los 60 identificadores internos aparecen exactamente una vez y que el mapa sigue marcado como preview. La prueba protege la numeración técnica y no modifica claves de progreso.
+
+**Límite importante:** el mapa y la prueba ya están en la rama de trabajo, pero todavía no están conectados al componente de navegación de alumnos. No se cambia la navegación del curso publicado ni se escribe en producción. El siguiente paso técnico es crear una vista previa de módulos que lea este mapa y abra el registro interno correspondiente, y después comprobar restauración de progreso y navegación móvil.
+
+
+
+## Ampliación de diálogos: días 11–60 (29 de diciembre de 2026)
+
+Se sustituyeron los intercambios breves de los días 11–60 por tres diálogos más desarrollados en cada lección, con doce intervenciones por diálogo (36 intervenciones por lección). Los temas siguen el objetivo comunicativo y la progresión gramatical de cada unidad: vivienda, vecindario, empleo, universidad, viajes, salud, consumo, relaciones, pensamiento crítico, tecnología, cultura, trámites y tareas DELE.
+
+Se conserva la estructura de pares ES–RU en el contenido de diálogo. Los diálogos incluyen seguimiento, aclaraciones, justificación de opiniones, negociación, resolución de problemas y cambios de registro. En el bloque de España se mantiene el uso peninsular y las formas de vosotros cuando corresponde.
+
+Se añadió `tests/es-es-b1-dialogue-depth.test.mjs`, que comprueba en los días 11–60 tres diálogos de doce turnos por lección y la presencia de texto español en cada intervención. Esta prueba es estructural: no sustituye una revisión lingüística humana ni una comprobación visual del diálogo en el navegador.
+
+**Estado de diálogo:** días 11–60 cumplen el nuevo estándar 3 × 12. Los días 01–10 ya contienen tres diálogos desarrollados, pero su longitud varía; quedan para una revisión de uniformidad y calidad, sin recortar contenido útil.
+
+## Audio español: arquitectura encontrada y siguiente verificación
+
+El repositorio contiene `mova-tts.js` y `mova-spanish-audio.mjs`. El primero solicita audio al endpoint autenticado `mova-tts` y puede reproducir un MP3 generado por el servicio; si el endpoint no está disponible para una lengua no rusa, el código actual contempla una alternativa de síntesis del navegador. `mova-spanish-audio.mjs` solicita español con locale `es-MX`, por lo que no debe reutilizarse sin revisar la selección de voz y locale para este curso de España.
+
+No se ha generado ni conectado todavía un paquete de MP3 específico para los 60 diálogos B1. Próximos pasos: verificar qué locales/voices admite el endpoint, seleccionar una voz de español peninsular, generar los audios en un lote controlado, revisar pronunciación y velocidad, y enlazarlos a los estímulos de escucha sin cambiar los identificadores de ejercicios. Hasta completar esas pruebas, no se debe presentar el audio existente como ya validado para España.
+
+
+## Escucha y voz peninsular: primera corrección técnica (29 de diciembre de 2026)
+
+Se ampliaron los dos textos largos de comprensión auditiva de los días 01–10. Los veinte textos únicos quedan aproximadamente entre 258 y 384 palabras, y las preguntas existentes siguen apuntando al mismo contenido porque las ampliaciones se añadieron al final de cada texto sin cambiar sus identificadores ni las respuestas. Se verificaron también los días 11–25: cada uno contiene dos estímulos largos de escucha de al menos 250 palabras; los días 12 y 19 tenían un segundo texto ligeramente corto y se ampliaron.
+
+Se inspeccionó la Edge Function activa `mova-tts`. El servicio usa OpenAI `gpt-4o-mini-tts`, guarda MP3 en Storage y actualmente instruye explícitamente al modelo para hablar con acento mexicano cuando recibe español. Por tanto, enviar simplemente `es-ES` desde el navegador no bastaba: la instrucción del servidor habría seguido solicitando español mexicano.
+
+Cambios preparados en la rama de código:
+- `supabase/functions/mova-tts/index.ts`: copia versionada de la función activa con selección explícita de `es-ES`, pronunciación peninsular y distinción /θ/; mantiene `es-MX` como comportamiento separado. La clave de caché incluye las instrucciones de voz y se evita reutilizar la caché antigua mexicana para `es-ES`.
+- `mova-spanish-b1-audio.mjs`: funciones específicas del B1 para reproducir, preparar y descargar audio con locale `es-ES`.
+- `mova-spanish-audio.mjs`: conserva `es-MX` como valor predeterminado para no cambiar los cursos de español de México; admite un locale explícito.
+- `mova-tts.js`: el fallback del navegador prioriza una voz cuyo locale coincida exactamente antes de elegir cualquier voz del mismo idioma.
+- `tests/es-es-b1-audio-locale.test.mjs`: comprueba la separación de locales y la selección de voz.
+
+**No se desplegó la Edge Function ni se generaron MP3 de producción.** La función activa sigue en su versión 17; el archivo versionado de la rama es una propuesta revisable, no un cambio en vivo. Antes de desplegar hay que revisar el diff, ejecutar pruebas de audio con una cuenta autorizada, comprobar que el proveedor produce realmente acento peninsular y verificar los MP3 resultantes. No se deben regenerar ni sobrescribir audios compartidos de los cursos mexicanos.
+
+La comprobación de longitud de escucha está completa para los días 01–25. Queda auditar 26–60, comprobar que cada texto tiene preguntas suficientes de comprensión global, detalle e inferencia, y validar reproducción real en navegador. Los textos largos y la generación TTS no se consideran audio funcional validado hasta escuchar los MP3.

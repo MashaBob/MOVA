@@ -54,24 +54,156 @@
       "быть вымотанным"
     ]
   ],
-  "reading": "—¿Quedamos esta tarde? —Vale, me mola el plan. —Podemos ir a ese bar nuevo. —¡Qué guay! Aunque salgo tarde de currar, intentaré llegar. —Venga, avísame cuando termines. Este diálogo utiliza expresiones informales habituales entre amigos; en una entrevista o un correo formal convendría elegir otras fórmulas.",
+  "reading": "—¿Quedamos esta tarde? —Vale, me mola el plan. —Podemos ir a ese bar nuevo. —¡Qué guay! Aunque salgo tarde de currar, intentaré llegar. —Venga, avísame cuando termines. Este diálogo utiliza expresiones informales habituales entre amigos; en una entrevista o un correo formal convendría elegir otras fórmulas.\n\nCuando dos amigos hablan con confianza, es normal que utilicen palabras coloquiales y frases más cortas que en una conversación profesional. Por ejemplo, «me mola» significa que algo gusta, «guay» expresa aprobación y «currar» equivale a trabajar. Si alguien dice «estoy hecho polvo», probablemente quiere explicar que está muy cansado, no que haya sufrido un daño físico. También se puede escuchar «flipar» para expresar sorpresa o incredulidad, aunque su intensidad depende del contexto y de la entonación. Una persona puede llamar «colega» a un amigo, pero no sería apropiado utilizar esa palabra para dirigirse a un cliente en una comunicación formal. Lo mismo ocurre con «chulo»: puede significar bonito o interesante en una conversación informal, pero tiene otros sentidos según el contexto. Un estudiante que aprende español en España debería reconocer estas expresiones para comprender conversaciones, series y mensajes cotidianos. Sin embargo, entender una palabra no significa que siempre convenga utilizarla. Antes de hablar, es útil observar la relación entre los interlocutores, el lugar y el propósito de la conversación. En una entrevista, una solicitud o un correo de trabajo, es preferible utilizar un registro neutro y preciso. El dominio de una lengua incluye saber cambiar de registro: hablar con naturalidad entre amigos y expresarse con cortesía en situaciones formales. La clave no es evitar el lenguaje coloquial, sino elegirlo cuando encaja.",
   "dialogues": [
     [
       [
-        "¿Qué significa «estar hecho polvo»?",
-        null
+        "Ayer escuché a unos compañeros decir «me mola un montón». ¿Qué significa exactamente?",
+        "Вчера я услышал, как коллеги сказали «me mola un montón». Что это точно означает?"
       ],
       [
-        "Significa estar muy cansado.",
-        null
+        "Que algo les gusta mucho. Es una expresión bastante coloquial, así que depende de con quién estés hablando.",
+        "Что им что-то очень нравится. Это довольно разговорное выражение, поэтому всё зависит от того, с кем ты говоришь."
       ],
       [
-        "¿Usarías «mola» en un correo formal?",
-        null
+        "¿Podría decirlo en una entrevista de trabajo?",
+        "Можно так сказать на собеседовании?"
       ],
       [
-        "No, es coloquial. En un correo diría que algo me parece interesante.",
-        null
+        "Yo evitaría usarlo. Diría «me interesa mucho» o «me parece una propuesta atractiva».",
+        "Я бы не советовал. Лучше сказать «мне это очень интересно» или «мне кажется, это привлекательное предложение»."
+      ],
+      [
+        "También escuché «estoy hecho polvo». Pensé que hablaban de un accidente.",
+        "Ещё я слышал «estoy hecho polvo». Я подумал, что они говорили об аварии."
+      ],
+      [
+        "No, normalmente significa que están agotados o muy cansados.",
+        "Нет, обычно это означает, что человек совершенно измотан или очень устал."
+      ],
+      [
+        "¿Y «flipar»?",
+        "А что значит «flipar»?"
+      ],
+      [
+        "Se usa para expresar sorpresa, a veces admiración y otras incredulidad. El contexto y el tono son fundamentales.",
+        "Так говорят, когда хотят выразить удивление, иногда восхищение, а иногда недоверие. Контекст и интонация очень важны."
+      ],
+      [
+        "Entonces, ¿cómo puedo aprender estas expresiones sin utilizarlas mal?",
+        "Как же мне выучить эти выражения и не использовать их неправильно?"
+      ],
+      [
+        "Escúchalas en conversaciones y fíjate en la relación entre las personas antes de repetirlas.",
+        "Слушай разговоры и обращай внимание на отношения между людьми, прежде чем повторять услышанное."
+      ],
+      [
+        "¿Hay alguna que sea especialmente frecuente entre jóvenes?",
+        "Есть выражения, особенно распространённые среди молодёжи?"
+      ],
+      [
+        "«Qué guay» se oye bastante, aunque no todo el mundo habla igual ni todas las generaciones usan las mismas palabras.",
+        "«Qué guay» довольно часто можно услышать, хотя не все говорят одинаково и разные поколения используют разные слова."
+      ]
+    ],
+    [
+      [
+        "Mi compañero me dijo «no te rayes» cuando estaba preocupado. ¿Me estaba criticando?",
+        "Коллега сказал мне «no te rayes», когда я волновался. Он меня критиковал?"
+      ],
+      [
+        "No, quería decir que no te agobiaras o que dejaras de darle tantas vueltas al asunto.",
+        "Нет, он хотел сказать, чтобы ты не переживал и не накручивал себя."
+      ],
+      [
+        "¡Ah! Pensé que tenía algo que ver con estar enfadado.",
+        "А, понятно! Я подумал, что это как-то связано со злостью."
+      ],
+      [
+        "Puede tener matices distintos según el contexto, pero en esa situación seguramente intentaba tranquilizarte.",
+        "У этого выражения могут быть разные оттенки в зависимости от контекста, но в той ситуации он, скорее всего, хотел тебя успокоить."
+      ],
+      [
+        "También me llamó «colega». ¿Es una palabra normal?",
+        "Он ещё назвал меня «colega». Это обычное слово?"
+      ],
+      [
+        "Sí, se utiliza para referirse a un amigo o compañero, aunque puede sonar demasiado informal en ciertos contextos.",
+        "Да, так называют друга или товарища, хотя в некоторых ситуациях оно может звучать слишком неформально."
+      ],
+      [
+        "¿Y si alguien dice que una película es «un rollo»?",
+        "А если кто-то говорит, что фильм «un rollo»?"
+      ],
+      [
+        "Quiere decir que le parece aburrida o pesada.",
+        "Это значит, что фильм кажется ему скучным или нудным."
+      ],
+      [
+        "Me cuesta captar la ironía cuando hablan tan rápido.",
+        "Мне трудно улавливать иронию, когда люди говорят так быстро."
+      ],
+      [
+        "Es normal. Intenta escuchar la entonación y observar la reacción de los demás.",
+        "Это нормально. Старайся слушать интонацию и смотреть на реакцию остальных."
+      ],
+      [
+        "¿Debería apuntar todas las expresiones nuevas?",
+        "Стоит записывать все новые выражения?"
+      ],
+      [
+        "Sí, pero anota también una situación en la que podrías utilizarlas y otra en la que sería mejor evitarlas.",
+        "Да, но записывай также ситуацию, в которой ты мог бы их использовать, и ту, где лучше этого не делать."
+      ]
+    ],
+    [
+      [
+        "Tengo que escribir a la directora del curso. ¿Puedo empezar con «¡Buenas!»?",
+        "Мне нужно написать директору курса. Можно начать с «¡Buenas!»?"
+      ],
+      [
+        "Depende de la relación que tengas con ella. Si no existe confianza, es preferible «Buenos días» o «Estimada señora».",
+        "Зависит от ваших отношений. Если вы не близки, лучше написать «Добрый день» или «Уважаемая госпожа»."
+      ],
+      [
+        "¿Y puedo decir que el curso me ha molado?",
+        "А можно сказать, что курс мне «ha molado»?"
+      ],
+      [
+        "Mejor escribe que te ha parecido interesante o que has disfrutado de las clases.",
+        "Лучше напиши, что курс показался тебе интересным или что тебе понравились занятия."
+      ],
+      [
+        "Entonces, ¿el lenguaje coloquial está mal?",
+        "Значит, разговорная речь — это плохо?"
+      ],
+      [
+        "En absoluto. Es útil y natural en contextos informales; el problema aparece cuando no se adapta al destinatario.",
+        "Вовсе нет. Она полезна и естественна в неформальных ситуациях; проблема возникает, когда её не адаптируют к адресату."
+      ],
+      [
+        "¿Cómo sé qué registro elegir?",
+        "Как понять, какой регистр выбрать?"
+      ],
+      [
+        "Piensa quién te escucha, qué quieres conseguir y dónde tiene lugar la conversación.",
+        "Подумай, кто тебя слушает, чего ты хочешь добиться и где происходит разговор."
+      ],
+      [
+        "¿Se puede pasar de un registro a otro durante el mismo encuentro?",
+        "Можно ли переходить от одного регистра к другому в ходе одной встречи?"
+      ],
+      [
+        "Sí. Puedes empezar de manera formal y adoptar un tono más cercano si la otra persona lo propone.",
+        "Да. Можно начать формально и перейти к более близкому тону, если собеседник сам это предложит."
+      ],
+      [
+        "Creo que lo importante es no sonar artificial.",
+        "Думаю, главное — не звучать искусственно."
+      ],
+      [
+        "Exactamente. La naturalidad también consiste en saber cuándo una expresión encaja y cuándo no.",
+        "Именно. Естественность также означает умение понимать, когда выражение подходит, а когда нет."
       ]
     ]
   ],
@@ -123,23 +255,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la primera historia. ¿Qué aprendió Elena sobre las expresiones coloquiales?",
       "options": [
-        "—¿Quedamos esta tarde? —Vale, me mola el plan.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "«Vale» puede expresar aceptación, confirmación o comprensión según el contexto",
+        "«Vale» solo se utiliza para hablar de dinero",
+        "«Venga» siempre indica enfado"
       ],
-      "answer": "—¿Quedamos esta tarde? —Vale, me mola el plan."
+      "answer": "«Vale» puede expresar aceptación, confirmación o comprensión según el contexto",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Cuando Elena llegó a España para estudiar, entendía bastante bien las conversaciones formales, pero le costaba seguir los intercambios rápidos entre sus compañeros. En la cafetería escuchaba expresiones como «vale», «venga», «qué guay» o «no pasa nada» y no siempre sabía si tenían un significado literal. Un día, una compañera le dijo que se vieran «sobre las ocho, más o menos». Elena llegó exactamente a esa hora y descubrió que el grupo todavía estaba terminando otras cosas. Su compañera le explicó que «sobre las ocho» indicaba una hora aproximada y que, en contextos informales, los planes podían ajustarse. Más tarde, alguien comentó que una película era «un rollo». Elena pensó que se refería a un objeto, hasta que entendió que quería decir que la película resultaba aburrida. En clase, la profesora propuso recopilar expresiones frecuentes y analizar en qué situaciones podían utilizarse. El grupo descubrió que «vale» servía para aceptar una propuesta, confirmar que se había entendido o cerrar un intercambio, dependiendo del tono. «Venga» podía animar a alguien, expresar acuerdo o indicar que era hora de marcharse. También hablaron de los límites del lenguaje coloquial: una expresión apropiada entre amigos podía sonar demasiado informal en un correo profesional. Elena empezó a prestar atención a quién hablaba, dónde y con qué intención. Cuando no entendía una frase, preguntaba por su significado en lugar de traducir palabra por palabra. Poco a poco consiguió participar con más naturalidad y reconoció que aprender expresiones coloquiales no consistía en memorizar una lista, sino en observar cómo se usan en situaciones reales."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «vale»?",
+      "prompt": "Escucha la conversación del equipo. ¿Qué conclusión sacaron sobre el lenguaje informal?",
       "options": [
-        "ладно",
-        "давай",
-        "нравиться"
+        "Elegir expresiones según el contexto y la relación entre interlocutores",
+        "Utilizar coloquialismos en todos los correos formales",
+        "Memorizar expresiones sin atender al tono"
       ],
-      "answer": "ладно"
+      "answer": "Elegir expresiones según el contexto y la relación entre interlocutores",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En un equipo de trabajo, dos compañeros organizaron una comida para celebrar el final de un proyecto. En el chat, uno escribió «¡Menudo curro nos hemos pegado!» y otro respondió «Ya te digo». Una compañera que acababa de incorporarse preguntó si «curro» era el nombre de una tarea específica. Le explicaron que era una forma coloquial de decir trabajo y que «ya te digo» expresaba acuerdo o confirmación. Después, el grupo empezó a proponer lugares. Alguien dijo «me da igual», pero el tono hizo pensar a los demás que estaba molesto. La persona aclaró que no tenía una preferencia concreta y que cualquiera de las opciones le parecía bien. La conversación sirvió para comentar que el significado de una expresión depende tanto de las palabras como de la entonación y la relación entre interlocutores. También revisaron frases que podían resultar poco adecuadas en una situación formal. Por ejemplo, «pásame eso» podía funcionar entre compañeros cercanos, pero era preferible formular una petición más cortés al dirigirse a un cliente. Una persona propuso crear una lista compartida de expresiones que escucharan en la oficina, acompañadas de ejemplos y contextos. La idea no era utilizar todas las expresiones de inmediato, sino comprenderlas y decidir cuándo encajaban. Al final, acordaron que preguntar «¿qué quieres decir exactamente?» era una manera natural de resolver dudas. La compañera nueva comentó que ahora entendía mejor las bromas y las respuestas breves del grupo. Sus compañeros recordaron que hablar con naturalidad no significa usar muchas palabras coloquiales, sino elegir las que corresponden a cada situación."
+      }
     },
     {
       "kind": "write",
@@ -165,14 +305,91 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la respuesta informal.",
+      "words": [
+        "Estoy",
+        "hecho",
+        "polvo",
+        "hoy",
+        "no",
+        "he",
+        "parado",
+        "en",
+        "todo",
+        "el",
+        "día."
+      ],
+      "answer": "Estoy hecho polvo hoy no he parado en todo el día.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Estoy hecho polvo hoy, no he parado en todo el día."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Un amigo te dice «Me mola un montón esa serie». ¿Qué quiere decir?",
+      "options": [
+        "Le gusta muchísimo esa serie.",
+        "La serie le parece aburrida.",
+        "No ha visto la serie."
+      ],
+      "answer": "Le gusta muchísimo esa serie."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿En qué situación es más adecuado evitar expresiones como «currar» o «molar»?",
+      "options": [
+        "En una solicitud formal de empleo o un correo profesional.",
+        "En una conversación informal entre amigos.",
+        "En un chat con alguien de confianza."
+      ],
+      "answer": "En una solicitud formal de empleo o un correo profesional."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para proponer un plan informal.",
+      "words": [
+        "¿Te",
+        "apetece",
+        "tomar",
+        "algo",
+        "después",
+        "de",
+        "currar?",
+        "Podemos",
+        "quedar",
+        "cerca",
+        "del",
+        "metro."
+      ],
+      "answer": "¿Te apetece tomar algo después de currar? Podemos quedar cerca del metro.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "¿Te apetece tomar algo después de currar? Podemos quedar cerca del metro."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Reescribe este mensaje informal para enviarlo en un correo profesional: «¡Buenas! Me mola la idea, pero hoy estoy hecho polvo. ¿Lo dejamos para otro día?». Mantén el significado y cambia el registro.",
+      "answer": "Respuesta libre: por ejemplo, «Hola: La propuesta me parece interesante, pero hoy estoy bastante cansado. ¿Podríamos posponerlo para otro día?». Valorar adecuación del registro y conservación del sentido."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué expresión informal se usa para animar a alguien o cerrar una propuesta, según el contexto?",
+      "options": [
+        "Venga",
+        "Sin embargo",
+        "Por consiguiente"
+      ],
+      "answer": "Venga"
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -180,6 +397,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

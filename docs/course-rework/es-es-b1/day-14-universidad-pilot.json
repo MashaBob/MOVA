@@ -74,7 +74,7 @@
       "окончить университет"
     ]
   ],
-  "reading": "Llevo dos años estudiando ingeniería. Este trimestre estoy preparando un trabajo en grupo y me cuesta organizar el tiempo. Una compañera lleva investigando el tema desde septiembre, mientras que yo me he encargado de buscar bibliografía. Tenemos que entregar el proyecto antes del viernes y todavía nos queda revisar las conclusiones.",
+  "reading": "La vida universitaria implica organizar el tiempo, trabajar con otras personas y aprender a gestionar tareas que a menudo coinciden. Al principio, algunos estudiantes intentan estudiar únicamente cuando se acerca un examen, pero esa estrategia puede generar estrés y dificultar la comprensión. Es más eficaz dividir los proyectos en etapas, consultar las fuentes con antelación y reservar momentos para revisar los apuntes. En los trabajos en grupo, conviene acordar desde el principio qué hará cada integrante, cuándo se compartirán los avances y cómo se tomarán las decisiones. Si alguien no cumple una tarea, es preferible hablar del problema con datos concretos en lugar de hacer acusaciones.\n\nAl matricularse en un grado, el estudiante debe informarse sobre el temario, las convocatorias y los plazos para entregar cada trabajo. Algunas asignaturas requieren investigar y presentar resultados; otras incluyen prácticas o exámenes. Los docentes suelen explicar los criterios de evaluación al comienzo del curso, pero es responsabilidad del alumnado pedir aclaraciones cuando algo no queda claro. También conviene conocer las opciones de beca y los requisitos para mantenerla, ya que la situación económica puede influir en la organización del semestre. Suspender una asignatura no significa necesariamente que alguien no sirva para esos estudios: puede indicar que necesita cambiar su método, acudir a tutorías o distribuir mejor el esfuerzo. Los compañeros de grupo pueden apoyarse, siempre que el reparto de tareas sea justo y cada persona participe. La universidad ofrece bibliotecas, actividades culturales y orientación académica que merece la pena aprovechar. La formación no consiste solo en aprobar asignaturas y graduarse, sino en desarrollar autonomía, pensamiento crítico y hábitos útiles para otros ámbitos de la vida.",
   "dialogues": [
     [
       [
@@ -82,94 +82,148 @@
         "Как давно ты изучаешь инженерное дело?"
       ],
       [
-        "Llevo dos años, y este trimestre estoy preparando un proyecto importante.",
-        "Уже два года, а в этом семестре готовлю важный проект."
+        "Llevo dos años y este trimestre estoy preparando un proyecto bastante exigente.",
+        "Уже два года, и в этом семестре я готовлю довольно сложный проект."
       ],
       [
-        "¿Habéis repartido las tareas?",
-        "Вы распределили задачи?"
+        "¿Habéis repartido ya las tareas?",
+        "Вы уже распределили задачи?"
       ],
       [
-        "Sí. Mi compañera ha investigado el tema y yo he buscado bibliografía.",
-        "Да. Моя одногруппница исследовала тему, а я искал(а) литературу."
+        "Sí. Mi compañera ha investigado el tema y yo he buscado bibliografía y datos.",
+        "Да. Моя одногруппница изучила тему, а я нашёл библиографию и данные."
+      ],
+      [
+        "¿Cómo vais a presentar los resultados?",
+        "Как вы собираетесь представить результаты?"
+      ],
+      [
+        "Queremos combinar una explicación breve con ejemplos prácticos.",
+        "Мы хотим совместить краткое объяснение с практическими примерами."
+      ],
+      [
+        "¿Os queda mucho trabajo?",
+        "У вас ещё много работы?"
+      ],
+      [
+        "Tenemos que revisar las fuentes y comprobar que las conclusiones estén bien justificadas.",
+        "Нам нужно проверить источники и убедиться, что выводы хорошо обоснованы."
+      ],
+      [
+        "¿Y si no termináis a tiempo?",
+        "А если вы не успеете вовремя?"
+      ],
+      [
+        "Hablaremos con el tutor y propondremos una entrega parcial, aunque esperamos cumplir el plazo.",
+        "Мы поговорим с научным руководителем и предложим сдать часть работы, хотя надеемся уложиться в срок."
+      ],
+      [
+        "Parece que habéis organizado bien el proyecto.",
+        "Похоже, вы хорошо организовали проект."
+      ],
+      [
+        "Sí, pero necesitamos revisar el calendario para no acumularlo todo al final.",
+        "Да, но нам нужно пересмотреть график, чтобы не откладывать всё на самый конец."
       ]
     ],
     [
       [
-        "¿Has decidido qué asignaturas vas a elegir?",
-        "Ты решил(а), какие предметы будешь выбирать?"
+        "No sé si matricularme en otra asignatura optativa.",
+        "Я не знаю, записываться ли мне ещё на один факультатив."
       ],
       [
-        "Casi. Quiero combinar las materias obligatorias con un seminario de investigación.",
-        "Почти. Хочу совместить обязательные предметы с исследовательским семинаром."
+        "¿Qué te hace dudar?",
+        "Что заставляет тебя сомневаться?"
       ],
       [
-        "¿No será demasiada carga?",
-        "Не будет ли слишком большая нагрузка?"
+        "Me interesa, pero coincide con las prácticas y no quiero sobrecargarme.",
+        "Мне интересно, но он совпадает с практикой, и я не хочу брать на себя слишком много."
       ],
       [
-        "He revisado los horarios y creo que puedo organizarme si empiezo a preparar los trabajos pronto.",
-        "Я проверил(а) расписание и думаю, что справлюсь, если начну готовить работы заранее."
+        "Podrías consultar el programa y calcular cuánto trabajo semanal exige.",
+        "Можешь посмотреть программу и подсчитать, сколько времени в неделю потребуется."
       ],
       [
-        "¿Has hablado con tu tutor?",
-        "Ты поговорил(а) с научным руководителем?"
+        "También me preocupa que sea difícil compaginar los horarios.",
+        "Ещё я переживаю, что будет трудно совместить расписания."
       ],
       [
-        "Sí, me recomendó elegir menos asignaturas optativas y dedicar tiempo al proyecto final.",
-        "Да, он посоветовал выбрать меньше факультативов и уделить время итоговому проекту."
+        "Pregunta si hay grupos alternativos o materiales disponibles en línea.",
+        "Спроси, есть ли другие группы или материалы, доступные онлайн."
+      ],
+      [
+        "¿Crees que debería hablar con la coordinación?",
+        "Как думаешь, мне стоит поговорить с учебной частью?"
+      ],
+      [
+        "Sí, podrán explicarte las opciones y las fechas para hacer cambios.",
+        "Да, там смогут объяснить тебе варианты и сроки, в которые можно внести изменения."
+      ],
+      [
+        "No quiero elegir solo porque la asignatura parece interesante.",
+        "Я не хочу выбирать предмет только потому, что он кажется интересным."
+      ],
+      [
+        "Es mejor valorar el contenido, la carga de trabajo y cómo encaja con tus objetivos.",
+        "Лучше оценить содержание, нагрузку и то, насколько он соответствует твоим целям."
+      ],
+      [
+        "Voy a comparar las opciones antes de matricularme.",
+        "Я сравню варианты, прежде чем записываться."
+      ],
+      [
+        "Buena idea. Así tomarás una decisión más informada.",
+        "Хорошая идея. Так ты примешь более обоснованное решение."
       ]
     ],
     [
       [
-        "No entiendo bien los requisitos de la beca.",
-        "Я не совсем понимаю требования для стипендии."
+        "¿Has pensado en hacer un intercambio el próximo curso?",
+        "Ты думал об обмене в следующем учебном году?"
       ],
       [
-        "¿Has consultado la página de la universidad?",
-        "Ты посмотрел(а) сайт университета?"
+        "Sí, pero me preocupa no tener suficiente nivel de idioma para seguir las clases.",
+        "Да, но я переживаю, что моего уровня языка будет недостаточно, чтобы посещать занятия."
       ],
       [
-        "Sí, pero no sé si el certificado debe estar traducido.",
-        "Да, но не знаю, нужно ли переводить справку."
+        "¿Has consultado los requisitos de la universidad?",
+        "Ты проверил требования университета?"
       ],
       [
-        "Podrías escribir a secretaría y pedir una confirmación.",
-        "Можно написать в деканат и попросить подтверждение."
+        "Sí. Piden una acreditación y una carta de motivación.",
+        "Да. Они требуют сертификат и мотивационное письмо."
       ],
       [
-        "Lo haré hoy para no entregar la solicitud incompleta.",
-        "Сделаю это сегодня, чтобы не подать неполную заявку."
+        "¿Qué explicarás en la carta?",
+        "Что ты напишешь в письме?"
       ],
       [
-        "Guarda también una copia de todos los documentos.",
-        "Сохрани также копии всех документов."
-      ]
-    ],
-    [
-      [
-        "¿Cómo llevas el trabajo en grupo?",
-        "Как продвигается групповая работа?"
+        "Por qué me interesa el programa, qué espero aprender y cómo se relaciona con mis estudios.",
+        "Почему меня интересует программа, чему я надеюсь научиться и как она связана с моей учёбой."
       ],
       [
-        "Tenemos ideas interesantes, pero nos cuesta repartir las tareas.",
-        "У нас интересные идеи, но трудно распределить задания."
+        "¿Has hablado con alguien que haya participado?",
+        "Ты разговаривал с кем-нибудь, кто уже участвовал в программе?"
       ],
       [
-        "¿Habéis fijado una fecha para cada parte?",
-        "Вы установили сроки для каждой части?"
+        "Con una estudiante que estuvo allí el año pasado. Me explicó cómo se organizaban las asignaturas.",
+        "С одной студенткой, которая была там в прошлом году. Она объяснила мне, как организованы предметы."
       ],
       [
-        "Todavía no. Voy a proponer un calendario y una reunión breve cada semana.",
-        "Пока нет. Предложу календарь и короткую встречу каждую неделю."
+        "¿Te ha ayudado a decidir?",
+        "Это помогло тебе определиться?"
       ],
       [
-        "Así podréis detectar los retrasos a tiempo.",
-        "Так вы сможете вовремя заметить задержки."
+        "Sí, aunque todavía tengo que calcular los gastos y comprobar las becas disponibles.",
+        "Да, хотя мне ещё нужно рассчитать расходы и проверить доступные стипендии."
       ],
       [
-        "Exacto, y dejar claro quién se encarga de cada sección.",
-        "Именно, и станет ясно, кто отвечает за каждый раздел."
+        "Entonces ya tienes una lista de pasos concretos.",
+        "Значит, у тебя уже есть список конкретных шагов."
+      ],
+      [
+        "Exacto. Voy a reunir la documentación antes de que termine el plazo.",
+        "Именно. Я соберу документы до окончания срока подачи."
       ]
     ]
   ],

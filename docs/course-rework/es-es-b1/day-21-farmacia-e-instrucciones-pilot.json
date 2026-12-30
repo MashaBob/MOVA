@@ -62,102 +62,156 @@
       "без рецепта"
     ]
   ],
-  "reading": "Una persona entra en la farmacia para preguntar por una crema que le han recomendado en una consulta. La farmacéutica le explica que debe leer el prospecto y respetar la frecuencia indicada. Le advierte: «No la utilices sobre heridas abiertas y no la combines con otros productos sin consultarnos». El cliente pregunta cuánto tiempo puede usarla y qué debe hacer si nota irritación. La farmacéutica le recomienda que deje de utilizarla y consulte con un profesional si aparece una reacción inesperada.",
+  "reading": "Una persona entra en la farmacia para preguntar por una crema que le han recomendado en una consulta. La farmacéutica le explica que debe leer el prospecto y respetar la frecuencia indicada. Le advierte: «No la utilices sobre heridas abiertas y no la combines con otros productos sin consultarnos». El cliente pregunta cuánto tiempo puede usarla y qué debe hacer si nota irritación. La farmacéutica le recomienda que deje de utilizarla y consulte con un profesional si aparece una reacción inesperada.\n\nAntes de comprarla, el cliente quiere saber si necesita receta y si existe algún formato más pequeño. La farmacéutica comprueba la caducidad y le explica que la dosis y la forma de aplicación dependen del producto concreto. También le señala dónde aparecen las contraindicaciones y los posibles efectos secundarios en el prospecto. Si se trata de comprimidos, insiste en que no debe modificar por su cuenta la cantidad ni el intervalo entre tomas. «Aquí pone cada ocho horas», comenta el cliente. «Entonces, ¿tengo que despertarme durante la noche?». La profesional le aconseja que siga exactamente las instrucciones que le haya dado quien le atendió y que pregunte al centro de salud si tiene dudas sobre el horario. Para una pomada de uso externo, añade, es importante lavarse las manos antes y después de aplicarla y no compartir el envase. El cliente agradece la explicación y pide que le indiquen qué hacer si los síntomas no mejoran. La farmacéutica aclara que puede volver a consultar, pero que una reacción intensa o un empeoramiento requieren atención profesional. La conversación demuestra que, en la farmacia, conviene explicar qué se está tomando, preguntar por las instrucciones y no interpretar una recomendación como permiso para cambiar un tratamiento.",
   "dialogues": [
     [
       [
-        "Busco una crema para una irritación. ¿Necesito receta?",
-        "Я ищу крем от раздражения. Нужен рецепт?"
+        "Buenos días. Busco una crema para una irritación, pero no sé si necesito receta.",
+        "Добрый день. Я ищу крем от раздражения, но не знаю, нужен ли для него рецепт."
       ],
       [
-        "Depende del producto. ¿Se la ha recomendado un profesional?",
-        "Зависит от средства. Вам его рекомендовал специалист?"
+        "Depende del producto. ¿Se la ha recomendado un profesional sanitario?",
+        "Это зависит от препарата. Вам его рекомендовал медицинский специалист?"
       ],
       [
-        "Sí. ¿Podría explicarme cómo debo utilizarla?",
-        "Да. Не могли бы вы объяснить, как им пользоваться?"
+        "Sí, aunque no recuerdo el nombre exacto. Tengo una fotografía del envase.",
+        "Да, но я не помню точное название. У меня есть фотография упаковки."
       ],
       [
-        "Lea el prospecto y no supere la frecuencia indicada. Si tiene dudas, consúltenos.",
-        "Прочитайте инструкцию и не превышайте указанную частоту. Если будут вопросы, обратитесь к нам."
+        "Podemos comprobar qué producto es, pero no conviene sustituirlo sin consultar.",
+        "Мы можем проверить, что это за препарат, но не стоит заменять его другим без консультации."
+      ],
+      [
+        "¿Podría explicarme cómo debo utilizarlo?",
+        "Не могли бы вы объяснить, как им пользоваться?"
+      ],
+      [
+        "Lea el prospecto y respete la frecuencia indicada. Si tiene dudas, consulte al farmacéutico.",
+        "Прочитайте инструкцию и соблюдайте указанную частоту применения. Если есть сомнения, спросите фармацевта."
+      ],
+      [
+        "¿Y si noto alguna reacción?",
+        "А если у меня появится какая-нибудь реакция?"
+      ],
+      [
+        "Deje de utilizarlo y busque orientación sanitaria, especialmente si los síntomas son intensos.",
+        "Прекратите использование и обратитесь за медицинской консультацией, особенно если симптомы выраженные."
+      ],
+      [
+        "¿Puedo llevarme el prospecto para leerlo con calma?",
+        "Можно взять инструкцию с собой и спокойно её прочитать?"
+      ],
+      [
+        "Por supuesto. También puede preguntar cualquier duda antes de comprarlo.",
+        "Конечно. Вы также можете задать любые вопросы до покупки."
+      ],
+      [
+        "Gracias. Prefiero asegurarme de que es el producto adecuado.",
+        "Спасибо. Я предпочитаю убедиться, что это подходящий препарат."
+      ],
+      [
+        "Hace bien. Es importante seguir las indicaciones y no automedicarse.",
+        "Вы правильно поступаете. Важно следовать рекомендациям и не заниматься самолечением."
       ]
     ],
     [
       [
         "¿Tienes algo para aliviar la garganta?",
-        "У вас есть что-нибудь от боли в горле?"
+        "У тебя есть что-нибудь, чтобы облегчить боль в горле?"
       ],
       [
-        "Puedo explicarte las opciones disponibles, pero necesito saber si tienes alergias o tomas otros medicamentos.",
-        "Я могу объяснить доступные варианты, но сначала нужно узнать, есть ли аллергии и принимаешь ли ты другие лекарства."
+        "Puedo explicarte las opciones, pero antes habría que saber si tienes alergias o tomas otros medicamentos.",
+        "Я могу рассказать о вариантах, но сначала нужно узнать, есть ли у тебя аллергия и принимаешь ли ты другие лекарства."
       ],
       [
-        "Soy alérgica a algunos componentes y prefiero comprobarlo.",
+        "Soy alérgica a algunos componentes y prefiero comprobarlo todo.",
         "У меня аллергия на некоторые компоненты, и я предпочитаю всё проверить."
       ],
       [
-        "En ese caso, revisemos el prospecto y consulta con un profesional si tienes dudas.",
-        "Тогда изучим инструкцию, а если останутся сомнения, проконсультируйся со специалистом."
+        "Entonces revisemos el envase y, si no está claro, consultamos con el farmacéutico.",
+        "Тогда давай изучим упаковку, а если информация будет неясной, проконсультируемся с фармацевтом."
       ],
       [
         "¿Puedo tomarlo con comida?",
-        "Можно принимать это с едой?"
+        "Можно принимать это вместе с едой?"
       ],
       [
-        "La indicación depende del producto; sigue la información del envase y la orientación sanitaria.",
-        "Это зависит от препарата; следуй инструкции на упаковке и рекомендациям медработника."
+        "Depende del producto. Sigue las indicaciones del prospecto y no combines medicamentos por tu cuenta.",
+        "Это зависит от препарата. Следуй инструкции и не сочетай лекарства самостоятельно."
+      ],
+      [
+        "También quería saber si produce sueño.",
+        "Ещё я хотел(а) узнать, вызывает ли он сонливость."
+      ],
+      [
+        "Esa información debe aparecer en el prospecto. Es importante leer las advertencias antes de conducir.",
+        "Эта информация должна быть в инструкции. Важно прочитать предупреждения перед тем, как садиться за руль."
+      ],
+      [
+        "¿Me puedes indicar dónde está la información sobre los efectos secundarios?",
+        "Можешь показать, где указана информация о побочных эффектах?"
+      ],
+      [
+        "Sí, suele aparecer en un apartado específico. Vamos a localizarlo.",
+        "Да, обычно для этого есть отдельный раздел. Давай его найдём."
+      ],
+      [
+        "Gracias. No quiero tomar nada sin conocer las precauciones.",
+        "Спасибо. Я не хочу ничего принимать, не зная мер предосторожности."
+      ],
+      [
+        "Es una decisión sensata; pregunta siempre si algo no te queda claro.",
+        "Это разумное решение; всегда спрашивай, если что-то непонятно."
       ]
     ],
     [
       [
         "Me han recomendado una crema, pero no recuerdo el nombre.",
-        "Мне посоветовали крем, но я не помню название."
+        "Мне порекомендовали крем, но я не помню его название."
       ],
       [
-        "¿Tienes la receta o una foto de la caja?",
-        "У тебя есть рецепт или фотография упаковки?"
+        "¿Tienes la receta o una fotografía del mensaje del médico?",
+        "У тебя есть рецепт или фотография сообщения от врача?"
       ],
       [
-        "Tengo una foto del mensaje del médico.",
-        "У меня есть фото сообщения от врача."
+        "Sí, aquí aparece el nombre, aunque la letra no se entiende muy bien.",
+        "Да, вот здесь указано название, хотя почерк не очень понятный."
       ],
       [
-        "Vamos a comprobar exactamente qué producto indica.",
-        "Давайте точно проверим, какой препарат там указан."
+        "Vamos a comprobarlo con cuidado para evitar confusiones.",
+        "Давай внимательно проверим, чтобы ничего не перепутать."
       ],
       [
         "¿Hay alguna alternativa si no está disponible?",
-        "Есть ли альтернатива, если его нет?"
+        "Есть ли какая-нибудь альтернатива, если его нет в наличии?"
       ],
       [
-        "Podemos consultarlo con el farmacéutico antes de sustituirlo.",
-        "Можно уточнить у фармацевта, прежде чем заменять его."
-      ]
-    ],
-    [
-      [
-        "¿Cada cuánto debo revisar la fecha de caducidad?",
-        "Как часто нужно проверять срок годности?"
+        "Podemos consultarlo con el farmacéutico antes de sustituirla.",
+        "Мы можем проконсультироваться с фармацевтом, прежде чем заменять его."
       ],
       [
-        "Conviene comprobarla antes de usar cualquier producto.",
-        "Лучше проверять его перед использованием любого препарата."
+        "¿También debería revisar la fecha de caducidad?",
+        "Мне также нужно проверить срок годности?"
+      ],
+      [
+        "Sí, compruébala antes de utilizar cualquier producto.",
+        "Да, проверяй его перед использованием любого препарата."
       ],
       [
         "¿Y dónde debo guardarlo?",
-        "А где его хранить?"
+        "А где его следует хранить?"
       ],
       [
         "Depende de las instrucciones; algunos productos necesitan condiciones especiales.",
-        "Зависит от инструкции: некоторым препаратам нужны особые условия."
+        "Это зависит от инструкции; некоторым препаратам нужны особые условия."
       ],
       [
-        "Voy a leer el envase con atención.",
-        "Я внимательно прочитаю упаковку."
+        "Voy a leer el envase y guardar la información.",
+        "Я прочитаю упаковку и сохраню эту информацию."
       ],
       [
-        "Buena idea, y no compartas medicamentos sin indicación profesional.",
-        "Хорошая идея, и не делись лекарствами без рекомендации специалиста."
+        "Buena idea. No compartas medicamentos ni cambies la dosis sin indicación profesional.",
+        "Хорошая идея. Не делись лекарствами с другими и не меняй дозировку без указания специалиста."
       ]
     ]
   ],

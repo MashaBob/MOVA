@@ -54,24 +54,156 @@
       "отдаляться"
     ]
   ],
-  "reading": "Al conocer a alguien, no siempre buscamos las mismas cualidades. Hay quien valora el sentido del humor y quien prefiere compartir aficiones. Para que una relación funcione, es importante que exista confianza y reciprocidad. También conviene respetar los espacios individuales y hablar con sinceridad cuando aparece un desacuerdo.",
+  "reading": "Al conocer a alguien, no siempre buscamos las mismas cualidades. Hay quien valora el sentido del humor y quien prefiere compartir aficiones. Para que una relación funcione, es importante que exista confianza y reciprocidad. También conviene respetar los espacios individuales y hablar con sinceridad cuando aparece un desacuerdo.\n\nLucía y Andrés llevan varios meses saliendo y están pensando en vivir juntos. Se llevan bien y comparten muchas aficiones, pero todavía no han hablado de cuestiones prácticas como los gastos, las tareas domésticas o el tiempo que cada uno necesita para sí mismo. Lucía cree que dar ese paso puede reforzar la complicidad, mientras que Andrés prefiere esperar hasta tener más estabilidad laboral. Ninguno quiere que la diferencia de ritmo se convierta en una ruptura, así que deciden hablar con calma. Andrés explica que comprometerse no le da miedo, pero que necesita organizar mejor sus finanzas. Lucía reconoce que había interpretado su prudencia como falta de interés. Al escucharse, comprenden que estaban utilizando la misma palabra —«futuro»— para referirse a expectativas distintas. Acuerdan revisar la decisión dentro de unos meses y, mientras tanto, repartir algunos gastos cuando viajen juntos. También hablan de cómo mantener sus amistades y actividades individuales. La relación no exige que ambos tengan idénticas preferencias, pero sí que exista reciprocidad y voluntad de negociar. Cuando aparece una dificultad, conviene aclararla antes de acumular reproches o distanciarse sin explicar por qué. Una pareja puede construir un vínculo sólido si combina afecto, comunicación y respeto por las necesidades de cada persona. Compartir un proyecto no significa renunciar a la identidad propia, sino encontrar una manera de avanzar juntos sin imponer un único modelo de convivencia.",
   "dialogues": [
     [
       [
-        "¿Qué cualidades buscas en una amistad o pareja?",
-        null
+        "Lleváis unos meses juntos. ¿Habéis pensado en vivir en el mismo piso?",
+        "Вы встречаетесь уже несколько месяцев. Вы думали о том, чтобы жить вместе?"
       ],
       [
-        "Busco a alguien que sea sincero y respete mi independencia.",
-        null
+        "Lo hemos hablado, pero todavía no estamos de acuerdo con el momento.",
+        "Мы это обсуждали, но пока не договорились, когда именно."
       ],
       [
-        "¿Te parece importante compartir aficiones?",
-        null
+        "¿Qué le preocupa a cada uno?",
+        "Что беспокоит каждого из вас?"
       ],
       [
-        "Sí, aunque no creo que tengamos que hacerlo todo juntos.",
-        null
+        "A mí me gustaría dar el paso, pero mi pareja prefiere esperar hasta tener más estabilidad laboral.",
+        "Мне хотелось бы сделать этот шаг, но мой партнёр предпочитает подождать, пока работа станет стабильнее."
+      ],
+      [
+        "¿Lo interpretas como falta de compromiso?",
+        "Ты воспринимаешь это как отсутствие серьёзных намерений?"
+      ],
+      [
+        "Al principio sí, aunque después entendí que tenía otras preocupaciones.",
+        "Сначала да, но потом я понял, что у него есть и другие причины для беспокойства."
+      ],
+      [
+        "¿Habéis hablado de los gastos y las tareas?",
+        "Вы обсуждали расходы и домашние обязанности?"
+      ],
+      [
+        "Todavía no. Queremos aclarar esas cuestiones antes de tomar una decisión.",
+        "Пока нет. Мы хотим прояснить эти вопросы, прежде чем принимать решение."
+      ],
+      [
+        "Me parece sensato. La convivencia requiere acuerdos concretos.",
+        "Мне кажется, это разумно. Совместная жизнь требует конкретных договорённостей."
+      ],
+      [
+        "Sí, y también respetar los espacios individuales.",
+        "Да, а ещё нужно уважать личное пространство друг друга."
+      ],
+      [
+        "¿Crees que llegaréis a un acuerdo?",
+        "Как думаешь, вы договоритесь?"
+      ],
+      [
+        "Eso espero. Lo importante es que ninguno se sienta presionado.",
+        "Надеюсь. Главное, чтобы никто не чувствовал давления."
+      ]
+    ],
+    [
+      [
+        "Últimamente noto que estamos más distantes.",
+        "В последнее время мне кажется, что мы отдалились друг от друга."
+      ],
+      [
+        "¿Ha ocurrido algo concreto o es una sensación que llevas tiempo teniendo?",
+        "Что-то конкретное произошло или ты уже давно так чувствуешь?"
+      ],
+      [
+        "Desde que cambiamos de trabajo apenas coincidimos y hablamos menos.",
+        "С тех пор как мы сменили работу, мы почти не видимся и меньше разговариваем."
+      ],
+      [
+        "¿Se lo has comentado?",
+        "Ты говорил об этом с партнёром?"
+      ],
+      [
+        "No quería que pensara que le estoy reprochando nada.",
+        "Я не хотел, чтобы он подумал, будто я упрекаю его в том, что он не уделяет мне времени."
+      ],
+      [
+        "Puedes explicar cómo te sientes sin acusarle de no dedicarte tiempo.",
+        "Ты можешь рассказать о своих чувствах, не обвиняя его в недостатке внимания."
+      ],
+      [
+        "¿Y si no lo ve de la misma manera?",
+        "А если он видит ситуацию иначе?"
+      ],
+      [
+        "Escucha su perspectiva. Quizá también esté intentando adaptarse a la nueva situación.",
+        "Выслушай его точку зрения. Возможно, он тоже пытается приспособиться к новым обстоятельствам."
+      ],
+      [
+        "Supongo que necesito hablarlo antes de sacar conclusiones.",
+        "Наверное, мне нужно поговорить об этом, прежде чем делать выводы."
+      ],
+      [
+        "Exactamente. La comunicación ayuda a evitar malentendidos.",
+        "Именно. Общение помогает избежать недопонимания."
+      ],
+      [
+        "Me gustaría recuperar algunos momentos juntos.",
+        "Мне хотелось бы вернуть некоторые моменты, которые мы проводили вместе."
+      ],
+      [
+        "Podríais acordar una actividad semanal que os apetezca a ambos.",
+        "Вы могли бы договориться о каком-нибудь еженедельном занятии, которое нравится вам обоим."
+      ]
+    ],
+    [
+      [
+        "¿Qué significa para ti tener una relación equilibrada?",
+        "Что для тебя значит гармоничные отношения?"
+      ],
+      [
+        "Que exista confianza, reciprocidad y libertad para mantener intereses propios.",
+        "Доверие, взаимность и свобода сохранять собственные интересы."
+      ],
+      [
+        "¿Crees que una pareja debe compartirlo todo?",
+        "Как думаешь, пара должна делиться абсолютно всем?"
+      ],
+      [
+        "No. Es positivo compartir proyectos, pero también respetar el espacio individual.",
+        "Нет. Хорошо иметь общие планы, но важно также уважать личное пространство."
+      ],
+      [
+        "¿Y cómo se resuelven las diferencias?",
+        "А как решать разногласия?"
+      ],
+      [
+        "Hablando con sinceridad y buscando acuerdos, sin recurrir constantemente a reproches.",
+        "Говорить искренне и искать компромиссы, не прибегая постоянно к упрёкам."
+      ],
+      [
+        "¿Qué pasa si una persona siempre cede?",
+        "А что, если один человек всё время уступает?"
+      ],
+      [
+        "A largo plazo puede sentirse frustrada. Las decisiones deberían tener en cuenta a ambas partes.",
+        "Со временем он может почувствовать разочарование. Решения должны учитывать интересы обоих."
+      ],
+      [
+        "¿Dirías que el compromiso implica renunciar a ciertas cosas?",
+        "Считаешь, что обязательства предполагают отказ от некоторых вещей?"
+      ],
+      [
+        "A veces implica negociar, pero no perder la propia identidad.",
+        "Иногда приходится договариваться, но не терять собственную индивидуальность."
+      ],
+      [
+        "Me parece importante distinguir entre apoyar y controlar.",
+        "Мне кажется важным отличать поддержку от контроля."
+      ],
+      [
+        "Sí. El respeto es fundamental para que el vínculo sea sano y duradero.",
+        "Да. Уважение необходимо для здоровых и долговечных отношений."
       ]
     ]
   ],
@@ -132,23 +264,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la primera historia. ¿Cómo resolvieron Clara y Nuria el desacuerdo?",
       "options": [
-        "Al conocer a alguien, no siempre buscamos las mismas cualidades.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Hablar de las diferencias y buscar una alternativa respetuosa",
+        "Dejar de organizar actividades juntas",
+        "Exigir que ambas tengan las mismas preferencias"
       ],
-      "answer": "Al conocer a alguien, no siempre buscamos las mismas cualidades."
+      "answer": "Hablar de las diferencias y buscar una alternativa respetuosa",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Clara y Nuria se conocieron en un curso de fotografía y, al principio, solo hablaban durante los descansos. Con el tiempo descubrieron que compartían el interés por viajar, aunque tenían maneras distintas de organizarse. Clara prefería preparar los detalles con antelación, mientras que Nuria disfrutaba improvisando cuando surgía una oportunidad. Esa diferencia provocó un desacuerdo al planear una excursión. Clara había reservado una visita guiada y Nuria propuso cambiar el recorrido para pasar más tiempo en un pueblo cercano. En lugar de interpretar la propuesta como una falta de consideración, Clara explicó por qué le importaba mantener la reserva. Nuria reconoció que no había pensado en las condiciones de cancelación y sugirió buscar una alternativa para otra fecha. Las dos comprendieron que una relación no exige compartir todas las preferencias, sino poder hablar de ellas sin convertir cada diferencia en un conflicto. Más adelante, cuando Clara atravesó una etapa complicada en el trabajo, Nuria le ofreció escucharla sin darle consejos inmediatamente. Clara agradeció ese gesto y dijo que necesitaba ordenar sus ideas antes de tomar una decisión. La amistad se hizo más sólida porque ambas aprendieron a expresar sus límites y a preguntar qué tipo de apoyo necesitaba la otra. También descubrieron que podían reformular una frase cuando sonaba demasiado brusca o se entendía de otra manera. Para ellas, la confianza no consistía en estar siempre de acuerdo, sino en actuar con sinceridad y respetar la independencia de cada una. Con el tiempo, empezaron a valorar precisamente aquello que al principio les parecía diferente: una aportaba planificación y la otra flexibilidad. Esa combinación les permitía encontrar soluciones que ninguna habría considerado por separado."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «pareja»?",
+      "prompt": "Escucha la segunda conversación. ¿Qué idea resume la conclusión del grupo?",
       "options": [
-        "партнёр",
-        "взаимопонимание",
-        "влюбляться"
+        "Combinar valores compartidos con respeto por las diferencias",
+        "Pensar siempre de la misma manera",
+        "Evitar cualquier desacuerdo"
       ],
-      "answer": "партнёр"
+      "answer": "Combinar valores compartidos con respeto por las diferencias",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una conversación sobre relaciones, varias personas debatieron qué cualidades buscaban en una amistad o en una pareja. Algunas mencionaron la sinceridad y la capacidad de escuchar; otras dieron importancia al sentido del humor, la autonomía o los intereses compartidos. Una participante explicó que antes esperaba encontrar a alguien que pensara de la misma manera que ella, pero había cambiado de opinión después de una experiencia difícil. Ahora prefería conocer a una persona que pudiera expresar sus desacuerdos con respeto y reconocer sus errores. Otro participante comentó que valoraba mucho la independencia, porque consideraba importante que cada uno mantuviera sus amistades y actividades. La conversación también abordó los malentendidos. Una mujer contó que, en una ocasión, había interpretado el silencio de su pareja como falta de interés, cuando en realidad la otra persona necesitaba tiempo para pensar. A partir de aquella experiencia, habían acordado preguntar antes de sacar conclusiones. El grupo coincidió en que no existe una fórmula única para construir una relación satisfactoria. Sin embargo, sí hay comportamientos que facilitan la convivencia: hablar con claridad, escuchar sin interrumpir, respetar los límites y negociar los desacuerdos. También señalaron que es útil explicar lo que uno necesita sin presentar sus preferencias como obligaciones para los demás. Al final, la moderadora resumió una idea: buscar a alguien que comparta algunos valores puede ser importante, pero una relación también necesita espacio para las diferencias. La compatibilidad no significa que dos personas sean idénticas, sino que puedan construir acuerdos sin renunciar a su propia identidad."
+      }
     },
     {
       "kind": "write",
@@ -174,14 +314,90 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase con subjuntivo.",
+      "words": [
+        "Me",
+        "gustaría",
+        "conocer",
+        "a",
+        "alguien",
+        "que",
+        "supiera",
+        "escuchar",
+        "sin",
+        "juzgar."
+      ],
+      "answer": "Me gustaría conocer a alguien que supiera escuchar sin juzgar.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Me gustaría conocer a alguien que supiera escuchar sin juzgar."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué respuesta expresa un límite personal de forma respetuosa?",
+      "options": [
+        "Prefiero hablarlo cuando los dos estemos tranquilos y podamos escucharnos.",
+        "No vuelvas a mencionar el tema nunca.",
+        "Haz lo que quieras, me da igual."
+      ],
+      "answer": "Prefiero hablarlo cuando los dos estemos tranquilos y podamos escucharnos."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para expresar una condición en una relación.",
+      "words": [
+        "Aunque",
+        "tengamos",
+        "opiniones",
+        "distintas,",
+        "podemos",
+        "llegar",
+        "a",
+        "un",
+        "acuerdo",
+        "si",
+        "nos",
+        "escuchamos."
+      ],
+      "answer": "Aunque tengamos opiniones distintas, podemos llegar a un acuerdo si nos escuchamos.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque tengamos opiniones distintas, podemos llegar a un acuerdo si nos escuchamos."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Buscas a una persona con una cualidad que todavía no sabes si tiene. ¿Qué opción es correcta?",
+      "options": [
+        "Busco a alguien que sea capaz de dialogar.",
+        "Busco a alguien que es capaz de dialogar.",
+        "Busco alguien que ser capaz dialogar."
+      ],
+      "answer": "Busco a alguien que sea capaz de dialogar."
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–120 palabras sobre cómo resolver un desacuerdo entre dos personas. Incluye una propuesta, una concesión y una condición para llegar a un acuerdo.",
+      "answer": "Respuesta libre: valorar argumentación, conectores, subjuntivo e indicativo según el contexto y tono respetuoso."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase muestra una reformulación para evitar un malentendido?",
+      "options": [
+        "Lo que quiero decir es que necesito más tiempo para pensarlo, no que quiera terminar la conversación.",
+        "Eso ya lo sabes, no voy a repetirlo.",
+        "No importa lo que hayas entendido."
+      ],
+      "answer": "Lo que quiero decir es que necesito más tiempo para pensarlo, no que quiera terminar la conversación."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -189,6 +405,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

@@ -62,102 +62,156 @@
       "брать обязательства"
     ]
   ],
-  "reading": "Después de varios meses de tensión, Clara y su amiga deciden hablar con calma. Clara reconoce que le molestó que cancelara los planes sin avisar, pero también admite que no preguntó qué había ocurrido. Las dos coinciden en que es fundamental que se escuchen sin interrumpirse y que expresen lo que necesitan. Para recuperar la confianza, acuerdan avisarse con tiempo y respetar los compromisos. No esperan resolverlo todo en una tarde, pero quieren que la amistad siga siendo un espacio seguro.",
+  "reading": "Después de varios meses de tensión, Clara y su amiga deciden hablar con calma. Clara reconoce que le molestó que cancelara los planes sin avisar, pero también admite que no preguntó qué había ocurrido. Las dos coinciden en que es fundamental que se escuchen sin interrumpirse y que expresen lo que necesitan. Para recuperar la confianza, acuerdan avisarse con tiempo y respetar los compromisos. No esperan resolverlo todo en una tarde, pero quieren que la amistad siga siendo un espacio seguro.\n\nDurante la conversación, Clara explica que se sintió decepcionada porque había reorganizado su jornada para poder verse. Su amiga le cuenta que estaba pasando por una situación familiar complicada y que no supo cómo explicarlo. Ninguna pretende justificar todos sus actos, pero ambas entienden que el silencio dio lugar a un malentendido. Deciden que, si alguna necesita cancelar un plan, intentará avisar en cuanto pueda y no dejará a la otra esperando sin noticias. También hablan de los límites: estar disponible para apoyar a alguien no significa tener que responder inmediatamente a cualquier hora ni renunciar siempre a los propios planes. Clara reconoce que a veces interpreta la falta de respuesta como falta de interés, mientras que su amiga necesita respetar su espacio cuando está agobiada. Para cuidar el vínculo, acuerdan preguntar antes de sacar conclusiones y aclarar las cosas cuando algo les moleste. La confianza no se recupera solo con promesas; se construye mediante comportamientos coherentes y pequeños compromisos que se cumplen con el tiempo. Una amistad puede cambiar cuando las circunstancias cambian, pero eso no significa necesariamente que se haya terminado. Escuchar activamente, expresar una necesidad sin atacar y reconocer el punto de vista de la otra persona permite afrontar los desacuerdos con más madurez.",
   "dialogues": [
     [
       [
-        "Me molestó que cancelaras sin avisar.",
-        "Меня задело, что ты отменила планы, не предупредив."
+        "Hace tiempo que no hablamos con calma. ¿Te pasa algo?",
+        "Мы давно не разговаривали спокойно. У тебя что-то случилось?"
       ],
       [
-        "No quería que pensaras que no me importaba.",
-        "Я не хотела, чтобы ты подумала, будто мне всё равно."
-      ],
-      [
-        "Creo que necesitamos hablar antes de sacar conclusiones.",
-        "Думаю, нам нужно поговорить, прежде чем делать выводы."
-      ],
-      [
-        "Estoy de acuerdo. Es importante que nos digamos las cosas con sinceridad.",
-        "Согласна. Важно, чтобы мы говорили друг другу всё искренне."
-      ]
-    ],
-    [
-      [
-        "Hace tiempo que no hablamos con calma.",
-        "Мы давно спокойно не разговаривали."
-      ],
-      [
-        "Es verdad. Últimamente hemos tenido horarios muy distintos.",
-        "Это правда. В последнее время у нас совсем разные графики."
+        "No es nada concreto. Últimamente tenemos horarios distintos y apenas coincidimos.",
+        "Ничего конкретного. В последнее время у нас разные графики, и мы почти не пересекаемся."
       ],
       [
         "No quiero que pensemos que la amistad se ha enfriado.",
-        "Не хочу, чтобы мы думали, будто наша дружба остыла."
+        "Я не хочу, чтобы мы подумали, будто наша дружба охладела."
       ],
       [
-        "Yo tampoco. Podríamos reservar una tarde al mes para vernos.",
-        "Я тоже. Можем выделить один вечер в месяц, чтобы встречаться."
+        "Yo tampoco. Podríamos reservar una tarde al mes para vernos sin prisas.",
+        "Я тоже. Мы могли бы выделить один вечер в месяц, чтобы встречаться без спешки."
       ],
       [
-        "Me gustaría que habláramos también de las cosas difíciles.",
-        "Мне бы хотелось, чтобы мы говорили и о сложных вещах."
+        "Me gustaría que habláramos también de las cosas difíciles, no solo de lo que va bien.",
+        "Мне хотелось бы говорить и о трудных вещах, а не только о том, что всё хорошо."
       ],
       [
         "Claro, siempre que podamos escucharnos sin juzgar.",
         "Конечно, если мы сможем слушать друг друга без осуждения."
+      ],
+      [
+        "A veces no sé cómo sacar un tema que me preocupa.",
+        "Иногда я не знаю, как поднять тему, которая меня беспокоит."
+      ],
+      [
+        "Puedes empezar explicando cómo te sientes, sin dar por hecho lo que piensa la otra persona.",
+        "Можешь начать с объяснения своих чувств, не предполагая заранее, что думает другой человек."
+      ],
+      [
+        "¿Y si no estamos de acuerdo?",
+        "А если мы не согласимся друг с другом?"
+      ],
+      [
+        "No pasa nada. Podemos tener opiniones distintas y seguir respetándonos.",
+        "Ничего страшного. У нас могут быть разные мнения, и при этом мы можем продолжать уважать друг друга."
+      ],
+      [
+        "Me alegra que podamos hablarlo con sinceridad.",
+        "Я рад(а), что мы можем говорить об этом искренне."
+      ],
+      [
+        "A mí también. Prefiero cuidar la amistad antes que acumular malentendidos.",
+        "Я тоже. Я предпочитаю беречь дружбу, а не накапливать недопонимание."
       ]
     ],
     [
       [
         "Me molestó que cancelaras a última hora.",
-        "Меня задело, что ты отменил(а) встречу в последний момент."
+        "Меня задело, что ты отменил(а) встречу в последнюю минуту."
       ],
       [
-        "Lo entiendo. Debí avisarte antes; surgió un problema familiar.",
-        "Понимаю. Мне следовало предупредить раньше; возникла семейная проблема."
+        "Lo entiendo. Debí avisarte antes; surgió un problema familiar y no sabía cómo explicarlo.",
+        "Я понимаю. Мне следовало предупредить тебя раньше; возникла семейная проблема, и я не знал(а), как объяснить ситуацию."
       ],
       [
-        "No me importa que cambies los planes, pero necesito que me lo digas.",
-        "Я не против, если планы меняются, но мне нужно, чтобы ты сообщал(а) об этом."
+        "No me importa que cambies los planes, pero necesito que me lo digas cuando puedas.",
+        "Я не против изменения планов, но мне нужно, чтобы ты сообщил(а) мне об этом, как только сможешь."
       ],
       [
         "Tienes razón. La próxima vez te escribiré en cuanto lo sepa.",
-        "Ты прав(а). В следующий раз напишу, как только узнаю."
+        "Ты прав(а). В следующий раз я напишу тебе, как только узнаю."
       ],
       [
-        "Gracias por explicarlo.",
-        "Спасибо, что объяснил(а)."
+        "Gracias por explicarlo. Me había hecho una idea equivocada.",
+        "Спасибо, что объяснил(а). Я составил(а) себе неправильное представление."
       ],
       [
-        "Prefiero que hablemos directamente antes de acumular enfado.",
-        "Я предпочитаю, чтобы мы говорили прямо, прежде чем копить обиду."
+        "Yo también podría haber preguntado antes de enfadarme.",
+        "Я тоже мог(ла) сначала спросить, прежде чем злиться."
+      ],
+      [
+        "¿Cómo podemos evitar que vuelva a pasar?",
+        "Как нам избежать повторения такой ситуации?"
+      ],
+      [
+        "Si surge algo, avisamos en cuanto tengamos información, aunque todavía no sepamos qué hacer.",
+        "Если что-то случится, будем сообщать друг другу, как только появится информация, даже если ещё не будем знать, что делать."
+      ],
+      [
+        "Me parece un acuerdo sencillo y razonable.",
+        "Мне кажется, это простая и разумная договорённость."
+      ],
+      [
+        "Y si alguna vez no podemos hablar en ese momento, lo retomamos después.",
+        "И если мы не сможем поговорить в тот момент, вернёмся к этому позже."
+      ],
+      [
+        "Prefiero que resolvamos las cosas directamente.",
+        "Я предпочитаю решать такие вопросы напрямую."
+      ],
+      [
+        "Yo también. Así evitamos que una pequeña confusión se convierta en un problema mayor.",
+        "Я тоже. Так мы не позволим небольшому недоразумению превратиться в серьёзную проблему."
       ]
     ],
     [
       [
         "¿Cómo sabes que puedes confiar en alguien?",
-        "Как понять, что человеку можно доверять?"
+        "Как ты понимаешь, что человеку можно доверять?"
       ],
       [
-        "Creo que se nota cuando sus palabras coinciden con sus acciones.",
-        "Думаю, это видно, когда слова совпадают с поступками."
+        "Creo que se nota cuando sus palabras coinciden con sus acciones y respeta lo que le cuentas.",
+        "Думаю, это заметно, когда его слова совпадают с поступками и он уважает то, что ты ему рассказываешь."
       ],
       [
         "¿Y si comete un error?",
-        "А если он ошибается?"
+        "А если он совершит ошибку?"
       ],
       [
         "Todos podemos equivocarnos; lo importante es reconocerlo y reparar el daño.",
-        "Все могут ошибаться; важно признать это и исправить последствия."
+        "Все могут ошибаться; главное — признать это и исправить причинённый вред."
       ],
       [
-        "¿También hay que poner límites?",
-        "Нужно ли также устанавливать границы?"
+        "¿También hay que poner límites en una amistad?",
+        "Нужно ли также устанавливать границы в дружбе?"
       ],
       [
-        "Sí, una relación sana permite expresar necesidades y respetar las del otro.",
-        "Да, здоровые отношения позволяют выражать свои потребности и уважать чужие."
+        "Sí. Una relación sana permite expresar necesidades y respetar las del otro.",
+        "Да. Здоровые отношения позволяют выражать свои потребности и уважать потребности другого человека."
+      ],
+      [
+        "¿Qué harías si una persona te pide que guardes un secreto que te preocupa?",
+        "Что бы ты сделал(а), если бы человек попросил тебя хранить секрет, который тебя беспокоит?"
+      ],
+      [
+        "Primero intentaría entender la situación y, si hay riesgo para alguien, buscaría ayuda responsable.",
+        "Сначала я постарался(лась) бы понять ситуацию, а если кому-то угрожала бы опасность, обратился(лась) бы за ответственной помощью."
+      ],
+      [
+        "Entonces la lealtad no significa aceptar cualquier cosa.",
+        "Значит, верность не означает, что нужно принимать абсолютно всё."
+      ],
+      [
+        "Exacto. También implica actuar con honestidad y cuidado.",
+        "Именно. Она также предполагает честность и заботу."
+      ],
+      [
+        "Me parece importante poder decir que no sin sentir culpa.",
+        "Мне кажется важным иметь возможность сказать «нет», не чувствуя вины."
+      ],
+      [
+        "Sí. El respeto mutuo incluye aceptar los límites de cada persona.",
+        "Да. Взаимное уважение подразумевает принятие личных границ каждого человека."
       ]
     ]
   ],

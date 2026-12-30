@@ -54,24 +54,156 @@
       "смеяться над"
     ]
   ],
-  "reading": "En una conversación, Pablo llegó tarde y dijo que el reloj iba demasiado rápido. Sus compañeros se echaron a reír. Después aclaró que estaba de broma y que no pretendía tomarle el pelo a nadie. No todos entendieron la ironía, porque el tono puede cambiar por completo el significado de una frase.",
+  "reading": "En una conversación, Pablo llegó tarde y dijo que el reloj iba demasiado rápido. Sus compañeros se echaron a reír. Después aclaró que estaba de broma y que no pretendía tomarle el pelo a nadie. No todos entendieron la ironía, porque el tono puede cambiar por completo el significado de una frase.\n\nDurante una cena, el grupo empezó a contar chistes sobre situaciones cotidianas. Una amiga hizo una ocurrencia sobre lo complicado que era organizar un viaje con tantas opiniones distintas. La mayoría se rio, pero otra persona no captó el doble sentido y preguntó si hablaba en serio. El autor explicó la broma sin insistir y cambió de tema. Más tarde, alguien utilizó el sarcasmo para comentar que el tren había llegado «puntualísimo», aunque llevaba media hora de retraso. La expresión provocó una carcajada porque todos conocían la situación. Sin embargo, cuando el humor se dirige a una persona concreta, puede resultar hiriente si no existe confianza. Una compañera contó que a veces se siente incómoda cuando sus amigos se ríen de sus errores delante de otras personas. El grupo reconoció que reírse juntos no es lo mismo que reírse de alguien. También hablaron de cómo el humor cambia según el contexto, la edad y la relación entre los interlocutores. Una frase que parece graciosa entre amigos puede sonar ofensiva en una reunión formal. Para entender una broma, hay que prestar atención a las palabras, la entonación y la intención. Si alguien no entiende la ironía, se puede aclarar con naturalidad en lugar de hacerle sentir mal. El humor ayuda a crear complicidad, pero funciona mejor cuando permite que todos participen y nadie se convierte en el blanco constante de las risas.",
   "dialogues": [
     [
       [
-        "¿Te gusta el humor irónico?",
-        null
+        "Ayer Pablo llegó tarde y dijo que el reloj iba demasiado rápido.",
+        "Вчера Пабло опоздал и сказал, что часы идут слишком быстро."
       ],
       [
-        "Sí, si hay confianza y nadie se siente ofendido.",
-        null
+        "¿Lo dijo en serio o estaba de broma?",
+        "Он сказал это серьёзно или пошутил?"
       ],
       [
-        "¿Alguna vez no has entendido una broma?",
-        null
+        "Estaba bromeando. Todos se echaron a reír, menos un compañero que no captó la ironía.",
+        "Он шутил. Все рассмеялись, кроме одного коллеги, который не уловил иронию."
       ],
       [
-        "Sí, sobre todo cuando hay un doble sentido o no conozco el contexto.",
-        null
+        "A veces el tono cambia por completo el significado de una frase.",
+        "Иногда интонация полностью меняет смысл фразы."
+      ],
+      [
+        "Exacto. Si no conoces bien a la persona, puede ser difícil interpretar el sarcasmo.",
+        "Именно. Если плохо знаешь человека, сарказм бывает трудно понять."
+      ],
+      [
+        "¿Te gusta ese tipo de humor?",
+        "Тебе нравится такой юмор?"
+      ],
+      [
+        "Sí, siempre que no se utilice para ridiculizar a alguien.",
+        "Да, если его не используют, чтобы высмеивать кого-то."
+      ],
+      [
+        "¿Crees que una broma puede malinterpretarse por mensaje?",
+        "Как думаешь, шутку можно неправильно понять в переписке?"
+      ],
+      [
+        "Claro. Sin entonación ni gestos, el doble sentido puede pasar desapercibido.",
+        "Конечно. Без интонации и жестов двойной смысл может остаться незамеченным."
+      ],
+      [
+        "Entonces conviene aclarar la intención si alguien se siente incómodo.",
+        "Значит, если кому-то стало неловко, лучше объяснить, что ты имел в виду."
+      ],
+      [
+        "Sí. No todo el mundo comparte el mismo sentido del humor.",
+        "Да. Не у всех одинаковое чувство юмора."
+      ],
+      [
+        "Y reírse juntos no debería significar reírse de una persona.",
+        "И смеяться вместе не должно означать смеяться над кем-то."
+      ]
+    ],
+    [
+      [
+        "No entendí el chiste que contaron durante la cena.",
+        "Я не понял шутку, которую рассказали за ужином."
+      ],
+      [
+        "¿Era un juego de palabras o tenía doble sentido?",
+        "Это была игра слов или двойной смысл?"
+      ],
+      [
+        "Creo que era un juego de palabras, pero no conocía una de las expresiones.",
+        "Думаю, игра слов, но я не знал одного из выражений."
+      ],
+      [
+        "Eso pasa mucho con el humor basado en referencias culturales.",
+        "Такое часто бывает с юмором, основанным на культурных отсылках."
+      ],
+      [
+        "¿Cómo puedo aprender a reconocerlo?",
+        "Как мне научиться его распознавать?"
+      ],
+      [
+        "Escucha el contexto y pregunta qué significa la expresión si no la entiendes.",
+        "Слушай контекст и спрашивай, что означает выражение, если не понимаешь."
+      ],
+      [
+        "¿No queda raro pedir que expliquen una broma?",
+        "Разве не странно просить объяснить шутку?"
+      ],
+      [
+        "No necesariamente. Puedes hacerlo con naturalidad y quizá así todos se rían de otra cosa.",
+        "Не обязательно. Можно сделать это естественно, и, возможно, тогда все посмеются уже над чем-то другим."
+      ],
+      [
+        "También me cuesta distinguir la ironía del sarcasmo.",
+        "Мне ещё трудно отличать иронию от сарказма."
+      ],
+      [
+        "La ironía puede ser suave, mientras que el sarcasmo suele ser más mordaz, aunque depende del uso.",
+        "Ирония может быть мягкой, а сарказм обычно более язвительный, хотя всё зависит от употребления."
+      ],
+      [
+        "Entonces tengo que fijarme en la intención y en la relación entre las personas.",
+        "Значит, нужно обращать внимание на намерение и отношения между людьми."
+      ],
+      [
+        "Exactamente. Las palabras por sí solas no siempre explican el sentido.",
+        "Именно. Одних слов не всегда достаточно, чтобы понять смысл."
+      ]
+    ],
+    [
+      [
+        "Un compañero suele hacer bromas sobre mis errores delante de todos.",
+        "Один коллега часто шутит над моими ошибками при всех."
+      ],
+      [
+        "¿Le has dicho que te incomoda?",
+        "Ты говорил ему, что тебе это неприятно?"
+      ],
+      [
+        "No. Me río para no crear tensión, pero después me quedo molesta.",
+        "Нет. Я смеюсь, чтобы не создавать напряжение, но потом мне становится обидно."
+      ],
+      [
+        "Quizá piensa que te hace gracia porque no le has explicado cómo te sientes.",
+        "Возможно, он думает, что тебе смешно, потому что ты не объяснял, что чувствуешь."
+      ],
+      [
+        "¿Cómo podría decírselo sin parecer demasiado seria?",
+        "Как сказать ему об этом и не показаться слишком серьёзной?"
+      ],
+      [
+        "Puedes decirle que te gusta el humor, pero que prefieres que no convierta tus errores en el tema de las bromas.",
+        "Можно сказать, что ты любишь юмор, но предпочитаешь, чтобы твои ошибки не становились темой шуток."
+      ],
+      [
+        "¿Y si responde que no tengo sentido del humor?",
+        "А если он ответит, что у меня нет чувства юмора?"
+      ],
+      [
+        "Puedes explicarle que una cosa es reírse juntos y otra que alguien se sienta ridiculizado.",
+        "Объясни, что одно дело — смеяться вместе, а другое — когда кто-то чувствует себя униженным."
+      ],
+      [
+        "No quiero prohibir las bromas, solo poner un límite.",
+        "Я не хочу запрещать шутки, просто хочу обозначить границу."
+      ],
+      [
+        "Es razonable. El humor funciona mejor cuando todos pueden participar sin sentirse atacados.",
+        "Это разумно. Юмор лучше работает, когда все могут участвовать и никто не чувствует себя задетым."
+      ],
+      [
+        "Voy a hablar con él en privado.",
+        "Я поговорю с ним наедине."
+      ],
+      [
+        "Me parece buena idea. Así podrás explicarte sin convertirlo en una discusión pública.",
+        "Хорошая идея. Так ты сможешь всё объяснить, не превращая разговор в публичный спор."
       ]
     ]
   ],
@@ -128,23 +260,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la explicación. ¿Por qué la respuesta provocó risas?",
       "options": [
-        "En una conversación, Pablo llegó tarde y dijo que el reloj iba demasiado rápido.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "La respuesta es irónica y expresa frustración, no satisfacción",
+        "La persona está realmente encantada con el problema",
+        "La frase no tiene relación con la situación"
       ],
-      "answer": "En una conversación, Pablo llegó tarde y dijo que el reloj iba demasiado rápido."
+      "answer": "La respuesta es irónica y expresa frustración, no satisfacción",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una clase de español, la profesora propuso analizar varios ejemplos de humor para entender por qué una frase puede provocar risa en una situación y resultar confusa en otra. Primero presentó un diálogo en el que una persona decía que tenía muchísimo trabajo y su compañero respondía: «Pues qué suerte, así no te aburres». La clase observó que la respuesta no debía interpretarse literalmente: el compañero utilizaba ironía para señalar que tener demasiadas tareas no era precisamente una ventaja. Después escucharon un chiste basado en una palabra con dos significados. Algunos estudiantes lo entendieron enseguida, mientras que otros necesitaron conocer el contexto cultural. La profesora explicó que el humor depende a menudo de la sorpresa, la exageración, el doble sentido y las expectativas del público. También advirtió que una broma puede resultar ofensiva si se basa en estereotipos o se dirige a una persona que no se siente cómoda con ese tema. Un estudiante preguntó cómo saber si alguien está siendo irónico. La respuesta fue que conviene observar el tono, la situación y la relación entre quienes hablan, aunque no siempre sea posible estar seguro. En ese caso, se puede pedir una aclaración sin dramatizar: «¿Lo dices en serio o estás bromeando?». Durante la actividad final, los grupos inventaron pequeñas situaciones cómicas y explicaron dónde estaba el contraste inesperado. La profesora valoró especialmente las bromas que no necesitaban ridiculizar a nadie. La sesión terminó con una conclusión sencilla: comprender el humor no consiste solo en traducir palabras, sino en reconocer intenciones, referencias y matices. Si una broma no se entiende, preguntar por el sentido puede ser una forma natural de seguir participando en la conversación."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «chiste»?",
+      "prompt": "Escucha la conversación de oficina. ¿Qué conclusión sacó el equipo sobre el humor?",
       "options": [
-        "шутка",
-        "ирония",
-        "юмор"
+        "El humor puede aliviar la tensión, pero también causar malentendidos",
+        "Las bromas siempre se entienden igual en cualquier contexto",
+        "La intención elimina cualquier efecto de una broma"
       ],
-      "answer": "шутка"
+      "answer": "El humor puede aliviar la tensión, pero también causar malentendidos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una oficina, el equipo preparaba una presentación para una reunión importante cuando el proyector dejó de funcionar. Después de varios intentos, alguien comentó: «Fantástico, justo lo que necesitábamos». La frase provocó algunas risas porque todos entendieron que no estaba expresando satisfacción, sino frustración de manera irónica. Sin embargo, una compañera nueva pensó que hablaba en serio y empezó a buscar otro cable. Cuando se dio cuenta del malentendido, el grupo explicó que el tono y la situación cambiaban el significado de las palabras. Más tarde, durante la pausa, hablaron de otras expresiones que podían interpretarse de varias maneras. Un compañero contó que una vez había dicho «menudo genio» para felicitar a un amigo, pero este creyó que se estaba burlando de él porque acababa de cometer un error. Otra persona señaló que la ironía funciona mejor cuando existe confianza y cuando ambas partes comparten suficiente contexto. También comentaron que no todas las culturas utilizan las bromas del mismo modo y que, en una conversación profesional, conviene tener cuidado con los dobles sentidos. La responsable de la reunión propuso que, si alguien no entendía una expresión, pudiera preguntar sin sentirse incómodo. Después resolvieron el problema técnico y continuaron la presentación. Al final, uno de los participantes dijo que la avería había servido para recordar que el humor puede aliviar la tensión, pero también crear confusión. El grupo estuvo de acuerdo en que una broma no deja de tener consecuencias solo porque quien la hace no tenga mala intención. Para comunicarse bien, es útil prestar atención a la reacción de los demás, aclarar el sentido cuando sea necesario y elegir un tipo de humor que no excluya ni humille a nadie."
+      }
     },
     {
       "kind": "write",
@@ -170,14 +310,86 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase para explicar una broma.",
+      "words": [
+        "No",
+        "te",
+        "lo",
+        "tomes",
+        "a",
+        "mal",
+        "solo",
+        "estaba",
+        "bromeando."
+      ],
+      "answer": "No te lo tomes a mal solo estaba bromeando.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "No te lo tomes a mal, solo estaba bromeando."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Alguien hace un comentario irónico y otra persona no sabe si habla en serio. ¿Qué pregunta ayuda a aclararlo?",
+      "options": [
+        "¿Lo dices en serio o estás siendo irónico?",
+        "¿Por qué siempre hablas así?",
+        "No vuelvas a decir nada."
+      ],
+      "answer": "¿Lo dices en serio o estás siendo irónico?"
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cuál es la diferencia entre «reírse con alguien» y «reírse de alguien»?",
+      "options": [
+        "«Reírse con alguien» comparte la risa; «reírse de alguien» puede significar burlarse de esa persona.",
+        "Las dos expresiones siempre significan exactamente lo mismo.",
+        "«Reírse con alguien» significa criticarlo."
+      ],
+      "answer": "«Reírse con alguien» comparte la risa; «reírse de alguien» puede significar burlarse de esa persona."
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase que expresa una reacción ante un chiste.",
+      "words": [
+        "Aunque",
+        "el",
+        "chiste",
+        "era",
+        "bastante",
+        "malo",
+        "todos",
+        "acabamos",
+        "riendo."
+      ],
+      "answer": "Aunque el chiste era bastante malo todos acabamos riendo.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Aunque el chiste era bastante malo, todos acabamos riendo."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un diálogo de 8–10 intervenciones en el que una persona hace una broma, otra la interpreta literalmente y ambas aclaran el malentendido sin discutir. Incluye al menos dos expresiones coloquiales relacionadas con el humor.",
+      "answer": "Respuesta libre: valorar naturalidad, turnos de conversación, expresiones coloquiales y resolución del malentendido."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué elemento puede hacer que una frase aparentemente seria se entienda como una broma?",
+      "options": [
+        "La entonación, el contexto y la relación entre los interlocutores",
+        "Únicamente el número de palabras",
+        "La puntuación, independientemente de la situación"
+      ],
+      "answer": "La entonación, el contexto y la relación entre los interlocutores"
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -185,6 +397,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

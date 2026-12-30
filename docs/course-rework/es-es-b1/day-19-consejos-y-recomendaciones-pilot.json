@@ -62,12 +62,12 @@
       "прийти к компромиссу"
     ]
   ],
-  "reading": "A Nuria le han ofrecido coordinar un proyecto, pero ya tiene demasiadas tareas. Su compañero le aconseja que hable con su responsable antes de aceptar. También le sugiere que prepare una lista de prioridades y que proponga un plazo realista. Nuria reconoce que le cuesta poner límites, aunque sabe que no podrá hacerlo todo. Al final decide pedir una reunión y explicar qué recursos necesitaría.",
+  "reading": "A Nuria le han ofrecido coordinar un proyecto, pero ya tiene demasiadas tareas. Su compañero le aconseja que hable con su responsable antes de aceptar. También le sugiere que prepare una lista de prioridades y que proponga un plazo realista. Nuria reconoce que le cuesta poner límites, aunque sabe que no podrá hacerlo todo. Al final decide pedir una reunión y explicar qué recursos necesitaría.\n\nEn la reunión, su responsable escucha la situación y le pregunta qué tareas considera más urgentes. Nuria explica que podría asumir la coordinación si otra persona se encargara de parte del trabajo administrativo. También propone una alternativa: empezar con una fase de prueba de un mes y revisar después la carga de trabajo. Su responsable le dice que convendría dar margen al equipo para reorganizarse y que no debería agobiarse intentando resolverlo todo sola. Le recomienda que priorice las tareas con fechas cerradas, que pida una prórroga cuando exista una razón justificada y que se tome un descanso si nota que está perdiendo concentración. Nuria entiende que pedir apoyo no significa falta de compromiso. Ambas partes acuerdan revisar la distribución de responsabilidades la semana siguiente. El consejo más útil no siempre consiste en decir a alguien lo que tiene que hacer; a veces es ayudarle a valorar opciones y consecuencias. Para que una recomendación sea razonable, hay que tener en cuenta las circunstancias de la persona, escuchar sus necesidades y plantear alternativas concretas. Poner límites no es rechazar cualquier responsabilidad, sino negociar condiciones que permitan cumplir los compromisos sin perjudicar el bienestar. Un buen acuerdo debe ser realista para todas las personas implicadas.",
   "dialogues": [
     [
       [
-        "Me han ofrecido coordinar otro proyecto, pero voy saturada.",
-        "Мне предложили координировать ещё один проект, но я перегружена."
+        "Me han ofrecido coordinar otro proyecto, pero voy bastante saturada.",
+        "Мне предложили координировать ещё один проект, но я уже сильно перегружена."
       ],
       [
         "Yo que tú, hablaría con tu responsable antes de aceptar.",
@@ -75,89 +75,143 @@
       ],
       [
         "¿Crees que debería pedir más recursos?",
-        "Думаешь, мне стоит попросить больше ресурсов?"
+        "Думаешь, мне стоит попросить дополнительные ресурсы?"
       ],
       [
         "Sí. Te recomiendo que expliques qué necesitas y que propongas un plazo realista.",
-        "Да. Советую объяснить, что тебе нужно, и предложить реалистичный срок."
+        "Да. Советую объяснить, что тебе нужно, и предложить реалистичные сроки."
+      ],
+      [
+        "Me preocupa que piensen que no sé organizarme.",
+        "Я боюсь, что они подумают, будто я не умею организовывать работу."
+      ],
+      [
+        "Puedes llevar una lista de tus tareas actuales para mostrar cuánto tiempo requieren.",
+        "Ты можешь принести список текущих задач, чтобы показать, сколько времени они занимают."
+      ],
+      [
+        "¿Y si me dicen que el proyecto tiene que empezar ya?",
+        "А если мне скажут, что проект должен начаться немедленно?"
+      ],
+      [
+        "Preguntaría qué prioridades debo cambiar y qué tareas pueden aplazarse.",
+        "Я бы спросил, какие приоритеты нужно изменить и какие задачи можно отложить."
+      ],
+      [
+        "No quiero rechazar una oportunidad interesante.",
+        "Я не хочу отказываться от интересной возможности."
+      ],
+      [
+        "No tienes por qué rechazarla; se trata de acordar unas condiciones que puedas cumplir.",
+        "Тебе и не нужно отказываться; речь о том, чтобы договориться об условиях, которые ты сможешь выполнить."
+      ],
+      [
+        "Voy a pedir una reunión esta semana.",
+        "На этой неделе я попрошу назначить встречу."
+      ],
+      [
+        "Me parece bien. Es mejor hablarlo antes de comprometerte.",
+        "Мне кажется, это правильно. Лучше обсудить всё до того, как брать на себя обязательства."
       ]
     ],
     [
       [
-        "¿Qué te gustaría conseguir este año?",
-        "Чего ты хотел(а) бы добиться в этом году?"
+        "Mi hermano quiere dejar los estudios porque no le va bien este curso.",
+        "Мой брат хочет бросить учёбу, потому что в этом семестре у него всё плохо."
       ],
       [
-        "Quiero avanzar con un proyecto personal y organizarlo mejor.",
-        "Хочу продвинуть личный проект и лучше его организовать."
+        "Quizá deberías escuchar qué es lo que más le está costando antes de aconsejarle.",
+        "Возможно, тебе стоит сначала выслушать, что именно ему даётся труднее всего, прежде чем давать советы."
       ],
       [
-        "¿Ya has pensado cómo empezar?",
-        "Ты уже думал(а), с чего начать?"
+        "Dice que no entiende algunas asignaturas y que se siente atrasado.",
+        "Он говорит, что не понимает некоторые предметы и чувствует, что отстаёт."
       ],
       [
-        "Sí, voy a dividirlo en etapas y revisar los plazos.",
-        "Да, разделю его на этапы и буду проверять сроки."
+        "Podrías sugerirle que hable con sus profesores y pregunte por clases de apoyo.",
+        "Можешь предложить ему поговорить с преподавателями и узнать о дополнительных занятиях."
       ],
       [
-        "¿Y si surge un imprevisto?",
-        "А если возникнет непредвиденная ситуация?"
+        "¿Y si le da vergüenza pedir ayuda?",
+        "А если ему стыдно просить о помощи?"
       ],
       [
-        "Tendré una alternativa y ajustaré el plan.",
-        "У меня будет запасной вариант, и я скорректирую план."
+        "Recuérdale que pedir una explicación no significa que sea menos capaz.",
+        "Напомни ему, что просьба объяснить материал не означает, что он менее способный."
+      ],
+      [
+        "También podría organizar mejor el tiempo.",
+        "Ему также стоило бы лучше организовать своё время."
+      ],
+      [
+        "Sí, pero no le recomendaría que estudiara más horas sin descansar.",
+        "Да, но я бы не советовал ему заниматься больше часов без отдыха."
+      ],
+      [
+        "¿Crees que debería cambiar de estudios?",
+        "Как думаешь, ему стоит сменить направление обучения?"
+      ],
+      [
+        "Primero convendría explorar las opciones y conocer las consecuencias de cada una.",
+        "Сначала было бы разумно изучить варианты и узнать о последствиях каждого из них."
+      ],
+      [
+        "Voy a hablar con él sin presionarle.",
+        "Я поговорю с ним, не оказывая давления."
+      ],
+      [
+        "Buena idea. A veces necesita que le escuchen antes de tomar una decisión.",
+        "Хорошая идея. Иногда ему нужно, чтобы его выслушали, прежде чем он примет решение."
       ]
     ],
     [
       [
-        "¿Crees que cambiará la situación el próximo año?",
-        "Думаешь, ситуация изменится в следующем году?"
+        "Una amiga quiere mudarse a otra ciudad, pero no conoce a nadie allí.",
+        "Моя подруга хочет переехать в другой город, но там она никого не знает."
       ],
       [
-        "Es posible, aunque todavía faltan datos.",
-        "Возможно, хотя пока не хватает данных."
+        "Le aconsejaría que investigara los barrios y las oportunidades de trabajo antes de decidir.",
+        "Я бы посоветовал ей изучить районы и возможности трудоустройства, прежде чем решать."
       ],
       [
-        "¿Qué podría ocurrir?",
-        "Что может произойти?"
+        "¿Le dirías que se fuera aunque tenga dudas?",
+        "Ты бы сказал ей уехать, даже если она сомневается?"
       ],
       [
-        "Probablemente habrá varias opciones, según las decisiones que se tomen.",
-        "Вероятно, будет несколько вариантов в зависимости от принятых решений."
+        "No. Le recomendaría que visitara la ciudad y hablara con personas que ya viven allí.",
+        "Нет. Я бы рекомендовал ей посетить город и поговорить с людьми, которые уже там живут."
       ],
       [
-        "Entonces no podemos darlo por seguro.",
-        "Значит, нельзя считать это гарантированным."
+        "¿Qué debería tener en cuenta además del empleo?",
+        "Что ещё ей следует учитывать помимо работы?"
       ],
       [
-        "Exacto; conviene prepararse para más de un escenario.",
-        "Именно, стоит подготовиться к нескольким сценариям."
-      ]
-    ],
-    [
-      [
-        "Si pudieras cambiar algo de tu rutina, ¿qué harías?",
-        "Если бы ты мог(ла) что-то изменить в распорядке, что бы сделал(а)?"
+        "El precio de la vivienda, el transporte, los servicios y la posibilidad de crear una red social.",
+        "Стоимость жилья, транспорт, услуги и возможность создать круг общения."
       ],
       [
-        "Reservaría más tiempo para aprender y descansar.",
-        "Я бы выделил(а) больше времени на учёбу и отдых."
+        "Dice que tiene miedo de equivocarse.",
+        "Она говорит, что боится ошибиться."
       ],
       [
-        "¿Y qué pasaría con tus obligaciones?",
-        "А что было бы с твоими обязанностями?"
+        "Es normal. Podría fijarse un periodo de prueba y revisar cómo se siente después.",
+        "Это нормально. Она могла бы установить пробный период и потом оценить свои ощущения."
       ],
       [
-        "Intentaría organizarlas de otra manera y pedir ayuda cuando fuera necesario.",
-        "Я бы постарался(лась) организовать их иначе и просил(а) помощи, когда нужно."
+        "¿Y si no consigue adaptarse?",
+        "А если ей не удастся адаптироваться?"
       ],
       [
-        "¿Lo probarías aunque no fuera fácil?",
-        "Ты бы попробовал(а), даже если это непросто?"
+        "Tendría que valorar otras alternativas; cambiar de opinión no significa fracasar.",
+        "Ей придётся рассмотреть другие варианты; изменить своё мнение — не значит потерпеть неудачу."
       ],
       [
-        "Sí, empezaría con un cambio pequeño.",
-        "Да, начал(а) бы с небольшого изменения."
+        "Me gusta ese enfoque. Le permite decidir sin sentirse obligada.",
+        "Мне нравится такой подход. Он позволяет ей принять решение без чувства принуждения."
+      ],
+      [
+        "Exacto. Un buen consejo ayuda a pensar, no decide por la otra persona.",
+        "Именно. Хороший совет помогает подумать, но не решает за другого человека."
       ]
     ]
   ],
@@ -300,7 +354,7 @@
       "answer": "La necesidad de organizarse y revisar distintas posibilidades",
       "stimulus": {
         "kind": "tts",
-        "value": "En un centro comunitario organizaron una sesión para compartir estrategias que ayudaran a reducir el estrés cotidiano. Los participantes tenían experiencias muy diferentes: algunos trabajaban muchas horas, otros cuidaban de familiares y varios estudiaban mientras mantenían un empleo. La coordinadora comenzó preguntando qué situaciones les resultaban más difíciles. Una persona explicó que aceptaba todas las peticiones porque le daba miedo decepcionar a los demás. Otra dijo que intentaba resolver los problemas inmediatamente y terminaba agotada. En vez de ofrecer una receta única, la coordinadora pidió al grupo que propusiera alternativas realistas. Alguien recomendó aprender a decir que no con educación y explicar cuándo sí podría ayudar. Otra participante sugirió dividir las tareas grandes en pasos pequeños y reservar momentos de descanso. También hablaron de pedir apoyo cuando una situación supera los recursos personales. La coordinadora recordó que los consejos generales no sustituyen la ayuda profesional cuando existe un problema de salud o una dificultad persistente. Después, cada persona eligió una acción concreta para probar durante la semana. Unos decidieron apagar las notificaciones durante una hora de trabajo; otros prepararían las comidas con antelación o caminarían después de comer. En la siguiente reunión compartirían qué había funcionado y qué necesitaba cambiar. La actividad mostró que una recomendación resulta más útil cuando tiene en cuenta la vida real de quien la recibe. No se trata de seguir todas las sugerencias, sino de encontrar una estrategia posible, observar sus efectos y ajustarla sin sentirse culpable por necesitar tiempo."
+        "value": "En un centro comunitario organizaron una sesión para compartir estrategias que ayudaran a reducir el estrés cotidiano. Los participantes tenían experiencias muy diferentes: algunos trabajaban muchas horas, otros cuidaban de familiares y varios estudiaban mientras mantenían un empleo. La coordinadora comenzó preguntando qué situaciones les resultaban más difíciles. Una persona explicó que aceptaba todas las peticiones porque le daba miedo decepcionar a los demás. Otra dijo que intentaba resolver los problemas inmediatamente y terminaba agotada. En vez de ofrecer una receta única, la coordinadora pidió al grupo que propusiera alternativas realistas. Alguien recomendó aprender a decir que no con educación y explicar cuándo sí podría ayudar. Otra participante sugirió dividir las tareas grandes en pasos pequeños y reservar momentos de descanso. También hablaron de pedir apoyo cuando una situación supera los recursos personales. La coordinadora recordó que los consejos generales no sustituyen la ayuda profesional cuando existe un problema de salud o una dificultad persistente. Después, cada persona eligió una acción concreta para probar durante la semana. Unos decidieron apagar las notificaciones durante una hora de trabajo; otros prepararían las comidas con antelación o caminarían después de comer. En la siguiente reunión compartirían qué había funcionado y qué necesitaba cambiar. La actividad mostró que una recomendación resulta más útil cuando tiene en cuenta la vida real de quien la recibe. No se trata de seguir todas las sugerencias, sino de encontrar una estrategia posible, observar sus efectos y ajustarla sin sentirse culpable por necesitar tiempo. Después de la conversación, decidió revisar sus prioridades y calcular cuánto tiempo necesitaba cada tarea. Preparó dos alternativas: asumir el proyecto si se aplazaba una entrega o rechazarlo hasta terminar el trabajo pendiente. Su responsable valoró que presentara opciones concretas y acordaron volver a hablar al día siguiente. La decisión final fue más sencilla porque ambas partes conocían los límites y las necesidades del equipo."
       }
     },
     {
@@ -314,7 +368,7 @@
       "answer": "Los cambios realistas requieren revisar los resultados",
       "stimulus": {
         "kind": "tts",
-        "value": "En un centro comunitario organizaron una sesión para compartir estrategias que ayudaran a reducir el estrés cotidiano. Los participantes tenían experiencias muy diferentes: algunos trabajaban muchas horas, otros cuidaban de familiares y varios estudiaban mientras mantenían un empleo. La coordinadora comenzó preguntando qué situaciones les resultaban más difíciles. Una persona explicó que aceptaba todas las peticiones porque le daba miedo decepcionar a los demás. Otra dijo que intentaba resolver los problemas inmediatamente y terminaba agotada. En vez de ofrecer una receta única, la coordinadora pidió al grupo que propusiera alternativas realistas. Alguien recomendó aprender a decir que no con educación y explicar cuándo sí podría ayudar. Otra participante sugirió dividir las tareas grandes en pasos pequeños y reservar momentos de descanso. También hablaron de pedir apoyo cuando una situación supera los recursos personales. La coordinadora recordó que los consejos generales no sustituyen la ayuda profesional cuando existe un problema de salud o una dificultad persistente. Después, cada persona eligió una acción concreta para probar durante la semana. Unos decidieron apagar las notificaciones durante una hora de trabajo; otros prepararían las comidas con antelación o caminarían después de comer. En la siguiente reunión compartirían qué había funcionado y qué necesitaba cambiar. La actividad mostró que una recomendación resulta más útil cuando tiene en cuenta la vida real de quien la recibe. No se trata de seguir todas las sugerencias, sino de encontrar una estrategia posible, observar sus efectos y ajustarla sin sentirse culpable por necesitar tiempo."
+        "value": "En un centro comunitario organizaron una sesión para compartir estrategias que ayudaran a reducir el estrés cotidiano. Los participantes tenían experiencias muy diferentes: algunos trabajaban muchas horas, otros cuidaban de familiares y varios estudiaban mientras mantenían un empleo. La coordinadora comenzó preguntando qué situaciones les resultaban más difíciles. Una persona explicó que aceptaba todas las peticiones porque le daba miedo decepcionar a los demás. Otra dijo que intentaba resolver los problemas inmediatamente y terminaba agotada. En vez de ofrecer una receta única, la coordinadora pidió al grupo que propusiera alternativas realistas. Alguien recomendó aprender a decir que no con educación y explicar cuándo sí podría ayudar. Otra participante sugirió dividir las tareas grandes en pasos pequeños y reservar momentos de descanso. También hablaron de pedir apoyo cuando una situación supera los recursos personales. La coordinadora recordó que los consejos generales no sustituyen la ayuda profesional cuando existe un problema de salud o una dificultad persistente. Después, cada persona eligió una acción concreta para probar durante la semana. Unos decidieron apagar las notificaciones durante una hora de trabajo; otros prepararían las comidas con antelación o caminarían después de comer. En la siguiente reunión compartirían qué había funcionado y qué necesitaba cambiar. La actividad mostró que una recomendación resulta más útil cuando tiene en cuenta la vida real de quien la recibe. No se trata de seguir todas las sugerencias, sino de encontrar una estrategia posible, observar sus efectos y ajustarla sin sentirse culpable por necesitar tiempo. Después de la conversación, decidió revisar sus prioridades y calcular cuánto tiempo necesitaba cada tarea. Preparó dos alternativas: asumir el proyecto si se aplazaba una entrega o rechazarlo hasta terminar el trabajo pendiente. Su responsable valoró que presentara opciones concretas y acordaron volver a hablar al día siguiente. La decisión final fue más sencilla porque ambas partes conocían los límites y las necesidades del equipo."
       }
     },
     {

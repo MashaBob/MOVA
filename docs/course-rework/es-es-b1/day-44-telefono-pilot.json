@@ -54,24 +54,156 @@
       "отвечать"
     ]
   ],
-  "reading": "Al llamar a una clínica, una persona pregunta si la doctora está disponible y a qué hora termina la consulta. La línea está ocupada, así que deja un recado con su nombre y número. La recepcionista promete devolverle la llamada cuando tenga un momento.",
+  "reading": "Al llamar a una clínica, una persona pregunta si la doctora está disponible y a qué hora termina la consulta. La línea está ocupada, así que deja un recado con su nombre y número. La recepcionista promete devolverle la llamada cuando tenga un momento.\n\nMás tarde, la persona vuelve a llamar y explica que necesita cambiar una cita. La recepcionista atiende la llamada desde la centralita y le pide que espere mientras consulta la agenda. Como la doctora está pasando consulta, no puede ponerse al teléfono en ese momento. La empleada ofrece comunicar el mensaje y pregunta si prefiere recibir la respuesta por teléfono o por correo electrónico. El paciente confirma su número y aclara que estará disponible después de las cuatro. Antes de colgar, repite la nueva hora para asegurarse de que no haya ningún error. Durante la conversación, la línea se corta y la recepcionista tiene que devolver la llamada. Cuando por fin hablan, confirma que la cita se ha cambiado y facilita una extensión por si necesita contactar directamente con administración. La situación parece sencilla, pero muestra la importancia de hablar despacio, indicar el motivo de la llamada y comprobar los datos antes de terminar. En una llamada profesional, expresiones como «¿podría ponerme con…?», «¿le importaría tomar nota?» o «¿me puede repetir la extensión?» ayudan a mantener una comunicación clara. Si el interlocutor no está disponible, es útil dejar un recado breve con el nombre, el número y el momento más adecuado para responder. Así se evitan llamadas innecesarias y malentendidos.",
   "dialogues": [
     [
       [
-        "¿Podría decirme si la doctora está disponible?",
-        null
+        "Buenos días, ¿podría ponerme en contacto con la doctora Ruiz?",
+        "Доброе утро. Не могли бы вы соединить меня с доктором Руис?"
       ],
       [
-        "Ahora mismo está en consulta. ¿Quiere dejarle un recado?",
-        null
+        "Ahora mismo está pasando consulta. ¿Desea dejarle un recado?",
+        "Сейчас она принимает пациентов. Хотите оставить ей сообщение?"
       ],
       [
-        "Sí, por favor. ¿Sabe a qué hora podría devolverme la llamada?",
-        null
+        "Sí, quería cambiar la cita que tengo mañana por la tarde.",
+        "Да, я хотел бы перенести завтрашний приём на другое время."
       ],
       [
-        "Le avisaré en cuanto quede libre.",
-        null
+        "De acuerdo. ¿Me indica su nombre y un número de teléfono?",
+        "Хорошо. Назовите, пожалуйста, ваше имя и номер телефона."
+      ],
+      [
+        "Soy Daniel Martín y mi número termina en 482.",
+        "Я Даниэль Мартин, последние цифры моего номера — 482."
+      ],
+      [
+        "Gracias. ¿En qué horario estaría disponible para devolverle la llamada?",
+        "Спасибо. В какое время вам удобно, чтобы вам перезвонили?"
+      ],
+      [
+        "A partir de las cuatro, por favor.",
+        "После четырёх, пожалуйста."
+      ],
+      [
+        "Se lo comunicaré y le llamaremos cuando la doctora termine.",
+        "Я передам ей информацию, и мы вам позвоним, когда доктор освободится."
+      ],
+      [
+        "¿Podría confirmar si la cita sigue reservada mientras tanto?",
+        "Не могли бы вы подтвердить, что запись пока остаётся в силе?"
+      ],
+      [
+        "Sí, de momento no la hemos modificado.",
+        "Да, пока мы её не меняли."
+      ],
+      [
+        "Perfecto. Quedo pendiente de su llamada.",
+        "Отлично. Буду ждать вашего звонка."
+      ],
+      [
+        "Gracias por avisar. Que tenga buen día.",
+        "Спасибо, что предупредили. Хорошего дня."
+      ]
+    ],
+    [
+      [
+        "He llamado dos veces, pero siempre comunica.",
+        "Я звонил уже два раза, но линия всё время занята."
+      ],
+      [
+        "Puede que la línea esté ocupada. ¿Ha probado con la extensión de administración?",
+        "Возможно, линия занята. Вы пробовали позвонить по внутреннему номеру администрации?"
+      ],
+      [
+        "No, solo tengo el número general de la centralita.",
+        "Нет, у меня есть только общий номер коммутатора."
+      ],
+      [
+        "Le facilito la extensión. Marque el número y después el 204.",
+        "Я подскажу внутренний номер. Наберите основной номер, а затем 204."
+      ],
+      [
+        "¿Me atenderá una persona directamente?",
+        "Мне сразу ответит сотрудник?"
+      ],
+      [
+        "Sí, aunque si no hay nadie disponible podrá dejar un recado.",
+        "Да, хотя, если никого не будет на месте, вы сможете оставить сообщение."
+      ],
+      [
+        "¿Puedo pedir que me devuelvan la llamada?",
+        "Можно попросить, чтобы мне перезвонили?"
+      ],
+      [
+        "Por supuesto. Indique su nombre, el motivo y cuándo le viene bien.",
+        "Конечно. Назовите своё имя, причину звонка и удобное для вас время."
+      ],
+      [
+        "¿Y si se corta la comunicación?",
+        "А если связь прервётся?"
+      ],
+      [
+        "Vuelva a llamar o espere a que podamos devolverle la llamada si tenemos sus datos.",
+        "Позвоните ещё раз или дождитесь нашего звонка, если у нас будут ваши данные."
+      ],
+      [
+        "De acuerdo, lo intentaré de nuevo dentro de unos minutos.",
+        "Хорошо, попробую ещё раз через несколько минут."
+      ],
+      [
+        "Muy bien. Gracias por su paciencia.",
+        "Отлично. Спасибо за терпение."
+      ]
+    ],
+    [
+      [
+        "Perdona, ayer me llamaste, pero no pude contestar.",
+        "Извини, ты вчера звонил, но я не смог ответить."
+      ],
+      [
+        "Sí, quería confirmar si puedes venir a la reunión del viernes.",
+        "Да, я хотел уточнить, сможешь ли ты прийти на собрание в пятницу."
+      ],
+      [
+        "Claro. ¿A qué hora habéis quedado?",
+        "Конечно. Во сколько вы договорились встретиться?"
+      ],
+      [
+        "A las diez, aunque todavía tenemos que confirmar la sala.",
+        "В десять, хотя нам ещё нужно подтвердить, в каком кабинете."
+      ],
+      [
+        "¿Me puedes devolver la llamada cuando tengas la dirección?",
+        "Можешь перезвонить мне, когда узнаешь адрес?"
+      ],
+      [
+        "Por supuesto. Te la enviaré también por mensaje.",
+        "Конечно. Я ещё и отправлю его тебе сообщением."
+      ],
+      [
+        "Si no te localizo, ¿puedo dejarte un recado?",
+        "Если я не смогу до тебя дозвониться, могу оставить сообщение?"
+      ],
+      [
+        "Sí, estaré pendiente del móvil después de comer.",
+        "Да, после обеда я буду следить за телефоном."
+      ],
+      [
+        "Perfecto. No quiero que se nos pase ningún detalle.",
+        "Отлично. Не хочу, чтобы мы упустили какую-нибудь деталь."
+      ],
+      [
+        "No te preocupes. Te aviso en cuanto tenga la confirmación.",
+        "Не переживай. Я сообщу тебе, как только получу подтверждение."
+      ],
+      [
+        "Gracias. Entonces hablamos más tarde.",
+        "Спасибо. Тогда поговорим позже."
+      ],
+      [
+        "Hasta luego. Que vaya bien la mañana.",
+        "До встречи. Хорошего утра."
       ]
     ]
   ],
@@ -172,14 +304,99 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una conclusión personal justificada.",
       "answer": "Respuesta libre: valorar paráfrasis fiel, síntesis y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha la llamada a la clínica. ¿Qué hizo la recepcionista para evitar un malentendido?",
+      "words": [
+        "Dígale",
+        "que",
+        "he",
+        "llamado",
+        "para",
+        "confirmar",
+        "la",
+        "cita",
+        "del",
+        "jueves."
+      ],
+      "answer": "Repitió los datos esenciales y explicó los pasos siguientes",
+      "stimulus": {
+        "kind": "tts",
+        "value": "A primera hora de la mañana, la recepción de una clínica empezó a recibir llamadas de pacientes que querían cambiar sus citas. La persona encargada debía atender el teléfono, comprobar la agenda y dejar recados para los profesionales que estaban pasando consulta. Una mujer llamó para preguntar si podía adelantar la visita de su padre, porque le habían cambiado el horario de transporte. La recepcionista le pidió el nombre completo y la fecha de nacimiento del paciente antes de consultar la ficha. Después comprobó que había una cancelación para el día siguiente, pero no confirmó el cambio hasta verificar que el médico podía atenderle. La mujer preguntó si debía volver a llamar más tarde. La recepcionista le explicó que podía dejar constancia de la solicitud y que le devolverían la llamada cuando tuvieran una respuesta. Para asegurarse de que el recado quedaba claro, repitió el nombre, el motivo y el número de contacto. Más tarde, otro paciente llamó enfadado porque llevaba varios minutos esperando. La recepcionista mantuvo un tono tranquilo, pidió disculpas por la demora y explicó que algunas llamadas estaban tardando más de lo habitual. En lugar de prometer una solución inmediata, ofreció dos opciones: esperar a que quedara libre una persona del equipo o dejar un mensaje para que le llamaran. Al final de la mañana revisó los recados pendientes y comprobó que ninguno carecía de datos esenciales. La experiencia le recordó que una llamada profesional no consiste únicamente en hablar con cortesía. También exige escuchar, confirmar la información importante y explicar con claridad qué ocurrirá después. Cuando no se conoce una respuesta, es mejor decirlo y comprometerse a comprobarla que improvisar una explicación que pueda causar un problema."
+      },
+      "options": [
+        "Repitió los datos esenciales y explicó los pasos siguientes",
+        "Confirmó una cita sin comprobar la agenda",
+        "Prometió una solución sin consultar al equipo"
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "No puedes atender una llamada y necesitas que te contacten más tarde. ¿Qué respuesta es más adecuada?",
+      "options": [
+        "¿Podría pedirle que me devolviera la llamada después de las seis?",
+        "Que llame cuando quiera, me da igual.",
+        "No voy a hablar con nadie."
+      ],
+      "answer": "¿Podría pedirle que me devolviera la llamada después de las seis?"
+    },
+    {
+      "kind": "choice",
+      "prompt": "Escucha la situación del proveedor. ¿Qué hizo Pablo al detectar una diferencia en la dirección?",
+      "words": [
+        "Quería",
+        "saber",
+        "si",
+        "sería",
+        "posible",
+        "cambiar",
+        "la",
+        "hora",
+        "de",
+        "la",
+        "reunión."
+      ],
+      "answer": "Volvió a llamar para confirmar la dirección correcta",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante una reunión de trabajo, Pablo recibió una llamada de un proveedor que necesitaba confirmar la dirección de entrega de unos documentos. Como estaba con otras personas, no podía atender todos los detalles en ese momento. Contestó con educación, explicó que se encontraba en una reunión y preguntó si podía devolver la llamada al terminar. El proveedor le indicó que el envío saldría esa misma tarde y que necesitaba confirmar el código postal antes del mediodía. Pablo anotó el dato y pidió que le enviaran también la información por correo para evitar errores. Al colgar, comprobó el mensaje y vio que había una diferencia entre la dirección nueva y la que figuraba en el pedido. En vez de suponer cuál era correcta, llamó de nuevo y pidió que se la confirmaran. El proveedor revisó el expediente y reconoció que había utilizado una versión antigua. Ambos acordaron actualizar los datos antes de autorizar el envío. Más tarde, Pablo tuvo que dejar un recado para una compañera que estaba fuera de la oficina. Indicó quién había llamado, qué necesitaba y a qué hora convenía devolver la llamada. También explicó que el asunto era urgente, pero que no requería una respuesta inmediata si la compañera estaba atendiendo otra gestión. Al día siguiente, ella le agradeció que el mensaje fuera tan preciso. En el equipo decidieron utilizar una plantilla breve para los recados telefónicos: nombre, empresa, motivo, plazo y forma de contacto. Así reducían los malentendidos y evitaban que la información importante se perdiera entre notas incompletas. Pablo comprendió que una pregunta indirecta bien formulada y un recado claro pueden ahorrar varias llamadas y facilitar el trabajo de todos."
+      },
+      "options": [
+        "Volvió a llamar para confirmar la dirección correcta",
+        "Envió el pedido con los datos antiguos",
+        "Supuso que ambas direcciones eran válidas"
+      ]
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué información no debería faltar en un recado telefónico profesional?",
+      "options": [
+        "Quién llama, para quién es el mensaje y cómo devolver la llamada",
+        "La opinión personal sobre la persona ausente",
+        "Detalles irrelevantes de otras conversaciones"
+      ],
+      "answer": "Quién llama, para quién es el mensaje y cómo devolver la llamada"
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta un recado telefónico profesional de 70–90 palabras. Indica quién ha llamado, el motivo, cuándo conviene devolver la llamada y un número o medio de contacto ficticio.",
+      "answer": "Respuesta libre: valorar claridad, cortesía, información completa y organización del mensaje."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Elige la formulación correcta de una pregunta indirecta.",
+      "options": [
+        "Quisiera saber a qué hora termina la reunión.",
+        "Quisiera saber a qué hora termina la reunión?",
+        "Quisiera saber que hora termina la reunión."
+      ],
+      "answer": "Quisiera saber a qué hora termina la reunión."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -187,6 +404,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

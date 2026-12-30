@@ -54,102 +54,156 @@
       "убеждать"
     ]
   ],
-  "reading": "En una reunión sobre el teletrabajo, Laura defendió que trabajar desde casa ahorra desplazamientos y facilita la conciliación. Marcos señaló que algunas tareas requieren coordinación presencial. Ambos reconocieron que no existe una solución válida para todos los puestos. Finalmente propusieron combinar jornadas remotas con encuentros de equipo previamente organizados.",
+  "reading": "En una reunión sobre el teletrabajo, Laura defendió que trabajar desde casa ahorra desplazamientos y facilita la conciliación. Marcos señaló que algunas tareas requieren coordinación presencial. Ambos reconocieron que no existe una solución válida para todos los puestos. Finalmente propusieron combinar jornadas remotas con encuentros de equipo previamente organizados.\n\nEl debate continuó cuando la responsable de recursos humanos pidió que fundamentaran sus propuestas con ejemplos. Laura explicó que, durante los días de trabajo remoto, podía concentrarse mejor en tareas que exigían atención y que había reducido el tiempo perdido en transporte. Marcos no negó esa ventaja, pero puso una objeción: los empleados nuevos podían tener más dificultades para aprender si apenas coincidían con sus compañeros. Para matizar su argumento, Laura reconoció que la formación inicial quizá necesitara más sesiones presenciales. Otro participante refutó la idea de que la productividad se pudiera medir únicamente por las horas conectadas; según él, habría que valorar también los resultados y la calidad del trabajo. La conversación se volvió más útil cuando dejaron de intentar convencer a los demás a toda costa y empezaron a distinguir los casos. No es lo mismo un puesto que requiere atención al público que otro basado en análisis individual. Como conclusión, acordaron proponer un periodo de prueba, definir objetivos claros y revisar los resultados al cabo de dos meses. Un buen debate no consiste en hablar más alto ni en repetir la misma opinión, sino en presentar argumentos, responder a las objeciones y reconocer los límites del propio razonamiento. Cambiar un detalle de la postura inicial no significa perder la discusión: puede demostrar que se ha escuchado y que se ha llegado a una conclusión mejor fundamentada.",
   "dialogues": [
     [
       [
         "¿Defiendes el teletrabajo todos los días?",
-        null
+        ""
       ],
       [
-        "No del todo. Por un lado ahorra tiempo; por otro, puede aislar.",
-        null
+        "No del todo. Por un lado ahorra tiempo y facilita la conciliación; por otro, puede reducir el contacto con el equipo.",
+        ""
       ],
       [
         "¿Qué solución propones?",
-        null
+        ""
       ],
       [
-        "Un modelo híbrido, siempre que las tareas lo permitan.",
-        null
+        "Un modelo híbrido, siempre que las tareas permitan combinar el trabajo presencial y a distancia.",
+        ""
+      ],
+      [
+        "¿Cómo responderías a quienes prefieren ir a la oficina?",
+        ""
+      ],
+      [
+        "Diría que la coordinación presencial también puede planificarse y que no todas las reuniones requieren estar en el mismo lugar.",
+        ""
+      ],
+      [
+        "¿No crees que algunas personas trabajan peor desde casa?",
+        ""
+      ],
+      [
+        "Es posible, pero depende del espacio, de las responsabilidades y de la capacidad de organizarse.",
+        ""
+      ],
+      [
+        "¿Y qué ocurre con quienes no tienen un lugar adecuado?",
+        ""
+      ],
+      [
+        "La empresa debería estudiar cada caso y no dar por hecho que todo el mundo dispone de las mismas condiciones.",
+        ""
+      ],
+      [
+        "Entonces no existe una fórmula válida para todos.",
+        ""
+      ],
+      [
+        "Exactamente. Lo importante es evaluar los resultados y escuchar al equipo.",
+        ""
       ]
     ],
     [
       [
-        "¿Defiendes el teletrabajo todos los días?",
-        "Ты выступаешь за удалённую работу каждый день?"
+        "Tu argumento no tiene en cuenta el coste de la propuesta.",
+        ""
       ],
       [
-        "No del todo. Por un lado ahorra tiempo; por otro, puede aislar.",
-        "Не совсем. С одной стороны, экономит время, с другой — может изолировать."
-      ],
-      [
-        "¿Qué solución propones?",
-        "Какое решение ты предлагаешь?"
-      ],
-      [
-        "Un modelo híbrido, siempre que las tareas lo permitan.",
-        "Гибридную модель, если только задачи это позволяют."
-      ],
-      [
-        "¿Cómo responderías a quienes prefieren la oficina?",
-        "Что бы ты ответил(а) тем, кто предпочитает офис?"
-      ],
-      [
-        "Que la coordinación presencial también puede planificarse.",
-        "Что личное взаимодействие тоже можно планировать."
-      ]
-    ],
-    [
-      [
-        "Tu argumento no tiene en cuenta el coste.",
-        "Твой аргумент не учитывает стоимость."
-      ],
-      [
-        "Es verdad, pero podemos comparar el coste inicial con el ahorro posterior.",
-        "Верно, но можно сравнить первоначальные затраты с последующей экономией."
+        "Es verdad, pero podemos comparar el gasto inicial con el ahorro que podría producir a medio plazo.",
+        ""
       ],
       [
         "¿Tienes datos que lo confirmen?",
-        "У тебя есть данные, которые это подтверждают?"
+        ""
       ],
       [
-        "He encontrado un informe, aunque habría que revisar su metodología.",
-        "Я нашёл(ла) отчёт, хотя нужно проверить его методологию."
+        "He encontrado un informe, aunque habría que revisar quién lo elaboró y qué metodología utilizó.",
+        ""
       ],
       [
         "Entonces no deberíamos presentarlo como una prueba definitiva.",
-        "Тогда не стоит представлять его как окончательное доказательство."
+        ""
       ],
       [
-        "De acuerdo; lo mencionaré como una referencia.",
-        "Согласен(на); упомяну его как ориентир."
+        "De acuerdo. Lo mencionaré como una referencia y explicaré sus limitaciones.",
+        ""
+      ],
+      [
+        "¿Qué otro dato necesitaríamos?",
+        ""
+      ],
+      [
+        "El coste de mantenimiento y la opinión de las personas que utilizarían el servicio.",
+        ""
+      ],
+      [
+        "¿Y si esos datos contradicen nuestra postura?",
+        ""
+      ],
+      [
+        "Tendríamos que reconsiderarla. Un debate no consiste en defender una idea a cualquier precio.",
+        ""
+      ],
+      [
+        "Me parece importante reconocer los argumentos contrarios.",
+        ""
+      ],
+      [
+        "Sí, porque responder a ellos mejora la calidad de nuestra conclusión.",
+        ""
       ]
     ],
     [
       [
         "¿Cuál es la conclusión de vuestro debate?",
-        "Каков вывод ваших дебатов?"
+        ""
       ],
       [
-        "No hay una respuesta única para todos los casos.",
-        "Нет единого ответа для всех случаев."
+        "No hay una respuesta única para todos los casos, pero sí varios criterios que deberían tenerse en cuenta.",
+        ""
       ],
       [
         "¿Qué punto compartís?",
-        "С каким пунктом вы оба согласны?"
+        ""
       ],
       [
-        "Que las decisiones deben basarse en necesidades y datos.",
-        "Что решения должны основываться на потребностях и данных."
+        "Que las decisiones deben basarse en necesidades reales y datos fiables.",
+        ""
       ],
       [
         "¿Y qué sigue siendo discutible?",
-        "А что остаётся спорным?"
+        ""
       ],
       [
-        "La proporción entre autonomía y trabajo presencial.",
-        "Соотношение самостоятельности и работы в офисе."
+        "La proporción adecuada entre autonomía, coordinación y trabajo presencial.",
+        ""
+      ],
+      [
+        "¿Habéis cambiado de opinión durante la conversación?",
+        ""
+      ],
+      [
+        "He matizado mi postura al escuchar los problemas de quienes tienen menos flexibilidad.",
+        ""
+      ],
+      [
+        "¿Eso significa que has abandonado tu argumento inicial?",
+        ""
+      ],
+      [
+        "No. Sigo defendiendo sus ventajas, pero ahora veo mejor sus límites.",
+        ""
+      ],
+      [
+        "Entonces el debate ha servido para ampliar la perspectiva.",
+        ""
+      ],
+      [
+        "Exacto. No siempre hay que terminar pensando lo mismo para llegar a una conclusión útil.",
+        ""
       ]
     ]
   ],
@@ -264,7 +318,7 @@
       "answer": "Presentar argumentos y responder a las ideas de los demás",
       "stimulus": {
         "kind": "tts",
-        "value": "Un debate no consiste simplemente en hablar por turnos ni en repetir opiniones con más energía. Para que sea útil, cada participante necesita presentar una postura, ofrecer argumentos y responder a las ideas de los demás. Antes de intervenir, conviene definir la cuestión principal y distinguir los argumentos a favor de los argumentos en contra. Un ejemplo concreto puede aclarar una idea, pero no siempre demuestra que una situación sea general. Por eso es importante valorar la calidad de las pruebas y reconocer sus límites. Durante el debate, escuchar permite responder al argumento real y no a una versión exagerada de lo que ha dicho otra persona. Si no estamos de acuerdo, podemos señalar el punto exacto y explicar por qué. También podemos matizar nuestra posición: quizá apoyamos una medida, pero solo si se cumplen determinadas condiciones. Las expresiones de contraste, causa y consecuencia ayudan a organizar el discurso. Por ejemplo, «aunque reconozco esa ventaja, considero que...» permite mostrar que hemos entendido la objeción. Una buena intervención no necesita ser muy larga; necesita ser clara y estar bien estructurada. Al final, el objetivo puede ser llegar a una conclusión compartida o identificar los aspectos en los que continúa el desacuerdo. En ambos casos, resumir los argumentos principales demuestra que hemos seguido la conversación. Un debate respetuoso no elimina las diferencias, pero ayuda a examinarlas con más precisión. Además, enseña a cambiar de opinión cuando las pruebas lo justifican, sin confundir flexibilidad con falta de criterio."
+        "value": "Un debate no consiste simplemente en hablar por turnos ni en repetir opiniones con más energía. Para que sea útil, cada participante necesita presentar una postura, ofrecer argumentos y responder a las ideas de los demás. Antes de intervenir, conviene definir la cuestión principal y distinguir los argumentos a favor de los argumentos en contra. Un ejemplo concreto puede aclarar una idea, pero no siempre demuestra que una situación sea general. Por eso es importante valorar la calidad de las pruebas y reconocer sus límites. Durante el debate, escuchar permite responder al argumento real y no a una versión exagerada de lo que ha dicho otra persona. Si no estamos de acuerdo, podemos señalar el punto exacto y explicar por qué. También podemos matizar nuestra posición: quizá apoyamos una medida, pero solo si se cumplen determinadas condiciones. Las expresiones de contraste, causa y consecuencia ayudan a organizar el discurso. Por ejemplo, «aunque reconozco esa ventaja, considero que...» permite mostrar que hemos entendido la objeción. Una buena intervención no necesita ser muy larga; necesita ser clara y estar bien estructurada. Al final, el objetivo puede ser llegar a una conclusión compartida o identificar los aspectos en los que continúa el desacuerdo. En ambos casos, resumir los argumentos principales demuestra que hemos seguido la conversación. Un debate respetuoso no elimina las diferencias, pero ayuda a examinarlas con más precisión. Además, enseña a cambiar de opinión cuando las pruebas lo justifican, sin confundir flexibilidad con falta de criterio. En una conversación rigurosa, cada participante debe distinguir los datos de las interpretaciones, reconocer los límites de sus fuentes y escuchar antes de formular una respuesta. Resumir con precisión la postura contraria no significa estar de acuerdo, sino demostrar que se ha comprendido el argumento. Así, el intercambio permite revisar ideas y llegar a conclusiones mejor fundamentadas."
       }
     },
     {
@@ -278,7 +332,7 @@
       "answer": "Distinguir testimonios personales de datos generales",
       "stimulus": {
         "kind": "tts",
-        "value": "Un debate no consiste simplemente en hablar por turnos ni en repetir opiniones con más energía. Para que sea útil, cada participante necesita presentar una postura, ofrecer argumentos y responder a las ideas de los demás. Antes de intervenir, conviene definir la cuestión principal y distinguir los argumentos a favor de los argumentos en contra. Un ejemplo concreto puede aclarar una idea, pero no siempre demuestra que una situación sea general. Por eso es importante valorar la calidad de las pruebas y reconocer sus límites. Durante el debate, escuchar permite responder al argumento real y no a una versión exagerada de lo que ha dicho otra persona. Si no estamos de acuerdo, podemos señalar el punto exacto y explicar por qué. También podemos matizar nuestra posición: quizá apoyamos una medida, pero solo si se cumplen determinadas condiciones. Las expresiones de contraste, causa y consecuencia ayudan a organizar el discurso. Por ejemplo, «aunque reconozco esa ventaja, considero que...» permite mostrar que hemos entendido la objeción. Una buena intervención no necesita ser muy larga; necesita ser clara y estar bien estructurada. Al final, el objetivo puede ser llegar a una conclusión compartida o identificar los aspectos en los que continúa el desacuerdo. En ambos casos, resumir los argumentos principales demuestra que hemos seguido la conversación. Un debate respetuoso no elimina las diferencias, pero ayuda a examinarlas con más precisión. Además, enseña a cambiar de opinión cuando las pruebas lo justifican, sin confundir flexibilidad con falta de criterio."
+        "value": "Un debate no consiste simplemente en hablar por turnos ni en repetir opiniones con más energía. Para que sea útil, cada participante necesita presentar una postura, ofrecer argumentos y responder a las ideas de los demás. Antes de intervenir, conviene definir la cuestión principal y distinguir los argumentos a favor de los argumentos en contra. Un ejemplo concreto puede aclarar una idea, pero no siempre demuestra que una situación sea general. Por eso es importante valorar la calidad de las pruebas y reconocer sus límites. Durante el debate, escuchar permite responder al argumento real y no a una versión exagerada de lo que ha dicho otra persona. Si no estamos de acuerdo, podemos señalar el punto exacto y explicar por qué. También podemos matizar nuestra posición: quizá apoyamos una medida, pero solo si se cumplen determinadas condiciones. Las expresiones de contraste, causa y consecuencia ayudan a organizar el discurso. Por ejemplo, «aunque reconozco esa ventaja, considero que...» permite mostrar que hemos entendido la objeción. Una buena intervención no necesita ser muy larga; necesita ser clara y estar bien estructurada. Al final, el objetivo puede ser llegar a una conclusión compartida o identificar los aspectos en los que continúa el desacuerdo. En ambos casos, resumir los argumentos principales demuestra que hemos seguido la conversación. Un debate respetuoso no elimina las diferencias, pero ayuda a examinarlas con más precisión. Además, enseña a cambiar de opinión cuando las pruebas lo justifican, sin confundir flexibilidad con falta de criterio. En una conversación rigurosa, cada participante debe distinguir los datos de las interpretaciones, reconocer los límites de sus fuentes y escuchar antes de formular una respuesta. Resumir con precisión la postura contraria no significa estar de acuerdo, sino demostrar que se ha comprendido el argumento. Así, el intercambio permite revisar ideas y llegar a conclusiones mejor fundamentadas."
       }
     },
     {

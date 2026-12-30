@@ -54,102 +54,156 @@
       "устойчивый"
     ]
   ],
-  "reading": "El ayuntamiento ha puesto en marcha un plan para reducir los residuos. Se han instalado contenedores para que los vecinos separen papel, vidrio y envases. Además, se repararán las fuentes públicas para ahorrar agua. La campaña pretende que los comercios utilicen menos embalajes y que los ciudadanos adopten hábitos sostenibles.",
+  "reading": "El ayuntamiento ha puesto en marcha un plan para reducir los residuos. Se han instalado contenedores para que los vecinos separen papel, vidrio y envases. Además, se repararán las fuentes públicas para ahorrar agua. La campaña pretende que los comercios utilicen menos embalajes y que los ciudadanos adopten hábitos sostenibles.\n\nEl proyecto también incluye talleres para explicar cómo reutilizar objetos y reducir el consumo de productos desechables. En el mercado municipal, varios puestos han empezado a ofrecer bolsas reutilizables y a evitar envases innecesarios. Algunos comerciantes consideran que el cambio aumenta sus gastos, mientras que otros creen que puede atraer a clientes preocupados por el medio ambiente. El ayuntamiento reconoce que separar los residuos no resuelve por sí solo todos los problemas: también hay que mejorar la recogida, evitar vertidos ilegales y reducir las emisiones relacionadas con el transporte. En los últimos años, la sequía ha hecho más evidente la necesidad de ahorrar agua. Por eso, se revisarán las instalaciones públicas y se informará a los vecinos sobre pequeñas medidas para reducir el consumo en casa. Una asociación local propone organizar una jornada de limpieza junto al río y registrar los residuos encontrados para identificar las zonas más afectadas. La iniciativa no pretende sustituir el trabajo de los servicios municipales, sino fomentar la participación y ofrecer datos útiles. Para que una medida sea sostenible, debe poder mantenerse en el tiempo y contar con recursos suficientes. No basta con anunciar una campaña: hay que comprobar si funciona, escuchar a quienes participan y corregir lo que no da resultado. La protección del entorno depende de decisiones individuales, pero también de infraestructuras y políticas que faciliten hábitos responsables.",
   "dialogues": [
     [
       [
-        "¿Qué medida propondrías en tu barrio?",
-        null
+        "¿Qué medida propondrías para reducir los residuos en tu barrio?",
+        ""
       ],
       [
-        "Pondría más puntos de reciclaje para que la gente separase los residuos.",
-        null
+        "Pondría más puntos de reciclaje y explicaría claramente dónde debe depositarse cada material.",
+        ""
       ],
       [
-        "¿Y para ahorrar agua?",
-        null
+        "¿Crees que basta con organizar campañas informativas?",
+        ""
       ],
       [
-        "Informaría a los vecinos para que detecten las fugas.",
-        null
+        "No. También hacen falta contenedores accesibles, recogida regular y seguimiento.",
+        ""
+      ],
+      [
+        "¿Qué harías para que participaran los comercios?",
+        ""
+      ],
+      [
+        "Les propondría reducir los envases y ofrecer alternativas reutilizables a sus clientes.",
+        ""
+      ],
+      [
+        "¿Y cómo comprobaríamos si la iniciativa funciona?",
+        ""
+      ],
+      [
+        "Compararíamos la cantidad de residuos antes y después y preguntaríamos a los vecinos.",
+        ""
+      ],
+      [
+        "¿No sería difícil mantener el proyecto?",
+        ""
+      ],
+      [
+        "Por eso convendría repartir responsabilidades y revisar los resultados cada cierto tiempo.",
+        ""
+      ],
+      [
+        "Me parece más realista que organizar una actividad aislada.",
+        ""
+      ],
+      [
+        "Sí, los cambios duraderos necesitan continuidad y colaboración.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué medida propondrías en tu barrio?",
-        "Какую меру ты бы предложил(а) в своём районе?"
+        "La factura de electricidad ha subido bastante este mes.",
+        ""
       ],
       [
-        "Pondría más puntos de reciclaje para que la gente separase los residuos.",
-        "Я бы установил(а) больше пунктов переработки, чтобы люди сортировали отходы."
-      ],
-      [
-        "¿Y para ahorrar agua?",
-        "А для экономии воды?"
-      ],
-      [
-        "Informaría a los vecinos para que detectaran las fugas.",
-        "Я бы информировал(а) жителей, чтобы они замечали утечки."
-      ],
-      [
-        "¿Crees que basta con campañas informativas?",
-        "Думаешь, информационных кампаний достаточно?"
-      ],
-      [
-        "No; también hacen falta servicios accesibles y seguimiento.",
-        "Нет; нужны также доступные услуги и контроль."
-      ]
-    ],
-    [
-      [
-        "La factura de electricidad ha subido mucho.",
-        "Счёт за электричество сильно вырос."
-      ],
-      [
-        "Podríamos revisar el consumo y cambiar algunas bombillas.",
-        "Можем проверить расход и заменить некоторые лампочки."
+        "Podríamos revisar el consumo y comprobar si hay aparatos que se quedan encendidos innecesariamente.",
+        ""
       ],
       [
         "¿Serviría instalar paneles solares?",
-        "Помогла бы установка солнечных панелей?"
+        ""
       ],
       [
-        "Quizá, pero primero habría que estudiar el coste y la orientación del tejado.",
-        "Возможно, но сначала нужно изучить стоимость и ориентацию крыши."
+        "Quizá, pero primero habría que estudiar el coste, la orientación del tejado y las condiciones del edificio.",
+        ""
       ],
       [
         "También podríamos reducir el uso del aire acondicionado.",
-        "Мы также могли бы сократить использование кондиционера."
+        ""
       ],
       [
-        "Sí, siempre que mantengamos una temperatura adecuada.",
-        "Да, если будем поддерживать подходящую температуру."
+        "Sí, siempre que mantengamos una temperatura adecuada y no pongamos en riesgo el bienestar.",
+        ""
+      ],
+      [
+        "¿Has comparado las tarifas?",
+        ""
+      ],
+      [
+        "Estoy mirando varias opciones, pero quiero revisar las condiciones y no solo el precio inicial.",
+        ""
+      ],
+      [
+        "Entonces podríamos combinar pequeños cambios con una decisión a largo plazo.",
+        ""
+      ],
+      [
+        "Exactamente. Ahorrar energía no depende de una única medida.",
+        ""
+      ],
+      [
+        "Voy a anotar el consumo durante unas semanas.",
+        ""
+      ],
+      [
+        "Buena idea. Así podremos valorar si los cambios producen resultados reales.",
+        ""
       ]
     ],
     [
       [
         "¿Separáis los residuos en casa?",
-        "Вы сортируете отходы дома?"
+        ""
       ],
       [
-        "Sí, aunque no siempre sabemos dónde llevar cada material.",
-        "Да, хотя мы не всегда знаем, куда сдавать каждый материал."
+        "Sí, aunque a veces no sabemos dónde llevar los aparatos electrónicos o las pilas.",
+        ""
       ],
       [
-        "Podemos consultar las normas del municipio.",
-        "Можем посмотреть правила муниципалитета."
+        "Podemos consultar las normas del municipio y localizar los puntos de recogida.",
+        ""
       ],
       [
-        "¿Y qué hacemos con los aparatos electrónicos?",
-        "А что делать с электронными устройствами?"
+        "¿Y qué hacemos con los objetos que todavía funcionan?",
+        ""
       ],
       [
-        "Hay puntos de recogida especiales para esos residuos.",
-        "Для таких отходов есть специальные пункты приёма."
+        "Podríamos repararlos, donarlos o venderlos antes de tirarlos.",
+        ""
       ],
       [
-        "Perfecto, así evitamos tirarlos con la basura normal.",
-        "Отлично, так мы не будем выбрасывать их с обычным мусором."
+        "Me parece mejor que comprar algo nuevo cada vez que se estropea.",
+        ""
+      ],
+      [
+        "Además, podríamos organizar un intercambio de ropa entre vecinos.",
+        ""
+      ],
+      [
+        "Buena propuesta, siempre que se explique cómo entregar y recoger las prendas.",
+        ""
+      ],
+      [
+        "¿Crees que estas acciones tienen un efecto importante?",
+        ""
+      ],
+      [
+        "Por separado parecen pequeñas, pero si participan muchas personas pueden reducir el consumo.",
+        ""
+      ],
+      [
+        "Entonces el objetivo no es hacerlo todo perfecto, sino cambiar algunos hábitos.",
+        ""
+      ],
+      [
+        "Exacto. La constancia y la colaboración son más útiles que una iniciativa que dura una semana.",
+        ""
       ]
     ]
   ],

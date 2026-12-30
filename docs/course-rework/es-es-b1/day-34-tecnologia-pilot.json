@@ -54,102 +54,156 @@
       "автоматизация"
     ]
   ],
-  "reading": "La inteligencia artificial ya se utiliza para traducir, analizar datos y automatizar tareas repetitivas. Es posible que transforme algunos puestos de trabajo, aunque también puede crear nuevas especialidades. Las empresas tendrán que formar a sus equipos para que sepan utilizar estas herramientas y evaluar sus resultados.",
+  "reading": "La inteligencia artificial ya se utiliza para traducir, analizar datos y automatizar tareas repetitivas. Es posible que transforme algunos puestos de trabajo, aunque también puede crear nuevas especialidades. Las empresas tendrán que formar a sus equipos para que sepan utilizar estas herramientas y evaluar sus resultados.\n\nEn una pequeña empresa de logística, el equipo ha empezado a probar una herramienta que organiza solicitudes y detecta posibles errores en los pedidos. Al principio, algunos empleados temían que la automatización sustituyera sus funciones. La responsable explicó que el objetivo era reducir tareas mecánicas y dedicar más tiempo a resolver incidencias y atender a los clientes. Sin embargo, también reconoció que cualquier avance tecnológico implica riesgos. Un algoritmo puede ofrecer una respuesta incorrecta si los datos de entrada están incompletos o contienen errores. Por eso, no basta con instalar un dispositivo o contratar un servicio nuevo: hay que entender cómo funciona, qué información utiliza y quién revisa sus resultados. La empresa ha organizado sesiones de formación para que todos aprendan a utilizar la herramienta y sepan cuándo deben comprobar una recomendación. También ha establecido un procedimiento para comunicar fallos y proteger los datos de los usuarios. La innovación puede mejorar la eficiencia, pero no elimina la necesidad de tomar decisiones humanas. Antes de adoptar una solución, conviene comparar su coste, sus ventajas y las consecuencias para el personal. Adaptarse a la tecnología no significa aceptar cualquier novedad sin preguntas. Significa aprender, evaluar y desarrollar criterios para utilizarla de manera responsable. El verdadero avance se produce cuando una herramienta responde a una necesidad concreta y mejora el trabajo sin crear problemas mayores que los que pretendía resolver.",
   "dialogues": [
     [
       [
-        "¿Crees que la IA cambiará tu profesión?",
-        null
+        "¿Crees que la inteligencia artificial cambiará tu profesión?",
+        ""
       ],
       [
-        "Es posible que automatice algunas tareas, pero también surgirán otras.",
-        null
+        "Es posible que automatice algunas tareas, pero también surgirán otras que exigirán nuevas habilidades.",
+        ""
       ],
       [
-        "¿Qué habría que hacer?",
-        null
+        "¿Qué habría que hacer para adaptarse?",
+        ""
       ],
       [
-        "Conviene que los trabajadores aprendan a utilizar las nuevas herramientas.",
-        null
-      ]
-    ],
-    [
-      [
-        "¿Crees que la IA cambiará tu profesión?",
-        "Думаешь, ИИ изменит твою профессию?"
-      ],
-      [
-        "Es posible que automatice algunas tareas, pero también surgirán otras.",
-        "Возможно, он автоматизирует некоторые задачи, но появятся и другие."
-      ],
-      [
-        "¿Qué habría que hacer?",
-        "Что нужно было бы сделать?"
-      ],
-      [
-        "Conviene que los trabajadores aprendan a utilizar las nuevas herramientas.",
-        "Стоит работникам научиться пользоваться новыми инструментами."
+        "Conviene que los trabajadores aprendan a utilizar las herramientas y a comprobar sus resultados.",
+        ""
       ],
       [
         "¿Te preocupa que sustituya a las personas?",
-        "Ты переживаешь, что он заменит людей?"
+        ""
       ],
       [
-        "Me preocupa más que se utilice sin supervisión ni formación.",
-        "Меня больше беспокоит его использование без контроля и обучения."
+        "Me preocupa más que se utilice sin supervisión o que se tomen decisiones importantes sin explicar cómo se han obtenido.",
+        ""
+      ],
+      [
+        "¿Crees que debería regularse?",
+        ""
+      ],
+      [
+        "Sí, aunque las normas tendrían que actualizarse a medida que cambie la tecnología.",
+        ""
+      ],
+      [
+        "¿Qué tareas dejarías en manos de una persona?",
+        ""
+      ],
+      [
+        "Las que requieren responsabilidad, empatía o valorar situaciones que no se pueden reducir a datos.",
+        ""
+      ],
+      [
+        "Entonces no se trata de rechazar la innovación.",
+        ""
+      ],
+      [
+        "No. Se trata de aprovecharla sin dejar de evaluar sus riesgos y consecuencias.",
+        ""
       ]
     ],
     [
       [
         "La aplicación ha dejado de funcionar después de la actualización.",
-        "Приложение перестало работать после обновления."
+        ""
       ],
       [
-        "¿Has comprobado si hay una versión nueva?",
-        "Ты проверил(а), есть ли новая версия?"
+        "¿Has comprobado si hay una versión nueva o algún aviso de mantenimiento?",
+        ""
       ],
       [
-        "Sí, pero el problema continúa.",
-        "Да, но проблема сохраняется."
+        "Sí, pero el problema continúa y no puedo acceder a mis documentos.",
+        ""
       ],
       [
-        "Quizá sea necesario reiniciar el dispositivo o contactar con soporte.",
-        "Возможно, нужно перезапустить устройство или обратиться в поддержку."
+        "Antes de reinstalarla, comprueba que exista una copia de seguridad.",
+        ""
       ],
       [
-        "¿Perderé mis archivos?",
-        "Я потеряю свои файлы?"
+        "¿Cómo puedo saber si los archivos están sincronizados?",
+        ""
       ],
       [
-        "Antes de hacer cambios, comprueba que exista una copia de seguridad.",
-        "Перед изменениями проверь, что есть резервная копия."
+        "Entra desde otro dispositivo o revisa la fecha de la última copia guardada.",
+        ""
+      ],
+      [
+        "¿Y si tampoco aparecen allí?",
+        ""
+      ],
+      [
+        "Contacta con soporte y explica qué cambios hiciste justo antes del fallo.",
+        ""
+      ],
+      [
+        "¿Debería enviar una captura de pantalla?",
+        ""
+      ],
+      [
+        "Sí, siempre que no muestre datos personales ni información confidencial.",
+        ""
+      ],
+      [
+        "Voy a anotar los pasos para que puedan reproducir el error.",
+        ""
+      ],
+      [
+        "Perfecto. Una descripción precisa facilita encontrar la causa del problema.",
+        ""
       ]
     ],
     [
       [
-        "¿Qué tecnología te gustaría aprender a utilizar?",
-        "Какую технологию ты хотел(а) бы освоить?"
+        "¿Qué tecnología te gustaría aprender a utilizar mejor?",
+        ""
       ],
       [
-        "Me interesa la edición de vídeo y la automatización.",
-        "Меня интересует видеомонтаж и автоматизация."
+        "Me interesa la edición de vídeo y la automatización de tareas repetitivas.",
+        ""
       ],
       [
-        "¿Para qué la utilizarías?",
-        "Для чего ты бы её использовал(а)?"
+        "¿Para qué las utilizarías?",
+        ""
       ],
       [
-        "Para ahorrar tiempo en tareas repetitivas y crear materiales.",
-        "Чтобы экономить время на повторяющихся задачах и создавать материалы."
+        "Para ahorrar tiempo al preparar materiales y dedicar más atención a la parte creativa.",
+        ""
       ],
       [
         "¿Cómo comprobarías la calidad del resultado?",
-        "Как бы ты проверил(а) качество результата?"
+        ""
       ],
       [
-        "Compararía varias versiones y revisaría los posibles errores.",
-        "Я бы сравнил(а) несколько версий и проверил(а) возможные ошибки."
+        "Compararía varias versiones, revisaría los posibles errores y pediría opinión a otras personas.",
+        ""
+      ],
+      [
+        "¿Te fiarías de una herramienta que promete hacerlo todo automáticamente?",
+        ""
+      ],
+      [
+        "No sin probarla. Las demostraciones pueden ocultar limitaciones importantes.",
+        ""
+      ],
+      [
+        "¿Qué harías si el resultado fuera incorrecto?",
+        ""
+      ],
+      [
+        "Revisaría los datos de entrada y comprobaría si la herramienta es adecuada para esa tarea.",
+        ""
+      ],
+      [
+        "Entonces aprender a utilizarla también implica conocer sus límites.",
+        ""
+      ],
+      [
+        "Exactamente. La competencia digital incluye criterio, no solo saber pulsar botones.",
+        ""
       ]
     ]
   ],
@@ -263,7 +317,7 @@
       "answer": "Comprobar la información y revisar los resultados",
       "stimulus": {
         "kind": "tts",
-        "value": "La tecnología cambia la forma en que trabajamos, aprendemos y nos comunicamos. Algunas herramientas permiten realizar tareas en menos tiempo, mientras que otras crean actividades que antes no existían. La inteligencia artificial, por ejemplo, puede ayudar a resumir documentos, traducir textos o analizar grandes cantidades de información. Sin embargo, sus resultados no siempre son correctos y necesitan revisión. Una respuesta bien redactada puede contener datos inventados o una explicación incompleta. Por eso es importante comprobar la información con fuentes fiables y no compartir datos personales o confidenciales en servicios que no conocemos. La automatización también plantea preguntas sobre el empleo. Es posible que algunas tareas repetitivas desaparezcan o cambien, pero pueden surgir nuevas funciones relacionadas con la supervisión, el mantenimiento y el diseño de sistemas. Para adaptarse, los trabajadores necesitarán formación continua y capacidad para aprender herramientas nuevas. No se trata de aceptar cualquier innovación, sino de valorar qué problema resuelve y qué riesgos introduce. Antes de incorporar una aplicación a una empresa, conviene probarla con tareas concretas, revisar su seguridad y calcular los costes. También hay que considerar a las personas que utilizarán el sistema: una herramienta puede ser eficiente para un equipo y difícil de manejar para otro. La tecnología resulta más útil cuando complementa el criterio humano en lugar de sustituirlo sin reflexión. Mantener una actitud curiosa ayuda a descubrir oportunidades, pero el pensamiento crítico permite decidir cuándo conviene utilizar una solución y cuándo es mejor recurrir a otro método."
+        "value": "La tecnología cambia la forma en que trabajamos, aprendemos y nos comunicamos. Algunas herramientas permiten realizar tareas en menos tiempo, mientras que otras crean actividades que antes no existían. La inteligencia artificial, por ejemplo, puede ayudar a resumir documentos, traducir textos o analizar grandes cantidades de información. Sin embargo, sus resultados no siempre son correctos y necesitan revisión. Una respuesta bien redactada puede contener datos inventados o una explicación incompleta. Por eso es importante comprobar la información con fuentes fiables y no compartir datos personales o confidenciales en servicios que no conocemos. La automatización también plantea preguntas sobre el empleo. Es posible que algunas tareas repetitivas desaparezcan o cambien, pero pueden surgir nuevas funciones relacionadas con la supervisión, el mantenimiento y el diseño de sistemas. Para adaptarse, los trabajadores necesitarán formación continua y capacidad para aprender herramientas nuevas. No se trata de aceptar cualquier innovación, sino de valorar qué problema resuelve y qué riesgos introduce. Antes de incorporar una aplicación a una empresa, conviene probarla con tareas concretas, revisar su seguridad y calcular los costes. También hay que considerar a las personas que utilizarán el sistema: una herramienta puede ser eficiente para un equipo y difícil de manejar para otro. La tecnología resulta más útil cuando complementa el criterio humano en lugar de sustituirlo sin reflexión. Mantener una actitud curiosa ayuda a descubrir oportunidades, pero el pensamiento crítico permite decidir cuándo conviene utilizar una solución y cuándo es mejor recurrir a otro método. Por eso, los equipos acordaron revisar los resultados de forma periódica, registrar los errores y explicar a los usuarios qué decisiones seguían dependiendo de una persona. La tecnología aportaba rapidez, pero la responsabilidad continuaba siendo del equipo. También establecieron un canal para comunicar incidencias y corregir los procesos cuando aparecían problemas inesperados."
       }
     },
     {
@@ -277,7 +331,7 @@
       "answer": "Aprender nuevas herramientas mediante formación continua",
       "stimulus": {
         "kind": "tts",
-        "value": "La tecnología cambia la forma en que trabajamos, aprendemos y nos comunicamos. Algunas herramientas permiten realizar tareas en menos tiempo, mientras que otras crean actividades que antes no existían. La inteligencia artificial, por ejemplo, puede ayudar a resumir documentos, traducir textos o analizar grandes cantidades de información. Sin embargo, sus resultados no siempre son correctos y necesitan revisión. Una respuesta bien redactada puede contener datos inventados o una explicación incompleta. Por eso es importante comprobar la información con fuentes fiables y no compartir datos personales o confidenciales en servicios que no conocemos. La automatización también plantea preguntas sobre el empleo. Es posible que algunas tareas repetitivas desaparezcan o cambien, pero pueden surgir nuevas funciones relacionadas con la supervisión, el mantenimiento y el diseño de sistemas. Para adaptarse, los trabajadores necesitarán formación continua y capacidad para aprender herramientas nuevas. No se trata de aceptar cualquier innovación, sino de valorar qué problema resuelve y qué riesgos introduce. Antes de incorporar una aplicación a una empresa, conviene probarla con tareas concretas, revisar su seguridad y calcular los costes. También hay que considerar a las personas que utilizarán el sistema: una herramienta puede ser eficiente para un equipo y difícil de manejar para otro. La tecnología resulta más útil cuando complementa el criterio humano en lugar de sustituirlo sin reflexión. Mantener una actitud curiosa ayuda a descubrir oportunidades, pero el pensamiento crítico permite decidir cuándo conviene utilizar una solución y cuándo es mejor recurrir a otro método."
+        "value": "La tecnología cambia la forma en que trabajamos, aprendemos y nos comunicamos. Algunas herramientas permiten realizar tareas en menos tiempo, mientras que otras crean actividades que antes no existían. La inteligencia artificial, por ejemplo, puede ayudar a resumir documentos, traducir textos o analizar grandes cantidades de información. Sin embargo, sus resultados no siempre son correctos y necesitan revisión. Una respuesta bien redactada puede contener datos inventados o una explicación incompleta. Por eso es importante comprobar la información con fuentes fiables y no compartir datos personales o confidenciales en servicios que no conocemos. La automatización también plantea preguntas sobre el empleo. Es posible que algunas tareas repetitivas desaparezcan o cambien, pero pueden surgir nuevas funciones relacionadas con la supervisión, el mantenimiento y el diseño de sistemas. Para adaptarse, los trabajadores necesitarán formación continua y capacidad para aprender herramientas nuevas. No se trata de aceptar cualquier innovación, sino de valorar qué problema resuelve y qué riesgos introduce. Antes de incorporar una aplicación a una empresa, conviene probarla con tareas concretas, revisar su seguridad y calcular los costes. También hay que considerar a las personas que utilizarán el sistema: una herramienta puede ser eficiente para un equipo y difícil de manejar para otro. La tecnología resulta más útil cuando complementa el criterio humano en lugar de sustituirlo sin reflexión. Mantener una actitud curiosa ayuda a descubrir oportunidades, pero el pensamiento crítico permite decidir cuándo conviene utilizar una solución y cuándo es mejor recurrir a otro método. Por eso, los equipos acordaron revisar los resultados de forma periódica, registrar los errores y explicar a los usuarios qué decisiones seguían dependiendo de una persona. La tecnología aportaba rapidez, pero la responsabilidad continuaba siendo del equipo. También establecieron un canal para comunicar incidencias y corregir los procesos cuando aparecían problemas inesperados."
       }
     },
     {
@@ -291,7 +345,7 @@
       "answer": "Combinar el sistema con formación y revisión de errores",
       "stimulus": {
         "kind": "tts",
-        "value": "Una pequeña empresa empezó a utilizar un sistema digital para organizar las solicitudes de sus clientes. Antes, los empleados copiaban los datos manualmente en varias hojas de cálculo y a menudo se producían duplicaciones. La nueva herramienta reunía la información en un solo lugar y enviaba avisos cuando una solicitud llevaba demasiado tiempo sin respuesta. Durante las primeras semanas, el equipo se mostró dividido. Algunas personas aprendieron rápidamente y valoraron el ahorro de tiempo. Otras tuvieron dificultades porque no estaban acostumbradas al programa y temían cometer errores. La dirección decidió organizar sesiones de formación y mantener el procedimiento anterior durante un periodo de transición. También pidió a los empleados que anotaran los problemas que encontraban. Descubrieron que el sistema funcionaba bien para las tareas habituales, pero necesitaba ajustes cuando una solicitud incluía varios servicios. Además, comprobaron que ciertos informes contenían errores si los datos iniciales estaban incompletos. La empresa modificó el formulario de entrada y asignó a una persona la revisión semanal de los resultados. Después de dos meses, el tiempo de gestión había disminuido, aunque seguía siendo necesario revisar manualmente algunos casos. La experiencia enseñó al equipo que instalar una herramienta no garantiza por sí solo una mejora. Es necesario definir el objetivo, formar a las personas, proteger la información y evaluar los resultados. También quedó claro que los empleados podían aportar observaciones que no aparecían en la documentación técnica. La innovación funcionó mejor cuando se combinó la automatización con la experiencia de quienes conocían el trabajo diario."
+        "value": "Una pequeña empresa empezó a utilizar un sistema digital para organizar las solicitudes de sus clientes. Antes, los empleados copiaban los datos manualmente en varias hojas de cálculo y a menudo se producían duplicaciones. La nueva herramienta reunía la información en un solo lugar y enviaba avisos cuando una solicitud llevaba demasiado tiempo sin respuesta. Durante las primeras semanas, el equipo se mostró dividido. Algunas personas aprendieron rápidamente y valoraron el ahorro de tiempo. Otras tuvieron dificultades porque no estaban acostumbradas al programa y temían cometer errores. La dirección decidió organizar sesiones de formación y mantener el procedimiento anterior durante un periodo de transición. También pidió a los empleados que anotaran los problemas que encontraban. Descubrieron que el sistema funcionaba bien para las tareas habituales, pero necesitaba ajustes cuando una solicitud incluía varios servicios. Además, comprobaron que ciertos informes contenían errores si los datos iniciales estaban incompletos. La empresa modificó el formulario de entrada y asignó a una persona la revisión semanal de los resultados. Después de dos meses, el tiempo de gestión había disminuido, aunque seguía siendo necesario revisar manualmente algunos casos. La experiencia enseñó al equipo que instalar una herramienta no garantiza por sí solo una mejora. Es necesario definir el objetivo, formar a las personas, proteger la información y evaluar los resultados. También quedó claro que los empleados podían aportar observaciones que no aparecían en la documentación técnica. La innovación funcionó mejor cuando se combinó la automatización con la experiencia de quienes conocían el trabajo diario. Por eso, los equipos acordaron revisar los resultados de forma periódica, registrar los errores y explicar a los usuarios qué decisiones seguían dependiendo de una persona. La tecnología aportaba rapidez, pero la responsabilidad continuaba siendo del equipo. También establecieron un canal para comunicar incidencias y corregir los procesos cuando aparecían problemas inesperados."
       }
     },
     {
@@ -305,7 +359,7 @@
       "answer": "Automatizar tareas sin eliminar el criterio humano",
       "stimulus": {
         "kind": "tts",
-        "value": "Una pequeña empresa empezó a utilizar un sistema digital para organizar las solicitudes de sus clientes. Antes, los empleados copiaban los datos manualmente en varias hojas de cálculo y a menudo se producían duplicaciones. La nueva herramienta reunía la información en un solo lugar y enviaba avisos cuando una solicitud llevaba demasiado tiempo sin respuesta. Durante las primeras semanas, el equipo se mostró dividido. Algunas personas aprendieron rápidamente y valoraron el ahorro de tiempo. Otras tuvieron dificultades porque no estaban acostumbradas al programa y temían cometer errores. La dirección decidió organizar sesiones de formación y mantener el procedimiento anterior durante un periodo de transición. También pidió a los empleados que anotaran los problemas que encontraban. Descubrieron que el sistema funcionaba bien para las tareas habituales, pero necesitaba ajustes cuando una solicitud incluía varios servicios. Además, comprobaron que ciertos informes contenían errores si los datos iniciales estaban incompletos. La empresa modificó el formulario de entrada y asignó a una persona la revisión semanal de los resultados. Después de dos meses, el tiempo de gestión había disminuido, aunque seguía siendo necesario revisar manualmente algunos casos. La experiencia enseñó al equipo que instalar una herramienta no garantiza por sí solo una mejora. Es necesario definir el objetivo, formar a las personas, proteger la información y evaluar los resultados. También quedó claro que los empleados podían aportar observaciones que no aparecían en la documentación técnica. La innovación funcionó mejor cuando se combinó la automatización con la experiencia de quienes conocían el trabajo diario."
+        "value": "Una pequeña empresa empezó a utilizar un sistema digital para organizar las solicitudes de sus clientes. Antes, los empleados copiaban los datos manualmente en varias hojas de cálculo y a menudo se producían duplicaciones. La nueva herramienta reunía la información en un solo lugar y enviaba avisos cuando una solicitud llevaba demasiado tiempo sin respuesta. Durante las primeras semanas, el equipo se mostró dividido. Algunas personas aprendieron rápidamente y valoraron el ahorro de tiempo. Otras tuvieron dificultades porque no estaban acostumbradas al programa y temían cometer errores. La dirección decidió organizar sesiones de formación y mantener el procedimiento anterior durante un periodo de transición. También pidió a los empleados que anotaran los problemas que encontraban. Descubrieron que el sistema funcionaba bien para las tareas habituales, pero necesitaba ajustes cuando una solicitud incluía varios servicios. Además, comprobaron que ciertos informes contenían errores si los datos iniciales estaban incompletos. La empresa modificó el formulario de entrada y asignó a una persona la revisión semanal de los resultados. Después de dos meses, el tiempo de gestión había disminuido, aunque seguía siendo necesario revisar manualmente algunos casos. La experiencia enseñó al equipo que instalar una herramienta no garantiza por sí solo una mejora. Es necesario definir el objetivo, formar a las personas, proteger la información y evaluar los resultados. También quedó claro que los empleados podían aportar observaciones que no aparecían en la documentación técnica. La innovación funcionó mejor cuando se combinó la automatización con la experiencia de quienes conocían el trabajo diario. Por eso, los equipos acordaron revisar los resultados de forma periódica, registrar los errores y explicar a los usuarios qué decisiones seguían dependiendo de una persona. La tecnología aportaba rapidez, pero la responsabilidad continuaba siendo del equipo. También establecieron un canal para comunicar incidencias y corregir los procesos cuando aparecían problemas inesperados."
       }
     },
     {

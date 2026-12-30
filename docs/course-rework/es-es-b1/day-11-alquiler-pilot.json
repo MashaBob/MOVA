@@ -74,102 +74,156 @@
       "расходы включены"
     ]
   ],
-  "reading": "Busco un piso que tenga ascensor y esté cerca del transporte público. La zona donde trabajo está bien comunicada, así que no necesito vivir en pleno centro. Prefiero una vivienda que tenga luz natural y donde se pueda trabajar desde casa. La persona con quien comparto piso ahora se muda en verano, por eso estoy buscando algo antes de que termine el contrato.",
+  "reading": "Buscar vivienda exige comparar algo más que el precio anunciado. Antes de concertar una visita, conviene comprobar la duración del contrato, la fianza, los gastos de comunidad y los servicios incluidos. En una visita, observa si hay humedad, ruido, ventilación suficiente y luz natural. También es importante preguntar quién se ocupa de las reparaciones y cómo se comunican las incidencias. Lee todas las cláusulas con calma y pide una copia para revisarla antes de firmar. Si compartes piso, aclara por escrito cómo se repartirán los gastos y qué ocurre si una persona se marcha antes de tiempo. Una oferta aparentemente económica puede resultar cara cuando se añaden transporte, suministros y pequeñas reparaciones. Por eso, prepara una lista de prioridades y distingue lo imprescindible de lo que sería simplemente cómodo.\n\nAl comparar anuncios, fíjate en si el piso está amueblado, si la mensualidad incluye los gastos y si la zona está bien comunicada. Un anuncio puede describir una vivienda como luminosa y reformada, pero es mejor comprobarlo personalmente: visita las habitaciones a distintas horas si es posible y pregunta por el funcionamiento del ascensor. Aclara también quién será tu casero y qué obligaciones tendrás como inquilino. No des por hecho que todos los suministros están incluidos solo porque el anuncio diga «gastos incluidos»; pide que se especifique cuáles. Si el propietario solicita una cantidad antes de enseñarte el contrato, pide explicaciones y un justificante. Guardar los mensajes, las fotografías y el inventario firmado facilita resolver cualquier desacuerdo al finalizar el alquiler. En definitiva, elegir bien no significa encontrar una vivienda perfecta, sino encontrar una opción cuyo coste total, condiciones y ubicación encajen con tus necesidades reales.",
   "dialogues": [
     [
       [
-        "¿Qué tipo de piso estás buscando?",
-        "Какую квартиру ты ищешь?"
+        "¿Qué tipo de piso estás buscando y en qué zona?",
+        "Какую квартиру ты ищешь и в каком районе?"
       ],
       [
-        "Busco uno que tenga ascensor y esté bien comunicado.",
-        "Ищу такую, чтобы был лифт и хорошее транспортное сообщение."
+        "Busco uno con ascensor y buenas conexiones, aunque no me importa vivir fuera del centro.",
+        "Я ищу квартиру с лифтом и хорошим транспортным сообщением, хотя мне не обязательно жить в центре."
       ],
       [
-        "¿Te importa vivir fuera del centro?",
-        "Тебе важно жить не в центре?"
+        "¿Has calculado cuánto puedes pagar incluyendo los gastos?",
+        "Ты подсчитал, сколько можешь платить с учётом всех расходов?"
       ],
       [
-        "No, siempre que haya transporte y los gastos estén claros.",
-        "Нет, главное, чтобы был транспорт и расходы были понятны."
-      ]
-    ],
-    [
-      [
-        "¿Has encontrado ya un piso?",
-        "Ты уже нашёл(ла) квартиру?"
+        "Sí, pero algunos anuncios no aclaran si la comunidad, el agua y la calefacción están incluidos.",
+        "Да, но в некоторых объявлениях не уточняется, включены ли коммунальные платежи, вода и отопление."
       ],
       [
-        "He visitado tres, pero uno tenía humedades y otro estaba lejos del trabajo.",
-        "Я посмотрел(а) три, но в одном была сырость, а другой находился далеко от работы."
+        "¿Has visitado ya alguno?",
+        "Ты уже посмотрел какие-нибудь варианты?"
+      ],
+      [
+        "Tres. Uno tenía humedades y otro estaba demasiado lejos del trabajo.",
+        "Три. В одной была сырость, а другая находилась слишком далеко от работы."
       ],
       [
         "¿Y el tercero?",
-        "А третий?"
+        "А третья?"
       ],
       [
-        "Me gustó, aunque el propietario quiere dos meses de fianza y un aval.",
-        "Он мне понравился, хотя хозяин хочет залог за два месяца и поручителя."
+        "Me gustó, aunque el propietario pide dos meses de fianza y un aval.",
+        "Она мне понравилась, хотя владелец требует залог за два месяца и поручителя."
       ],
       [
         "¿Has leído el contrato con calma?",
-        "Ты внимательно прочитал(а) договор?"
+        "Ты внимательно прочитал договор?"
       ],
       [
-        "Sí. Hay una cláusula sobre las reparaciones que quiero aclarar antes de firmar.",
-        "Да. Есть пункт о ремонте, который я хочу уточнить до подписания."
+        "Sí, hay una cláusula sobre las reparaciones que quiero aclarar antes de firmar.",
+        "Да, там есть пункт о ремонте, который я хочу уточнить до подписания."
+      ],
+      [
+        "Entonces no te precipites por miedo a perder la vivienda.",
+        "Тогда не торопись из страха потерять эту квартиру."
+      ],
+      [
+        "Eso haré. Prefiero comparar las condiciones y saber cuál será el coste real.",
+        "Так и сделаю. Я предпочитаю сравнить условия и узнать реальную стоимость."
       ]
     ],
     [
       [
-        "¿Qué tal fue la visita al apartamento?",
-        "Как прошёл осмотр квартиры?"
-      ],
-      [
-        "La cocina es pequeña, pero entra mucha luz y hay transporte cerca.",
-        "Кухня маленькая, зато много света и рядом транспорт."
-      ],
-      [
-        "¿Preguntaste por los gastos?",
-        "Ты спросил(а) о расходах?"
-      ],
-      [
-        "Sí, la comunidad está incluida, pero el agua y la electricidad se pagan aparte.",
-        "Да, обслуживание дома включено, но вода и электричество оплачиваются отдельно."
-      ],
-      [
-        "Entonces calcula el coste mensual completo.",
-        "Тогда рассчитай полную ежемесячную стоимость."
-      ],
-      [
-        "Eso haré. No quiero decidir solo por el precio del anuncio.",
-        "Так и сделаю. Не хочу выбирать только по цене в объявлении."
-      ]
-    ],
-    [
-      [
-        "El casero dice que tenemos que pintar el salón.",
-        "Хозяин говорит, что мы должны покрасить гостиную."
+        "El casero dice que tenemos que pintar el salón antes de dejar el piso.",
+        "Хозяин квартиры говорит, что перед выездом мы должны покрасить гостиную."
       ],
       [
         "¿Estaba así cuando entraste?",
-        "Она уже была такой, когда ты въехал(а)?"
+        "А когда ты въехал, она уже была в таком состоянии?"
       ],
       [
-        "Sí, y aparece en las fotos del inventario.",
-        "Да, и это видно на фотографиях в описи."
+        "Sí, y aparece en las fotografías del inventario.",
+        "Да, и это видно на фотографиях в описи имущества."
       ],
       [
-        "En ese caso, documenta el estado y habla con él por escrito.",
-        "Тогда зафиксируй состояние и поговори с ним письменно."
+        "En ese caso, guarda las fotos y revisa lo que dice el contrato sobre el estado de la vivienda.",
+        "В таком случае сохрани фотографии и проверь, что в договоре сказано о состоянии жилья."
       ],
       [
-        "Le enviaré las fotos y pediré que revise esa condición.",
-        "Я отправлю ему фотографии и попрошу пересмотреть это условие."
+        "¿Le envío un mensaje o es mejor llamarle?",
+        "Отправить ему сообщение или лучше позвонить?"
       ],
       [
-        "Mejor resolverlo ahora que discutir al final del contrato.",
-        "Лучше решить это сейчас, чем спорить в конце договора."
+        "Yo lo comunicaría por escrito para que quede constancia de lo que habéis hablado.",
+        "Я бы сообщил об этом письменно, чтобы осталось подтверждение вашего разговора."
+      ],
+      [
+        "¿Y si insiste en descontarlo de la fianza?",
+        "А если он будет настаивать на удержании этой суммы из залога?"
+      ],
+      [
+        "Pídele que explique el motivo y que detalle cualquier gasto que pretenda cobrar.",
+        "Попроси объяснить причину и подробно указать все расходы, которые он собирается с тебя взыскать."
+      ],
+      [
+        "No quiero discutir, pero tampoco pagar por algo que ya estaba así.",
+        "Я не хочу спорить, но и платить за то, что уже было таким, не собираюсь."
+      ],
+      [
+        "Puedes mantener un tono cordial y explicar los hechos con fechas y pruebas.",
+        "Можно сохранять доброжелательный тон и изложить факты, указав даты и приложив доказательства."
+      ],
+      [
+        "Voy a reunir el inventario y las fotografías.",
+        "Я соберу опись и фотографии."
+      ],
+      [
+        "Buena idea. Tener la documentación ordenada te ayudará a aclarar la situación.",
+        "Хорошая идея. Упорядоченные документы помогут тебе прояснить ситуацию."
+      ]
+    ],
+    [
+      [
+        "¿Qué te parece este anuncio? El precio es bastante más bajo que los demás.",
+        "Что думаешь об этом объявлении? Цена намного ниже, чем в остальных."
+      ],
+      [
+        "Antes de llamar, comprobaría la ubicación, las fotografías y si el propietario ofrece información verificable.",
+        "Прежде чем звонить, я бы проверил расположение, фотографии и наличие подтверждаемой информации о владельце."
+      ],
+      [
+        "¿Crees que podría ser una estafa?",
+        "Думаешь, это может быть мошенничество?"
+      ],
+      [
+        "No lo sé, pero desconfía si te piden dinero antes de visitar la vivienda o se niegan a mostrarla.",
+        "Не знаю, но будь осторожен, если у тебя просят деньги до просмотра квартиры или отказываются её показывать."
+      ],
+      [
+        "El anuncio dice que está en una zona muy bien comunicada.",
+        "В объявлении сказано, что район очень удобный с точки зрения транспорта."
+      ],
+      [
+        "Comprueba la dirección exacta y cuánto tardarías en llegar al trabajo.",
+        "Проверь точный адрес и сколько времени займёт дорога до работы."
+      ],
+      [
+        "¿Qué debería preguntar durante la visita?",
+        "Что нужно спросить во время просмотра?"
+      ],
+      [
+        "Por los gastos, la duración del contrato, la fianza, las reparaciones y las condiciones para recuperar el depósito.",
+        "О расходах, сроке договора, залоге, ремонте и условиях возврата депозита."
+      ],
+      [
+        "También quiero saber si se permiten mascotas.",
+        "Я ещё хочу узнать, разрешено ли держать домашних животных."
+      ],
+      [
+        "Sí, es mejor aclararlo antes de presentar una oferta.",
+        "Да, лучше выяснить это до подачи предложения."
+      ],
+      [
+        "Voy a preparar una lista para no olvidarme de nada.",
+        "Я подготовлю список, чтобы ничего не забыть."
+      ],
+      [
+        "Así podrás comparar las viviendas con los mismos criterios.",
+        "Так ты сможешь сравнивать квартиры по одним и тем же критериям."
       ]
     ]
   ],

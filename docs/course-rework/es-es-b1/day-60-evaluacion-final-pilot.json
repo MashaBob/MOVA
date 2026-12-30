@@ -54,24 +54,156 @@
       "постоянство"
     ]
   ],
-  "reading": "El año pasado me mudé a una ciudad nueva y al principio me costaba comunicarme. Poco a poco fui ganando confianza: empecé a participar en actividades, hice amistades y aprendí a resolver gestiones cotidianas. Aunque todavía cometo errores, ahora puedo explicar mis opiniones, contar experiencias y desenvolverme en muchas situaciones. Espero que mi español siga mejorando.",
+  "reading": "El año pasado me mudé a una ciudad nueva y al principio me costaba comunicarme. Poco a poco fui ganando confianza: empecé a participar en actividades, hice amistades y aprendí a resolver gestiones cotidianas. Aunque todavía cometo errores, ahora puedo explicar mis opiniones, contar experiencias y desenvolverme en muchas situaciones. Espero que mi español siga mejorando.\n\nAl revisar mi progreso, veo que he consolidado conocimientos que al principio me parecían difíciles. Antes necesitaba traducir mentalmente casi todas las frases, pero ahora puedo seguir conversaciones habituales y captar la idea principal de textos más largos. También he aprendido a adaptar mi forma de hablar: no utilizo las mismas expresiones con amigos que en un correo formal o durante una gestión administrativa. Uno de mis objetivos era participar en conversaciones sin depender constantemente de otras personas. Para conseguirlo, he practicado cómo pedir aclaraciones, reformular una idea cuando no recuerdo una palabra y justificar una opinión con ejemplos. Todavía tengo aspectos que mejorar, especialmente la precisión en algunos tiempos verbales y la comprensión de ciertos acentos cuando las personas hablan deprisa. Sin embargo, ahora sé identificar mis dificultades y organizar el aprendizaje de manera más autónoma. La evaluación final no debe entenderse únicamente como una nota, sino como una oportunidad para valorar qué competencias se han desarrollado y qué objetivos conviene plantearse después. La constancia ha sido importante, pero también lo ha sido utilizar el idioma en situaciones reales, equivocarme y volver a intentarlo. Aprender una lengua requiere tiempo y práctica; no se alcanza la perfección de un día para otro. Lo importante es poder comunicarse, comprender a los demás y seguir ampliando los recursos para desenvolverse con seguridad en contextos cada vez más variados.",
   "dialogues": [
     [
       [
         "¿Qué puedes hacer ahora que antes te resultaba difícil?",
-        null
+        "Что ты теперь умеешь делать такого, что раньше давалось тебе с трудом?"
       ],
       [
-        "Ahora puedo explicar mis opiniones y resolver gestiones cotidianas con más autonomía.",
-        null
+        "Puedo explicar mis opiniones y resolver gestiones cotidianas con más autonomía.",
+        "Я могу объяснять своё мнение и самостоятельно решать повседневные вопросы."
       ],
       [
-        "¿Qué quieres mejorar todavía?",
-        null
+        "¿Qué situación te ayudó a ganar confianza?",
+        "Какая ситуация помогла тебе обрести уверенность?"
       ],
       [
-        "Quiero ganar fluidez y espero que siga ampliando mi vocabulario.",
-        null
+        "Comunicarme en el trabajo y hablar con personas que no conocía.",
+        "Общение на работе и разговоры с незнакомыми людьми."
+      ],
+      [
+        "¿Todavía hay algo que te cueste?",
+        "Есть ещё что-то, что тебе даётся трудно?"
+      ],
+      [
+        "A veces me cuesta seguir conversaciones cuando varias personas hablan a la vez.",
+        "Иногда мне сложно следить за разговором, когда несколько человек говорят одновременно."
+      ],
+      [
+        "¿Qué haces cuando no entiendes una expresión?",
+        "Что ты делаешь, когда не понимаешь выражение?"
+      ],
+      [
+        "Pido que me la expliquen o intento deducirla por el contexto.",
+        "Прошу объяснить его или пытаюсь догадаться о значении по контексту."
+      ],
+      [
+        "¿Qué objetivo te has marcado?",
+        "Какую цель ты перед собой поставил?"
+      ],
+      [
+        "Quiero ampliar el vocabulario y expresar ideas más complejas.",
+        "Я хочу расширить словарный запас и научиться выражать более сложные мысли."
+      ],
+      [
+        "¿Cómo vas a conseguirlo?",
+        "Как ты собираешься этого добиться?"
+      ],
+      [
+        "Voy a leer, escuchar contenido en español y participar en más conversaciones.",
+        "Буду читать, слушать материалы на испанском и чаще участвовать в разговорах."
+      ]
+    ],
+    [
+      [
+        "Cuando empezaste el curso, ¿qué esperabas conseguir?",
+        "Когда ты начинал курс, чего ты надеялся достичь?"
+      ],
+      [
+        "Quería desenvolverme en situaciones cotidianas sin depender de traducciones constantes.",
+        "Я хотел справляться с повседневными ситуациями, не прибегая постоянно к переводчику."
+      ],
+      [
+        "¿Crees que has alcanzado ese objetivo?",
+        "Как думаешь, ты достиг этой цели?"
+      ],
+      [
+        "En gran parte. Ahora puedo hacer gestiones, explicar un problema y mantener conversaciones.",
+        "В значительной степени. Теперь я могу решать разные вопросы, объяснять проблему и поддерживать разговор."
+      ],
+      [
+        "¿Qué actividad te resultó más útil?",
+        "Какое занятие оказалось для тебя наиболее полезным?"
+      ],
+      [
+        "Los diálogos y las tareas de escucha, porque me obligaban a reaccionar y no solo memorizar.",
+        "Диалоги и задания на аудирование, потому что они заставляли меня реагировать, а не просто запоминать."
+      ],
+      [
+        "¿Qué cambiarías de tu manera de estudiar?",
+        "Что бы ты изменил в своём подходе к учёбе?"
+      ],
+      [
+        "Practicaría un poco cada día, en lugar de concentrar el esfuerzo antes de una evaluación.",
+        "Я бы занимался понемногу каждый день, а не сосредотачивал все усилия перед проверкой знаний."
+      ],
+      [
+        "¿Cómo valoras tus errores ahora?",
+        "Как ты теперь относишься к своим ошибкам?"
+      ],
+      [
+        "Los veo como información para saber qué necesito repasar, no como una razón para dejar de hablar.",
+        "Я воспринимаю их как подсказку о том, что нужно повторить, а не как повод перестать говорить."
+      ],
+      [
+        "Parece que has ganado autonomía.",
+        "Похоже, ты стал более самостоятельным."
+      ],
+      [
+        "Sí, y eso me anima a seguir aprendiendo con constancia.",
+        "Да, и это мотивирует меня продолжать учиться регулярно."
+      ]
+    ],
+    [
+      [
+        "¿Qué consejo darías a alguien que empieza a estudiar español?",
+        "Какой совет ты дал бы человеку, который только начинает учить испанский?"
+      ],
+      [
+        "Que no espere a hablar perfectamente para empezar a comunicarse.",
+        "Не ждать, пока начнёшь говорить идеально, чтобы начать общаться."
+      ],
+      [
+        "¿Le recomendarías estudiar mucha gramática al principio?",
+        "Посоветовал бы ты вначале изучать много грамматики?"
+      ],
+      [
+        "Que combine estructuras básicas con vocabulario, escucha y conversaciones reales.",
+        "Лучше сочетать базовые конструкции со словарным запасом, аудированием и реальными разговорами."
+      ],
+      [
+        "¿Qué debería hacer cuando se sienta bloqueado?",
+        "Что делать, если человек почувствует, что зашёл в тупик?"
+      ],
+      [
+        "Reformular, pedir aclaraciones y utilizar las palabras que ya conoce.",
+        "Переформулировать мысль, попросить пояснить и использовать уже знакомые слова."
+      ],
+      [
+        "¿Es importante conocer la cultura de España?",
+        "Важно ли знать культуру Испании?"
+      ],
+      [
+        "Sí, porque ayuda a comprender expresiones, referencias y formas de relacionarse.",
+        "Да, потому что это помогает понимать выражения, отсылки и способы общения."
+      ],
+      [
+        "¿Qué diferencia hay entre conocer una regla y saber utilizarla?",
+        "В чём разница между знанием правила и умением его использовать?"
+      ],
+      [
+        "Conocerla es poder explicarla; utilizarla es elegirla correctamente al comunicarse.",
+        "Знать правило — значит уметь его объяснить; использовать — значит правильно выбрать его в общении."
+      ],
+      [
+        "Entonces, el aprendizaje continúa después de terminar B1.",
+        "Значит, обучение продолжается и после завершения уровня B1."
+      ],
+      [
+        "Por supuesto. B1 es una base para ganar precisión, confianza y autonomía.",
+        "Конечно. B1 — это основа для большей точности, уверенности и самостоятельности."
       ]
     ]
   ],
@@ -135,23 +267,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el primer testimonio. ¿Qué hicieron los estudiantes para conocer las necesidades?",
       "options": [
-        "El año pasado me mudé a una ciudad nueva y al principio me costaba comunicarme.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Escuchar a los vecinos, seleccionar propuestas y explicar los resultados",
+        "Elegir una propuesta sin consultar a nadie",
+        "Afirmar que todos tenían la misma prioridad"
       ],
-      "answer": "El año pasado me mudé a una ciudad nueva y al principio me costaba comunicarme."
+      "answer": "Escuchar a los vecinos, seleccionar propuestas y explicar los resultados",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Durante el último trimestre, un grupo de estudiantes ha participado en un proyecto para mejorar la comunicación entre los vecinos de su distrito. Al principio, cada persona tenía una idea distinta sobre los problemas más importantes. Algunos querían organizar actividades culturales, mientras que otros consideraban prioritario mejorar la limpieza y el transporte. Para conocer mejor la situación, el grupo preparó una encuesta y habló con comerciantes, familias y personas mayores. Los resultados mostraron que no existía una única preocupación: en unas calles faltaban espacios de encuentro y en otras había dificultades para acceder a determinados servicios. Los estudiantes decidieron seleccionar dos propuestas que pudieran desarrollarse con los recursos disponibles. La primera consistía en organizar un encuentro mensual en la biblioteca; la segunda, en elaborar un documento con incidencias relacionadas con la movilidad y enviarlo al ayuntamiento. Durante el trabajo tuvieron que negociar horarios, repartir tareas y revisar varias veces los textos que iban a publicar. También aprendieron a distinguir entre una información confirmada y una opinión personal. Al presentar los resultados, explicaron qué medidas habían funcionado, cuáles necesitaban más tiempo y qué aspectos no habían podido resolver. La profesora destacó que el progreso no se medía únicamente por el número de actividades realizadas, sino también por la capacidad de escuchar, argumentar y colaborar. El grupo reconoció que algunas decisiones habían sido difíciles, pero consideró que el proyecto les había permitido comunicarse con más claridad y comprender mejor las necesidades de otras personas. La experiencia reunió varias competencias: leer información, redactar propuestas, escuchar opiniones, expresar desacuerdos y llegar a acuerdos."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «progreso»?",
+      "prompt": "Escucha la evaluación de la empresa. ¿Qué acordó el equipo?",
       "options": [
-        "прогресс",
-        "цель",
-        "самостоятельность"
+        "Combinar datos, experiencias y revisión de medidas",
+        "Mantener todas las medidas sin evaluar",
+        "Evitar comunicar los resultados al equipo"
       ],
-      "answer": "прогресс"
+      "answer": "Combinar datos, experiencias y revisión de medidas",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una empresa pequeña revisa cada año sus formas de trabajo para decidir qué procesos conviene mantener y cuáles necesitan cambios. En la última evaluación, el equipo detectó que los clientes recibían respuestas rápidas a las consultas sencillas, pero tenían que esperar demasiado cuando presentaban una reclamación compleja. También observaron que algunas instrucciones internas no estaban redactadas con suficiente claridad y que cada departamento utilizaba expresiones diferentes para explicar el mismo procedimiento. La responsable propuso crear modelos de respuesta, ofrecer una breve formación y establecer un plazo para revisar las incidencias pendientes. Un compañero estuvo de acuerdo, aunque recordó que las plantillas no debían impedir que cada caso se analizara de manera individual. Otra persona sugirió recoger comentarios de los clientes después de resolver cada reclamación. El equipo decidió probar las medidas durante dos meses y comparar los tiempos de respuesta, la cantidad de consultas repetidas y la valoración de los usuarios. En la reunión final, la responsable explicó que algunos indicadores habían mejorado, pero que todavía quedaban problemas relacionados con la coordinación entre departamentos. Por eso, propuso mantener las medidas útiles y revisar las que no habían dado el resultado esperado. La conversación mostró que evaluar un proceso exige interpretar datos, escuchar experiencias y justificar las decisiones. También requiere formular propuestas realistas, expresar reservas con respeto y explicar qué cambios se harán a continuación. Al terminar, el equipo acordó comunicar los resultados a toda la plantilla para que cada persona entendiera qué se había decidido y por qué. La evaluación no cerró el trabajo: sirvió como punto de partida para la siguiente mejora."
+      }
     },
     {
       "kind": "write",
@@ -177,6 +317,64 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué hace que una narración B1 sea coherente?",
+      "options": [
+        "Orden temporal claro y conectores adecuados",
+        "Una lista de frases sin relación",
+        "Repetir la misma idea"
+      ],
+      "answer": "Orden temporal claro y conectores adecuados"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye una hipótesis.",
+      "words": [
+        "Si",
+        "hubiera",
+        "tenido",
+        "más",
+        "tiempo",
+        "habría",
+        "participado"
+      ],
+      "answer": "Si hubiera tenido más tiempo habría participado",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Si hubiera tenido más tiempo, habría participado."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Redacta un texto de 120–150 palabras en el que compares dos opciones y justifiques cuál recomendarías.",
+      "answer": "Respuesta libre: valorar comparación, recomendación y cohesión."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué recurso ayuda a mantener un registro formal?",
+      "options": [
+        "Usar fórmulas de cortesía y evitar expresiones demasiado coloquiales",
+        "Usar abreviaturas de chat",
+        "Tratar al destinatario con apodos"
+      ],
+      "answer": "Usar fórmulas de cortesía y evitar expresiones demasiado coloquiales"
+    },
+    {
+      "kind": "speech",
+      "prompt": "Expón una opinión sobre el uso de la tecnología en la educación, presenta una objeción y responde a ella. Puedes hacerlo por escrito.",
+      "answer": "Respuesta personal: valorar tesis, razones e interacción."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué debes hacer cuando no recuerdas una palabra durante una conversación?",
+      "options": [
+        "Describirla o reformular la idea",
+        "Abandonar inmediatamente la conversación",
+        "Inventar una palabra y no aclararla"
+      ],
+      "answer": "Describirla o reformular la idea"
     }
   ],
   "layout": [
@@ -192,7 +390,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",

@@ -54,24 +54,156 @@
       "сельская местность"
     ]
   ],
-  "reading": "España presenta paisajes muy variados. En el norte abundan los paisajes verdes y las zonas húmedas, mientras que buena parte del sureste tiene un clima más seco. Además, las regiones del interior cuentan con grandes mesetas y cordilleras. Estas diferencias influyen en la agricultura, la arquitectura y algunas costumbres locales.",
+  "reading": "España presenta paisajes muy variados. En el norte abundan los paisajes verdes y las zonas húmedas, mientras que buena parte del sureste tiene un clima más seco. Además, las regiones del interior cuentan con grandes mesetas y cordilleras. Estas diferencias influyen en la agricultura, la arquitectura y algunas costumbres locales.\n\nEn una misma comunidad autónoma pueden encontrarse comarcas con características muy distintas. En la costa, la actividad económica suele estar relacionada con el turismo, la pesca y los servicios; en el interior, algunos municipios mantienen una fuerte tradición agrícola y ganadera. El litoral mediterráneo recibe visitantes durante buena parte del año, mientras que en determinadas zonas de montaña las temperaturas cambian mucho entre estaciones. Estas condiciones influyen en los materiales de construcción, los cultivos y la manera de organizar la vida cotidiana. Una estudiante que prepara un viaje quiere conocer tanto ciudades grandes como pueblos pequeños. Su profesor le recomienda no generalizar: vivir en una capital no es lo mismo que vivir en un entorno rural, y las costumbres pueden variar incluso entre localidades cercanas. También le explica que España se organiza territorialmente en comunidades autónomas, cada una con sus instituciones y competencias. Algunas regiones tienen lenguas cooficiales, además del castellano, y esa diversidad se refleja en la señalización, la educación y la cultura. Al comparar paisajes y formas de vida, conviene evitar estereotipos y prestar atención a la historia y las condiciones de cada lugar. La geografía no es solo una lista de montañas y ríos: ayuda a comprender por qué las actividades, la arquitectura y ciertas tradiciones son diferentes. Viajar con curiosidad permite apreciar esa variedad y entender mejor el entorno de cada región.",
   "dialogues": [
     [
       [
-        "¿Qué diferencias hay entre la costa y el interior?",
-        null
+        "Estoy pensando en recorrer el norte de España este verano.",
+        "Я думаю этим летом поездить по северу Испании."
       ],
       [
-        "En la costa suele haber más humedad, mientras que algunas zonas del interior son más secas.",
-        null
+        "¿Te apetece más la costa o el interior?",
+        "Тебе больше хочется на побережье или вглубь страны?"
       ],
       [
-        "¿Y qué paisaje prefieres?",
-        null
+        "Quiero combinar los dos. Me gustaría conocer pueblos marineros y también zonas de montaña.",
+        "Хочу совместить и то и другое. Мне хотелось бы увидеть рыбацкие посёлки и горные районы."
       ],
       [
-        "Me gusta la montaña, aunque también disfruto de los pueblos del litoral.",
-        null
+        "Entonces tendrás que tener en cuenta que el tiempo puede cambiar bastante, sobre todo en las áreas húmedas.",
+        "Тогда учти, что погода может довольно сильно меняться, особенно во влажных районах."
+      ],
+      [
+        "¿Crees que debería llevar ropa de abrigo aunque sea verano?",
+        "Как думаешь, стоит взять тёплую одежду, даже если это лето?"
+      ],
+      [
+        "Sí, especialmente si vas a subir a alguna cordillera o visitar lugares con mucha altitud.",
+        "Да, особенно если собираешься подниматься в горы или посещать места на большой высоте."
+      ],
+      [
+        "¿Y qué diferencias encontraré en la arquitectura?",
+        "А какие различия я увижу в архитектуре?"
+      ],
+      [
+        "En algunas zonas verás casas de piedra y tejados inclinados, mientras que en otras predominan construcciones adaptadas a un clima más seco.",
+        "В одних районах ты увидишь каменные дома и покатые крыши, а в других преобладают постройки, приспособленные к более сухому климату."
+      ],
+      [
+        "Me interesa también conocer la gastronomía de cada comarca.",
+        "Мне ещё интересно познакомиться с гастрономией каждого района."
+      ],
+      [
+        "Buena idea. Los productos locales suelen reflejar la agricultura, la pesca y las tradiciones de cada territorio.",
+        "Хорошая идея. Местные продукты часто отражают сельское хозяйство, рыболовство и традиции каждой территории."
+      ],
+      [
+        "Parece que tendré que organizar el viaje por etapas.",
+        "Похоже, мне придётся планировать поездку по этапам."
+      ],
+      [
+        "Sí, así podrás disfrutar de cada paisaje sin pasar todo el día desplazándote.",
+        "Да, так ты сможешь насладиться каждым пейзажем, а не проводить весь день в дороге."
+      ]
+    ],
+    [
+      [
+        "¿Por qué hay tanta diferencia entre el paisaje del norte y el sureste?",
+        "Почему между севером и юго-востоком такая большая разница в ландшафте?"
+      ],
+      [
+        "Principalmente por el clima, el relieve y la distribución de las precipitaciones.",
+        "Главным образом из-за климата, рельефа и распределения осадков."
+      ],
+      [
+        "¿Eso influye también en la forma de vida?",
+        "Это также влияет на образ жизни?"
+      ],
+      [
+        "Claro. En zonas con menos agua, por ejemplo, la agricultura necesita adaptarse y se utilizan sistemas de riego específicos.",
+        "Конечно. Например, в районах, где мало воды, сельское хозяйство нужно адаптировать, и используются специальные системы орошения."
+      ],
+      [
+        "¿Y en las regiones del interior?",
+        "А что насчёт внутренних регионов?"
+      ],
+      [
+        "Hay grandes mesetas y áreas montañosas. Algunas localidades están bastante alejadas de las ciudades más pobladas.",
+        "Там есть обширные плато и горные районы. Некоторые населённые пункты находятся довольно далеко от крупных городов."
+      ],
+      [
+        "He oído que algunas comunidades tienen más de una lengua oficial.",
+        "Я слышал, что в некоторых автономных сообществах есть более одного официального языка."
+      ],
+      [
+        "Así es. En determinadas comunidades, además del castellano, se utilizan otras lenguas cooficiales en la administración y la educación.",
+        "Да. В определённых сообществах наряду с кастильским в администрации и образовании используются другие официальные языки."
+      ],
+      [
+        "¿Eso significa que todo el mundo las habla?",
+        "Это значит, что все на них говорят?"
+      ],
+      [
+        "No necesariamente. El uso varía según la zona, la generación y la situación comunicativa.",
+        "Не обязательно. Использование зависит от района, поколения и ситуации общения."
+      ],
+      [
+        "Entonces, no debería generalizar sobre una región entera.",
+        "Значит, мне не стоит обобщать, говоря обо всём регионе."
+      ],
+      [
+        "Exacto. La diversidad regional es mucho mayor de lo que muestran los estereotipos turísticos.",
+        "Именно. Региональное разнообразие гораздо больше, чем показывают туристические стереотипы."
+      ]
+    ],
+    [
+      [
+        "¿Dónde te gustaría vivir: en la costa o en el interior?",
+        "Где бы ты хотел жить: на побережье или в глубине страны?"
+      ],
+      [
+        "Dependería del trabajo y de los servicios disponibles. Me gusta la costa, pero también valoro la tranquilidad de algunos pueblos del interior.",
+        "Это зависело бы от работы и доступных услуг. Мне нравится побережье, но я также ценю спокойствие некоторых внутренних посёлков."
+      ],
+      [
+        "¿No te preocuparía vivir en un entorno rural?",
+        "Тебя бы не беспокоило жить в сельской местности?"
+      ],
+      [
+        "Un poco, porque tendría que comprobar si hay transporte público y servicios sanitarios cerca.",
+        "Немного, потому что мне нужно было бы проверить, есть ли поблизости общественный транспорт и медицинские услуги."
+      ],
+      [
+        "Yo creo que la calidad de vida no depende solo del paisaje.",
+        "Я думаю, качество жизни зависит не только от пейзажа."
+      ],
+      [
+        "Estoy de acuerdo. También influyen las oportunidades laborales, la vivienda y las relaciones sociales.",
+        "Согласен. Важны также возможности трудоустройства, жильё и социальные связи."
+      ],
+      [
+        "¿Has visitado alguna comarca que te haya sorprendido?",
+        "Ты бывал в каком-нибудь районе, который тебя удивил?"
+      ],
+      [
+        "Sí, una zona de montaña donde los pueblos conservan mucha arquitectura tradicional y organizan mercados locales.",
+        "Да, в горном районе, где посёлки сохраняют традиционную архитектуру и проводят местные рынки."
+      ],
+      [
+        "¿Te gustaría volver?",
+        "Хотел бы вернуться?"
+      ],
+      [
+        "Claro. Me quedé con ganas de hacer una ruta a pie y conocer mejor el patrimonio de la zona.",
+        "Конечно. Мне хотелось пройти пеший маршрут и лучше познакомиться с местным наследием."
+      ],
+      [
+        "Quizá podríamos organizar una escapada en otoño.",
+        "Может, организуем поездку осенью."
+      ],
+      [
+        "Me parece bien; así podremos comparar el paisaje en otra estación del año.",
+        "Отличная идея: так мы сможем сравнить пейзаж в другое время года."
       ]
     ]
   ],
@@ -139,23 +271,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha el primer testimonio. ¿Qué tuvieron en cuenta los viajeros al describir las regiones?",
       "options": [
-        "España presenta paisajes muy variados.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Combinar paisaje, economía, servicios y experiencias locales",
+        "Describir únicamente los monumentos",
+        "Suponer que todos los pueblos de una región son iguales"
       ],
-      "answer": "España presenta paisajes muy variados."
+      "answer": "Combinar paisaje, economía, servicios y experiencias locales",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una pareja decidió recorrer varias regiones de España durante sus vacaciones para conocer algo más que los destinos turísticos más conocidos. Empezaron por una comarca del norte, donde visitaron pequeños pueblos, caminaron por senderos y probaron platos preparados con productos locales. Les llamó la atención que, aunque las distancias entre localidades eran cortas, el paisaje y algunas costumbres cambiaban bastante de un valle a otro. Después viajaron hacia el interior y descubrieron ciudades con un patrimonio histórico muy distinto, además de zonas rurales donde la vida cotidiana dependía mucho de la temporada agrícola. En cada lugar preguntaban a los habitantes qué sitios recomendaban y qué cambios habían observado en los últimos años. Una mujer les explicó que el turismo había creado oportunidades de empleo, pero también había aumentado el precio de algunos alquileres. En otra localidad, un guía comentó que muchas personas jóvenes se marchaban por falta de trabajo estable, aunque algunas regresaban para desarrollar proyectos relacionados con la naturaleza y la gastronomía. Los viajeros comprendieron que describir una región no consiste solo en enumerar monumentos o paisajes. También hay que tener en cuenta la economía, los servicios, las formas de vida y las experiencias de quienes viven allí. Al comparar los lugares visitados, observaron que dos regiones podían compartir tradiciones culinarias y, al mismo tiempo, presentar diferencias importantes en el clima, la organización territorial o las oportunidades laborales. Al final del viaje prepararon una pequeña guía con recomendaciones prácticas y testimonios locales. Decidieron evitar generalizaciones y señalar que cada comarca tenía características propias, incluso dentro de una misma comunidad autónoma."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «comarca»?",
+      "prompt": "Escucha la presentación. ¿Cómo comparó el grupo los territorios?",
       "options": [
-        "район",
-        "побережье",
-        "внутренняя часть"
+        "Comparar con datos y testimonios, evitando tópicos",
+        "Establecer qué región es mejor",
+        "Ignorar las dificultades de cada territorio"
       ],
-      "answer": "район"
+      "answer": "Comparar con datos y testimonios, evitando tópicos",
+      "stimulus": {
+        "kind": "tts",
+        "value": "En una biblioteca, un grupo de estudiantes preparó una presentación sobre la diversidad geográfica y cultural de España. Al principio, dividieron el trabajo por comunidades autónomas, pero pronto descubrieron que esa organización no explicaba todas las diferencias. Una estudiante señaló que algunas comarcas compartían más características con territorios vecinos que con otras zonas de su propia comunidad. Otro compañero propuso comparar el clima, la actividad económica y las formas de transporte, además de las fiestas y la gastronomía. Para evitar una descripción demasiado superficial, buscaron testimonios de personas que vivían en distintas localidades. Una agricultora explicó cómo la disponibilidad de agua influía en los cultivos y en la organización del trabajo. Un trabajador del sector turístico habló de la importancia de adaptar los servicios a las temporadas de mayor demanda. También encontraron ejemplos de pueblos que habían recuperado edificios antiguos para abrir espacios culturales y atraer nuevas iniciativas. Durante la presentación, el grupo explicó que no todas las regiones afrontaban los mismos retos. En algunas zonas, la falta de conexiones de transporte dificultaba el acceso a determinados servicios; en otras, la presión turística exigía medidas para proteger el entorno. La profesora les pidió que compararan sin establecer jerarquías ni reducir cada lugar a un tópico. Los estudiantes concluyeron que la diversidad regional se entiende mejor cuando se combinan datos generales con experiencias concretas. También destacaron que una descripción equilibrada debe reconocer tanto los recursos como las dificultades de cada territorio. El trabajo les permitió utilizar expresiones de contraste y matización para explicar semejanzas, diferencias y excepciones."
+      }
     },
     {
       "kind": "write",
@@ -181,14 +321,91 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye la frase que compara dos regiones.",
+      "words": [
+        "Mientras",
+        "que",
+        "el",
+        "norte",
+        "es",
+        "más",
+        "húmedo",
+        "el",
+        "sureste",
+        "suele",
+        "ser",
+        "más",
+        "seco."
+      ],
+      "answer": "Mientras que el norte es más húmedo el sureste suele ser más seco.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Mientras que el norte es más húmedo, el sureste suele ser más seco."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Quieres recomendar una región para hacer senderismo en verano. ¿Qué información sería más útil?",
+      "options": [
+        "El clima, la dificultad de las rutas, el acceso y los servicios disponibles.",
+        "Solo el nombre de la región.",
+        "La opinión de alguien que nunca ha estado allí."
+      ],
+      "answer": "El clima, la dificultad de las rutas, el acceso y los servicios disponibles."
+    },
+    {
+      "kind": "choice",
+      "prompt": "Completa: «La zona mediterránea tiene veranos secos; ___, algunas regiones del norte reciben más precipitaciones».",
+      "options": [
+        "en cambio",
+        "por lo tanto",
+        "a pesar de que"
+      ],
+      "answer": "en cambio"
+    },
+    {
+      "kind": "order",
+      "prompt": "Ordena la frase para describir la diversidad regional.",
+      "words": [
+        "Además",
+        "de",
+        "sus",
+        "paisajes",
+        "cada",
+        "región",
+        "conserva",
+        "tradiciones",
+        "gastronómicas",
+        "propias."
+      ],
+      "answer": "Además de sus paisajes cada región conserva tradiciones gastronómicas propias.",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Además de sus paisajes, cada región conserva tradiciones gastronómicas propias."
+      }
+    },
+    {
+      "kind": "write",
+      "prompt": "Escribe un texto de 100–120 palabras comparando dos regiones que conozcas. Describe el clima, el paisaje, la gastronomía y el ritmo de vida. Utiliza al menos tres conectores de contraste o adición y termina explicando cuál recomendarías y por qué.",
+      "answer": "Respuesta libre: valorar comparaciones claras, conectores variados, vocabulario geográfico y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Qué frase evita generalizar sobre todos los habitantes de una región?",
+      "options": [
+        "En algunas zonas se suele comer más tarde, aunque los hábitos varían entre personas y localidades.",
+        "Todos los habitantes de esa región hacen exactamente lo mismo.",
+        "La gente de esa región siempre piensa igual."
+      ],
+      "answer": "En algunas zonas se suele comer más tarde, aunque los hábitos varían entre personas y localidades."
     }
   ],
   "layout": [
-    "grammar:0",
-    "vocabulary:0",
     "exercises:0",
     "exercises:1",
-    "dialogues:0",
     "exercises:2",
     "exercises:3",
     "exercises:4",
@@ -196,6 +413,15 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14",
+    "grammar:0",
+    "vocabulary:0",
+    "dialogues:0",
     "nika:0"
   ],
   "implementationNotes": [

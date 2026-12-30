@@ -74,102 +74,156 @@
       "иметь опыт в"
     ]
   ],
-  "reading": "Me presento a una entrevista para conseguir un puesto de coordinadora. He enviado el currículum por correo y me he preparado para hablar de mi experiencia. En mi último empleo organicé el calendario del equipo y conseguimos reducir los retrasos. Busco una empresa donde pueda asumir nuevas responsabilidades y seguir formándome.",
+  "reading": "Buscar empleo requiere preparar documentos, investigar empresas y adaptar cada candidatura al puesto. Enviar el mismo currículum a todas las ofertas no siempre funciona, porque las organizaciones valoran experiencias y competencias distintas. Antes de una entrevista, conviene estudiar las funciones, pensar en ejemplos concretos y preparar preguntas sobre el equipo, los horarios y las posibilidades de formación. Durante la conversación, es mejor explicar los logros con claridad que repetir adjetivos generales. Si preguntan por una dificultad anterior, se puede describir qué ocurrió, qué se aprendió y cómo se actuaría ahora. También es importante aclarar las condiciones de contratación: salario, periodo de prueba, vacaciones, jornada y responsabilidades.\n\nUna vacante puede exigir experiencia en atención al público, dominio de herramientas digitales o capacidad para coordinar un equipo. Conviene distinguir los requisitos imprescindibles de las habilidades que la empresa considera una ventaja. Si no cumples todos, no tienes por qué descartar la candidatura automáticamente: explica con sinceridad qué sabes hacer y cómo podrías aprender lo que te falta. Durante el proceso de selección, pregunta cuándo esperan que la persona elegida se incorpore y si existe un plan de formación. Antes de aceptar el puesto, solicita que las condiciones queden claras por escrito, incluidas las prestaciones y la duración del contrato. No centres toda la negociación en el salario: la jornada, la estabilidad, las responsabilidades y las oportunidades de ascenso también influyen en la calidad del empleo. Después de la entrevista, un mensaje breve de agradecimiento puede mostrar interés sin resultar insistente. La experiencia profesional no depende únicamente de los conocimientos técnicos; también incluye organización, colaboración y capacidad para adaptarse a cambios razonables.",
   "dialogues": [
     [
       [
         "¿Por qué te interesa este puesto?",
-        "Почему тебя интересует эта должность?"
+        "Почему тебя заинтересовала эта должность?"
       ],
       [
         "Me interesa porque puedo aportar mi experiencia y aprender nuevas herramientas.",
-        "Потому что могу применить свой опыт и освоить новые инструменты."
+        "Она мне интересна, потому что я могу применить свой опыт и освоить новые инструменты."
       ],
       [
         "¿Qué destacarías de tu último empleo?",
-        "Что бы ты отметил(а) на предыдущей работе?"
+        "Что бы ты выделил в своей последней работе?"
       ],
       [
-        "Organicé el trabajo del equipo y mejoramos los plazos de entrega.",
-        "Я организовал(а) работу команды, и мы улучшили сроки сдачи."
+        "Organicé el trabajo del equipo y conseguimos mejorar los plazos de entrega.",
+        "Я организовал работу команды, и нам удалось сократить сроки выполнения задач."
+      ],
+      [
+        "¿Cómo reaccionas cuando tienes varias tareas urgentes?",
+        "Как ты реагируешь, когда у тебя несколько срочных задач одновременно?"
+      ],
+      [
+        "Primero establezco prioridades y, si es necesario, consulto qué debe hacerse antes.",
+        "Сначала расставляю приоритеты и, если необходимо, уточняю, что нужно сделать в первую очередь."
+      ],
+      [
+        "¿Has tenido que resolver algún problema inesperado?",
+        "Тебе приходилось решать какие-нибудь неожиданные проблемы?"
+      ],
+      [
+        "Sí, una vez falló un proveedor y tuvimos que reorganizar el calendario para cumplir el plazo.",
+        "Да, однажды подвёл поставщик, и нам пришлось изменить график, чтобы уложиться в срок."
+      ],
+      [
+        "¿Qué aprendiste de esa experiencia?",
+        "Чему ты научился благодаря этому опыту?"
+      ],
+      [
+        "Que conviene comunicar los riesgos cuanto antes y preparar alternativas.",
+        "Я понял, что о рисках нужно сообщать как можно раньше и готовить альтернативные варианты."
+      ],
+      [
+        "¿Qué esperas de tu próximo puesto?",
+        "Чего ты ждёшь от следующей должности?"
+      ],
+      [
+        "Me gustaría asumir responsabilidades y trabajar en un equipo donde se valore la colaboración.",
+        "Мне хотелось бы брать на себя ответственность и работать в команде, где ценят сотрудничество."
       ]
     ],
     [
       [
-        "¿Cómo te fue en la entrevista?",
-        "Как прошло собеседование?"
+        "Me han ofrecido coordinar un proyecto, pero no estoy segura de poder asumirlo.",
+        "Мне предложили координировать проект, но я не уверена, что смогу за него взяться."
       ],
       [
-        "Bien, aunque me preguntaron por una situación complicada con un cliente.",
-        "Хорошо, хотя меня спросили о сложной ситуации с клиентом."
+        "¿Qué parte te preocupa más?",
+        "Что тебя больше всего беспокоит?"
       ],
       [
-        "¿Qué respondiste?",
-        "Что ты ответил(а)?"
+        "La carga de trabajo. Ya tengo varias tareas y no quiero comprometerme a algo que no pueda terminar.",
+        "Объём работы. У меня уже несколько задач, и я не хочу соглашаться на то, что не смогу завершить."
       ],
       [
-        "Expliqué cómo escuché la queja, busqué una solución y confirmé que el cliente estaba satisfecho.",
-        "Я объяснил(а), как выслушал(а) жалобу, нашёл(ла) решение и убедился(лась), что клиент доволен."
+        "Yo hablaría con tu responsable antes de aceptar y explicaría qué recursos necesitarías.",
+        "Я бы поговорил с руководителем до того, как соглашаться, и объяснил, какие ресурсы тебе понадобятся."
       ],
       [
-        "¿Te preguntaron por tus puntos débiles?",
-        "Тебя спрашивали о слабых сторонах?"
+        "¿Crees que debería pedir que cambien los plazos?",
+        "Думаешь, мне стоит попросить изменить сроки?"
       ],
       [
-        "Sí. Dije que a veces intento hacerlo todo sola, pero estoy aprendiendo a delegar.",
-        "Да. Сказал(а), что иногда пытаюсь всё делать сам(а), но учусь делегировать."
+        "Podrías proponer un calendario realista y señalar qué tareas tendrían que aplazarse.",
+        "Можно предложить реалистичный график и указать, какие задачи придётся отложить."
+      ],
+      [
+        "Me preocupa que piensen que no estoy preparada.",
+        "Я боюсь, что они подумают, будто я не готова."
+      ],
+      [
+        "Pedir condiciones claras demuestra responsabilidad, no falta de capacidad.",
+        "Просить чётко определить условия — это признак ответственности, а не отсутствия способностей."
+      ],
+      [
+        "¿Y si no pueden ofrecerme apoyo?",
+        "А если они не смогут предоставить мне поддержку?"
+      ],
+      [
+        "Entonces tendrás información para decidir si el proyecto es viable en este momento.",
+        "Тогда у тебя будет информация, чтобы решить, осуществим ли проект в данный момент."
+      ],
+      [
+        "Voy a solicitar una reunión para hablarlo.",
+        "Я попрошу назначить встречу, чтобы всё обсудить."
+      ],
+      [
+        "Me parece una buena forma de tomar la decisión con todos los datos.",
+        "Мне кажется, это хороший способ принять решение, располагая всеми данными."
       ]
     ],
     [
       [
-        "He visto una oferta que encaja con tu experiencia.",
-        "Я увидел(а) вакансию, которая подходит под твой опыт."
+        "¿Has recibido respuesta después de la entrevista?",
+        "Ты получил ответ после собеседования?"
       ],
       [
-        "¿Piden disponibilidad inmediata?",
-        "Требуют немедленно приступить?"
+        "Sí, me han pedido que participe en una segunda fase y prepare una presentación breve.",
+        "Да, меня пригласили на второй этап и попросили подготовить короткую презентацию."
       ],
       [
-        "No, indican que la incorporación sería el próximo mes.",
-        "Нет, указано, что выход на работу будет в следующем месяце."
+        "¿Te han explicado qué esperan que incluyas?",
+        "Тебе объяснили, что именно нужно включить?"
       ],
       [
-        "¿Y qué funciones tendría?",
-        "А какие будут обязанности?"
+        "Quieren conocer mi experiencia, cómo organizaría el trabajo y qué resultados podría aportar.",
+        "Они хотят узнать о моём опыте, о том, как я организовал(а) бы работу, и о результатах, которые могу обеспечить."
       ],
       [
-        "Coordinar al equipo, organizar turnos y atender incidencias.",
-        "Координировать команду, составлять графики и решать возникающие проблемы."
+        "¿Vas a hablar de tus puntos débiles?",
+        "Ты будешь говорить о своих слабых сторонах?"
       ],
       [
-        "Entonces destaca tu experiencia organizando proyectos.",
-        "Тогда подчеркни свой опыт организации проектов."
-      ]
-    ],
-    [
-      [
-        "¿Has hablado con tu responsable sobre el horario?",
-        "Ты поговорил(а) с руководителем о графике?"
+        "Si surge la pregunta, explicaré qué estoy mejorando y daré un ejemplo concreto.",
+        "Если возникнет такой вопрос, я расскажу, над чем работаю, и приведу конкретный пример."
       ],
       [
-        "Sí. Le expliqué que puedo asumir más tareas, pero necesito prioridades claras.",
-        "Да. Я объяснил(а), что могу взять больше задач, но мне нужны чёткие приоритеты."
+        "¿Has investigado la empresa?",
+        "Ты изучил компанию?"
       ],
       [
-        "¿Cómo reaccionó?",
-        "Как он отреагировал?"
+        "Sí, he revisado sus proyectos y las responsabilidades que aparecen en la oferta.",
+        "Да, я посмотрел её проекты и обязанности, указанные в вакансии."
       ],
       [
-        "Propuso revisar la carga de trabajo cada viernes.",
-        "Предложил каждую пятницу пересматривать нагрузку."
+        "¿Qué harás si te preguntan por el salario?",
+        "Что будешь делать, если тебя спросят о зарплате?"
       ],
       [
-        "Eso puede evitar muchos malentendidos.",
-        "Это поможет избежать многих недоразумений."
+        "Daré una expectativa razonable y preguntaré por las condiciones completas del puesto.",
+        "Назову разумный уровень ожиданий и спрошу обо всех условиях должности."
       ],
       [
-        "Exacto. También acordamos dejar las decisiones importantes por escrito.",
-        "Именно. Мы также договорились фиксировать важные решения письменно."
+        "Entonces tienes que preparar tanto tus respuestas como tus preguntas.",
+        "Значит, нужно подготовить и ответы, и свои вопросы."
+      ],
+      [
+        "Exacto. La entrevista también me sirve para valorar si el trabajo encaja conmigo.",
+        "Именно. Собеседование также помогает мне понять, подходит ли мне эта работа."
       ]
     ]
   ],

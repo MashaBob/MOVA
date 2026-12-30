@@ -54,24 +54,156 @@
       "улавливать"
     ]
   ],
-  "reading": "Aviso por megafonía: «El tren con destino a Zaragoza, previsto para las diez y veinte, saldrá finalmente del andén cuatro con veinte minutos de retraso. Rogamos a los viajeros que comprueben la información en los paneles». El mensaje comunica destino, andén y duración de la demora.",
+  "reading": "Aviso por megafonía: «El tren con destino a Zaragoza, previsto para las diez y veinte, saldrá finalmente del andén cuatro con veinte minutos de retraso. Rogamos a los viajeros que comprueben la información en los paneles». El mensaje comunica destino, andén y duración de la demora.\n\nEn una prueba de comprensión auditiva, el candidato debe captar tanto la información general como los detalles concretos. En este aviso, es necesario identificar el destino del tren, la hora prevista, el nuevo andén y el retraso anunciado. No hace falta comprender cada palabra para entender el mensaje, pero sí reconocer los datos que responden a las preguntas. La megafonía puede resultar difícil porque la voz del locutor tiene una entonación particular, hay ruido de fondo y algunas palabras se pronuncian rápidamente. Por eso, conviene prestar atención a las expresiones que suelen introducir información importante: «finalmente», «se comunica», «por motivos técnicos» o «rogamos a los viajeros». Si se escucha una cifra, es útil relacionarla con el contexto para no confundir la hora de salida con la duración de la demora. En el examen, no te quedes bloqueado si pierdes una frase: continúa escuchando, porque la información siguiente puede aclarar el sentido. Durante la primera escucha, intenta captar el tema y la situación; durante la segunda, confirma los detalles y comprueba las opciones. También es importante distinguir entre una información confirmada y una posibilidad. Si el locutor dice que el tren «podría salir» de otro andén, todavía no está anunciando un cambio definitivo. Practicar con avisos, conversaciones y mensajes breves ayuda a acostumbrarse a distintos acentos, ritmos y entonaciones.",
   "dialogues": [
     [
       [
-        "¿A qué ciudad se dirige el tren?",
-        null
+        "¿Has entendido el aviso de la estación?",
+        "Ты понял объявление на вокзале?"
       ],
       [
-        "A Zaragoza.",
-        null
+        "Sí. El tren va a Zaragoza y saldrá del andén cuatro.",
+        "Да. Поезд идёт в Сарагосу и отправится с четвёртой платформы."
       ],
       [
-        "¿Desde qué andén saldrá y cuánto se retrasa?",
-        null
+        "¿A qué hora estaba previsto?",
+        "На какое время он был запланирован?"
       ],
       [
-        "Desde el andén cuatro, con veinte minutos de retraso.",
-        null
+        "A las diez y veinte, aunque anuncian veinte minutos de retraso.",
+        "На 10:20, хотя объявили задержку на двадцать минут."
+      ],
+      [
+        "¿Tenemos que buscar otro andén?",
+        "Нам нужно искать другую платформу?"
+      ],
+      [
+        "No, el locutor confirma que será el cuatro, pero recomienda comprobar los paneles.",
+        "Нет, диктор подтверждает, что это будет четвёртая, но рекомендует проверить табло."
+      ],
+      [
+        "¿Por qué repite esa indicación?",
+        "Почему он повторяет это указание?"
+      ],
+      [
+        "Porque la información puede cambiar y hay que confirmar los datos actualizados.",
+        "Потому что информация может измениться, и нужно проверять актуальные данные."
+      ],
+      [
+        "¿Qué harías si no entendieras el destino?",
+        "Что бы ты сделал, если бы не понял пункт назначения?"
+      ],
+      [
+        "Miraría el panel y prestaría atención a la palabra «destino».",
+        "Посмотрел бы на табло и обратил внимание на слово «пункт назначения»."
+      ],
+      [
+        "Lo importante es captar los datos concretos.",
+        "Главное — уловить конкретные данные."
+      ],
+      [
+        "Exactamente. Si pierdes una frase, puedes recuperar el sentido con la siguiente.",
+        "Именно. Если пропустишь одну фразу, смысл можно восстановить по следующей."
+      ]
+    ],
+    [
+      [
+        "En los audios me cuesta entender las horas cuando hablan deprisa.",
+        "Мне трудно понимать время в аудиозаписях, когда говорят быстро."
+      ],
+      [
+        "¿Confundes la hora prevista con el tiempo de retraso?",
+        "Ты путаешь запланированное время с продолжительностью задержки?"
+      ],
+      [
+        "Sí. A veces escucho «diez y veinte» y pienso que son veinte minutos de demora.",
+        "Да. Иногда я слышу «десять двадцать» и думаю, что задержка составляет двадцать минут."
+      ],
+      [
+        "Identifica primero qué dato anuncia el locutor: hora, andén o duración.",
+        "Сначала определи, какую именно информацию объявляет диктор: время, платформу или продолжительность."
+      ],
+      [
+        "¿Y si hay ruido de fondo?",
+        "А если на фоне шум?"
+      ],
+      [
+        "Concéntrate en palabras clave y expresiones como «finalmente» o «por motivos técnicos».",
+        "Сосредоточься на ключевых словах и выражениях вроде «в итоге» или «по техническим причинам»."
+      ],
+      [
+        "¿Tengo que entender todas las palabras?",
+        "Мне нужно понимать каждое слово?"
+      ],
+      [
+        "No. Lo esencial es captar el mensaje y localizar la información que pide la tarea.",
+        "Нет. Главное — уловить сообщение и найти информацию, которую требует задание."
+      ],
+      [
+        "¿Me recomiendas escuchar dos veces?",
+        "Советуешь прослушивать запись дважды?"
+      ],
+      [
+        "Sí. En la primera identifica la situación; en la segunda confirma los detalles.",
+        "Да. При первом прослушивании определи ситуацию, при втором проверь детали."
+      ],
+      [
+        "Voy a anotar los datos sin traducir cada frase.",
+        "Я буду записывать данные, не переводя каждую фразу."
+      ],
+      [
+        "Buena estrategia: así no pierdes el hilo del mensaje.",
+        "Хорошая стратегия: так ты не потеряешь нить сообщения."
+      ]
+    ],
+    [
+      [
+        "La grabación tenía un acento diferente al de los audios anteriores.",
+        "В записи был акцент, отличный от того, что звучал в предыдущих аудио."
+      ],
+      [
+        "¿Te costó reconocer algunas palabras?",
+        "Тебе было трудно распознать некоторые слова?"
+      ],
+      [
+        "Sí, porque la entonación era distinta y el hablante unía varias palabras.",
+        "Да, потому что интонация была другой, а говорящий соединял несколько слов."
+      ],
+      [
+        "Eso es habitual. En situaciones reales no siempre escucharás una pronunciación lenta.",
+        "Это нормально. В реальных ситуациях ты не всегда будешь слышать медленное произношение."
+      ],
+      [
+        "¿Cómo me acostumbro a distintos ritmos?",
+        "Как привыкнуть к разному темпу речи?"
+      ],
+      [
+        "Escucha conversaciones, avisos y entrevistas breves; después resume la idea principal.",
+        "Слушай разговоры, объявления и короткие интервью, а потом пересказывай основную мысль."
+      ],
+      [
+        "¿Y si desconozco una palabra?",
+        "А если я не знаю какого-то слова?"
+      ],
+      [
+        "Utiliza el contexto para deducir su significado y sigue escuchando.",
+        "Используй контекст, чтобы догадаться о его значении, и продолжай слушать."
+      ],
+      [
+        "¿Es útil fijarse en las pausas?",
+        "Полезно обращать внимание на паузы?"
+      ],
+      [
+        "Sí. Pueden indicar que el hablante añade información, contrasta una idea o termina un aviso.",
+        "Да. Они могут показывать, что говорящий добавляет информацию, противопоставляет идеи или заканчивает объявление."
+      ],
+      [
+        "Practicaré primero con mensajes cortos y luego con conversaciones largas.",
+        "Сначала я буду практиковаться на коротких сообщениях, а потом перейду к длинным разговорам."
+      ],
+      [
+        "Perfecto. Aumenta la dificultad poco a poco y comprueba qué detalles captas.",
+        "Отлично. Постепенно повышай сложность и проверяй, какие детали ты улавливаешь."
       ]
     ]
   ],
@@ -123,23 +255,31 @@
     },
     {
       "kind": "choice",
-      "prompt": "Según la lectura, ¿qué afirmación es correcta?",
+      "prompt": "Escucha la entrevista. ¿Qué se sabe del proyecto del mercado?",
       "options": [
-        "Aviso por megafonía: «El tren con destino a Zaragoza, previsto para las diez y veinte, saldrá finalmente del andén cuatro con veinte minutos de retraso.",
-        "La lectura trata un asunto completamente distinto.",
-        "El texto afirma lo contrario de su idea principal."
+        "Presentar un proyecto en marcha y sus resultados todavía provisionales",
+        "Afirmar que todos los residuos ya han desaparecido",
+        "Anunciar el cierre del mercado"
       ],
-      "answer": "Aviso por megafonía: «El tren con destino a Zaragoza, previsto para las diez y veinte, saldrá finalmente del andén cuatro con veinte minutos de retraso."
+      "answer": "Presentar un proyecto en marcha y sus resultados todavía provisionales",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una emisora local entrevista a la responsable de un mercado municipal que ha iniciado un proyecto para reducir los residuos. La iniciativa comenzó después de que varios comerciantes observaran que al final de la jornada se tiraban grandes cantidades de envases y alimentos que todavía podían aprovecharse. La responsable explica que el objetivo no es eliminar todos los residuos de inmediato, sino cambiar algunos hábitos y medir los resultados. Los puestos participantes utilizan cajas reutilizables, ofrecen bolsas de papel cuando son necesarias y separan los restos orgánicos. Además, al cierre del mercado, varias asociaciones recogen productos que siguen en buen estado y los distribuyen entre entidades sociales. La periodista pregunta si el proyecto ha supuesto un gasto importante. La responsable responde que algunas medidas requieren una inversión inicial, pero que otras dependen sobre todo de organizar mejor el trabajo. También reconoce que no todos los comerciantes se han incorporado todavía, porque necesitan adaptar sus rutinas y conocer las condiciones de recogida. Según los primeros datos, ha disminuido el uso de determinados envases, aunque todavía no se puede evaluar el impacto total. La entrevistada insiste en que publicarán un informe al cabo de seis meses para comparar los resultados. Al escuchar la entrevista, conviene distinguir la finalidad del proyecto, las medidas ya aplicadas y los resultados que aún son provisionales. También es importante identificar las opiniones de la responsable y no confundirlas con datos comprobados. La noticia no afirma que el problema esté resuelto, sino que presenta una iniciativa en marcha y explica qué aspectos se revisarán más adelante."
+      }
     },
     {
       "kind": "choice",
-      "prompt": "¿Qué significa «aviso»?",
+      "prompt": "Escucha el aviso de citas. ¿Qué deben hacer los usuarios para confirmar?",
       "options": [
-        "объявление",
-        "пункт назначения",
-        "платформа"
+        "Explicar cómo confirmar la cita y qué alternativa existe sin internet",
+        "Indicar que todas las citas se cancelan",
+        "Pedir que los usuarios acudan sin confirmar"
       ],
-      "answer": "объявление"
+      "answer": "Explicar cómo confirmar la cita y qué alternativa existe sin internet",
+      "stimulus": {
+        "kind": "tts",
+        "value": "Una oficina de atención ciudadana ha enviado un aviso a los usuarios para informar de un cambio en el sistema de citas. A partir del próximo mes, las personas podrán solicitar hora por internet o por teléfono, pero deberán confirmar la cita mediante un mensaje de texto. Si no reciben la confirmación, tendrán que ponerse en contacto con la oficina antes de acudir. El aviso explica que el cambio pretende reducir las esperas y evitar que queden horas reservadas que nadie utiliza. También señala que las personas que no tengan acceso a internet podrán seguir llamando y que habrá personal disponible para ayudar a quienes necesiten apoyo. En una entrevista breve, una empleada comenta que durante las primeras semanas puede haber algunas dificultades porque los usuarios todavía no conocen el procedimiento. Por ese motivo, la oficina mantendrá el sistema anterior durante un periodo de transición y colocará carteles explicativos en la entrada. Una usuaria pregunta si perderá su cita si no responde al mensaje inmediatamente. La empleada aclara que dispondrá de un plazo de confirmación y que las instrucciones aparecerán en el propio aviso. Para comprender el mensaje completo, el oyente debe captar tanto la finalidad general como los detalles prácticos: cuándo empieza el cambio, cómo se confirma la cita y qué alternativa existe para quienes no utilizan internet. También debe distinguir la información oficial de la valoración personal de la empleada sobre las posibles dificultades iniciales. El ejemplo muestra que en una prueba de comprensión auditiva no basta con reconocer palabras aisladas; es necesario relacionar los datos y entender qué acción se espera del destinatario."
+      }
     },
     {
       "kind": "write",
@@ -165,6 +305,64 @@
       "kind": "write",
       "prompt": "Resume la lectura en 3–4 frases y añade una valoración personal justificada.",
       "answer": "Respuesta libre: valorar síntesis fiel, conectores y justificación."
+    },
+    {
+      "kind": "choice",
+      "prompt": "En una primera escucha, ¿qué conviene identificar antes que los detalles?",
+      "options": [
+        "La situación comunicativa y el tema general",
+        "Cada palabra desconocida",
+        "La ortografía exacta del mensaje"
+      ],
+      "answer": "La situación comunicativa y el tema general"
+    },
+    {
+      "kind": "order",
+      "prompt": "Escucha y reconstruye el mensaje.",
+      "words": [
+        "La",
+        "reunión",
+        "se",
+        "ha",
+        "trasladado",
+        "al",
+        "jueves"
+      ],
+      "answer": "La reunión se ha trasladado al jueves",
+      "stimulus": {
+        "kind": "tts",
+        "value": "La reunión se ha trasladado al jueves."
+      }
+    },
+    {
+      "kind": "choice",
+      "prompt": "Si una persona dice «No estoy del todo convencida», ¿qué expresa?",
+      "options": [
+        "Una reserva o duda",
+        "Una confirmación absoluta",
+        "Una orden"
+      ],
+      "answer": "Una reserva o duda"
+    },
+    {
+      "kind": "write",
+      "prompt": "Después de escuchar un aviso sobre un cambio de horario, anota quién informa, qué cambia, desde cuándo y qué debe hacer el destinatario.",
+      "answer": "Respuesta libre: valorar identificación de datos explícitos."
+    },
+    {
+      "kind": "choice",
+      "prompt": "¿Cómo distinguir una opinión de un dato confirmado?",
+      "options": [
+        "Atender a marcadores de opinión y comprobar si se presenta como hecho",
+        "Suponer que toda afirmación es objetiva",
+        "Elegir la frase más larga"
+      ],
+      "answer": "Atender a marcadores de opinión y comprobar si se presenta como hecho"
+    },
+    {
+      "kind": "speech",
+      "prompt": "Resume un mensaje oral, señala dos detalles importantes y explica qué información necesitarías confirmar. Puedes hacerlo por escrito.",
+      "answer": "Respuesta personal: valorar síntesis, detalle e inferencia prudente."
     }
   ],
   "layout": [
@@ -180,7 +378,13 @@
     "exercises:6",
     "exercises:7",
     "exercises:8",
-    "nika:0"
+    "nika:0",
+    "exercises:9",
+    "exercises:10",
+    "exercises:11",
+    "exercises:12",
+    "exercises:13",
+    "exercises:14"
   ],
   "implementationNotes": [
     "Pilot content only; not approved for production import.",

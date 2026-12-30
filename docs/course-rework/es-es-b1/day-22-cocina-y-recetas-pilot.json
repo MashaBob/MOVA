@@ -62,102 +62,156 @@
       "стать мягким"
     ]
   ],
-  "reading": "Para preparar una tortilla de patatas jugosa, primero pela las patatas y córtalas en rodajas finas. Después, échalas en una sartén con aceite a fuego medio y remuévelas de vez en cuando. Cuando estén tiernas, escúrrelas y reserva un poco de aceite. Bate los huevos, mézclalos con las patatas y deja reposar la mezcla unos minutos. Por último, cuaja la tortilla por ambos lados. Si la prefieres poco hecha, no la dejes demasiado tiempo al fuego.",
+  "reading": "Para preparar una tortilla de patatas jugosa, primero pela las patatas y córtalas en rodajas finas. Después, échalas en una sartén con aceite a fuego medio y remuévelas de vez en cuando. Cuando estén tiernas, escúrrelas y reserva un poco de aceite. Bate los huevos, mézclalos con las patatas y deja reposar la mezcla unos minutos. Por último, cuaja la tortilla por ambos lados. Si la prefieres poco hecha, no la dejes demasiado tiempo al fuego.\n\nEn una receta más elaborada, como unas verduras salteadas con salsa, el orden de los pasos también importa. Primero hay que trocear los ingredientes de tamaño parecido para que se cocinen de manera uniforme. Si una verdura necesita más tiempo, se puede hervir brevemente o rehogar antes de añadir las demás. Después, se saltea todo a fuego vivo y se remueve con frecuencia para evitar que se pegue. Si la salsa queda demasiado líquida, se deja reducir unos minutos hasta que empiece a espesar. En cambio, si la masa de unas croquetas está muy blanda, quizá necesite más tiempo de reposo en frío antes de darle forma. Para una ensalada, basta con lavar y escurrir bien los ingredientes y aliñarlos justo antes de servir. En la cocina, «reservar» no significa guardar para otro día, sino apartar una parte para incorporarla más tarde. También conviene probar la preparación antes de añadir más sal o especias. Seguir una receta ayuda, pero observar la textura y ajustar el tiempo según los ingredientes permite obtener un resultado mejor. Cocinar no consiste únicamente en obedecer instrucciones: exige interpretar indicaciones, organizar los pasos y corregir pequeños problemas sobre la marcha.",
   "dialogues": [
     [
       [
-        "¿Me explicas cómo haces la salsa?",
-        "Не объяснишь, как ты готовишь соус?"
+        "¿Me explicas cómo haces la salsa para la pasta?",
+        "Объясни, как ты готовишь соус для пасты."
       ],
       [
-        "Claro. Primero pico las verduras y luego las sofrío.",
-        "Конечно. Сначала нарезаю овощи, потом обжариваю."
+        "Claro. Primero pico las verduras y luego las sofrío a fuego medio.",
+        "Конечно. Сначала я нарезаю овощи, а затем обжариваю их на среднем огне."
       ],
       [
-        "¿Y cuándo añades las especias?",
-        "А когда добавляешь специи?"
+        "¿Cuándo añades las especias?",
+        "Когда ты добавляешь специи?"
       ],
       [
-        "Se las añado al final para que no pierdan aroma.",
-        "Добавляю их в конце, чтобы они не потеряли аромат."
+        "Al final, para que conserven mejor el aroma.",
+        "В конце, чтобы они лучше сохранили аромат."
+      ],
+      [
+        "¿Y cómo consigues que quede más espesa?",
+        "А как сделать соус гуще?"
+      ],
+      [
+        "La dejo reducir unos minutos, sin subir demasiado el fuego.",
+        "Я даю ему немного выпариться, не увеличивая слишком сильно огонь."
+      ],
+      [
+        "¿Puedo utilizar verduras congeladas?",
+        "Можно использовать замороженные овощи?"
+      ],
+      [
+        "Sí, aunque quizá tengas que ajustar el tiempo para que se evapore el agua.",
+        "Да, хотя, возможно, придётся скорректировать время, чтобы испарилась вода."
+      ],
+      [
+        "¿La preparas con antelación?",
+        "Ты готовишь его заранее?"
+      ],
+      [
+        "A veces. La guardo en un recipiente cerrado y la enfrío antes de meterla en la nevera.",
+        "Иногда. Я храню его в закрытом контейнере и остужаю, прежде чем поставить в холодильник."
+      ],
+      [
+        "Entonces puedo hacerla por la mañana.",
+        "Значит, я могу приготовить его утром."
+      ],
+      [
+        "Sí, pero comprueba que se haya conservado correctamente antes de servirla.",
+        "Да, но перед подачей убедись, что он правильно хранился."
       ]
     ],
     [
       [
         "¿Cómo consigues que el arroz quede suelto?",
-        "Как сделать, чтобы рис получился рассыпчатым?"
+        "Как тебе удаётся приготовить рассыпчатый рис?"
       ],
       [
-        "Primero lo enjuago y después respeto la proporción de agua indicada.",
-        "Сначала промываю его, а потом соблюдаю указанное количество воды."
+        "Primero lo enjuago y después respeto la proporción de agua indicada en la receta.",
+        "Сначала я его промываю, а затем соблюдаю указанное в рецепте соотношение воды и риса."
       ],
       [
         "¿Lo remueves mientras se cocina?",
-        "Ты перемешиваешь его во время приготовления?"
+        "Ты помешиваешь его во время приготовления?"
       ],
       [
-        "No demasiado; lo dejo a fuego bajo y tapado.",
-        "Не слишком часто; оставляю на слабом огне под крышкой."
+        "No demasiado. Lo dejo a fuego bajo y tapado para que se haga de manera uniforme.",
+        "Не слишком часто. Я оставляю его на слабом огне под крышкой, чтобы он приготовился равномерно."
       ],
       [
-        "¿Y al final?",
-        "А в конце?"
+        "¿Y si se queda duro?",
+        "А если он останется твёрдым?"
       ],
       [
-        "Lo dejo reposar unos minutos antes de servirlo.",
-        "Перед подачей даю ему постоять несколько минут."
+        "Compruebo si necesita un poco más de líquido y lo dejo unos minutos adicionales.",
+        "Я проверяю, не нужно ли добавить немного жидкости, и оставляю его ещё на несколько минут."
+      ],
+      [
+        "¿Lo dejas reposar antes de servirlo?",
+        "Ты даёшь ему постоять перед подачей?"
+      ],
+      [
+        "Sí, unos minutos. Así termina de asentarse la textura.",
+        "Да, несколько минут. Так текстура окончательно стабилизируется."
+      ],
+      [
+        "A mí siempre se me pega al fondo.",
+        "У меня он всегда прилипает ко дну."
+      ],
+      [
+        "Quizá el fuego está demasiado alto o la cazuela no distribuye bien el calor.",
+        "Возможно, огонь слишком сильный или кастрюля плохо распределяет тепло."
+      ],
+      [
+        "Voy a probar con menos temperatura.",
+        "Попробую готовить при более низкой температуре."
+      ],
+      [
+        "Buena idea. Toma nota de las cantidades para poder repetir el resultado.",
+        "Хорошая идея. Записывай пропорции, чтобы потом можно было повторить результат."
       ]
     ],
     [
       [
-        "La receta dice que hay que hornear la masa.",
-        "В рецепте сказано, что тесто нужно выпекать."
+        "La receta dice que hay que hornear la masa a ciento ochenta grados.",
+        "В рецепте сказано, что тесто нужно выпекать при ста восьмидесяти градусах."
       ],
       [
-        "¿A qué temperatura?",
-        "При какой температуре?"
+        "Mi horno calienta bastante, así que comprobaría el punto antes del tiempo indicado.",
+        "Моя духовка сильно нагревается, поэтому я бы проверил готовность раньше, чем указано в рецепте."
       ],
       [
-        "A ciento ochenta grados, pero mi horno calienta mucho.",
-        "При ста восьмидесяти градусах, но моя духовка сильно нагревается."
+        "¿Puedo sustituir la mantequilla por aceite?",
+        "Можно заменить сливочное масло растительным?"
       ],
       [
-        "Entonces comprueba el punto antes del tiempo indicado.",
-        "Тогда проверь готовность раньше указанного времени."
+        "Depende de la textura que quieras conseguir; el resultado puede cambiar.",
+        "Зависит от того, какой текстуры ты хочешь добиться; результат может измениться."
       ],
       [
-        "¿Puedo sustituir la mantequilla?",
-        "Можно заменить сливочное масло?"
+        "¿Y si no tengo todos los ingredientes?",
+        "А если у меня нет всех ингредиентов?"
       ],
       [
-        "Depende de la textura que quieras conseguir; conviene probar una pequeña cantidad.",
-        "Зависит от желаемой текстуры; лучше сначала попробовать небольшое количество."
-      ]
-    ],
-    [
-      [
-        "¿Qué vamos a preparar para la cena?",
-        "Что будем готовить на ужин?"
+        "Podemos buscar una sustitución que cumpla una función parecida, pero no siempre sirve cualquier producto.",
+        "Можно поискать замену, которая выполняет похожую функцию, но не всегда подойдёт любой продукт."
       ],
       [
-        "Una ensalada templada y una sopa de verduras.",
-        "Тёплый салат и овощной суп."
+        "La masa me ha quedado demasiado líquida.",
+        "Тесто получилось слишком жидким."
       ],
       [
-        "¿Has comprobado si tenemos todos los ingredientes?",
-        "Ты проверил(а), все ли ингредиенты у нас есть?"
+        "Quizá has añadido más líquido del necesario. Incorpora el ingrediente seco poco a poco.",
+        "Возможно, ты добавил слишком много жидкости. Постепенно добавляй сухой ингредиент."
       ],
       [
-        "Nos falta caldo, así que podemos prepararlo con verduras.",
-        "Нам не хватает бульона, поэтому можем приготовить его из овощей."
+        "¿Cómo sé cuándo está lista?",
+        "Как понять, что оно готово?"
       ],
       [
-        "¿Cuánto tardaremos?",
-        "Сколько времени это займёт?"
+        "Sigue las señales de la receta y comprueba el centro sin abrir el horno constantemente.",
+        "Следуй признакам, указанным в рецепте, и проверяй середину, не открывая духовку постоянно."
       ],
       [
-        "Si cortamos todo antes, terminaremos más rápido.",
-        "Если заранее всё нарежем, закончим быстрее."
+        "Voy a apuntar los cambios para la próxima vez.",
+        "Я запишу изменения на будущее."
+      ],
+      [
+        "Perfecto. Así podrás ajustar la receta con más precisión.",
+        "Отлично. Так ты сможешь точнее корректировать рецепт."
       ]
     ]
   ],
