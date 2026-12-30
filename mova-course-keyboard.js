@@ -9,7 +9,7 @@
  panel.hidden=true;toggle.hidden=true;
  panel.style.cssText='position:fixed;bottom:max(12px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:96vw;max-width:1050px;min-width:300px;height:auto;max-height:52vh;overflow:auto;box-sizing:border-box;padding:12px;background:var(--card,#fff);color:#222;border:2px solid #58bfc1;border-radius:16px;box-shadow:0 4px 24px #0004;z-index:100000';
  toggle.style.cssText='position:fixed;left:14px;bottom:max(14px,env(safe-area-inset-bottom));z-index:99999;padding:12px 16px;border-radius:12px;font-size:22px;background:#e8fbfc;border:2px solid #168f9b;color:#123;box-shadow:0 3px 12px #0003;touch-action:manipulation';
- document.body.append(toggle,panel);
+ const css=document.createElement('style');css.textContent='body.mova-keyboard-open #nika-float,body.mova-keyboard-open .nika-float{display:none!important}body.mova-keyboard-open #nika-panel{display:none!important}';document.head.append(css);document.body.append(toggle,panel);
  function eligible(n){return n?.matches('textarea,input:not([type]),input[type=text],input[type=search]')&&!n.readOnly&&!n.disabled&&!!n.closest(selector)&&!n.closest('[role=dialog],.studio-block');}
  function close(){panel.hidden=true;document.body.classList.remove('mova-keyboard-open');toggle.setAttribute('aria-expanded','false')}
  function insert(value){if(!eligible(target)||!target.isConnected)return;target.focus({preventScroll:true});const a=target.selectionStart??target.value.length,b=target.selectionEnd??a;target.setRangeText(value==='DEL'?'':value,value==='DEL'&&a===b?Math.max(0,a-1):a,b,'end');target.dispatchEvent(new Event('input',{bubbles:true}));}
