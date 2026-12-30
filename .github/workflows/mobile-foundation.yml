@@ -1,0 +1,32 @@
+name: MOVA mobile foundation
+
+on:
+  push:
+    branches: [mobile-app-foundation]
+  pull_request:
+    branches: [main]
+    paths:
+      - 'package.json'
+      - 'capacitor.config.json'
+      - 'scripts/prepare-mobile.mjs'
+      - 'index.html'
+      - 'mova-*.js'
+      - 'mova-*.mjs'
+      - 'styles/**'
+      - 'content/**'
+      - '.github/workflows/mobile-foundation.yml'
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - run: npm run mobile:prepare
+      - name: Verify staged mobile entry point
+        run: test -s www/index.html
+      - run: npx cap config

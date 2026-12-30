@@ -1,0 +1,25 @@
+/* Native MOVA WebView polish: safe areas, touch targets and keyboard sizing. */
+:root {
+  color-scheme: light;
+  --mova-safe-top: env(safe-area-inset-top, 0px);
+  --mova-safe-right: env(safe-area-inset-right, 0px);
+  --mova-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --mova-safe-left: env(safe-area-inset-left, 0px);
+}
+html { min-height: 100%; overscroll-behavior-y: contain; }
+body { min-height: 100dvh; padding-left: var(--mova-safe-left); padding-right: var(--mova-safe-right); }
+.app-shell { min-height: 100dvh; }
+.topbar { padding-top: max(12px, var(--mova-safe-top)); }
+.main { padding-bottom: max(20px, var(--mova-safe-bottom)); }
+button, input, select, textarea { touch-action: manipulation; }
+button { -webkit-tap-highlight-color: transparent; }
+input, textarea, select { font-size: max(16px, 1em); }
+#mova-account-dialog { max-height: calc(100dvh - var(--mova-safe-top) - var(--mova-safe-bottom) - 24px); overscroll-behavior: contain; }
+#mova-public, #living-portal { min-height: calc(100dvh - var(--mova-safe-top) - var(--mova-safe-bottom)); }
+@media (max-width: 700px) {
+  .topbar { padding-left: max(14px, var(--mova-safe-left)); padding-right: max(14px, var(--mova-safe-right)); }
+  .app-shell { width: 100%; overflow-x: clip; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}

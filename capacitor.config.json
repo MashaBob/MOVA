@@ -1,0 +1,13 @@
+{
+  "appId": "com.mova.language",
+  "appName": "MOVA",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "loggingBehavior": "debug",
+  "android": {
+    "backgroundColor": "#f4fbfc"
+  },
+  "ios": {
+    "backgroundColor": "#f4fbfc"
+  }
+}
