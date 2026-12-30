@@ -13,11 +13,11 @@ function setup(){
  const key=k=>panel.children.flatMap(r=>r.children).find(b=>b.textContent===k).onclick();
  return {events,toggle,panel,field,root,key};
 }
-test('course keyboard is hidden initially, types Russian and Spanish, deletes and closes',()=>{
+test('course keyboard opens on focus, types Russian and Spanish, deletes and closes',()=>{
  const {events,toggle,panel,field,key}=setup();
  assert.equal(panel.hidden,true);assert.equal(toggle.hidden,true);
- events.focusin({target:field});assert.equal(toggle.hidden,false);assert.equal(panel.hidden,true);
- toggle.onclick();assert.equal(panel.hidden,false);toggle.onclick();assert.equal(panel.hidden,true);toggle.onclick();assert.equal(panel.hidden,false);
+ events.focusin({target:field});assert.equal(toggle.hidden,false);assert.equal(panel.hidden,false);
+ toggle.onclick();assert.equal(panel.hidden,true);toggle.onclick();assert.equal(panel.hidden,false);
  key('ё');key('⇧');key('Я');key('␣');key('ES');key('Ñ');key('Á');key('⌫');
  assert.equal(field.value,'ёЯ Ñ');assert.equal(field.lastEvent,'input');
  key('×');assert.equal(panel.hidden,true);
