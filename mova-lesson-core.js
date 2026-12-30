@@ -185,6 +185,9 @@ function renderListeningQuestion({
    onResult?.({answer,correct});
   }
  });
+ // Do not summon the mobile software keyboard just because a dictation block was opened.
+ // The learner can still tap the field to focus it and type normally.
+ if(!choice&&controls?.blur)controls.blur();
  parent.append(feedback);
  return feedback;
 }
