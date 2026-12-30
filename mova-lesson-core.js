@@ -26,14 +26,14 @@ function e(tag,t,p){const n=document.createElement(tag);n.textContent=t||'';p?.a
   refresh();
  }
  renderListeningQuestion({
-  parent:card,expected:clip,normalize,previous:results[i],readOnly:!!window.movaCourseOwner,
+  parent:card,expected:clip,normalize,previous:results[i],readOnly:false,
   labels:{placeholder:'Escribe en ruso',success:'✓ Correcto',failure:'Escucha otra vez e inténtalo de nuevo.'},
   onDraft:save,onResult:save
  });
  const details=e('details','',card);e('summary','Ver transcripción',details);e('p',clip,details);});const pairs=[...(data.dialogs||[]).flatMap(d=>day===1?d[2]||[]:d),...(data.words||[])].filter(w=>Array.isArray(w)&&typeof w[0]==='string'&&typeof w[1]==='string'&&/[А-Яа-яЁё]/.test(w[0])&&/[a-záéíóúñ]/i.test(w[1]));const unique=[...new Map(pairs.map(w=>[w[0],w])).values()];const quiz=section(p,'Comprensión auditiva');e('p','Escucha y elige el significado correcto.',quiz);unique.slice(0,8).forEach(([ru,es],i)=>{const options=[...new Set([es,...unique.filter(w=>w[1]!==es).map(w=>w[1])])].slice(0,3);if(options.length<2)return;const card=section(quiz,'Pregunta '+(i+1));audio(card,ru);const key='choice-'+i;
  renderListeningQuestion({
   parent:card,options:options.sort((a,b)=>a.localeCompare(b,'es')),expected:es,
-  previous:results[key],readOnly:!!window.movaCourseOwner,
+  previous:results[key],readOnly:false,
   labels:{success:'✓ Correcto',failure:'Escucha otra vez.'},
   onResult(row){
    if(window.movaCourseOwner||!card.isConnected)return;
