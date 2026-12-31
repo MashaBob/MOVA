@@ -5,7 +5,7 @@ import vm from 'node:vm';
 const source=readFileSync(new URL('../mova-course-keyboard.js',import.meta.url),'utf8');
 function setup(){
  const events={},body=node(),head=node(),root={id:'lesson-view',dataset:{}};
- function node(){return {children:[],style:{},attrs:{},hidden:false,append(...x){this.children.push(...x)},replaceChildren(){this.children=[]},setAttribute(k,v){this.attrs[k]=v},addEventListener(){},contains(x){return this===x||this.children.some(c=>c.contains(x))}}}
+ function node(){return {children:[],style:{},attrs:{},classList:{add(){},remove(){},toggle(){}},hidden:false,append(...x){this.children.push(...x)},replaceChildren(){this.children=[]},setAttribute(k,v){this.attrs[k]=v},addEventListener(){},contains(x){return this===x||this.children.some(c=>c.contains(x))}}}
  const document={body,head,createElement:node,addEventListener(k,f){events[k]=f}};
  vm.runInNewContext(source,{document,window:{addEventListener(){}},requestAnimationFrame(){},Event:class{constructor(type){this.type=type}},MutationObserver:class{observe(){}}});
  const [toggle,panel]=body.children;
