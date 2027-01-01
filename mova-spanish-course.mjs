@@ -22,7 +22,7 @@ import { spanishAnswerNormalizer } from "./mova-spanish-answer-rules.mjs";
 import { createSpanishNavigation } from "./mova-spanish-navigation.mjs?v=5";
 import { createSpanishArtifactSaver } from "./mova-spanish-progress.mjs?v=2";
 import { downloadSpanishAudio } from "./mova-spanish-audio.mjs";
-import { norm, count, rounds, taskKey } from "./mova-spanish-lesson-rules.mjs";
+import { norm, count, rounds, taskKey, normalizeGrammarRules } from "./mova-spanish-lesson-rules.mjs";
 import {
   spanishWorldScenes,
   spanishWorldDays,
@@ -614,7 +614,7 @@ export function installSpanishCourse(context) {
             "Не считай знание отдельных слов заменой умению строить фразы.",
           ],
         ];
-        const rules = lesson.grammar_details || detailedGrammar[d - 1];
+        const rules = normalizeGrammarRules(lesson.grammar_details, detailedGrammar[d - 1]);
         e("h4", "NIKA · Введение в урок", gram);
         e(
           "p",

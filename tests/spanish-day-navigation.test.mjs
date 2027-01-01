@@ -11,3 +11,9 @@ test('Spanish lesson content still loads from the published course lesson rows',
  assert.match(source,/from\('mova_language_lessons'\)\.select\('day,content'\)/);
  assert.match(source,/functiondraw\(d\)/);
 });
+
+test('Spanish lesson renders all sections after normalizing grammar and routes vocabulary to dialogues',()=>{
+ assert.match(source,/normalizeGrammarRules\(lesson\.grammar_details,detailedGrammar\[d-1\]\)/);
+ assert.match(source,/constpages=\[gram,vocab,dia,practice,game,audioBlock,extra,resultPanel,mission\]/);
+ assert.match(source,/onDialogues:\(\)=>page\(2\)/);
+});
