@@ -103,7 +103,7 @@ async function run(){
  check(current().querySelectorAll('.mova-answer-card').length===0,'Single-option giveaway');
  await enter('возможно');
  check(count(3)===1&&tables.mova_language_answers.some(row=>row.task===3&&row.correct),'Written answer identity');
- next();click('Hola');await nextTick();click('Повторить миссию');click('Hola');await nextTick();
+ next();click('Hola');await nextTick();click('Repetir misión');click('Hola');await nextTick();
  check(count(4)===1,'Mission replay rewrote progress');
  next();
  tables.mova_language_answers.push({course_id:course.id,user_id:'test',day:1,task:5,answer:'completed',correct:true});
