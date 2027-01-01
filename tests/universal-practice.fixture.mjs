@@ -43,9 +43,18 @@ const tab=label=>{
  check(btn,'No tab '+label);btn.click();
 };
 function click(label,root=current()){
- const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.closest('[hidden]'));
- check(btn&&!btn.disabled,'Blocked button '+label+'; text: '+root.textContent+'; controls: '+[...root.querySelectorAll('button')].map(x=>x.textContent.trim()+':'+x.disabled).join(' | '));
+ const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.disabled&&!n.closest('[hidden]'));
+ check(btn,'Blocked or missing button '+label);
  btn.click();
+}
+async function clickWhenReady(label,root=current(),attempts=100){
+ for(let i=0;i<attempts;i++){
+  const btn=[...root.querySelectorAll('button')].find(n=>n.textContent===label&&!n.disabled&&!n.closest('[hidden]'));
+  if(btn){btn.click();return}
+  await nextTick();
+ }
+ const state=[...root.querySelectorAll('button')].map(n=>({text:n.textContent,disabled:n.disabled,hidden:!!n.closest('[hidden]')}));
+ check(false,'Timed out waiting for '+label+'; controls='+JSON.stringify(state));
 }
 const next=()=>click('Далее →',panel());
 async function enter(value){
@@ -83,13 +92,13 @@ async function run(){
  check(current().querySelector('h2').textContent==='ayer','Lost card position');
  rejectAnswer=true;next();await nextTick();
  click('Повторить сохранение');await nextTick();
- click('Повторить');
+ await clickWhenReady('Повторить');
  check(current().querySelector('h2').textContent==='hoy','Flashcard restart');
  next();next();await nextTick();
  check(count(0)===1,'Replay duplicated completion');
  tab('Игры');
  for(const label of ['hoy','сегодня','ayer','вчера'])click(label);
- await nextTick();click('Повторить');click('hoy');
+ await nextTick();await clickWhenReady('Повторить');click('hoy');
  next();click('★');await nextTick();click('Reiniciar');click('★');await nextTick();
  check(count(2)===1,'Maze replay rewrote progress');
  next();click('Начать или продолжить');
@@ -103,7 +112,7 @@ async function run(){
  check(current().querySelectorAll('.mova-answer-card').length===0,'Single-option giveaway');
  await enter('возможно');
  check(count(3)===1&&tables.mova_language_answers.some(row=>row.task===3&&row.correct),'Written answer identity');
- next();click('Hola');await nextTick();click('Повторить');click('Hola');await nextTick();
+ next();click('Hola');await nextTick();await clickWhenReady('Повторить');click('Hola');await nextTick();
  check(count(4)===1,'Mission replay rewrote progress');
  next();
  tables.mova_language_answers.push({course_id:course.id,user_id:'test',day:1,task:5,answer:'completed',correct:true});
