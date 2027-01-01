@@ -198,11 +198,12 @@ if(!await window.movaCheckCourseAccess?.()){show('subscription');return;}
    if(last){
     const saved=await submit('completed',x.answer);
     if(!valid()||!stage.isConnected)return;
-    if(saved.status!=='saved'){locked=false;feedback.textContent=ru?'Не удалось сохранить миссию.':'No se pudo guardar.';return}
+    if(saved.status!=='saved'){locked=false;feedback.textContent=ru?'Не удалось сохранить миссию.':'No se pudo guardar.';return false}
     feedback.textContent=ru?'✓ Миссия пройдена':'✓ Misión completada';
     stage.replaceChildren();
     b(stage,ru?'Повторить миссию':'Repetir misión',()=>{step=0;locked=false;feedback.textContent='';drawStep()});
    }else{step++;locked=false;drawStep()}
+   return true;
   }
   function drawStep(){
    if(!valid()||!stage.isConnected)return;
