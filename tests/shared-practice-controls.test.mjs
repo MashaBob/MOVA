@@ -239,9 +239,9 @@ test('mission choices unlock after the final progress save fails and allow retry
  let attempts=0;
  special.missionChoices(parent,{options:['No','Sí'],correct:1,feedback,language:'es',
   onSave:async()=>true,onAdvance:async()=>++attempts===1?false:true});
- const choice=parent.children[0].children.find(n=>n.textContent==='Sí');
+ const choices=parent.children.find(n=>n.dataset.movaMission);\n const choice=choices.children.find(n=>n.textContent==='Sí');
  choice.click();
- await new Promise(resolve=>queueMicrotask(resolve));
+ await new Promise(resolve=>setImmediate(resolve));
  assert.equal(attempts,1);
  assert.equal(choice.disabled,false,'failed final save must unlock the answer choices');
  choice.click();
