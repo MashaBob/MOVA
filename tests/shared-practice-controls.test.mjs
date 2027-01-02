@@ -246,7 +246,7 @@ test('mission choices unlock after the final progress save fails and allow retry
  assert.equal(attempts,1);
  assert.equal(choice.disabled,false,'failed final save must unlock the answer choices');
  choice.click();
- await new Promise(resolve=>queueMicrotask(resolve));
+ await new Promise(resolve=>setImmediate(resolve));
  assert.equal(attempts,2);
  assert.equal(choice.disabled,true,'successful completion must keep choices locked');
 });
