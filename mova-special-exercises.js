@@ -292,7 +292,14 @@ function missionChoices(parent,{
    feedback.textContent=labels.error||(ru?'Не удалось сохранить. Попробуй снова.':'No se pudo guardar. Intenta de nuevo.');
    return;
   }
-  if(current())onAdvance(correct);
+  if(current()){
+   const advanced=await onAdvance(correct);
+   if(advanced===false&&current()){
+    busy=false;
+    accepted=false;
+    lock(false);
+   }
+  }
  }
  return {submit};
 }

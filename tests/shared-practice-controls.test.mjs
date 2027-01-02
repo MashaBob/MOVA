@@ -232,3 +232,21 @@ test('authored listening uses shared retry and Enter controls and keeps review r
  review.dictation.children[0].press();
  assert.equal(sounds.length,4);
 });
+
+
+test('mission choices unlock after the final progress save fails and allow retry',async()=>{
+ const {special,node}=fixture(),parent=node('div'),feedback=node('p');
+ let attempts=0;
+ special.missionChoices(parent,{options:['No','Sí'],correct:1,feedback,language:'es',
+  onSave:async()=>true,onAdvance:async()=>++attempts===1?false:true});
+ const choices=parent.children.find(n=>Object.hasOwn(n.dataset,'movaMission'));
+ const choice=choices.children.find(n=>n.textContent==='Sí');
+ choice.click();
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(attempts,1);
+ assert.equal(choice.disabled,false,'failed final save must unlock the answer choices');
+ choice.click();
+ await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(attempts,2);
+ assert.equal(choice.disabled,true,'successful completion must keep choices locked');
+});
